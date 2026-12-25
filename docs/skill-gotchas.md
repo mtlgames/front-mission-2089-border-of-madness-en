@@ -6,3 +6,5 @@ One line each: the reference file it belongs in, then the fact.
 - `scripts/scene_states.py`: scenes cannot each have their own `--sav`, so a save-edit warp needs a repo runner.
 - `references/emulator-qa.md` §Debug tool: with DeSmuME, a Lua script's RAM writes at load are lost when `--state-in` restores the state; write inside the hook.
 - `scripts/setup_repo.py`: its `.gitignore` lines cover `*.sav` and `*.ds[0-9]` but not DeSmuME's `*.dsv` (only the pre-commit hook rejects those).
+- `references/platform-nds.md`: a DS game black after a scene change may be a failed assert in an SDK halt loop (PC in IRQ disable/enable, LR in `OS_Terminate`); scan the stack for code addresses to find it.
+- `references/platform-nds.md`: some touch buttons need one tap to highlight and `a` (or a second tap) to press.

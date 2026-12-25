@@ -29,8 +29,22 @@
 - Getter: ov0 `02046AD8(reader, index, part)`. At `02046B8C`: r10 = string start, r4 = end, r6 = index, r5 = part.
   Part 0 spans every part but the last. This is the hook for the viewer and for phase 5's marker tour.
 
+## Base facilities - verified: scene shots
+
+- ov6 `BASE` structs (pointer table `021D6208` by mission) hold 6 items as name / position / `FCLT` list: list
+  pointers at `+0x18` office, `+0x24` station, `+0x30` hangar, `+0x3C` arena. A mission-1 save hides hangar and arena.
+  `tools/debug/facility.lua` points the office at one of them (hangar, setup, shop, sell, collection, arena battle).
+
+## Departure scenes 27, 34-37, 39, 41-44, 46 - partly reached
+
+- With the plain base save the game aborts after the world map: `vector::at index out of range` (overlay
+  `0207BC64` / `0207BB90`, panic via `02001140` / `02001150`, called from `0207A8A0`, script handler `020A6BBC`).
+- Slot bytes `0xB0`-`0xBF` = `0x11` (meaning unknown) make them show the sortie selection screen: what the rows do.
+- Past `Go` (tap 232,90, confirm) they still abort in the same `vector::at`: a lookup returns `INT_MIN`
+  (guess: a unit or pilot the save's squad lacks). Ignoring the assert or using element 0 ends in a black screen.
+  Next idea: decode the squad part of slot 1 (find the save serialiser; `tools/debug/watch_r.lua` on the loaded
+  block), then give the 11 rows a full squad.
+
 ## Not reached yet
 
-- Hangar (`格納庫`), shop/setup screens and arena: the base menu (ov6, table `021D6208` by chapter) has 6 items
-  (office, station, hanger, arena, save-load, exit) but shows 4 on a mission-1 save. No single byte of `0x40`-`0x2FF`
-  or bit of bytes 3-`0x3F` unlocked them. Next idea: the `FCLT` entries of each item in that table.
+- Those 11 missions' battles; battle result and game-over screens (from a battle state such as `base_05`).

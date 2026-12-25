@@ -26,7 +26,8 @@ def test_patch_edits_both_banks_and_keeps_the_crc_valid():
 def test_scene_list_parses():
     import regen
     rows = {r[0]: r for r in regen.read_scenes((Path(regen.__file__).parent / 'scenes.tsv').read_text(encoding='utf-8'))}
-    assert rows['base_07'][1:] == (7, '', True)
-    assert rows['name_47'][1:] == (47, '', False)
+    assert rows['base_07'][1:] == (7, '', True, [], {})
+    assert rows['name_47'][1:] == (47, '', False, [], {})
+    assert regen.read_scenes('x\t0\ta\tf.lua ITEM=0x30\tb0=11')[0][4:] == (['f.lua', 'ITEM=0x30'], {0xb0: 0x11})
     assert rows['title'][1] is None
     assert regen.expand('a;2*(b;c);d') == 'a\nb\nc\nb\nc\nd\n'

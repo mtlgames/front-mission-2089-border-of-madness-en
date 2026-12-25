@@ -28,15 +28,17 @@ MISSION_RAM = 0x02126812
 
 
 def read_scenes(text):
-    """name<TAB>mission index or "-" (blank save)<TAB>extra route steps, ";"-separated, "NxSTEP;STEP" repeats."""
+    """name<TAB>mission index or "-" (blank save)<TAB>extra route steps, ";"-separated, "NxSTEP;STEP" repeats
+    [<TAB>cheat: "script.lua [VAR=VAL ...]" from tools/debug/[<TAB>slot edits "OFF=VAL ..." in hex]]."""
     rows = []
     for line in text.splitlines():
         if not line.strip() or line.startswith('#'):
             continue
-        name, mission, steps = (line.split('\t') + [''])[:3]
+        name, mission, steps, cheat, edits = (line.split('\t') + ['', '', ''])[:5]
         # "47?" = load mission 47 but skip the RAM proof (a scene that rewrites the index)
         proof = not mission.endswith('?')
-        rows.append((name, None if mission == '-' else int(mission.rstrip('?')), expand(steps), proof))
+        rows.append((name, None if mission == '-' else int(mission.rstrip('?')), expand(steps), proof, cheat.split(),
+                     {int(k, 16): int(v, 16) for k, v in (e.split('=') for e in edits.split())}))
     assert len({r[0] for r in rows}) == len(rows), 'duplicate scene name'
     return rows
 
@@ -71,7 +73,7 @@ def make_base(rom):
 
 
 def scene(rom, row):
-    name, mission, steps, proof = row
+    name, mission, steps, proof, cheat, edits = row
     run = OUT / '_run' / name
     shutil.rmtree(run, ignore_errors=True)
     run.mkdir(parents=True)
@@ -79,10 +81,14 @@ def scene(rom, row):
     (run / 'route.txt').write_text(route.rstrip('\n') + '\n' + steps, encoding='utf-8', newline='\n')
     args = ['--route', str(run / 'route.txt'), '--state-out', str(run / f'{name}.ds0'), '--smoke']
     if mission is not None:
-        edited = save.patch(BASE.read_bytes(), {4: mission | (mission & 1) << 7, 5: mission >> 1})
+        edited = save.patch(BASE.read_bytes(), {4: mission | (mission & 1) << 7, 5: mission >> 1, **edits})
         (run / 'edit.dsv').write_bytes(edited)
         args += ['--sav', str(run / 'edit.dsv'), '--script', 'tools/debug/warp.lua',
                  '--var', f'SCENE_FLAG={MISSION_RAM:#x}', '--var', f'SCENE_VAL={mission}']
+    if cheat:
+        for var in cheat[1:]:
+            args += ['--var', var]
+        args += ['--script', f'tools/debug/{cheat[0]}']
     rc = emu(rom, run, *args)
     if rc:
         return f'{name}: {"blank final frame" if rc == 3 else f"emu.py exit {rc}"} ({run})'
