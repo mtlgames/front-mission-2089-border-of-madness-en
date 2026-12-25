@@ -6,7 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Setup:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 tools/build.py`        -> build/fm2089bom_en.nds (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
-- Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/fm2089bom_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- Smoke:    `python -X utf8 tools/skillrun.py emu.py build/fm2089bom_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke` (`skillrun.py` runs any of the skill's scripts)
 - Warp:     not built yet (phase 2: `tools/debug/warp.lua`, scenes in `tools/debug/scenes.tsv`; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (added in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
