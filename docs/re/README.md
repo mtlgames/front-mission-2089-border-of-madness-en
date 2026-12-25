@@ -14,3 +14,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | text.md | message format, encoding, codes, font, containers, earlier patches | verified; code meanings guessed |
 | graphics.md | text drawn as graphics, image formats | from a static sweep; not yet seen in game |
+| save.md | save layout, scene/mission ids, message getter, debug tool | verified; facility unlocks unknown |

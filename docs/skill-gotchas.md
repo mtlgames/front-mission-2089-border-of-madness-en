@@ -3,4 +3,6 @@
 One line each: the reference file it belongs in, then the fact.
 
 - `references/setup.md`: `emu.py --selfcheck` with the default Start key fails on NDS games whose first boot shows a touch/A-only save prompt; `--mash-key t128,96` passes.
+- `scripts/scene_states.py`: scenes cannot each have their own `--sav`, so a save-edit warp needs a repo runner.
+- `references/emulator-qa.md` §Debug tool: with DeSmuME, a Lua script's RAM writes at load are lost when `--state-in` restores the state; write inside the hook.
 - `scripts/setup_repo.py`: its `.gitignore` lines cover `*.sav` and `*.ds[0-9]` but not DeSmuME's `*.dsv` (only the pre-commit hook rejects those).
