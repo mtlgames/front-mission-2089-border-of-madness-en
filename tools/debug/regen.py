@@ -20,6 +20,8 @@ sys.path.insert(0, str(ROOT / 'tools' / 'debug'))
 sys.path.append(str(ROOT / 'tools'))
 import save  # noqa: E402
 from skill import SKILL  # noqa: E402
+sys.path.append(f'{SKILL}/scripts')
+import sheet  # noqa: E402
 
 ROM = 'rom/Front Mission 2089 - Border of Madness.nds'
 BASE = ROOT / 'work' / 'saves' / 'base.dsv'
@@ -37,6 +39,9 @@ def read_scenes(text):
         name, mission, steps, cheat, edits = (line.split('\t') + ['', '', ''])[:5]
         # "47?" = load mission 47 but skip the RAM proof (a scene that rewrites the index)
         proof = not mission.endswith('?')
+        # "@file.txt" as a step = the steps in tools/routes/file.txt (recorded battle inputs)
+        steps = ';'.join((ROOT / 'tools' / 'routes' / s[1:]).read_text(encoding='utf-8').strip()
+                         if s.startswith('@') else s for s in steps.split(';'))
         rows.append((name, None if mission == '-' else int(mission.rstrip('?')), expand(steps), proof, cheat.split(),
                      {int(k, 16): int(v, 16) for k, v in (e.split('=') for e in edits.split())}))
     assert len({r[0] for r in rows}) == len(rows), 'duplicate scene name'
@@ -72,6 +77,18 @@ def make_base(rom):
     shutil.copy(made, BASE)
 
 
+def game_over_shown(png):
+    """Battle rolls differ per run (the clock seeds them), so go_over's recorded inputs can miss: the bright
+    "GAME OVER" lettering must be on the lower screen (y 192+) of the last frame."""
+    _, _, bpp, rows = sheet.read_png(png)
+    hits = 0
+    for y in range(251, 284, 2):
+        for x in range(60, 197, 2):
+            r, g, b = rows[y][x * bpp:x * bpp + 3]
+            hits += r > 230 and 190 < g < 240 and 190 < b < 240
+    return hits > 150
+
+
 def scene(rom, row):
     name, mission, steps, proof, cheat, edits = row
     run = OUT / '_run' / name
@@ -85,18 +102,17 @@ def scene(rom, row):
         (run / 'edit.dsv').write_bytes(edited)
         args += ['--sav', str(run / 'edit.dsv'), '--script', 'tools/debug/warp.lua',
                  '--var', f'SCENE_FLAG={MISSION_RAM:#x}', '--var', f'SCENE_VAL={mission}']
-    if cheat:
-        for var in cheat[1:]:
-            args += ['--var', var]
-        args += ['--script', f'tools/debug/{cheat[0]}']
+    for word in cheat:  # "a.lua VAR=VAL b.lua"
+        args += ['--script', f'tools/debug/{word}'] if word.endswith('.lua') else ['--var', word]
     rc = emu(rom, run, *args)
     if rc:
         return f'{name}: {"blank final frame" if rc == 3 else f"emu.py exit {rc}"} ({run})'
+    log = (run / 'log.txt').read_text(encoding='utf-8', errors='replace').splitlines()
     if mission is not None and proof:
-        marks = [ln.split()[0] for ln in (run / 'log.txt').read_text(encoding='utf-8', errors='replace').splitlines()
-                 if ln.startswith('SCENE_')]
-        if marks[-1:] != ['SCENE_OK']:
+        if [ln.split()[0] for ln in log if ln.startswith('SCENE_')][-1:] != ['SCENE_OK']:
             return f'{name}: mission index is not {mission} at the end ({run})'
+    if name == 'go_over' and not game_over_shown(run / 'final.png'):
+        return f'{name}: GAME OVER is not on screen at the end ({run})'
     if not (run / f'{name}.ds0').exists():
         return f'{name}: no state written ({run})'
     shutil.move(run / f'{name}.ds0', OUT / f'{name}.ds0')

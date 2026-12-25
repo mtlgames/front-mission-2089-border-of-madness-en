@@ -8,3 +8,5 @@ One line each: the reference file it belongs in, then the fact.
 - `scripts/setup_repo.py`: its `.gitignore` lines cover `*.sav` and `*.ds[0-9]` but not DeSmuME's `*.dsv` (only the pre-commit hook rejects those).
 - `references/platform-nds.md`: a DS game black after a scene change may be a failed assert in an SDK halt loop (PC in IRQ disable/enable, LR in `OS_Terminate`); scan the stack for code addresses to find it.
 - `references/platform-nds.md`: some touch buttons need one tap to highlight and `a` (or a second tap) to press.
+- `references/platform-nds.md`: DeSmuME QA fork qa-6 release build follows the host clock, so battle RNG differs between cold boots; recorded battle inputs need a proof per scene (gui.getpixel in Lua works headless) and retries.
+- `scripts/play.py`: presses given on the call that creates a session are ignored (it only waits and shoots).

@@ -45,6 +45,29 @@
   Next idea: decode the squad part of slot 1 (find the save serialiser; `tools/debug/watch_r.lua` on the loaded
   block), then give the 11 rows a full squad.
 
+## Departure abort: what the trace shows (2026-12-26)
+
+- Assert comes from the script handler around ov3 `020A6A80`: it looks up unit id `[event+4] & 0x7FFF` in the battle
+  unit list (`020ABF78`, vector at `[*02098538()]+0x7E4`, elements 0x30, id at +4), gets -1 and passes it on. In go_27
+  that list is **empty** at the first lookup (id 3).
+- Player units are added by script native `0209A434(n, id, kind)` -> `02076C08` -> `020ABB54`. go_26 calls it for every
+  unit; go_27 never does before the lookup. Untested guess: the script adds sortie members from a roster the warped save
+  lacks (bytes `b0`-`bf` only fake the selection screen).
+- NOPing the three "place unit" calls (`020A6BB8`, `020A7044`, `020A73F4`) only moves the assert to `02077B78`.
+- Exec hooks need `--debugger` (they stay silent under JIT).
+
+## Battle screens - verified: scene shots
+
+- `go_over` (commented out in `scenes.tsv`): go_26 battle, recorded inputs (`tools/routes/gameover.txt`), `hp.lua`;
+  `regen.py` checks the GAME OVER pixels. Reached in some runs only. Fix idea, untested: fix the battle seed (ov3
+  `02094DF4` seeds a Mersenne Twister from r1; patch `02094DF8` `E5801000` -> `E580F000`, `str pc`), then make the
+  `go_26` state and record the inputs again with that patch on.
+- `arena_lose`: arena battle, "give up" -> result screen (the win text shares that box; not warped).
+- Unit table in mission battles `0x0228CFC0`, arena `0x0228DAA0`; stride 0xFC; parts of 6 bytes (current, max, id):
+  body +0, arm +6, arm +12, legs +18.
+- Battle rolls differ between cold boots (release emulator follows the host clock): recorded battle inputs can miss,
+  so a battle row needs its own proof and regen retries.
+
 ## Not reached yet
 
-- Those 11 missions' battles; battle result and game-over screens (from a battle state such as `base_05`).
+- Battles of missions 27, 34-37, 39, 41-44, 46.
