@@ -272,7 +272,7 @@
  {
   "id": "station_43:038",
   "jp": "オッドアイ：[n]そうですか……。",
-  "en": "I see......",
+  "en": "I see...",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -335,7 +335,7 @@
  {
   "id": "station_43:047",
   "jp": "サカタインダストリィ私設傭兵部隊[n]ヴァンパイアズ。[n]部隊の目的は優秀なWAPパイロットを[n]集める事。[n]主にWAP傭兵を敵前逃亡と[n]見せかけ捕獲する。[n]部隊の背後では、捕獲した傭兵に[n]なんらかの生体実験を施し、それを元に[n]次世代兵器の開発を行っている疑いがある。[n]もっとも傭兵達は、それ以上の話は[n]知らされていないようだ。[n][n]しかし、我々の情報でさえ漏洩していたと[n]言う事は、軍上層部からの力添えが[n]あると思う。[n]証拠は無いが、我々の想像以上に[n]強力な組織と言える。",
-  "en": "The Vampires, a private mercenary unit of Sakata Industries. Its purpose is to collect skilled WAP pilots. Its main method is to capture WAP mercenaries and make it look as if they deserted in the face of the enemy. Behind the unit, someone is suspected of performing biological experiments of some kind on the captured mercenaries and using the results to develop next-generation weapons. The unit's own mercenaries, however, do not seem to have been told any more than that.[n]But if even our information was being leaked, I believe they have help from the military's top brass. I have no proof, but this organization is more powerful than we imagined.",
+  "en": "The Vampires, a private mercenary unit of Sakata Industries. Its purpose is to collect skilled WAP pilots. Its main method is to capture WAP mercenaries and make it look as if they deserted in the face of the enemy. I suspect the people behind the unit are conducting some kind of biological experiments on the captured mercenaries and using the results to develop next-generation weapons. The unit's own mercenaries, however, do not seem to have been told any more than that.[n]But if even our information was being leaked, I believe they have help from the military's top brass. I have no proof, but this organization is more powerful than we imagined.",
   "box": "station"
  },
  {
@@ -448,7 +448,7 @@
  {
   "id": "station_43:063",
   "jp": "ロイ：[n]恐らく撤退したナンバーズ2機も[n]合流してくるに違いない。[n]今回はとにかく試作機を追い払う事を[n]優先した方が良い。",
-  "en": "The two Numbers that withdrew are bound to join up with it as well. This time, you'd do best to put driving the prototype away first.",
+  "en": "The two Numbers that withdrew are bound to join up with it as well. This time, your top priority should be to drive the prototype away.",
   "box": "station",
   "speaker": "ロイ"
  },

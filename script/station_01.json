@@ -114,7 +114,7 @@
  {
   "id": "station_01:016",
   "jp": "レイン：[n]項目をキャンセルしたいときは[n]B︀a︀c︀k︀パネルをタッチしてください。[n]B︀ボタンを押すとB︀a︀c︀k︀パネルに[n]移動します。[n]さらにAボタンまたはB︀ボタンで[n]キャンセルできます。[n]それから、当基地では[n]ヴァンツァーのことを、主にWAPと[n]呼んでいます。[n]覚えておいてください。",
-  "en": "When you want to cancel, please touch the Back panel. Pressing the B Button moves the cursor to the Back panel, and pressing the A or B Button again then cancels. Also, at this base we mostly refer to wanzers as WAPs. Please keep that in mind.",
+  "en": "To cancel, please touch the Back panel. Pressing the B Button moves the cursor to the Back panel. You can then press either the A or B Button to cancel. Also, at this base we mostly refer to wanzers as WAPs. Please keep that in mind.",
   "box": "station",
   "speaker": "レイン"
  },
@@ -156,7 +156,7 @@
  {
   "id": "station_01:022",
   "jp": "きさくなピーター：[n]新入りさんか？　︀[n][v0]っていうのか。[n]よろしくな。[n]俺はヴァンツァーの整備をやってるんだ。",
-  "en": "Hey, you the new guy? [v0], is it? Nice to meet you. I'm one of the guys who keep the wanzers running.",
+  "en": "Hey, [v0]. You're the new guy, right? Nice to meet you. I'm one of the guys who keep the wanzers running.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
@@ -226,7 +226,7 @@
  {
   "id": "station_01:032",
   "jp": "[v0]：[n]了解だ。[n]出撃する。",
-  "en": "Understood. I will sortie.",
+  "en": "Mission understood. Moving out.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -268,7 +268,7 @@
  {
   "id": "station_01:038",
   "jp": "これは、大国の陰謀に翻弄された[n]傭兵部隊……[n][n]歴史に名を残さぬ、[n]傭兵たちの物語である。",
-  "en": "This is the story of a mercenary unit caught up in the schemes of great nations...[n][n]A tale of mercenaries who left no name in history.",
+  "en": "This is the story of a mercenary unit caught up in the schemes of great nations...[n][n]A tale of mercenaries whose names history never recorded.",
   "box": "station"
  },
  {

@@ -69,7 +69,7 @@
  {
   "id": "common:020",
   "jp": "機体色選択",
-  "en": "WAP colors",
+  "en": "WAP Colors",
   "box": "common"
  },
  {
@@ -183,21 +183,21 @@
  {
   "id": "common:037",
   "jp": "ユウジ・キノシタ：[n]【格納庫】では[n]WAP（ヴァンツァー）の[n]【セットアップ】が行える。[n]【所持品でセットアップ】はもちろんの事、[n]【購入してセットアップ】を[n]行う事も出来る。[n]いらなくなったパーツは[n]【パーツの売却】や[n]【装備していないパーツの売却】で資金に[n]する事が可能だ。[n]つまり、ショップも兼ねているのさ。[n][n]あとは無料で【属性防御選択】や、[n]【機体色選択】でWAPの色を[n]変更する事も出来るぞ。",
-  "en": "In the \"Hangar\", you can do the \"Setup\" of your WAPs, that is, your wanzers. You can use \"Setup with Owned Parts\", of course, but you can also \"Buy and Setup\". Parts you no longer need can be turned into funds with \"Sell Parts\" or \"Sell Unequipped Parts\". In other words, it doubles as a shop.[n][n]You can also choose your \"Resistances\" and change the color of your WAP with \"WAP Colors\", both free of charge.",
+  "en": "In the \"Hangar\", you can use \"Setup\" to equip your WAPs, or wanzers. You can use \"Setup with Owned Parts\", of course, but you can also \"Buy and Setup\". You can sell parts you no longer need with \"Sell Parts\" or \"Sell Unequipped Parts\". In other words, it doubles as a shop.[n][n]You can also choose your \"Resistances\" and change the color of your WAP with \"WAP Colors\", both free of charge.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:038",
   "jp": "ユウジ・キノシタ：[n]その他には、司令部で請けたミッションに[n]出撃するために【基地を出る】や、[n]データのセーブロードを行える[n]【作戦の記録】がある。[n]もっともミッションを請けないと[n]【基地を出る】ことは出来ないがね。[n][n]ああ、それから、【闘技場】という[n]模擬戦闘システムがある。[n]バーチャルな戦闘で賭け金と[n]経験値を稼ぐことができる。[n]対戦相手は君達の実戦データからも[n]作られるから、強敵と再戦することも[n]可能だ。",
-  "en": "As for the rest, there's \"Sortie\", where you leave the base for the mission you accepted at Headquarters, and the \"Mission Log\", where you can save and load your data. Of course, you can't use \"Sortie\" until you've accepted a mission.[n][n]Oh, and there's also a mock battle system called the \"Colosseum\". You can earn wagers and experience in virtual battles. Some opponents are made from your own combat data, so you can even have a rematch with a tough enemy.",
+  "en": "As for the rest, there's \"Sortie\", where you leave the base for the mission you accepted at Headquarters, and the \"Mission Log\", where you can save and load your data. Of course, you can't use \"Sortie\" until you've accepted a mission.[n][n]Oh, and there's also a mock battle system called the \"Colosseum\". You can win money on bets and earn experience in virtual battles. Some opponents are made from your own combat data, so you can even have a rematch with a tough enemy.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:039",
   "jp": "ユウジ・キノシタ：[n]WAPは【m︀o︀v︀e︀】の数値と[n]地形のコストによって、移動可能な[n]範囲が決まる。[n]脚部のパーツによって向き不向きが[n]あるという事だな。[n][n]攻撃は、装備している武器で、[n]攻撃したい敵にカーソルを[n]合わせるだけだ。[n]敵との距離や残弾数等によって、[n]使いたい武器の条件に満たない場合は[n]使用できない。[n]移動と密接な関係にあると言っても[n]過言ではない。[n][n]さらに、条件が合えば反撃できるぞ。[n]カウンターで敵を倒せる手段で、[n]かなり有効な戦術だな。[n]反撃は敵も条件が同じだ。[n]どの条件で反撃を行えるか、[n]どの条件で反撃されるか。[n]これがわかれば―人前の兵士と[n]言われている。",
-  "en": "How far a WAP can move is decided by its \"Move\" value and the cost of the terrain. So depending on the leg parts, there's ground it's good at and ground it isn't.[n][n]To attack, just move the cursor onto the enemy you want to hit with a weapon you have equipped. If the distance to the enemy, your remaining ammo and so on don't meet the weapon's conditions, you can't use it. It's no exaggeration to say that attacking is closely tied to movement.[n][n]What's more, if the conditions are right, you can counterattack. It lets you take down an enemy on their own attack, so it's a very effective tactic. The same conditions apply to the enemy. When can you counter, and when can you be countered? They say you're a full-fledged soldier once you know that.",
+  "en": "How far a WAP can move depends on its \"Move\" value and the cost of the terrain. Different leg parts are suited to different types of terrain.[n][n]To attack, just move the cursor onto the enemy you want to hit with a weapon you have equipped. If the enemy is out of range, you're out of ammo or you don't meet some other requirement, you can't use that weapon. So movement and attacks go hand in hand.[n][n]What's more, if the conditions are right, you can counterattack. You can take down an enemy when they attack you, so it's a very effective tactic. The same conditions apply to the enemy. When can you counter, and when can you be countered? They say you're a full-fledged soldier once you know that.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
@@ -307,7 +307,7 @@
  {
   "id": "common:054",
   "jp": "ユウジ・キノシタ：[n]リンク攻撃の条件はこの通りだ。[n]条件1：Aの攻撃射程範囲内に敵が居る。[n]条件2：B︀の攻撃射程範囲内に敵が居る。[n]条件3：AもB︀も行動終了していない。[n]条件4：使う武器の組み合わせ。",
-  "en": "These are the conditions for a Link Attack.[n]1: An enemy is within A's attack range.[n]2: An enemy is within B's attack range.[n]3: Neither A nor B has ended their turn.[n]4: The combination of weapons used.",
+  "en": "These are the conditions for a Link Attack.[n]1: The target is within A's attack range.[n]2: The same target is within B's attack range.[n]3: Neither A nor B has ended their turn.[n]4: The combination of weapons used.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
@@ -321,7 +321,7 @@
  {
   "id": "common:056",
   "jp": "ユウジ・キノシタ：[n]B︀の攻撃射程内に敵が侵入したぞ。",
-  "en": "An enemy has entered B's attack range.",
+  "en": "The target has entered B's range.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
@@ -441,7 +441,7 @@
  {
   "id": "common:073",
   "jp": "ユウジ・キノシタ：[n]格納庫に入ったときの、[n]［装備していないパーツの売却］と[n]違って、装備したときの様子を[n]確認しながら、売却することができる。[n][n]［ST〇CK︀］パネルを選択すれば[n]【所持品でセットアップ】状態に戻る。",
-  "en": "Unlike the \"Sell Unequipped Parts\" you see when you enter the Hangar, here you can check how a part looks when equipped as you sell.[n][n]Select the \"STOCK\" panel to go back to \"Setup with Owned Parts\".",
+  "en": "Unlike \"Sell Unequipped Parts\" on the Hangar menu, this screen lets you see how a part looks when equipped before you sell it.[n][n]Select the \"STOCK\" panel to go back to \"Setup with Owned Parts\".",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
@@ -462,21 +462,21 @@
  {
   "id": "common:076",
   "jp": "ユウジ・キノシタ：[n]画面の通り、装備されるというわけだ。[n]さらにアイテムの装備だけに[n]［TRAD︀E］パネルが表示される。[n]自分の装備アイテムと[n]他メンバーの装備アイテムを[n]交換することができる。[n]手順は画面に従ってくれ。",
-  "en": "And as you can see on the screen, it's equipped. Also, only when equipping items, a \"TRADE\" panel is displayed. It lets you swap your own equipped items with those of another member. Just follow the steps on the screen.",
+  "en": "And as you can see on the screen, it's equipped. The \"TRADE\" panel only appears when you're equipping items. It lets you swap your equipped items with another team member's. Just follow the steps on the screen.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:077",
   "jp": "ユウジ・キノシタ：[n]それから、便利な機能があるので[n]説明しよう。[n]画面のL、Rアイコンをタッチするか[n]L、Rボタンでセットアップする部位を[n]変更できる。",
-  "en": "There are also some handy functions, so let me explain. Touch the L and R icons on the screen, or press the L and R Buttons, to change the slot for the setup.",
+  "en": "Let me explain a few handy functions, too. Touch the L or R icon on the screen, or press the L or R Button, to change the slot shown in Setup.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:078",
   "jp": "ユウジ・キノシタ：[n]下画面のX︀、Y︀アイコンをタッチするか[n]X︀、Y︀ボタンでセットアップする[n]ヴァンツァーを変更できる。",
-  "en": "Touch the X and Y icons on the lower screen, or press the X and Y Buttons, to change the wanzer to set up.",
+  "en": "Touch the X or Y icon on the lower screen, or press the X or Y Button, to change the wanzer shown in Setup.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
@@ -490,7 +490,7 @@
  {
   "id": "common:080",
   "jp": "ユウジ・キノシタ：[n]並べ替えの条件は、[n]画面のL、Rアイコンをタッチするか、[n]L、Rボタンで名前順や、価格順など[n]並べ替えが可能だ。[n][n]以上で、説明は終わりだ。[n]―度使ってみれば簡単だと思うが、[n]わからなくなったら、[n]また聞きに来てくれ。",
-  "en": "To change the sorting order, touch the L and R icons on the screen or press the L and R Buttons. You can sort by name, by price and so on.[n][n]That's the end of my explanation. I think you'll find it easy once you've tried it, but if you get lost, come and ask me again.",
+  "en": "To change the sorting order, touch the L or R icon on the screen or press the L or R Button. You can sort by name, by price and so on.[n][n]That's the end of my explanation. I think you'll find it easy once you've tried it, but if you get lost, come and ask me again.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  }

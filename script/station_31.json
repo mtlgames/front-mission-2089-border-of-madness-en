@@ -226,7 +226,7 @@
  {
   "id": "station_31:032",
   "jp": "グレイ：[n]…それは、君と同じように、[n]そういう仕事だから、かな。[n]あまり触れて欲しくない過去もあるし、[n]ここに居ることが知られると困る[n]人間もいるってことでね。[n]あ、気を悪くしたなら謝ります。",
-  "en": "...I guess it's because, same as with you, it comes with the job. We've got pasts we'd rather not have touched, and some people here would be in trouble if word got out where they are. Ah, I'm sorry if I've offended you.",
+  "en": "...I guess it comes with the job, just like yours. Some of us would rather keep our pasts private, and others would be in trouble if word got out where they are. Ah, I'm sorry if I've offended you.",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -413,21 +413,21 @@
  {
   "id": "station_31:058",
   "jp": "[v0]：[n]取材協力？[n]傭兵はツアーコンダクターにでも[n]なったと言うのか。",
-  "en": "Assist with coverage? Are you telling me that mercenaries have become tour conductors?",
+  "en": "Assist with coverage? Are you telling me that mercenaries have become tour guides?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_31:059",
   "jp": "ファルコン：[n]そういうな。[n]軍の上層部を通しての依頼だ。[n]依頼主は先日我々が救った[n]レイチェル･パーキンスだ。[n]彼女の希望で、我が軍統治区の案内を[n]して欲しいとのことだ。",
-  "en": "Do not be like that. The request came down through the military's top brass. The client is Rachel Perkins, whom we rescued the other day. She has asked to be shown around our army's zone of control.",
+  "en": "Do not be like that. The request came through high command. The client is Rachel Perkins, whom we rescued the other day. She has asked to be shown around our army's zone of control.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_31:060",
   "jp": "[v0]：[n]…案内か。[n]しかし、傭兵への依頼だ。[n]観光気分でいける場所ではないのだろう？",
-  "en": "...Shown around. But it is a request made to mercenaries. I take it this is not a place one can visit in a tourist's frame of mind?",
+  "en": "...A tour. Yet she has asked for mercenaries. I take it this is no place for sightseeing?",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -441,7 +441,7 @@
  {
   "id": "station_31:062",
   "jp": "[v0]：[n]了解だ。[n]スタッフの準備が整い次第出発しよう。",
-  "en": "Understood. Let us depart as soon as the staff is ready.",
+  "en": "Mission understood. We move out as soon as everyone is ready.",
   "box": "station",
   "speaker": "[v0]"
  },

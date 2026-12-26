@@ -88,7 +88,7 @@
  {
   "id": "station_11:012",
   "jp": "[v0]：[n]はうっ！…がはっ！…。[n]なんだこれは？[n]酒なのか？[n]消毒薬の類ではないのか？",
-  "en": "Hngh! ...Gahk! ... What is this? Is this alcohol? Is it not some kind of disinfectant?",
+  "en": "Hngh! ...Gahk! ... What is this? Is this liquor? Is it not some kind of disinfectant?",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -243,7 +243,7 @@
  {
   "id": "station_11:034",
   "jp": "オッドアイ：[n]しゅつげきですか…？[n]がんばります！　[n][n]あ、あたた…[n]その前に医務室で[n]アルコール分解薬もらってきます…。",
-  "en": "We're movin' out...? I'll do my besht![n]Ow, owww... Before that, I'm gonna go get something from the infirmary to break down the alcohol...",
+  "en": "We're moving out...? I'll do my best![n]Ow, owww... Before that, I'm gonna go get something from the infirmary to break down the alcohol...",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -257,7 +257,7 @@
  {
   "id": "station_11:036",
   "jp": "太り気味のマット：[n]新兵のときは、[n]なんで基地にバーがあるのか[n]疑問に思ってたが…。[n]戦場にいると、酒に逃げたいときって[n]あるんだよな。[n]そういえば、ニューミルガンに[n]入植当時からやってる「ジイラ」って[n]バーがある。[n]良い雰囲気の店だから、[n]機会があったら行ってみてくれよ。",
-  "en": "Back when I was a rookie, I used to wonder why the base had a bar... But out on the battlefield, there are times you just want to run away into a bottle. Speaking of which, there's a bar called \"Giira\" in New Milgan that's been open since the first settlers came. It's got a nice atmosphere, so drop by if you get the chance.",
+  "en": "Back when I was a rookie, I used to wonder why the base had a bar... But out on the battlefield, there are times you just want to crawl into a bottle. Speaking of which, there's a bar called \"Giira\" in New Milgan that's been open since the first settlers came. It's got a nice atmosphere, so drop by if you get the chance.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
@@ -299,7 +299,7 @@
  {
   "id": "station_11:042",
   "jp": "ファルコン：[n]建前ではそうなっている。[n]だがそれをいいことに、武装ゲリラの[n]巣窟となってしまった。[n]わかっていると思うが、―般人への[n]攻撃は厳禁だ。",
-  "en": "Officially, yes. But armed guerrillas have taken advantage of that and turned it into their den. I am sure you know this, but attacking civilians is strictly forbidden.",
+  "en": "Officially, yes. But armed guerrillas have taken advantage of that and made the area their stronghold. I am sure you know this, but attacking civilians is strictly forbidden.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -355,14 +355,14 @@
  {
   "id": "station_11:050",
   "jp": "ファルコン：[n]撃破が困難な場合はポイントB︀に向かえ。[n]回収ヘリが待っている。",
-  "en": "If they are too much for you to destroy, head for Point B. A pickup helicopter will be waiting.",
+  "en": "If you have trouble defeating them, head for Point B. A pickup helicopter will be waiting.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_11:051",
   "jp": "[v0]：[n]了解。[n][v0]隊、出撃する。",
-  "en": "Understood. [v0]'s squad, moving out.",
+  "en": "Mission understood. [v0] squad moving out.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_07:075"
@@ -370,7 +370,7 @@
  {
   "id": "station_11:052",
   "jp": "ファルコン：[n]撃破が困難な場合はポイントB︀に向かえ。[n]回収ヘリが待っている。",
-  "en": "If they are too much for you to destroy, head for Point B. A pickup helicopter will be waiting.",
+  "en": "If you have trouble defeating them, head for Point B. A pickup helicopter will be waiting.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_11:050"

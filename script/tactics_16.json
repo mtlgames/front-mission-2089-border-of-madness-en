@@ -44,21 +44,21 @@
  {
   "id": "tactics_16:006",
   "jp": "[v0]：[n]各機、戦闘準備だ。[n]敵機を輸送部隊に近づけるな。",
-  "en": "All units, prepare for battle. Do not let the enemy near the convoy.",
+  "en": "All units, prepare for battle. Do not let the enemy near the transport unit.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_16:007",
   "jp": "チャンプ：[n]積荷は何としてでも守ってみせるぜ！",
-  "en": "I'll protect that cargo, no matter what it takes!",
+  "en": "I ain't letting anyone touch that cargo!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_16:008",
   "jp": "[v0]：[n]輸送部隊。[n]敵はひきつける。[n]隙を見て発進してくれ。",
-  "en": "Convoy. We will draw the enemy to us. Watch for an opening and move out.",
+  "en": "Transport unit, we will draw the enemy to us. Move out when you see an opening.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -72,7 +72,7 @@
  {
   "id": "tactics_16:010",
   "jp": "勝利条件：輸送車輌のエリア脱出。[n]敗北条件：[v0]機の撃墜か[n]輸送車輌の全滅。",
-  "en": "Victory condition:[n]The convoy escapes the area.[n]Defeat condition:[n][v0] or the whole convoy is lost.",
+  "en": "Victory condition:[n]The transports exit the area.[n]Defeat condition:[n][v0] or all transports are lost.",
   "box": "tactics"
  },
  {
@@ -127,21 +127,21 @@
  {
   "id": "tactics_16:018",
   "jp": "グレイ：[n]大型WAP！？[n]こんな部隊にも配備されていると言うのか？",
-  "en": "A large WAP!? You mean to say even a force like this has been issued one?",
+  "en": "A heavy WAP!? You mean even a unit like this has been issued one?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_16:019",
   "jp": "レイン：[n]大型機、識別コードが―致しません。[n]…別勢力？",
-  "en": "The large machine's identification code doesn't match. ...Another faction?",
+  "en": "The heavy machine's identification code doesn't match. ...Another faction?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:020",
   "jp": "[v0]：[n]気にするなレイン。[n]敵対行動をとっているものは[n]全て排除する。[n]任務は輸送部隊の死守だ。",
-  "en": "Pay it no mind, Rain. Anything that takes hostile action is to be eliminated. Our mission is to defend the convoy to the last.",
+  "en": "Disregard it, Rain. We will eliminate anything that takes hostile action. Our mission is to defend the transport unit at all costs.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -163,7 +163,7 @@
  {
   "id": "tactics_16:023",
   "jp": "レイン：[n]輸送部隊健在！[n]作戦成功です。",
-  "en": "The convoy is safe! The operation is a success.",
+  "en": "Transport unit safe! The operation is a success.",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -184,7 +184,7 @@
  {
   "id": "tactics_16:026",
   "jp": "レイン：[n]…それにしてもあの大型機は[n]なんだったのかしら。",
-  "en": "...Still, I wonder what that large machine was.",
+  "en": "...Still, I wonder what that heavy machine was.",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -233,7 +233,7 @@
  {
   "id": "tactics_16:033",
   "jp": "レイン：[n]残存輸送部隊の離脱を確認。",
-  "en": "The remaining convoy vehicles are confirmed clear of the area.",
+  "en": "The rest of the transport unit is confirmed clear of the area.",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -276,7 +276,7 @@
  {
   "id": "tactics_16:039",
   "jp": "レイン：[n]…確かに大型機は厄介ね。",
-  "en": "...That large machine certainly is trouble.",
+  "en": "...That heavy machine certainly is trouble.",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -297,7 +297,7 @@
  {
   "id": "tactics_16:042",
   "jp": "レイン：[n]輸送部隊全滅！[n]作戦失敗です…。",
-  "en": "The convoy has been wiped out! The operation has failed...",
+  "en": "Transport unit wiped out! The operation has failed...",
   "box": "tactics",
   "speaker": "レイン"
  },

@@ -30,7 +30,7 @@
  {
   "id": "tactics_59:004",
   "jp": "[v0]：[n]そうだ。[n]我々がここにいたという、[n]印象を付けてやれ。[n]各機、攻撃開始だ。",
-  "en": "Yes. Leave them with the impression that we were here. All units, begin the attack.",
+  "en": "Yes. Make certain they remember we were here. All units, begin the attack.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -86,7 +86,7 @@
  {
   "id": "tactics_59:012",
   "jp": "U.S.N.海兵隊A：[n]なんだこいつら…。[n]たった5機で突っ込んでくるのか！[n]…こっちは海兵隊だぞ！？",
-  "en": "What's with these guys...? They're charging us with just five machines! ...We're the Marines, damn it!!",
+  "en": "What's with these guys...? They're charging us with just five machines! ...Don't they know we're Marines!?",
   "box": "tactics",
   "speaker": "U.S.N.海兵隊A"
  },
@@ -191,14 +191,14 @@
  {
   "id": "tactics_59:027",
   "jp": "オッドアイ：[n]あんな新兵さん達相手では、[n]コクピットには[n]当てられませんよ…。",
-  "en": "They were just a bunch of poor rookies. There's no way I could hit them in the cockpit...",
+  "en": "They were just a bunch of poor rookies. I couldn't bring myself to aim for their cockpits...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:028",
   "jp": "レイン：[n]私も。[n]さすがに気が引けたわ…。",
-  "en": "Me, too. Even I didn't have the heart for it...",
+  "en": "Me, too. I just didn't have the heart...",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -254,14 +254,14 @@
  {
   "id": "tactics_59:036",
   "jp": "オッドアイ：[n]え、臨時雇いじゃない、[n]C.Ⅰ.S.U.の実行部隊ですか？",
-  "en": "Huh? So not just temps, but, like, an actual C.I.S.U. action unit?",
+  "en": "Huh? We'd be an actual C.I.S.U. field unit, sir? No more temp work?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:037",
   "jp": "[v0]：　[n]ここまで真相を知っていても、[n]動きが取れない。[n]大きな存在にかき消されてしまうのが[n]オチだ。[n]だが、ロイと共に仕事をしていれば、[n]いつか真相を暴く日もあるのではないかと[n]思ってな。",
-  "en": "[v0]:[n]We know this much of the truth, and yet we cannot make a move. We would only end up snuffed out by something far larger than ourselves. But if I work alongside Roy, I believe the day may come when we can bring the truth to light.",
+  "en": "[v0]:[n]We know this much of the truth, and yet we cannot make a move. A power far greater than our own would simply erase us. But if I work alongside Roy, I believe the day may come when we can bring the truth to light.",
   "box": "tactics"
  },
  {
@@ -337,7 +337,7 @@
  {
   "id": "tactics_59:048",
   "jp": "[v0]：[n]C.Ⅰ.S.U.では、核心に[n]触れることになる。",
-  "en": "At C.I.S.U., we will be touching the very heart of the matter.",
+  "en": "At C.I.S.U., we will get to the heart of the matter.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -393,7 +393,7 @@
  {
   "id": "tactics_59:056",
   "jp": "[v0]：[n]…よし。[n]傭兵部隊[v0]隊、[n]全ミッションクリア。[n]これより帰投する！",
-  "en": "...Good. Mercenary unit, [v0]'s squad. All missions cleared. We are returning to base!",
+  "en": "...Good. This is [v0]'s mercenary squad. All missions cleared. We are returning to base!",
   "box": "tactics",
   "speaker": "[v0]"
  }

@@ -86,7 +86,7 @@
  {
   "id": "tactics_20:012",
   "jp": "ウィザード：[n]どうやらここに感づいた部隊が[n]居たようだ。",
-  "en": "It appears a unit has caught on to our being here.",
+  "en": "It appears a unit has discovered our position.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
@@ -100,7 +100,7 @@
  {
   "id": "tactics_20:014",
   "jp": "バーサーカー：[n]傭兵の割には行動が素早いな。[n]さすが。と言うところか。",
-  "en": "They move fast for mercenaries. Impressive, I suppose I should say.",
+  "en": "They move fast for mercenaries. Impressive, I must admit.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
@@ -128,7 +128,7 @@
  {
   "id": "tactics_20:018",
   "jp": "バーサーカー：[n]…被弾率50%か。[n]ここで機体を失うわけにはいかん。[n]本機は戦闘を離脱する。",
-  "en": "...Hit rate against me, 50 percent. I cannot afford to lose this machine here. I am withdrawing from combat.",
+  "en": "...Half their shots are hitting me. I cannot afford to lose this machine here. I am withdrawing from combat.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
@@ -156,7 +156,7 @@
  {
   "id": "tactics_20:022",
   "jp": "レイン：[n]大型機撤退していきます。",
-  "en": "The large machine is withdrawing.",
+  "en": "The heavy machine is withdrawing.",
   "box": "tactics",
   "speaker": "レイン"
  },

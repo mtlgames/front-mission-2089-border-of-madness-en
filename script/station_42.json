@@ -144,7 +144,7 @@
  {
   "id": "station_42:020",
   "jp": "チャンプ：[n]楽しそうだな。[n]オッドアイ…。[n]隊長、水着持ってる…[n]わけねぇか…。",
-  "en": "Sounds like fun, Oddeye... Captain, you got a swimsuit on... Nah, 'course you don't...",
+  "en": "Oddeye sure looks excited... Captain, you got a swimsuit on you...? Nah, 'course you don't...",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -201,7 +201,7 @@
  {
   "id": "station_42:028",
   "jp": "ヘパイスト：[n]しーっ、グレイか。[n]おじょうちゃんに気付かれるじゃろ…[n]こっちへ来い。",
-  "en": "Shhh! Gray, is it? You'll have the lass noticing us... Get over here.",
+  "en": "Shhh! Gray, is it? The lass'll hear us... Get over here.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
@@ -467,7 +467,7 @@
  {
   "id": "station_42:066",
   "jp": "ロイ：[n]うむ。[n]橋の制圧はその準備と言ったところだ。[n]本作戦には私も同行するが、[n]戦闘指揮は[v0]隊長の[n]指揮下に入らせてもらう。",
-  "en": "Yes. You could call capturing the bridge the preparation for that. I'll be coming along on this operation, too, but in combat I'll place myself under Captain [v0]'s command.",
+  "en": "Yes. Taking the bridge is the first step. I'll be coming along on this operation, too, but in combat I'll place myself under Captain [v0]'s command.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -544,7 +544,7 @@
  {
   "id": "station_42:077",
   "jp": "[v0]：[n]いつからヴァンパイアズと[n]行動を共にしていた？[n]彼らの行動…[n]止めることはできなかったのか？",
-  "en": "Since when have you been operating with the Vampires? The things they did... Were you not able to stop them?",
+  "en": "When did you start operating with the Vampires? The things they did... Were you not able to stop them?",
   "box": "station",
   "speaker": "[v0]"
  },

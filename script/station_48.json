@@ -35,7 +35,7 @@
  {
   "id": "station_48:005",
   "jp": "ファルコン：１２箇所の骨折。数十針の傷。全身３０%︀を占める爆液による火傷。流石に中佐と言えど、現場復帰に何ヶ月かかる事やら・・・。",
-  "en": "Falcon: Twelve fractures. Dozens of stitches. Explosive fluid burns over 30% of his body. Even a man like him will need months to return to the field...",
+  "en": "Falcon: Twelve fractures. Dozens of stitches. Explosive fluid burns over 30% of his body. Even the Lieutenant Colonel will need months to return to duty...",
   "box": "station"
  },
  {
@@ -59,7 +59,7 @@
  {
   "id": "station_48:009",
   "jp": "ファルコン：特殊な生命維持装置に繋がれ、面会、看病、全て遮断されている状態だ。側に居ても何もしてやれなかったのだろう。",
-  "en": "Falcon: He is on special life support. No visits, no nursing, nothing is allowed. Even at his side, there must have been nothing she could do for him.",
+  "en": "Falcon: He is on special life support. She cannot visit him or help care for him. Even being there, she must have felt helpless.",
   "box": "station"
  },
  {
@@ -95,7 +95,7 @@
  {
   "id": "station_48:015",
   "jp": "ファルコン：そうだ。ロイ中佐の隊からの依頼だ。対ヴァンパイアズ作戦は終了した。しかし、その残党が不穏な動きを見せているそうだ。ストーム隊は、残党を排除し、事の真相究明に当たって欲しいとの依頼だ。これもキャンセルする気かね？",
-  "en": "Falcon: Yes, Roy's unit. The Vampires are beaten, but remnants are stirring. Storm's squad is to eliminate them and find the truth. Will you cancel this too?",
+  "en": "Falcon: Yes. The request comes from Lieutenant Colonel Roy's unit. The Anti-Vampires Operation is over, but the remnants are said to be stirring. Storm's squad is to eliminate them and find out the truth behind the affair. Do you mean to cancel this one, too?",
   "box": "station"
  },
  {
@@ -119,7 +119,7 @@
  {
   "id": "station_48:019",
   "jp": "ファルコン：うむ。中佐の隊以外はな。・・・しかし中佐の現場復帰を待っていては、第二、第三のヴァンパイアズが結成されてしまうだろう。そこで傭兵であるストーム隊に仕事が回ってきたと言うことだ。",
-  "en": "Falcon: Indeed, all but Roy's unit. ...But if we wait for his return, a second and third Vampires will form. So the job fell to you mercenaries, Storm's squad.",
+  "en": "Falcon: Yes. Only Roy's unit is willing to act. ...If we wait for him to return, more units like the Vampires will form. That is why the job fell to Storm's mercenary squad.",
   "box": "station"
  },
  {
@@ -131,7 +131,7 @@
  {
   "id": "station_48:021",
   "jp": "ファルコン：いや、大掛かりなものではない。まずは武装ケリラと化した各地のヴァンパイアズの残党を調査し、情報を集めて欲しい。",
-  "en": "Falcon: No, nothing on that scale. First, investigate the Vampires remnants in each region, now armed guerrillas, and gather information.",
+  "en": "Falcon: No, nothing on that scale. First, gather intelligence on the remnants of the Vampires, now fighting as armed guerrillas across the island.",
   "box": "station"
  },
  {
@@ -155,7 +155,7 @@
  {
   "id": "station_48:025",
   "jp": "ファルコン：まずは武装ケリラと化した各地のヴァンパイアズ残党を調査し、情報を集めて欲しい。それから、ストーム隊長。オッドアイが現地にいるそうだ。迎えを頼む。",
-  "en": "Falcon: First, investigate the Vampires remnants, now armed guerrillas, and gather information. Also, Captain Storm, Oddeye is at the site. Please pick her up.",
+  "en": "Falcon: First, gather intelligence on the remnants of the Vampires, now armed guerrillas across the island. Captain Storm, I hear Oddeye is there. Please pick her up.",
   "box": "station"
  }
 ]

@@ -66,7 +66,7 @@
  {
   "id": "station_18:009",
   "jp": "[v0]：[n]…不明だ。[n]しかし、腕はかなりのものだった。[n]そんな男が所属する部隊が[n]相手なのかもしれないな。",
-  "en": "...Unknown. However, he was very skilled. We may be up against a unit made up of men like him.",
+  "en": "...Unknown. However, he was very skilled. We may be up against the very unit he belonged to.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -80,7 +80,7 @@
  {
   "id": "station_18:011",
   "jp": "レイン：[n]…そういえば、格納庫で[n]アルケミストが、前の隊長は[n]生きている…。[n]と言っていたわ。[n]…その言葉に驚いて、[n]捕らわれかけたのよね。",
-  "en": "...Come to think of it, in the Hangar, Alchemist told me that my former captain is alive... ...I was so startled to hear it that he nearly caught me.",
+  "en": "...Come to think of it, back in the Hangar, Alchemist told me my former captain is alive... I was so startled to hear it that he nearly caught me.",
   "box": "station",
   "speaker": "レイン"
  },
@@ -108,7 +108,7 @@
  {
   "id": "station_18:015",
   "jp": "オッドアイ：[n]短絡的だけど、結果オーライですね…。[n]ん…？[n]前の隊長の話をしてたってことは、[n]もしかして今回のスパイは前の隊の[n]何かを調べてたんですかねぇ？　︀[n]…レインさんが前隊で生還した時って、[n]どんな状況だったんですか？",
-  "en": "Not a whole lot of thinking there, but all's well that ends well, I guess... Hm...? If he was talking about your former captain, then maybe this spy was looking into something about your previous unit? ...Rain-san, when you made it back alive from your previous unit, what was going on?",
+  "en": "Not a whole lot of thinking there, but all's well that ends well, I guess... Hm...? If he was talking about your former captain, maybe this spy was looking into something about your previous unit? ...Rain-san, what happened on that mission you survived with your previous unit?",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -122,7 +122,7 @@
  {
   "id": "station_18:017",
   "jp": "グレイ：[n]傭兵基地のスパイ、未帰還傭兵、[n]所属不明大型機…。[n]すべて繋がっているとしたら、[n]このハフマンに何が起こっているのだろう。",
-  "en": "A spy in a mercenary base, mercenaries who never came back, a large machine nobody can identify... If it's all connected, then what on earth is happening here on Huffman?",
+  "en": "A spy in a mercenary base, missing mercenaries, a heavy machine of unknown affiliation... If it's all connected, what on earth is happening here on Huffman?",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -185,7 +185,7 @@
  {
   "id": "station_18:026",
   "jp": "グレイ：[n]これだけ事件性があるのに、[n]公式に扱われないとはなぁ…。",
-  "en": "There's this much that points to foul play, and they still won't treat it officially...",
+  "en": "All these signs of foul play, and officially, nothing happened...",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -199,7 +199,7 @@
  {
   "id": "station_18:028",
   "jp": "[v0]：[n]頭痛…か。",
-  "en": "A headache... is it.",
+  "en": "A headache, then...",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -227,7 +227,7 @@
  {
   "id": "station_18:032",
   "jp": "[v0]：[n]私の判断ミスで、部隊を壊滅させた。[n]その当時の事を思い出そうとすると[n]激しい頭痛に襲われる事がある。[n]まあレインの件とは関係ない話だ。",
-  "en": "I made an error of judgment, and my unit was wiped out. When I try to recall that time, I am sometimes struck by a violent headache. Well, it has nothing to do with Rain's case.",
+  "en": "My error in judgment wiped out my unit. When I try to recall that time, I am sometimes struck by a violent headache. Well, it has nothing to do with Rain's case.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -262,7 +262,7 @@
  {
   "id": "station_18:037",
   "jp": "レイン：[n]彼の書類関係は、正規の書式で[n]全部揃ってましたし、[n]腕も隊長並となると、傭兵として[n]断る理由は無かったと思いますが…。",
-  "en": "His paperwork was all in order and in the proper format, and he was nearly as skilled as the Captain. I don't think there was any reason to turn him down as a mercenary...",
+  "en": "His paperwork was all in order and in the proper format, and he was as skilled as the Captain. I don't think there was any reason to turn him down as a mercenary...",
   "box": "station",
   "speaker": "レイン"
  },
@@ -297,7 +297,7 @@
  {
   "id": "station_18:042",
   "jp": "[v0]：[n]もしかすると、以前所属していた[n]特殊部隊について探って[n]いたのかもしれない。[n]軍でも公にされていないはずだ。",
-  "en": "It is possible that he was looking into the special forces unit I once belonged to. Even within the military, its existence should not have been made public.",
+  "en": "It is possible that he was looking into the special forces unit I once belonged to. As far as I know, its existence is classified even within the military.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -388,7 +388,7 @@
  {
   "id": "station_18:055",
   "jp": "ファルコン：[n]それについては問題無い。[n]基地内で起こったトラブルだ。[n]新規にWAPをくみ上げておくよう、[n]格納庫スタッフに指示をしておいた。[n]コンテナを奪われた時は、[n]実力で対応してくれ。",
-  "en": "That will not be a problem. The trouble occurred inside our own base, so I have instructed the Hangar staff to assemble new WAPs for you. If the containers are taken from you, respond with force.",
+  "en": "That will not be a problem. The trouble occurred inside our own base, so I have instructed the Hangar staff to assemble new WAPs for you. If the enemy takes the containers, recover them by force.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -402,7 +402,7 @@
  {
   "id": "station_18:057",
   "jp": "ファルコン：[n]敵の回収部隊との交戦が予想される。[n]コンテナを奪われた時は、[n]実力で対応してくれ。",
-  "en": "I expect you will have to fight the enemy's recovery team. If the containers are taken from you, respond with force.",
+  "en": "I expect you will have to fight the enemy's recovery team. If the enemy takes the containers, recover them by force.",
   "box": "station",
   "speaker": "ファルコン"
  }

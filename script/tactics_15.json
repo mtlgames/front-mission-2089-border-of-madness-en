@@ -2,7 +2,7 @@
  {
   "id": "tactics_15:000",
   "jp": "チャンプ：[n]深夜にこそこそ襲撃かよ。[n]スマートな作戦じゃねぇな…。",
-  "en": "Sneakin' around in the dead of night for a raid? This op's got no style...",
+  "en": "Sneakin' around in the dead of night for a raid? This operation's got no style...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -37,7 +37,7 @@
  {
   "id": "tactics_15:005",
   "jp": "チャンプ：[n]軽い冗談だ！[n]俺だって、もう傭兵としては[n]結構作戦に参加してるぜ！",
-  "en": "I'm just kiddin' around! Hey, even I've been on a good few ops as a mercenary by now!",
+  "en": "I'm just kiddin' around! Hey, I've been on plenty of operations as a mercenary by now!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -108,7 +108,7 @@
  {
   "id": "tactics_15:015",
   "jp": "警備兵A：[n]所属不明機の侵入だと！？[n]増援を呼べ！[n]どこの企業の犬だ…[n]この大事な時期に…。",
-  "en": "Unidentified machines have broken in!? Call for reinforcements! Which company's dogs are they...? And at such a critical time...",
+  "en": "Unidentified machines have broken in!? Call for reinforcements! Which company sent its attack dogs...? And at such a critical time...",
   "box": "tactics",
   "speaker": "警備兵A"
  },

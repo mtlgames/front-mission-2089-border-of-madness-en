@@ -141,6 +141,9 @@ def main():
     if unknown := over.keys() - {e["id"] for e in entries}:
         ap.error(f"no such entry: {sorted(unknown)}")
     apply(rom, texts | over)
+    if not a.marker:
+        import gfx  # it imports this module
+        gfx.apply(rom)
     out = (a.out or (MARKER_OUT if a.marker else OUT)).resolve()
     if a.text and out == OUT:
         ap.error("--text needs --out (or --marker): test text never goes into the release build")

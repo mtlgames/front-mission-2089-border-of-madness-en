@@ -2,7 +2,7 @@
  {
   "id": "tactics_60:000",
   "jp": "…そして3年の月日が流れた。[n][n]第2次ハフマン紛争はすでに[n]終結していた。[n]この紛争で、過去に[v0]隊が[n]目撃したPSプランは、B︀.D︀.という[n]兵器に結実し、多くの命を奪ったが、[n]それもまた過去のシステムに[n]なっていった。[n][n]2093年。[n][v0]達は[n]C.Ⅰ.S.U.実行部隊から、[n]凍結されていた[n]陸防軍第2軍機動部特殊部隊デルタへと[n]移籍。[n]新たなる任務を遂行していた…。",
-  "en": "...And so three years went by.[n][n]The Second Huffman Conflict was already over. In that conflict, the PS Plan that [v0]'s squad had once witnessed bore fruit as a weapon called B.D. It took many lives, but it, too, was becoming a system of the past.[n][n]The year is 2093. [v0] and the others have transferred from the C.I.S.U. action unit to the previously suspended special forces unit Delta in the Mobile Division of the Ground Defense Force's 2nd Army, and are carrying out new missions...",
+  "en": "...And so three years went by.[n][n]The Second Huffman Conflict was already over. During the conflict, the PS Plan that [v0]'s squad had once witnessed gave rise to a weapon called B.D. It claimed many lives, but it, too, was becoming obsolete.[n][n]The year is 2093. [v0] and the others have transferred from C.I.S.U.'s field unit to the reactivated Special Unit Delta, part of the Mobile Division of the O.C.U. Ground Defense Force's 2nd Army. They are carrying out new missions...",
   "box": "tactics"
  },
  {
@@ -15,14 +15,14 @@
  {
   "id": "tactics_60:002",
   "jp": "チャンプ：[n]ふっ、ウチの隊が遅れるわけねぇだろ？[n]グレイ隊、タイミング合わせろよ？[n]チャンプ隊行くぜ！",
-  "en": "Heh, like my squad would ever be late! Gray's squad, you match your timing to us, got it? Champ's squad, movin' out!",
+  "en": "Heh, like my squad would ever be late! Gray's squad, stay in sync with us, got it? Champ's squad, movin' out!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_60:003",
   "jp": "グレイ：[n]なんだよチャンプ。[n]誰が道を作ってやったと思ってるんだ…。[n]グレイ隊、狙撃を開始する。",
-  "en": "Oh, come on, Champ. Who do you think cleared the way for you...? Gray's squad, commencing sniping.",
+  "en": "Oh, come on, Champ. Who do you think cleared the way for you...? Gray's squad, begin sniping.",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -134,14 +134,14 @@
  {
   "id": "tactics_60:019",
   "jp": "オッドアイ：[n]そうなんだけど…[n]少佐がとんでもないモノ[n]見つけちゃったみたいよ。[n]今データを転送するね。",
-  "en": "Yes, but... it looks like the Major's gone and found something outrageous. I'm sending you the data now.",
+  "en": "Yes, but... it looks like the Major's found something pretty serious. I'm sending you the data now.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_60:020",
   "jp": "アイシャ：[n]えーと、どれどれ…[n]あれ？[n]これって、まさかB︀.D︀.？[n]でも流通してたのとは微妙に違う…[n]でも医療目的以外の研究は[n]禁じられてるはずだし…[n]これは…ホントにとんでもないかも。[n]とりあえず鹵獲して調べられないかしら？",
-  "en": "Let's see, what have we here... Huh? Don't tell me this is a B.D.? But it's slightly different from the ones that were in circulation... And any research that isn't for medical purposes is supposed to be banned... This... really might be outrageous. For now, could you capture it so we can examine it?",
+  "en": "Let's see, what have we here... Huh? Don't tell me this is a B.D.? But it's slightly different from the ones that were in circulation... And any research that isn't for medical purposes is supposed to be banned... This... could be really serious. For now, could you capture it so we can examine it?",
   "box": "tactics",
   "speaker": "アイシャ"
  },

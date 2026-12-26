@@ -79,7 +79,7 @@
  {
   "id": "station_37:011",
   "jp": "オッドアイ：[n]ヘパイストさん、[n]メカニックなんですよね。[n]あ、わたしはオッドアイです。[n]目がオッドアイ…あれ？",
-  "en": "Hephaestus-san, you're a mechanic, right? Oh, I'm Oddeye. 'Cause my eyes are odd, you... huh?",
+  "en": "Hephaestus-san, you're a mechanic, right? Oh, I'm Oddeye. My eyes are odd... Huh?",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -343,7 +343,7 @@
  {
   "id": "station_37:048",
   "jp": "グレイ：[n]あ、そうなんですか。[n]お疲れ様です。[n]正規軍の作戦中ですから、僕らが[n]ダメとは言えないですよ。[n]司令は了承してるんですよね？",
-  "en": "Oh, is that right? Thank you for your hard work. If it's a regular army operation, it's not as if we can say no. The commander's given his approval, hasn't he?",
+  "en": "Oh, I see. Sounds like you've got your hands full, sir. If it's a regular army operation, we can hardly say no. The commander's given his approval, hasn't he?",
   "box": "station",
   "speaker": "グレイ"
  },

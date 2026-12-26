@@ -214,7 +214,7 @@
  {
   "id": "tactics_10:030",
   "jp": "[v0]：[n]チャンプ、[n]ファーストエイドキットはあるな？[n]応急処置だ。[n]バギー、簡単で良い、[n]何があったか話せるか？",
-  "en": "Champ, you have a first aid kit, correct? Give him emergency treatment. Buggy, keep it brief. Can you tell us what happened?",
+  "en": "Champ, you have a first aid kit, correct? Give him first aid. Buggy, can you tell us what happened? A few words will do.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -319,7 +319,7 @@
  {
   "id": "tactics_10:045",
   "jp": "チャンプ：[n]ひどく殴られたみたいだな。[n]顔が別人だぜ…。[n]さらに至近距離から頭部に銃創が…。",
-  "en": "Looks like they beat him real bad. You can't even tell it's his face... And then there's a gunshot to the head, from close up...",
+  "en": "Looks like they beat him real bad. You can barely recognize him... And there's a gunshot wound to the head. Close range...",
   "box": "tactics",
   "speaker": "チャンプ"
  },

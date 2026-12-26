@@ -99,7 +99,7 @@
  {
   "id": "station_58:014",
   "jp": "[v0]：[n]ああ。[n]二人の遺体発見地点も近い。[n]恐らく何者かに本国で捕らわれ、[n]自殺を装って殺害されたと見て間違いない。[n]あの時レイチェルはヴァンパイアズに[n]関する情報を入手した。[n]もしかしたら本来の取材目的すら、[n]背後の組織には邪魔だったのかも[n]しれない。[n]ファルコンは間接的ではあるが、[n]内務調査に手を貸していた―般軍人だ。",
-  "en": "Yes. The places where the two bodies were found are also close together. I have no doubt that someone captured them back in the home country, killed them, and made it look like suicide. Rachel obtained information about the Vampires back then. Perhaps even the story she was originally covering was in the way of the organization behind this. Falcon was an ordinary soldier who lent a hand to the internal investigation, if only indirectly.",
+  "en": "Yes. The places where the two bodies were found are also close together. I have no doubt that someone captured them back home, killed them, and made it look like suicide. Rachel obtained information about the Vampires back then. Perhaps even the story she was originally covering was a threat to the organization behind this. Falcon was an ordinary military officer who assisted the internal investigation, if only indirectly.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -213,7 +213,7 @@
  {
   "id": "station_58:030",
   "jp": "[v0]：[n]ああ。[n]恐らく何者かに本国で捕らわれ、[n]自殺を装って殺害されたと見て間違いない。[n]ファルコンは間接的ではあるが、[n]内務調査に手を貸していた―般軍人だ。",
-  "en": "Yes. I have no doubt that someone captured them back in the home country, killed them, and made it look like suicide. Falcon was an ordinary soldier who lent a hand to the internal investigation, if only indirectly.",
+  "en": "Yes. I have no doubt that someone captured them back home, killed them, and made it look like suicide. Falcon was an ordinary military officer who assisted the internal investigation, if only indirectly.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -373,7 +373,7 @@
  {
   "id": "station_58:052",
   "jp": "オッドアイ：[n]そんな…。[n]隊長に話を聞いてもらうと、[n]なんていうか純粋な言葉が聞けて、[n]いつも助かってますよ！",
-  "en": "Aw, no way... Whenever you hear me out, Captain, what you say is so, like, pure. It always totally helps!",
+  "en": "Aw, no way... Whenever you hear me out, Captain, you're always so... honest with me. It really helps!",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -387,7 +387,7 @@
  {
   "id": "station_58:054",
   "jp": "オッドアイ：[n]そうですとも！[n]腹の探り合いは、敵だけで十分です。[n]仲間ってそういうものですよね！[n]あ、そうか…[n]きっとアイシャもそうなんですね。[n]やっぱり、隊長の言ってる事が[n]正しいですよ！",
-  "en": "It sure does! Trying to guess what the other person's really thinking? We get enough of that from the enemy. That's what being friends is all about, right!? Oh, I get it... I bet it's the same for Aisha. See, Captain, you were right after all!",
+  "en": "It sure does! We get enough of trying to guess what the enemy's really thinking. Friends can just be honest with each other, right!? Oh, I get it... I bet it's the same for Aisha. See, Captain, you were right after all!",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -478,7 +478,7 @@
  {
   "id": "station_58:067",
   "jp": "エレン：[n]ああ、でも…もしかしたら、[n]本当に島を出るかもしれないわね。[n]…たぶん…いいえ、[n]きっとこの島はまた戦争になるから。[n]正規軍はもう準備を始めているわ。",
-  "en": "Ah, but... I might really end up leaving the island, you know. ...Because maybe... no, for certain, there'll be another war here. The regular army's already started getting ready.",
+  "en": "Ah, but... I might end up leaving the island after all. ...I think there's going to be another war here... No, I'm sure of it. The regular army's already getting ready.",
   "box": "station",
   "speaker": "エレン"
  },
@@ -562,7 +562,7 @@
  {
   "id": "station_58:079",
   "jp": "アイシャ：[n]作戦中失礼します。[n][v0]隊の入手した映像を[n]確認しました。",
-  "en": "Excuse me for interrupting your operation. I've checked the footage that [v0]'s squad obtained.",
+  "en": "Excuse me for interrupting the briefing. I've reviewed the footage [v0]'s squad obtained.",
   "box": "station",
   "speaker": "アイシャ"
  },
@@ -590,7 +590,7 @@
  {
   "id": "station_58:083",
   "jp": "アイシャ：[n]映像の物体は、人工的な脳と脊髄の[n]システムです。[n]組織ではそれをコアシステム、[n]すなわちパイロットの代わりとして、[n]運用する実験を行っています。",
-  "en": "The objects in the footage are a system made up of an artificial brain and spinal cord. The organization calls it the Core System, and it's running experiments to use it in place of a pilot.",
+  "en": "Each object in the footage consists of an artificial brain and spinal cord. The organization calls it the Core System, and it's testing its use in place of a pilot.",
   "box": "station",
   "speaker": "アイシャ"
  },
@@ -646,7 +646,7 @@
  {
   "id": "station_58:091",
   "jp": "アイシャ：[n]…危険は承知しています。[n]しかし、あの機体が単独で[n]機動できるとは思えません。[n]何らかの弱点が存在するはずです。[n]私が現地に行って指示できるかも[n]しれません…。[n]それに…私の研究でこれ以上[n]誰かを傷つけたくありません…。",
-  "en": "...I'm aware of the danger. But I don't believe those machines can start up on their own. They must have some kind of weak point. If I'm there on site, I may be able to direct you... Besides... I don't want my research to hurt anyone else...",
+  "en": "...I'm aware of the danger. But I don't believe those machines can maneuver on their own. They must have some kind of weak point. If I'm there on site, I may be able to direct you... Besides... I don't want my research to hurt anyone else...",
   "box": "station",
   "speaker": "アイシャ"
  },

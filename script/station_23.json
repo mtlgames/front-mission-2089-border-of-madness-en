@@ -44,13 +44,13 @@
  {
   "id": "station_23:006",
   "jp": "レイン：　[n]それもわかるのですが…。[n]もともと家が軍属の家系で、私が傭兵を[n]やっている事に対して否定的なんです。[n]はぁ…。[n]挙句の果てにお見合い話まで持ち出して…。",
-  "en": "Rain:[n]I do understand that, but... I come from a military family, you see, and they don't approve of my working as a mercenary. Haah... And to top it all off, they've even started bringing up marriage interviews...",
+  "en": "Rain:[n]I do understand that, but... I come from a military family, you see, and they don't approve of my working as a mercenary. Haah... And to top it all off, now they want me to meet a prospective husband...",
   "box": "station"
  },
  {
   "id": "station_23:007",
   "jp": "[v0]：[n]親のことだけを考えて生きる人生もある。[n]そして自分の信じる道を進む人生もある。[n]どっちにするかは、レインが決めることだ。",
-  "en": "There are lives lived with only one's parents in mind. And there are lives spent following the path one believes in. Which it will be is for you to decide, Rain.",
+  "en": "You can live your life solely for your parents. Or you can follow the path you believe in. The choice is yours, Rain.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -98,7 +98,7 @@
  {
   "id": "station_23:014",
   "jp": "太り気味のマット：[n]え、スレッシュとピーターが似てるって？[n]まあ、同じ整備班で、着てるものが[n]―緒だからな。",
-  "en": "Huh? Thresh and Peter look alike, you say? Well, they're on the same maintenance crew and wear the same getup, so there you go.",
+  "en": "Huh? Thresh and Peter look alike, you say? Well, they were on the same maintenance crew and wore the same overalls, so there you go.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
@@ -140,7 +140,7 @@
  {
   "id": "station_23:020",
   "jp": "ファルコン：[n]その通りだ。[n]なお、遮蔽物は除去してある。[n]技術員の度肝を抜いてみろ。",
-  "en": "Exactly. Incidentally, the cover has been cleared away. Go and scare the wits out of that engineer.",
+  "en": "Exactly. Incidentally, the cover has been cleared away. Go and leave that engineer speechless.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -154,7 +154,7 @@
  {
   "id": "station_23:022",
   "jp": "ファルコン：[n]遮蔽物は除去してある。[n]技術員の度肝を抜いてみろ。",
-  "en": "The cover has been cleared away. Go and scare the wits out of that engineer.",
+  "en": "The cover has been cleared away. Go and leave that engineer speechless.",
   "box": "station",
   "speaker": "ファルコン"
  }

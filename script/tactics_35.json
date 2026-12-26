@@ -30,7 +30,7 @@
  {
   "id": "tactics_35:004",
   "jp": "ナイトメア：[n]あーあー、都合が悪くなって逆ギレかよ。[n]金稼ぎで傭兵やってる奴の台詞には[n]聞こえねぇな。[n]まぁいいや、カレシに[n]会いたいんだったな？[n]残念だが、あの身体じゃもう[n]お前を抱く事なんかできそうにないわ。[n]あー、なんなら、代わりに俺が[n]慰めてやっても良いぜ？",
-  "en": "Oh, boy. Things don't go your way, so you blow up at me? Doesn't sound like a line from somebody who's a mercenary for the cash. Eh, whatever. You wanted to see your boyfriend, right? Too bad, but with that body of his, he won't be holding you in his arms anymore. Aw, tell you what, I could always comfort you in his place.",
+  "en": "Aw, did I hit a nerve? Now you're takin' it out on me? That's rich, comin' from a mercenary who's in it for the cash. Eh, whatever. You wanted to see your boyfriend, right? Too bad. In the shape he's in, he won't be takin' you to bed anymore. Aw, tell you what, I could always comfort you in his place.",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
@@ -122,7 +122,7 @@
  {
   "id": "tactics_35:017",
   "jp": "ナイトメア：[n]はっはっは！[n]足の指から―つずつ丁寧にな。[n]人間ってのは、端っこの方から[n]つぶして行くと、別な生き物みたいに[n]見えるって知ってたか？[n]それにしても、ほとんどの奴が[n]途中で死んじまったが、隊長らしき奴は、[n]しぶとかったぞ。",
-  "en": "Hahaha! Nice and careful, startin' with the toes, one at a time. Did ya know that when you crush a human bit by bit from the ends, it starts lookin' like some other creature? Anyway, most of 'em croaked partway through, but the one who looked like their captain, he was a tough one.",
+  "en": "Hahaha! Nice and careful, startin' with the toes, one at a time. Did ya know if you crush someone from the fingers and toes inward, they start lookin' like a whole different animal? Most of 'em croaked partway through, but the one who looked like their captain, he was a tough one.",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
@@ -150,7 +150,7 @@
  {
   "id": "tactics_35:021",
   "jp": "ナイトメア：[n]くそぉぉぉっ！[n]俺が、俺が悪かった…助けてっ！！[n]コクピットに…ひぃ、火が…！！[n]髪が、髪が燃えてやがる！[n]あがぁ…！！",
-  "en": "Dammiiit! I'm, I'm sorry, okay... Help me!! The cockpit... Eek, it's on fire...!! My hair, my hair's burnin'! Agaaah...!!",
+  "en": "Dammiiit! I-I was wrong... Help me!! The cockpit... It's on f-fire...!! My hair, my hair's burnin'! Aaaagh...!!",
   "box": "tactics",
   "speaker": "ナイトメア"
  },

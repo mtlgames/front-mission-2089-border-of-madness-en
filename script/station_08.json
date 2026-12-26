@@ -2,7 +2,7 @@
  {
   "id": "station_08:000",
   "jp": "レイン：[n]隊長、隊員候補の2名を紹介します。[n]コードネーム：バギーです。[n]彼は前の部隊での仲間です。",
-  "en": "Captain, let me introduce two candidates for the squad. This is codename: Buggy. We were together in my previous unit.",
+  "en": "Captain, let me introduce two candidates for the squad. His codename is Buggy. We were together in my previous unit.",
   "box": "station",
   "speaker": "レイン"
  },
@@ -200,7 +200,7 @@
  {
   "id": "station_08:028",
   "jp": "オッドアイ：[n]エレクトロ…[n]あ、電気街の事ですね。[n]最近のアキバは、映像やトイなどの[n]娯楽商品の聖地であり、[n]―方、軍の払い下げ品のジャンクショップ[n]などがありますね。",
-  "en": "Electroni... Oh, you mean Electric Town! These days Akihabara is a holy land for entertainment goods, like videos and toys. Then there are the junk shops that sell military surplus.",
+  "en": "Electroni... Oh, you mean Electric Town! These days Akihabara is a mecca for stuff like videos and toys! And it's got junk shops that sell military surplus, too.",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -356,7 +356,7 @@
  {
   "id": "station_08:050",
   "jp": "[v0]：[n]そうだな、たたずまいというか、[n]身のこなしというか。[n]いや、すまない。[n]忘れてくれ。",
-  "en": "Yes, well... It is your bearing, perhaps, or the way you carry yourself. No, forgive me. Forget I said anything.",
+  "en": "Yes, well... It is your bearing, perhaps, or the way you move. No, forgive me. Forget I said anything.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -444,7 +444,7 @@
  {
   "id": "station_08:062",
   "jp": "[v0]：[n]戦闘ヘリ…、対空戦か。[n]夜間になるとレコン…[n]偵察ヘリも出現するな。",
-  "en": "Combat helicopters... An anti-air battle, then. At night, they will bring recons... recon helicopters, as well.",
+  "en": "Combat helicopters... Air defense, then. At night, we can expect recon... reconnaissance helicopters as well.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -479,21 +479,21 @@
  {
   "id": "station_08:067",
   "jp": "ファルコン：[n]うむ。[n]増援のミサイル装甲車輌には、[n]次の補充傭兵が搭乗している。[n]合流後任務を開始してくれ。",
-  "en": "Very well. The reinforcing missile carriers are crewed by the next mercenaries due to join you. Begin the mission once you have linked up with them.",
+  "en": "Very well. The armored missile carriers sent as reinforcements are crewed by your new mercenaries. Begin the mission once you have linked up with them.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_08:068",
   "jp": "[v0]：[n]了解だ。直ちに出撃する。",
-  "en": "Understood. We will move out at once.",
+  "en": "Mission understood. Moving out at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:069",
   "jp": "ファルコン：[n]増援のミサイル装甲車輌には、[n]次の補充傭兵が搭乗している。[n]合流後任務を開始してくれ。",
-  "en": "The reinforcing missile carriers are crewed by the next mercenaries due to join you. Begin the mission once you have linked up with them.",
+  "en": "The armored missile carriers sent as reinforcements are crewed by your new mercenaries. Begin the mission once you have linked up with them.",
   "box": "station",
   "speaker": "ファルコン"
  }

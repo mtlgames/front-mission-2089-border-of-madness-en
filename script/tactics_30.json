@@ -143,14 +143,14 @@
  {
   "id": "tactics_30:020",
   "jp": "[v0]：[n]装ってるだけのようだ。[n]あのチームワーク…[n]民間レベルのはずが無い。",
-  "en": "It appears they are only posing as guerrillas. That teamwork... It cannot be civilian level.",
+  "en": "It appears they are only posing as guerrillas. That teamwork... Civilians could never coordinate like that.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_30:021",
   "jp": "グレイ：[n]僕はまた守れなかったのか…。",
-  "en": "So I failed to protect someone again...",
+  "en": "I couldn't protect her... Not again...",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -192,7 +192,7 @@
  {
   "id": "tactics_30:027",
   "jp": "チャンプ：[n]了解！[n]おい、待てよグレイ、何キレてんだよ！[n]俺らも行く、早まるんじゃねぇ！",
-  "en": "Roger! Hey, wait up, Gray, what're you snappin' for!? We're comin' too, so don't do anything stupid!",
+  "en": "Roger! Hey, wait up, Gray! What the hell's gotten into you!? We're comin' too, so don't do anything stupid!",
   "box": "tactics",
   "speaker": "チャンプ"
  },

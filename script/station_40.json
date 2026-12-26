@@ -121,7 +121,7 @@
  {
   "id": "station_40:017",
   "jp": "レイン：[n]ヘパイストのせいで調子が狂います…。[n]もう…。[n]あ、牛じゃないです！",
-  "en": "Hephaestus has me completely off my stride... Honestly... Oh, and I am not a cow!",
+  "en": "Hephaestus has me completely off my stride... Moooh, honestly... Ah, I am not a cow!",
   "box": "station",
   "speaker": "レイン"
  },
@@ -184,21 +184,21 @@
  {
   "id": "station_40:026",
   "jp": "オッドアイ：[n]扱いがかっこよくなりました。",
-  "en": "They treat us way cooler now.",
+  "en": "They treat us like hotshots!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:027",
   "jp": "チャンプ：[n]扱いだけかよ…。",
-  "en": "That's all we get? Cooler treatment...?",
+  "en": "So we just get treated like hotshots...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:028",
   "jp": "オッドアイ：[n]でも、[v0]隊って言う部隊名は[n]変わってませんね。[n]どうせなら、[n]ヴァンパイアズバスターズとか、[n]ヴァンパイアハンターズとか、[n]イメージチェンジしませんか？[n]隊長、何か良い名前ありませんか？",
-  "en": "But our unit name's still just \"[v0]'s squad\", huh. Why not go for a whole new image? Like the Vampires Busters, or the Vampire Hunters! Captain, got any good names?",
+  "en": "But we're still called \"[v0]'s squad\", huh. We fight the Vampires, so why not go for a new image? Like Vampire Busters or Vampire Hunters! Captain, got any good names?",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -326,7 +326,7 @@
  {
   "id": "station_40:046",
   "jp": "グレイ：[n]改名はともかく、[n]ヴァンパイアバスターズや[n]ハンターズもかっこ良いなぁ。",
-  "en": "Never mind renaming us, but Vampire Busters and Hunters do sound pretty cool.",
+  "en": "Name change aside, Vampire Busters and Vampire Hunters do sound pretty cool.",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -341,14 +341,14 @@
  {
   "id": "station_40:048",
   "jp": "ヘパイスト：[n]とほほ、キャサリンたん、[n]さようならじゃ…。",
-  "en": "Alas, my sweet Catherine, this is goodbye...",
+  "en": "Alas, Catherine-tan, this is goodbye...",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:049",
   "jp": "ヘパイスト：[n]キャサリンたん…[n]おっと、任務か。[n]すぐ行くわい。",
-  "en": "My sweet Catherine... Whoops, a mission, is it? I'll be right there.",
+  "en": "Catherine-tan... Whoops, a mission, is it? I'll be right there.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
@@ -369,7 +369,7 @@
  {
   "id": "station_40:052",
   "jp": "[v0]：[n]ヘパイストに聞いた。[n]武器や食糧をどこかに[n]横流ししているそうだな。",
-  "en": "I heard about you from Hephaestus. I am told that you divert weapons and food to somewhere outside.",
+  "en": "I heard about you from Hephaestus. I am told you have been diverting weapons and food off base.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -404,7 +404,7 @@
  {
   "id": "station_40:057",
   "jp": "トマス：[n]エストニアから勲章をもらったときと[n]同じさ。[n]戦争は必ず、民間人の孤児や負傷者を生む。[n]そして誰の手助けも得られない人々が[n]多くいる。[n]俺は、そんな人たちに、メシや[n]身を守る武器を分けてやってるんだ。",
-  "en": "Same reason I got that medal from Estonia. War always leaves civilians behind, orphans and wounded. And there are a whole lot of them nobody lends a hand to. I share food with those people, and weapons so they can protect themselves.",
+  "en": "Same reason I got that medal from Estonia. Every war leaves kids orphaned and civilians wounded. And there are a whole lot of them nobody lends a hand to. I share food with those people, and weapons so they can protect themselves.",
   "box": "station",
   "speaker": "トマス"
  },
@@ -565,7 +565,7 @@
  {
   "id": "station_40:080",
   "jp": "ファルコン：[n]そうか…。[n]尚、空挺基地の守備隊は、[n]施設を傷つけないため、防衛用に[n]ランチャーは配属されていない。[n]機銃が主な兵装だと思われる。[n]耐貫通装甲で作戦に挑め。",
-  "en": "I see... Note that, to avoid damage to the facility, no launchers have been assigned to the airborne base's garrison. We believe that machine guns are their main armament. Go into this operation with pierce-resistant armor.",
+  "en": "I see... Note that, to avoid damage to the facility, no Launcher pilots have been assigned to the airborne base's garrison. We believe that machine guns are their main armament. Go into this operation with pierce-resistant armor.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -621,7 +621,7 @@
  {
   "id": "station_40:088",
   "jp": "リッチ：[n]おい、いい加減、[v0]隊を[n]おとなしくさせるよう軍に言ってくれ。[n]仲間…ってほどの仲じゃないが、[n]とにかくナンバーズが半分になっちまった。[n]仕事に支障が出るぜ。",
-  "en": "Hey, tell the military to make [v0]'s squad behave already, will you? They're my buddies... well, we're not that close, but anyway, half the Numbers are gone now. It's getting in the way of the job.",
+  "en": "Hey, tell the military to make [v0]'s squad behave already, will you? Half the Numbers are gone. I wouldn't exactly call 'em friends, but still, it's getting in the way of the job.",
   "box": "station",
   "speaker": "リッチ"
  },
@@ -684,7 +684,7 @@
  {
   "id": "station_40:097",
   "jp": "リッチ：[n]俺は…戦うさ。[n]前金でかなり頂いたしな。[n]レイブンとの約束もある。[n]それにアー…いや、[n][v0]とはこんどこそ決着を[n]つけたいからな。",
-  "en": "Me...? I'll fight. I got a pretty fat advance, after all. And there's my promise with Raven. Besides, ah... no, with [v0], I want to settle things for good this time.",
+  "en": "Me...? I'll fight. I got a pretty fat advance, after all. And there's my promise with Raven. Besides, I wanna settle things with A... no, with [v0] once and for all.",
   "box": "station",
   "speaker": "リッチ"
  },

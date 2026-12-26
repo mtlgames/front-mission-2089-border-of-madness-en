@@ -30,7 +30,7 @@
  {
   "id": "tactics_44:004",
   "jp": "ネクロマンサー：[n]ぼやくな。[n]敵はウィザードや他のナンバーズを[n]撃墜している隊だ。[n]やむを得なかったのだろう。",
-  "en": "Stop grumbling. The enemy is the unit that shot down Wizard and others of the Numbers. I expect there was no other choice.",
+  "en": "Stop grumbling. That unit has already shot down several of the Numbers, including Wizard. I expect there was no other choice.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
@@ -373,7 +373,7 @@
  {
   "id": "tactics_44:053",
   "jp": "ネクロマンサー：[n]さて、傭兵部隊の諸君。[n]投降してもらおうか。",
-  "en": "Now then, gentlemen of the mercenary unit. We will have your surrender.",
+  "en": "Now then, mercenaries. We will have your surrender.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
@@ -562,7 +562,7 @@
  {
   "id": "tactics_44:080",
   "jp": "ネクロマンサー：[n]捕虜にする。[n]傷をつけるな！",
-  "en": "We are taking them prisoner. Do not damage them!",
+  "en": "We are taking him prisoner. Do not harm him!",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
@@ -604,7 +604,7 @@
  {
   "id": "tactics_44:086",
   "jp": "ヘパイスト：[n]まずい、隊長…レインと撤退しろ！[n]レイン機は直撃を受けておる…。[n]そのままでは機体が爆発するぞ…！[n]お前さん達だけでも…。[n]ぐはっ！",
-  "en": "This is bad, Captain... Take Rain and withdraw! Her machine's taken a direct hit... It's going to blow if you leave it like that...! If only the two of you can... Guhah!",
+  "en": "This is bad, Captain... Take Rain and withdraw! Her machine's taken a direct hit... It's going to blow if you leave it like that...! At least you two get out of here... Guhah!",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },

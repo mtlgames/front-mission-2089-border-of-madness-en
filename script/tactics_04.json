@@ -9,7 +9,7 @@
  {
   "id": "tactics_04:001",
   "jp": "[v0]：[n]了解だ。[n]到達する前に撃破する。",
-  "en": "Roger. We destroy them before they get there.",
+  "en": "Roger. We will destroy them before they get there.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -86,7 +86,7 @@
  {
   "id": "tactics_04:012",
   "jp": "オッドアイ：[n]所詮、旧世代の兵器じゃ、[n]WAPの敵では無いですね。",
-  "en": "Old-generation weapons are just no match for a WAP, are they?",
+  "en": "Weapons that old are no match for a WAP, are they, sir?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },

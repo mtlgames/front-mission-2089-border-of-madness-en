@@ -30,7 +30,7 @@
  {
   "id": "tactics_38:004",
   "jp": "レイン：[n]確認できません。",
-  "en": "No sign of anyone.",
+  "en": "No sign of them.",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -203,7 +203,7 @@
  {
   "id": "tactics_38:028",
   "jp": "イフリート：[n]ダークナイトか。[n]助かった。[n]援護してくれ。",
-  "en": "Dark Knight, is it? You have saved me. Lend me your support.",
+  "en": "Ah, Dark Knight. You are just in time. Lend me your aid.",
   "box": "tactics",
   "speaker": "イフリート"
  },
@@ -293,7 +293,7 @@
  {
   "id": "tactics_38:041",
   "jp": "レイン：[n]ナンバーズ沈黙！",
-  "en": "The Numbers machine has been silenced!",
+  "en": "One of the Numbers is down!",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -342,7 +342,7 @@
  {
   "id": "tactics_38:048",
   "jp": "ダークナイト：[n]想像に任せる。[n]―つ忠告させてくれ。[n][v0]隊に前隊の生き残りが[n]居るはずだ。",
-  "en": "I leave that to your imagination. Allow me one word of warning. In [v0]'s unit there should be a survivor of a previous unit.",
+  "en": "I leave that to your imagination. I have a warning for the survivor of the previous unit. You serve under [v0] now, do you not?",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
@@ -398,7 +398,7 @@
  {
   "id": "tactics_38:056",
   "jp": "ダークナイト：[n]すまない、ここでは時間が[n]取れないようだ。[n]次の作戦は、2拠点の同時攻撃を[n]予定している。[n]恐らくドラグーンも出てくるだろう。[n]私は引き続き作戦の準備をする。[n]準備が整い次第、上層部を通して[n]君達に連絡をする事になる。",
-  "en": "Forgive me, it seems we have no more time here. The next operation is planned as a simultaneous attack on two bases. Dragoon will most likely appear as well. I shall go on preparing for the operation. Once all is ready, you will be contacted through the top brass.",
+  "en": "Forgive me. It seems we have no more time here. The next operation will be a simultaneous attack on two bases. Dragoon will most likely appear as well. I shall continue my preparations. Once all is ready, I shall contact you through high command.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
@@ -412,7 +412,7 @@
  {
   "id": "tactics_38:058",
   "jp": "ダークナイト：[n]うむ。[n]簡単に私を信用しないところも[n]気に入った。[n]そろそろ長居は危険だ。[n]撤収してくれ。",
-  "en": "Good. I like that you do not trust me so easily, too. It is dangerous to linger here. Withdraw.",
+  "en": "Good. I also admire your reluctance to trust me. It is dangerous to linger here. Withdraw.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },

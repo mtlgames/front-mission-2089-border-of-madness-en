@@ -194,7 +194,7 @@
  {
   "id": "tactics_34:027",
   "jp": "[v0]：[n]了解。[n]後は良い。[n]我々に任せて撤退しろ。[n]態勢を立て直せ。",
-  "en": "Roger. That is enough. Leave the rest to us and withdraw. Regroup your forces.",
+  "en": "Roger. That is enough. Leave the rest to us. Withdraw and regroup.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -327,7 +327,7 @@
  {
   "id": "tactics_34:046",
   "jp": "[v0]：[n]デルタの搭乗していたWAPは[n]傭兵部隊のものだ。[n]ならば発信機が装備されているはずだ。[n]―度補給に戻り、すぐに捜索できるよう[n]司令に話しておく。[n]それから各自、オッドアイと[n]フェイスレスとの会話記録を消しておけ。",
-  "en": "The WAPs Delta was piloting belong to the mercenary unit. They should therefore be fitted with transmitters. We will return once to resupply. I will speak to the commander so that we can begin the search at once. And all of you, erase the record of Oddeye's conversation with Faceless.",
+  "en": "The WAPs Delta was piloting belong to the mercenary unit. They should therefore be fitted with transmitters. We will return to base to resupply. I will speak to the commander so we can begin the search at once. And all of you, erase the record of Oddeye's conversation with Faceless.",
   "box": "tactics",
   "speaker": "[v0]"
  },

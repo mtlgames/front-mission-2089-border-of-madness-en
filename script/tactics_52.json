@@ -2,7 +2,7 @@
  {
   "id": "tactics_52:000",
   "jp": "オッドアイ：[n]隊長、シシさんの反応が消えました…。[n]んー、なにか変ですね…。[n]出力を上げすぎて、発信機の[n]充電がきれたのかなぁ…？[n]隊長、ごめんなさい…。",
-  "en": "Captain, Shishi-san's signal just went away... Hmm, that's kinda weird... Maybe I turned the output up too high and the transmitter's battery ran out...? I'm sorry, Captain...",
+  "en": "Captain, Shishi-san's signal just went dead... Hmm, that's kinda weird... Maybe the output was too high and the transmitter's battery ran out...? I'm sorry, Captain...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -208,7 +208,7 @@
  {
   "id": "tactics_52:029",
   "jp": "[v0]：[n]…ハフマンに留まっている以上、[n]捜し出すことも出来るだろう。[n]帰投してデコイのプロセスを解く。",
-  "en": "...As long as they remain on Huffman, we should be able to track her down. We will return to base and work out how the decoy was done.",
+  "en": "...As long as they remain on Huffman, we should be able to track her down. We will return to base and determine how the decoy worked.",
   "box": "tactics",
   "speaker": "[v0]"
  },

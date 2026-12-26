@@ -30,7 +30,7 @@
  {
   "id": "station_03:004",
   "jp": "レイン：[n]数日前…。[n]帰還したのが私ともう―人…。",
-  "en": "A few days ago... The only ones who returned were myself and one other...",
+  "en": "A few days ago... Only one other pilot and I made it back...",
   "box": "station",
   "speaker": "レイン"
  },
@@ -93,7 +93,7 @@
  {
   "id": "station_03:013",
   "jp": "レイン：[n]今回の演習で、補充パイロットを[n]決めるようですね。",
-  "en": "It seems the replacement pilots will be decided in this exercise.",
+  "en": "It seems the replacement pilots will be chosen in this exercise.",
   "box": "station",
   "speaker": "レイン"
  },
@@ -164,7 +164,7 @@
  {
   "id": "station_03:023",
   "jp": "サーナ：[n]そうか。[n]それでは遠慮なくスカウトさせてもらう。",
-  "en": "I see. Then I'll scout without holding back.",
+  "en": "I see. Then I'll go ahead and recruit one.",
   "box": "station",
   "speaker": "サーナ"
  },
@@ -178,7 +178,7 @@
  {
   "id": "station_03:025",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]えばりくさった下士官の坊やに[n]ガツンとやったらしいな。[n]いい気味だ。[n]ところで、[v0]は[n]ちゃんと属性防御、考えてるか？[n]かなりダメージに違いが出るから[n]頭に入れておけよ。",
-  "en": "Hey, [v0]. I hear you gave those stuck-up officer boys a good pounding. Serves 'em right. By the way, [v0], are you giving your resistances proper thought? They make a big difference in the damage you take, so keep that in mind.",
+  "en": "Hey, [v0]. I hear you gave that cocky junior officer a good pounding. Serves him right. By the way, [v0], have you given much thought to your resistances? They make a big difference in the damage you take, so keep that in mind.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
@@ -234,7 +234,7 @@
  {
   "id": "station_03:033",
   "jp": "[v0]：[n]…私には欠陥がある。[n]レインは前の隊の帰還者だ。[n]彼女を隊長にした方が良いと思うが。",
-  "en": "...I have a defect. Rain made it back from her previous unit. I think it would be better to make her captain.",
+  "en": "...I have a defect. Rain was one of only two pilots in her previous unit to return. I think she should be captain.",
   "box": "station",
   "speaker": "[v0]"
  },

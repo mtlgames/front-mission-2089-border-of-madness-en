@@ -30,7 +30,7 @@
  {
   "id": "tactics_57:004",
   "jp": "オッドアイ：[n]そんなに消毒薬が嫌ですか？[n]もしかしてグレイってバイ菌？",
-  "en": "You hate disinfectant that much? Gray, are you maybe a germ? Like, a teeny pinhead one?",
+  "en": "You hate disinfectant that much, Gray? What are you, a germ the size of a pinhead?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -170,7 +170,7 @@
  {
   "id": "tactics_57:024",
   "jp": "オッドアイ：[n]キャンセラーかな…？[n]レインさん、ここから遠隔で[n]プロテクトを解除します。",
-  "en": "Maybe it's a canceler...? Rain-san, I'll undo the protection by remote from here.",
+  "en": "Maybe it's a canceler...? Rain-san, I'll bypass the protection remotely.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -261,7 +261,7 @@
  {
   "id": "tactics_57:037",
   "jp": "オッドアイ：[n]隊長、プロテクト解除に[n]少し時間がかかります。",
-  "en": "Captain, it's gonna take me a little while to undo the protection.",
+  "en": "Captain, it's gonna take me a little while to bypass the protection.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -289,7 +289,7 @@
  {
   "id": "tactics_57:041",
   "jp": "グレイ：[n]画像にノイズ…？[n]電波障害か…。[n]オッドアイ、このタイプの[n]プロテクトの解除方法は？",
-  "en": "Noise in the picture...? Some kind of radio interference... Oddeye, how do I undo this type of protection?",
+  "en": "Noise in the picture...? Some kind of radio interference... Oddeye, how do I bypass this type of protection?",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -331,7 +331,7 @@
  {
   "id": "tactics_57:047",
   "jp": "[v0]：[n]画像にノイズか…。[n]電波障害のようだ。[n]オッドアイ、このタイプのプロテクトの[n]解除方法を教えてくれ。",
-  "en": "Noise in the picture... It appears to be radio interference. Oddeye, tell me how to undo this type of protection.",
+  "en": "Noise in the picture... It appears to be radio interference. Oddeye, tell me how to bypass this type of protection.",
   "box": "tactics",
   "speaker": "[v0]"
  },

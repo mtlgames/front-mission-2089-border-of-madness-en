@@ -32,7 +32,7 @@
  {
   "id": "station_29:004",
   "jp": "グレイ：[n]いつもの陽気な奴が居ないと、[n]ここも静かですね…。",
-  "en": "Without that cheerful guy around, it's quiet even in here...",
+  "en": "Sure is quiet in here without Champ to liven things up...",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -61,7 +61,7 @@
  {
   "id": "station_29:008",
   "jp": "チャンプ：[n]ああ、しかし、最後まで最悪な[n]性格だったがね。",
-  "en": "Yeah. Had a rotten personality right up to the end, though.",
+  "en": "Yeah. Still a pain in the ass right up to the end, though.",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -103,7 +103,7 @@
  {
   "id": "station_29:014",
   "jp": "チャンプ：[n]…ああ。[n]時代と共に格闘技人気も低迷してね。[n]それでも根強いファンは沢山いたが、[n]エンターテイメント事業としては[n]失敗続きだった。[n]俺達の信じた道、格闘技の火を[n]消したくなかったのさ。[n]…経営難を乗り切るために、俺は[n]裏世界に多額の借金をした。[n]相手は現役のチャンピオン様とくれば、[n]そりゃもう、いくらでも貸してくれた…。",
-  "en": "...Yeah. Martial arts got less and less popular as times changed. There were still plenty of die-hard fans, but as show business, it was one flop after another. It was the road we believed in, and I didn't wanna let that fire go out. ...So to get us through the hard times, I borrowed a ton of money from the underworld. And with the reignin' champion askin', well, they'd lend me as much as I liked...",
+  "en": "...Yeah. Martial arts got less and less popular as times changed. There were still plenty of die-hard fans, but we kept losin' money on the shows. It was the road we believed in, and I didn't wanna let that fire go out. ...So to get us through the hard times, I borrowed a ton of money from the underworld. And with the reignin' champion askin', well, they'd lend me as much as I liked...",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -117,7 +117,7 @@
  {
   "id": "station_29:016",
   "jp": "チャンプ：[n]いや、誰にも言えなかった…。[n]人気の低迷は、誰のせいでもないからな。[n]結局、興行を続ければ続けるほど借金が[n]かさんでね…。[n]挙句に返済の目処も立たなくなって、[n]裏世界との契約によって俺は[n]八百長試合に手をだしたのさ…。",
-  "en": "Nah, I couldn't tell anyone... It was nobody's fault we weren't popular anymore. In the end, the more shows we put on, the more the debt piled up... Finally, I had no hope of payin' it back, so I made a deal with the underworld and got into match fixin'...",
+  "en": "Nah, I couldn't tell anyone... It was nobody's fault we weren't popular anymore. In the end, the more shows we put on, the more the debt piled up... Finally, I had no hope of payin' it back, so as part of my deal with the underworld, I agreed to throw a match...",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -208,7 +208,7 @@
  {
   "id": "station_29:029",
   "jp": "ファルコン：[n]上層部からの情報だ。[n]先日チャンプの事件の時に出現した[n]大型機の位置を掴んだ。[n]これを撃墜して欲しい。",
-  "en": "I have information from the top brass. They have located the heavy machine that appeared during the incident with Champ the other day. I want you to shoot it down.",
+  "en": "I have information from high command. They have located the heavy machine that appeared during the incident with Champ the other day. I want you to shoot it down.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -250,7 +250,7 @@
  {
   "id": "station_29:035",
   "jp": "ファルコン：[n]近隣基地で、黒色の部隊と戦い、[n]隊員が全員生きて戻って来ているのは[n]君たちの隊だけだ。[n]何としても本隊と合流する前に、[n]逃亡した機を撃破して欲しいとの事だ。",
-  "en": "Of all the bases in the region, yours is the only squad that has fought the black unit and had every member come back alive. They want the escaped machine destroyed at all costs before it can rejoin its main force.",
+  "en": "Yours is the only squad in the region that has fought the black unit and had every member come back alive. They want the escaped machine destroyed at all costs before it can rejoin its main force.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -264,7 +264,7 @@
  {
   "id": "station_29:037",
   "jp": "ファルコン：[n]近隣基地で、黒色の部隊に[n]太刀打ちできるのは君たちだけと、[n]上層部も認めた。[n]何としても本隊と合流する前に[n]逃亡した機を撃破して欲しい。",
-  "en": "Even the top brass have acknowledged that of all the bases in the region, yours is the only squad that can stand up to the black unit. I want the escaped machine destroyed at all costs before it can rejoin its main force.",
+  "en": "Even high command has acknowledged that yours is the only squad in the region that can stand up to the black unit. I want the escaped machine destroyed at all costs before it can rejoin its main force.",
   "box": "station",
   "speaker": "ファルコン"
  }

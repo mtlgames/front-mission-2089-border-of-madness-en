@@ -100,14 +100,14 @@
  {
   "id": "station_28:014",
   "jp": "オッドアイ：[n]えぇ！チャンプがですか…！？[n]すぐに準備します！",
-  "en": "Whaaat! Champ did...!? I'll get ready right away!",
+  "en": "Whaaat! Champ's missing...!? I'll get ready right away!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_28:015",
   "jp": "グレイ：[n]チャンプなら、意外といい所まで[n]いけそうだ。",
-  "en": "If it's Champ, he might go surprisingly far.",
+  "en": "I bet Champ could go surprisingly far.",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -135,7 +135,7 @@
  {
   "id": "station_28:019",
   "jp": "陰気なガブリエル：[n]……さすがに俺も…スレッシュには…[n]つきあいきれない……[n]…格納庫に入った…キーンセイバーでも[n]…見に行くか…",
-  "en": "...Even I... can't put up with Thresh... anymore... ...Maybe I'll go look at... the K-SABER... that came into the hangar...",
+  "en": "...Even I... can't take... any more... of Thresh... ...Maybe I'll go... see that K-SABER... in the hangar...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },

@@ -37,7 +37,7 @@
  {
   "id": "station_51:005",
   "jp": "チャンプ：[n]ヴァンパイアズを倒した後の[n]慢心ってやつか…。",
-  "en": "We beat the Vampires and got cocky. That what they call it...?",
+  "en": "Guess we got cocky after we beat the Vampires, huh...",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -79,7 +79,7 @@
  {
   "id": "station_51:011",
   "jp": "レイン：[n]確かに…。[n]本国製のケータイもほとんど[n]使い物にならないし…。",
-  "en": "That's true... Even phones made in the home country are practically useless here...",
+  "en": "That's true... Even phones from back home are practically useless here...",
   "box": "station",
   "speaker": "レイン"
  },
@@ -128,7 +128,7 @@
  {
   "id": "station_51:018",
   "jp": "チャンプ：[n]次、奴らに会ったら、[n]汚名を晴らしたいぜ…。",
-  "en": "Next time we run into those guys, I wanna clear our name...",
+  "en": "Next time we run into those guys, I wanna redeem myself...",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -157,7 +157,7 @@
  {
   "id": "station_51:022",
   "jp": "グレイ：[n]あの部隊…。[n]ヴァンパイアズの残党にしては、[n]整いすぎているような気がします。",
-  "en": "That unit... They seem a bit too well organized to be Vampires remnants.",
+  "en": "That unit... They seem a bit too well organized to be remnants of the Vampires.",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -206,7 +206,7 @@
  {
   "id": "station_51:029",
   "jp": "[v0]：[n]そうは言っても、ヴァンツァーだ。[n]簡単には購入できないだろう。",
-  "en": "Even so, it is a wanzer. It cannot be something one simply buys.",
+  "en": "Even so, it is a wanzer. It cannot be that easy to buy one.",
   "box": "station",
   "speaker": "[v0]"
  },

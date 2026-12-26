@@ -86,7 +86,7 @@
  {
   "id": "station_32:012",
   "jp": "チャンプ：[n]どういう扱いだよ…。",
-  "en": "What kinda treatment is that...?",
+  "en": "Hey, where's the respect...?",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -176,9 +176,10 @@
  {
   "id": "station_32:024",
   "jp": "グレイ：[n]ふむ。[n]さすが元特殊部隊員だな。[n]ここの医者より詳しいのでは？",
-  "en": "Hm. As expected of a former special forces man. Do you not know more than the doctors here?",
+  "en": "Hm. Just what I would expect of a special forces veteran. Do you know more than the doctors here?",
   "box": "station",
-  "speaker": "グレイ"
+  "speaker": "グレイ",
+  "label": "[v0]"
  },
  {
   "id": "station_32:025",
@@ -270,7 +271,7 @@
  {
   "id": "station_32:037",
   "jp": "ファルコン：[n]しかし、彼女には本国から[n]帰還命令が出ている。[n]本日中に空港にエスコートしろと、[n]上層部からの依頼だ。",
-  "en": "However, she has been ordered to return to her home country. The top brass request that we escort her to the airport before the day is out.",
+  "en": "However, she has been ordered to return home. High command has requested that we escort her to the airport before the day is out.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -305,7 +306,7 @@
  {
   "id": "station_32:042",
   "jp": "[v0]：[n]了解だ。[n]準備が整い次第出撃する。",
-  "en": "Understood. We will sortie as soon as we are ready.",
+  "en": "Mission understood. We will move out when ready.",
   "box": "station",
   "speaker": "[v0]"
  },

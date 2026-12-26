@@ -58,7 +58,7 @@
  {
   "id": "station_44:008",
   "jp": "オッドアイ：[n]あ、なるほど…。[n]そういえばメンテナンス用の[n]オイルが切れてましたね。",
-  "en": "Oh, that makes sense... Come to think of it, I did run out of maintenance oil.",
+  "en": "Oh, that makes sense... Come to think of it, my holster could use some oil.",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -107,7 +107,7 @@
  {
   "id": "station_44:015",
   "jp": "[v0]：[n]これが歴戦の勇士の秘訣か…。[n]なかなか真似出来るものではないな。",
-  "en": "So this is the secret of a battle-hardened hero... It is not something one can easily imitate.",
+  "en": "So this is the secret of a battle-hardened veteran... It is not something one can easily imitate.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -265,7 +265,7 @@
  {
   "id": "station_44:037",
   "jp": "ロイ：[n]ここを担当していたナンバーズは[n]X︀ｰ07ウィザード機。[n]この機体は既に君達が撃破している。[n]現在は主無き城だ。",
-  "en": "The one of the Numbers in charge of this place was X-07, Wizard. You people have already destroyed that machine. It is now a castle without a master.",
+  "en": "The Numbers had X-07, Wizard, in charge here. You've already destroyed that machine. Now it's a castle without a master.",
   "box": "station",
   "speaker": "ロイ"
  },

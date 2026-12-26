@@ -30,7 +30,7 @@
  {
   "id": "tactics_43:004",
   "jp": "？？？：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "？？？"
  },
@@ -238,7 +238,7 @@
  {
   "id": "tactics_43:034",
   "jp": "ドラグーン：[n]…レイン…―人にさせてしまうな。[n]いや…今の隊の仲間がいるか…。[n]仲間を…大切にな…。",
-  "en": "...Rain... I'm leaving you all alone, aren't I? No... you have the comrades in your unit now... Take good care... of your comrades...",
+  "en": "...Rain... I'm leaving you all alone, aren't I? No... you have your new squad now... Take good care... of them...",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
@@ -315,7 +315,7 @@
  {
   "id": "tactics_43:045",
   "jp": "ロイ：[n]とりあえず目的は果たした。[n]撤退先は分かっている。[n][v0]隊長、―度補給し[n]部隊を整えそこを攻めよう。[n]しかし、あの動き…誰なんだ？[n]だれが犠牲者だ…？",
-  "en": "We have achieved our objective, for now. I know where it is retreating to. Captain [v0], let us resupply, get the unit back in order and attack it there. Still, the way it moved... Who is it? Who is the victim...?",
+  "en": "We've achieved our objective for now. I know where it's headed. Captain [v0], let's resupply, regroup and strike there. Still, the way it moved... Who's in there? Who did they do this to...?",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -343,7 +343,7 @@
  {
   "id": "tactics_43:049",
   "jp": "ロイ：[n]くっ…。[n]こちらも消耗が激しい。",
-  "en": "Kh... We are badly worn down on our side, too.",
+  "en": "Kh... We're in pretty bad shape, too.",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -399,7 +399,7 @@
  {
   "id": "tactics_43:057",
   "jp": "グレイ：[n]弟子…どんな関係だ…。",
-  "en": "Pupils... What kind of relationship was that...?",
+  "en": "Pupils...? What's the story there...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -441,7 +441,7 @@
  {
   "id": "tactics_43:063",
   "jp": "ヘパイスト：[n]ふむ…。[n]まぁ、任せておけ。[n]旧式というのは、その分歴史が[n]あるものじゃ。[n]こいつらは、その歴史で戦う術を[n]知っておるのじゃ。[n]お前達、無理をせんようにな。",
-  "en": "Hmm... Well, you can leave it to them. When a thing's outdated, that only means it has that much more history behind it, eh? And these two know how to fight with that history. Don't you go overdoing it, you two.",
+  "en": "Hmm... Well, you can leave it to them. When a thing's outdated, that only means it has that much more history behind it, eh? And these two know how to put that history to work in a fight. Don't you go overdoing it, you two.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },

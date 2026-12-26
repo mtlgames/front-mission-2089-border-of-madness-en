@@ -23,7 +23,7 @@
  {
   "id": "tactics_45:003",
   "jp": "ロイ：[n]まだだ。[n]歩哨の話だと、そろそろ護送車輌が[n]到着する。",
-  "en": "Not yet. From what the sentries were saying, the escort vehicle should arrive soon.",
+  "en": "Not yet. From what the sentries were saying, the prisoner transport should arrive soon.",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -52,7 +52,7 @@
  {
   "id": "tactics_45:007",
   "jp": "ロイ：[n]隊の壊滅を気にしているようだな。[n]君達の受けた攻撃は、バイオジャマーと[n]呼ばれていて、脳波に影響を与える。[n]…彼らはチェッカーとして[n]使っているようだが。",
-  "en": "The destruction of your unit seems to be weighing on you. The attack you suffered is called the Bio-Jammer. It affects the brainwaves. ...Though it seems they use it as a checker.",
+  "en": "The destruction of your unit seems to be weighing on you. The attack you suffered is called the Bio-Jammer. It affects brainwaves. ...Though it seems they use it as a screening tool.",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -80,7 +80,7 @@
  {
   "id": "tactics_45:011",
   "jp": "ロイ：[n]バイオジャマーによって影響を[n]受ける者が、適応者…[n]彼らの欲している人間だ。[n]恐らく個々の脳波によって彼らの[n]システムに合わない要素があるのだろう。",
-  "en": "Those who are affected by the Bio-Jammer are the compatible ones... the people they are after. Most likely it comes down to each person's brainwaves. Some must have elements that do not suit their system.",
+  "en": "Those affected by the Bio-Jammer are the compatible ones... the people they're after. I suspect certain features of a person's brainwave pattern make them incompatible with the system.",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -108,7 +108,7 @@
  {
   "id": "tactics_45:015",
   "jp": "ロイ：[n]パイロットと呼んで良いものかどうか…。[n]瀕死の重傷を負ったパイロットに[n]特殊な洗脳を施し、獣のような闘争本能、[n]運動能力、反射神経のみを強調させる。[n]目を覚ましたパイロットは、[n]もはや人格を無くし、生体兵器として[n]戦地に放り込まれる。[n]本来、肉体的苦痛は必要ないんだが、[n]ナイトメアは個人的趣味で[n]暴走したようだ…。",
-  "en": "I am not sure you could call them pilots... They take a mortally wounded pilot and put him through a special brainwashing that heightens only his beast-like fighting instinct, physical ability and reflexes. When the pilot wakes up, his personality is already gone, and he is thrown into the battlefield as a living weapon. Physical suffering is not actually required, but it seems Nightmare got carried away with his personal tastes...",
+  "en": "I'm not sure you could call them pilots... They subject a mortally wounded pilot to a special form of brainwashing that heightens only his animal fighting instincts, physical abilities and reflexes. When he wakes up, his personality is gone, and he's sent into battle as a living weapon. Physical suffering isn't actually necessary, but it seems Nightmare went overboard for his own amusement...",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -150,7 +150,7 @@
  {
   "id": "tactics_45:021",
   "jp": "ロイ：[n]そうだ。[n]しかし、[v0]隊結成後、[n]ヴァンパイアズは敗北続きだ。[n]戦闘で消耗したヴァンパイアズは、[n]君達の部隊をプランから外し、[n]アリーナランカーなどに[n]手を回していたのだ。",
-  "en": "That's right. But ever since your unit was formed, Captain [v0], the Vampires have suffered one defeat after another. Worn down by the fighting, they dropped your unit from their plan and turned their attention to the likes of the Arena rankers.",
+  "en": "That's right. But ever since your unit was formed, Captain [v0], the Vampires have suffered one defeat after another. Worn down by the fighting, they dropped your unit from their plans and turned their attention to people like the top-ranked Arena fighters.",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -185,7 +185,7 @@
  {
   "id": "tactics_45:026",
   "jp": "[v0]：[n]敵は巨大だな。",
-  "en": "The enemy is a giant.",
+  "en": "Their reach is vast.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -289,7 +289,7 @@
  {
   "id": "tactics_45:041",
   "jp": "チャンプ：[n]いやいや、俺の必殺技は、コブシだぜ？[n]今は使えねぇけどな。",
-  "en": "Nah, nah, my killer move's my fists, y'know? Can't use 'em right now, though.",
+  "en": "Nah, nah, my real killer move's a punch, y'know? Can't use my fists right now, though.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -317,7 +317,7 @@
  {
   "id": "tactics_45:045",
   "jp": "ロイ：[n]護送車輌があのポイントにたどり着くと、[n]救出できなくなる。[n]車輌を傷つけないように、[n]護衛機を墜とさなければならない…。",
-  "en": "Once the escort vehicle reaches that point, we will no longer be able to rescue them. We have to bring down its escorts without damaging the vehicle...",
+  "en": "Once the prisoner transport reaches that point, we will no longer be able to rescue them. We have to bring down its escorts without damaging the transport...",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -374,7 +374,7 @@
  {
   "id": "tactics_45:053",
   "jp": "ロイ：[n]いかん…護送車輌が[n]脱出してしまった…。",
-  "en": "This is bad... The escort vehicle has gotten away...",
+  "en": "This is bad... The prisoner transport got away...",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -395,7 +395,7 @@
  {
   "id": "tactics_45:056",
   "jp": "グレイ：[n]チャンプ、耳が痛いよ…。[n]しかしこれで、終わりか…。[n]隊長、後は頼みます…。",
-  "en": "Champ, you're hurting my ears... So this is the end, then... Captain, we leave the rest to you...",
+  "en": "Champ, you're hurting my ears... So this is the end, then... Captain, the rest is up to you...",
   "box": "tactics",
   "speaker": "グレイ"
  }

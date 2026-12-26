@@ -182,7 +182,7 @@
  {
   "id": "tactics_54:026",
   "jp": "アイシャ：[n]あなたは確認したんですか？[n]この混沌とした状況で、その情報が[n]正しいと断言できますか？[n]人命を保障できるんですか？",
-  "en": "Did you verify that yourself? In all this chaos, can you state with certainty that the information is correct? Can you guarantee their lives?",
+  "en": "Did you verify that yourself? In all this chaos, can you state with certainty that the information is correct? Can you guarantee everyone's safety?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
@@ -196,7 +196,7 @@
  {
   "id": "tactics_54:028",
   "jp": "アイシャ：[n]あなたの立場上、命令は[n]絶対かもしれません。[n]しかし、すべての情報が正しいとは[n]限りません。[n]現場の判断で、人命を救う事が正義だと[n]いう事もあります。[n]…5分時間をください。[n]私が施設を確認し、生存者が居たら[n]誘導します。[n]あなたはその間、司令部に状況報告を。[n]私が戻らないようなら人を[n]呼んでください。",
-  "en": "In your position, orders may well be absolute. However, not all information is necessarily correct. There are times when justice means saving lives by the judgment of those on the scene. ...Please give me five minutes. I will check the facility and guide out any survivors. In the meantime, please report the situation to Headquarters. If I do not come back, call for help.",
+  "en": "In your position, orders may well be absolute. However, not all information is necessarily correct. Sometimes the right thing to do is to use your own judgment on the scene to save lives. ...Please give me five minutes. I will check the facility and lead any survivors out. In the meantime, please report the situation to Headquarters. If I do not come back, call for help.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
@@ -315,7 +315,7 @@
  {
   "id": "tactics_54:045",
   "jp": "アイシャ：[n]オッドアイ！！[n]ありがとう！助かったぁ！",
-  "en": "Oddeye!! Thank you! I'm saved!",
+  "en": "Oddeye!! Thank you! What a relief!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
@@ -441,7 +441,7 @@
  {
   "id": "tactics_54:063",
   "jp": "アイシャ：[n]はい、よろしくお願いします。",
-  "en": "Okay. I'll be in your care.",
+  "en": "Okay. Thanks for taking me in.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
@@ -462,7 +462,7 @@
  {
   "id": "tactics_54:066",
   "jp": "チャンプ：[n]ちっ、油断したってのか！！[n]しかし…アイシャだけでも！！[n]ぬわぁぁぁ！！",
-  "en": "Damn, did I let my guard down!? But... at least Aisha...!! Gwaaaah!!",
+  "en": "Damn, did I let my guard down!? I gotta save Aisha, at least!! Gwaaaah!!",
   "box": "tactics",
   "speaker": "チャンプ"
  },

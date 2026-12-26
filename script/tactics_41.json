@@ -52,7 +52,7 @@
  {
   "id": "tactics_41:007",
   "jp": "[v0]：[n]了解。[n]Aチームは1分待って、作戦を始める。[n]B︀チームは予定通り作戦を開始してくれ。",
-  "en": "Roger. Team A will wait one minute, then begin the operation. Team B, begin the operation as planned.",
+  "en": "Roger. Team A will start one minute behind you. Team B, begin the operation as planned.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_40:007"
@@ -137,7 +137,7 @@
  {
   "id": "tactics_41:019",
   "jp": "ダークナイト：[n]了解。[n]それでは要塞の攻略を簡単に説明する。[n]施設内にあるコンテナを全て[n]破壊してくれ。[n]全コンテナを破壊すると、1分後に[n]地下に仕掛けた爆弾が派手に[n]爆発する仕組みだ。[n]コンテナを破壊した後、爆破に[n]巻き込まれないように、迅速に[n]離脱してくれ。",
-  "en": "Understood. Then I shall explain briefly how we are to take the fortress. Destroy every container inside the facility. One minute after all the containers are destroyed, the bombs I have planted underground will go off in spectacular fashion. Once you have destroyed them, withdraw swiftly, lest you be caught in the blast.",
+  "en": "Understood. Then I shall explain briefly how we are to take the fortress. Destroy every container inside the facility. One minute after the last container is destroyed, the bombs I have planted underground will go off in spectacular fashion. Withdraw swiftly after destroying the last container, lest you be caught in the blast.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
@@ -228,7 +228,7 @@
  {
   "id": "tactics_41:032",
   "jp": "[v0]：[n]どんな敵が来たとしても、[n]被害が出ないということは無い。[n]だがいつも任務遂行を優先してきた。[n]それが傭兵だ。[n]オッドアイ、引き続きコンテナを[n]破壊する。",
-  "en": "Whatever enemy may come, there is no such thing as taking no losses. But we have always put carrying out the mission first. That is what a mercenary is. Oddeye, we will continue to destroy the containers.",
+  "en": "Whatever enemy we face, some damage is inevitable. But we have always put the mission first. That is what mercenaries do. Oddeye, we will continue to destroy the containers.",
   "box": "tactics",
   "speaker": "[v0]"
  },

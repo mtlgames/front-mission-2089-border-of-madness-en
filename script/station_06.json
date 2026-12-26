@@ -280,7 +280,7 @@
  {
   "id": "station_06:035",
   "jp": "オッドアイ：[n]あ、4号機さん。[n]もう出るんですか？",
-  "en": "Oh, it's Unit 4! Are you leaving already?",
+  "en": "Oh, it's Unit 4-san! Are you leaving already?",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_04:035"
@@ -327,7 +327,7 @@
  {
   "id": "station_06:041",
   "jp": "[v0]：[n]健闘を祈る。",
-  "en": "Good luck out there.",
+  "en": "Good luck.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_04:041"
@@ -468,7 +468,7 @@
  {
   "id": "station_06:060",
   "jp": "ファルコン：[n]輸送車輌と護衛の武装車輌で[n]構成されている。[n]尚、敵はポイントB︀に達してしまうと、[n]こちらから手を出せなくなる恐れがある。",
-  "en": "It consists of transport vehicles and an armed escort. Be aware that if the enemy reaches Point B, we may no longer be able to touch them.",
+  "en": "It consists of transports and armed escort vehicles. Be aware that if the enemy reaches Point B, we may no longer be able to touch them.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_04:060"
@@ -531,7 +531,7 @@
  {
   "id": "station_06:068",
   "jp": "ファルコン：[n]狙撃任務か。[n]昨夜未明、フリーダム空港に敵の[n]戦地調査団が到着した。[n]現地諜報員より、その調査団が今夜、[n]ペセタへ向かう模様との連絡が入った。",
-  "en": "The sniping mission, then. Before dawn today, an enemy survey mission landed at Freedom Airport. Our local agents report that it will likely head for Peseta tonight.",
+  "en": "The sniping mission, then. An enemy battlefield survey team landed at Freedom Airport before dawn today. Our local agents report it will likely head for Peseta tonight.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_04:068"
@@ -563,7 +563,7 @@
  {
   "id": "station_06:072",
   "jp": "ファルコン：[n]うむ。[n]それと、機体は所属不明機を装ってくれ。[n]捕虜になっても支援は―切できない。[n]心して任務にあたってくれ。",
-  "en": "Yes. Also, disguise your wanzer as an unidentified machine. If you are captured, we can give you no help whatsoever. Keep that in mind out there.",
+  "en": "Yes. Also, make sure no one can tell which side your machine belongs to. If you are captured, we can give you no help whatsoever. Keep that in mind out there.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_04:072"
@@ -579,7 +579,7 @@
  {
   "id": "station_06:074",
   "jp": "ファルコン：[n]無論だ。[n]狙撃が完了したら速やかに[n]ポイントAに移動しろ。[n]回収ヘリをまわす。[n]ただし、10ターンを超えればヘリは[n]基地へ帰還させるぞ。[n]どうだ？このミッションを請けるか？",
-  "en": "Of course. Once the sniping is done, move to Point A immediately. We will send a helicopter to pick you up. However, if you take more than 10 turns, I will order it back to base. Well? Will you accept this mission?",
+  "en": "Of course. Once the sniping is done, move to Point A immediately. We will send a pickup helicopter. However, if you take more than 10 turns, I will order it back to base. Well? Will you accept this mission?",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_04:074"
@@ -595,7 +595,7 @@
  {
   "id": "station_06:076",
   "jp": "ファルコン：[n]狙撃が完了したら速やかにポイントAに[n]移動しろ。[n]回収ヘリをまわす。[n]ただし、10ターンを超えればヘリは[n]基地へ帰還させるぞ。",
-  "en": "Once the sniping is done, move to Point A immediately. We will send a helicopter to pick you up. However, if you take more than 10 turns, I will order it back to base.",
+  "en": "Once the sniping is done, move to Point A immediately. We will send a pickup helicopter. However, if you take more than 10 turns, I will order it back to base.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_04:076"

@@ -31,7 +31,7 @@
  {
   "id": "tactics_39:004",
   "jp": "グレイ：[n]そんな戦力があったら、[n]こっちに回せと言うか…。",
-  "en": "If you've got that much firepower, I'd kind of like to say, send some our way...",
+  "en": "I mean, if you've got that much firepower, how about sending some our way...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -136,7 +136,7 @@
  {
   "id": "tactics_39:019",
   "jp": "[v0]：[n]気にせず叩くぞ。",
-  "en": "Pay it no mind. Strike them down.",
+  "en": "Do not hold back. Destroy them.",
   "box": "tactics",
   "speaker": "[v0]"
  },

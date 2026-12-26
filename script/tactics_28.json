@@ -44,7 +44,7 @@
  {
   "id": "tactics_28:006",
   "jp": "チャンプ：[n]ふん、お前ごとき、俺に試合で[n]勝てるわけ無かろう！",
-  "en": "Hmph! Like a guy like you could ever beat me in a match!",
+  "en": "Hmph! As if you could ever beat me in a match!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -121,21 +121,21 @@
  {
   "id": "tactics_28:017",
   "jp": "チャンプ：[n]いや、大丈夫だ。[n]こいつには俺が直接コブシで[n]わからせなきゃならん！",
-  "en": "Nah, I'm fine. This guy, I gotta teach a lesson with my own two fists!",
+  "en": "Nah, I'm fine. I gotta teach this guy a lesson with my own two fists!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:018",
   "jp": "モンク：[n]ふん、サービスしてくれるってか？[n]なら代わりといってはなんだが、[n]お前の仲間には、俺が雇った[n]アリーナWAPでもあてがってやるぜ。　︀",
-  "en": "Hmph, so you're gonna give me special service? Then lemme return the favor. Your buddies can play with the Arena WAPs I hired.",
+  "en": "Hmph, so I'm gettin' the VIP treatment? Then lemme return the favor. Your buddies can play with the Arena WAPs I hired.",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:019",
   "jp": "[v0]：[n]なるほど。[n]事情は把握した。[n]本隊は抵抗する機体を駆除する。[n]チャンプは思う存分戦闘に集中しろ。",
-  "en": "I see. I understand the situation. The rest of us will clear out any machines that resist. Champ, concentrate on your fight to your heart's content.",
+  "en": "I see. I understand the situation. The rest of us will clear out any machines that resist. Champ, give your fight your full attention.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -281,7 +281,7 @@
  {
   "id": "tactics_28:040",
   "jp": "モンク：[n]俺も命は惜しい。[n]あんたの言う通りにするぜ。",
-  "en": "I value my life, too. I'll do like you say.",
+  "en": "I ain't keen on dyin'. I'll do like you say.",
   "box": "tactics",
   "speaker": "モンク"
  },
@@ -422,7 +422,7 @@
  {
   "id": "tactics_28:059",
   "jp": "マンティコア：[n]…これが例の部隊なのか？[n]感情も制御できないとはな。[n]…言うほどの素材では無いようだ。[n]この程度の素材ならば必要ない。[n]消えてもらう。",
-  "en": "...So this is the unit in question? They cannot even control their emotions. ...Hardly the material they were made out to be. If this is all they amount to, they are not needed. You will disappear.",
+  "en": "...So this is the unit in question? They cannot even control their emotions. ...Hardly the material they were made out to be. I have no use for material this poor. I will dispose of you.",
   "box": "tactics",
   "speaker": "マンティコア"
  },
@@ -541,7 +541,7 @@
  {
   "id": "tactics_28:076",
   "jp": "モンク：[n]なんだよ…その泣きそうなツラ…[n]今日は…やけに寒いな…。[n]…あれ？[n]…俺の…腹から下…知らねぇか？",
-  "en": "What's with... that face...? You look like... you're gonna cry... Sure is... cold today... ...Huh? ...You seen... the rest of me...? From the belly down...?",
+  "en": "What's with... that face...? You look like... you're gonna cry... Sure is... cold today... ...Huh? ...You seen... my body... from the belly down...?",
   "box": "tactics",
   "speaker": "モンク"
  },
@@ -569,7 +569,7 @@
  {
   "id": "tactics_28:080",
   "jp": "モンク：[n]俺は…お前に…。　︀",
-  "en": "I... wanted you... to...",
+  "en": "I... Stan, I...",
   "box": "tactics",
   "speaker": "モンク"
  },
@@ -590,7 +590,7 @@
  {
   "id": "tactics_28:083",
   "jp": "チャンプ：[n]知り合いが敵で…。[n]敵も傭兵で…。[n]傭兵って辛い仕事だな…。",
-  "en": "A guy I knew was the enemy... And the enemy's mercenaries, too... It's a rough job, bein' a mercenary...",
+  "en": "A guy I knew was the enemy... And the enemy was a mercenary, too... Bein' a mercenary's a rough job...",
   "box": "tactics",
   "speaker": "チャンプ"
  },

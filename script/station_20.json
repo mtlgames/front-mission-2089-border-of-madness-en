@@ -44,7 +44,7 @@
  {
   "id": "station_20:006",
   "jp": "グレイ：[n]ハリウッドクラスの合成ですよ、これ…。",
-  "en": "These composites are Hollywood-class, I'm telling you...",
+  "en": "Those are Hollywood-quality special effects...",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -79,7 +79,7 @@
  {
   "id": "station_20:011",
   "jp": "[v0]：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_05:026"
@@ -185,7 +185,7 @@
  {
   "id": "station_20:026",
   "jp": "レイン：[n]頼んだ相手が悪かった…。[n]でも隊長喜んでたしなぁ…。[n]（喜んでたのかな…？）",
-  "en": "I asked the wrong person for this... But the Captain did seem happy with it... (Was he happy, though...?)",
+  "en": "We picked the wrong person for the job... But the Captain did seem happy with it... (Was he, though...?)",
   "box": "station",
   "speaker": "レイン"
  },
@@ -267,7 +267,7 @@
  {
   "id": "station_20:037",
   "jp": "太り気味のマット：[n]お前らはやたらと大型機と遭遇するな…。[n]我々オペレーターが掴んでいる[n]U.S.N.の戦力分布とも[n]食い違っているが、―体どこの[n]部隊なんだろうな？",
-  "en": "You guys sure run into those large machines a lot... It doesn't match the U.S.N. force distribution that we operators have worked out, either. What unit could they be from, anyway?",
+  "en": "You guys sure run into those heavy machines a lot... Doesn't fit what we operators know about where the U.S.N. has its forces deployed, either. What unit could they be from, anyway?",
   "box": "station",
   "speaker": "太り気味のマット"
  },
@@ -288,14 +288,14 @@
  {
   "id": "station_20:040",
   "jp": "ファルコン：[n]助かる。[n]早速上層部に渡しておく。[n]…ん？[n]データが2つあるようだが？",
-  "en": "Thank you. I will pass it on to the top brass right away. ...Hm? There seem to be two sets of data here.",
+  "en": "Thank you. I will pass it on to high command right away. ...Hm? There seem to be two sets of data here.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_20:041",
   "jp": "[v0]：[n]上層部には好きなほうを渡してくれ。",
-  "en": "Give the top brass whichever one they like.",
+  "en": "Give high command whichever one they like.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -316,28 +316,28 @@
  {
   "id": "station_20:044",
   "jp": "ファルコン：[n]軍上層部の情報だ。[n]偶然キャッチしたらしい。[n]これで奴らの正体を掴めるかもしれない。",
-  "en": "It comes from the military's top brass. It seems they picked it up by chance. We may finally learn who these people are.",
+  "en": "The information comes from high command. It seems they picked it up by chance. We may finally learn who these people are.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_20:045",
   "jp": "[v0]：[n]任務は了解だ。",
-  "en": "The mission is understood.",
+  "en": "Mission understood.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:046",
   "jp": "ファルコン：[n]奇襲は気取られないよう心がけてくれ。[n]尚、敵の全滅よりは、情報収集が任務だ。[n]上層部からの情報によれば、[n]メカニックタイプの特殊機体を[n]沈黙させれば、敵は修復できず、[n]捕獲することも可能だろう、とのことだ。",
-  "en": "Do not let them sense the ambush. Also, gathering information comes before annihilating the enemy. The top brass say that if you silence the special mechanic-type machine, the enemy cannot make repairs, and capture may even be possible.",
+  "en": "Avoid detection until you strike. Gathering information takes priority over wiping out the enemy. High command believes that if you disable their special mechanic-type unit, they will be unable to make repairs and you may even be able to capture them.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_20:047",
   "jp": "[v0]：[n]了解。[n]短期決戦を前提に火力を集中できる[n]装備を準備しよう。",
-  "en": "Understood. We will prepare equipment that can concentrate our firepower, on the premise of a short, decisive battle.",
+  "en": "Understood. We will equip our machines to concentrate fire for a short, decisive battle.",
   "box": "station",
   "speaker": "[v0]"
  },

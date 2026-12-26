@@ -73,6 +73,7 @@ class Screen(Pic):
             y, x = i // wide * 8, i % wide * 8
             at[y:y + 8, x:x + 8] = tile[::-1] if e & 0x800 else tile
             bank[y:y + 8, x:x + 8] = e >> 12
+        at[at >= len(px)] = -1
         super().__init__(px, at, bank, pal)
 
     def merge(self, mine):
@@ -156,11 +157,19 @@ class Files:
         self.pics.append((name, pic, put))
         return pic
 
-    def screen(self, stem):
-        """`X_ncg.bin` + `_ncl` + `_nsc`, or an .msur.pk pack of the three."""
+    def screen(self, stem, extra=0):
+        """`X_ncg.bin` + `_ncl` + `_nsc`, or an .msur.pk pack of the three, which may take `extra` more tiles."""
         ncg, ncl, nsc = (stem,) * 3 if stem.endswith(".pk") else (f"{stem}_{k}.bin" for k in ("ncg", "ncl", "nsc"))
         px, start = self.chars(ncg)
         d = self.data(nsc)
+        if extra:  # pack header: u32 x 4, the last the offset of the NCL behind the tiles
+            end = start + len(px) // 2
+            if end != struct.unpack_from("<I", d, 12)[0] or d[end:end + 4] != b"NCL\0":
+                raise ValueError(f"{stem}: the palette does not follow the tiles")
+            d[end:end] = bytes(extra * 32)
+            struct.pack_into("<I", d, 12, end + extra * 32)
+            struct.pack_into("<I", d, start - 4, len(px) // 64 + extra)
+            px, start = self.chars(ncg)
         o = d.find(b"NSC\0")
         count, wide = struct.unpack_from("<IB", d, o + 4)
         pic = Screen(px, list(struct.unpack_from(f"<{count}H", d, o + 12)), wide or 32, self.colours(ncl))
@@ -176,8 +185,9 @@ class Files:
     def sheet(self, chars, colours, wide, bank=0):
         """Tiles as they are stored, `wide` to a row (one with no map)."""
         px, start = self.chars(chars)
-        n = len(px) // 64 // wide * wide
+        n = -(-len(px) // 64 // wide) * wide
         at = np.arange(n * 64).reshape(-1, wide, 8, 8).swapaxes(1, 2).reshape(-1, wide * 8)
+        at[at >= len(px)] = -1
         pic = Pic(px, at, np.full_like(at, bank), self.colours(colours))
         return self.add(chars, pic, lambda: self.put_chars(chars, start, px))
 
@@ -257,6 +267,7 @@ def mask(text, font=None, size=0, squeeze=1.0):
     if squeeze != 1:
         im = im.resize((round(im.width * squeeze), im.height), Image.LANCZOS)
     a = np.asarray(im, float) / 255
+    a = np.where(a < .1, 0, a)
     cols = np.nonzero(a.any(0))[0]
     return a[:, cols[0]:cols[-1] + 1]
 
@@ -272,8 +283,9 @@ def grow(m, n=1, corners=True):
     return m
 
 
-def blend(pic, m, x, y, colour):
-    """Lay `colour` over the picture through mask m, its top left corner at x, y; clipped to the picture."""
+def blend(pic, m, x, y, colour, cut=.4):
+    """Lay `colour` over the picture through mask m, its top left corner at x, y; where the picture is transparent,
+    pixels with more ink than `cut` become solid."""
     h, w = pic.on.shape
     y0, x0, y1, x1 = max(y, 0), max(x, 0), min(y + m.shape[0], h), min(x + m.shape[1], w)
     if m[:max(0, -y)].any() or m[h - y:].any() or m[:, :max(0, -x)].any() or m[:, w - x:].any():
@@ -281,11 +293,12 @@ def blend(pic, m, x, y, colour):
     a = m[y0 - y:y1 - y, x0 - x:x1 - x, None]
     box = slice(y0, y1), slice(x0, x1)
     on = pic.on[box][:, :, None]
-    pic.rgb[box] = np.where(on, pic.rgb[box] * (1 - a) + np.array(colour) * a, np.where(a > 0.4, colour, pic.rgb[box]))
-    pic.on[box] |= a[:, :, 0] > 0.4
+    pic.rgb[box] = np.where(on, pic.rgb[box] * (1 - a) + np.array(colour) * a, np.where(a > cut, colour, pic.rgb[box]))
+    pic.on[box] |= a[:, :, 0] > cut
 
 
-def write(pic, text, x, y, colour, font=None, size=0, align="l", around=(), room=None, squeeze=1.0):
+def write(pic, text, x, y, colour, font=None, size=0, align="l", around=(), room=None, squeeze=1.0,
+          cut=.4):
     """One line with its baseline on row y; `around`: (pixels, colour[, strength]) glows or outlines, widest first."""
     m = mask(text, font, size, squeeze)
     if room and m.shape[1] > room:
@@ -294,7 +307,7 @@ def write(pic, text, x, y, colour, font=None, size=0, align="l", around=(), room
     x -= {"l": 0, "c": m.shape[1] // 2, "r": m.shape[1]}[align]
     for n, c, *strength in around:
         blend(pic, trim(grow(m, n)) * (strength or [1])[0], x - n, y - base - n + trimmed(grow(m, n)), c)
-    blend(pic, trim(m), x, y - base + trimmed(m), colour)
+    blend(pic, trim(m), x, y - base + trimmed(m), colour, cut)
     return x, x + m.shape[1]
 
 
@@ -327,6 +340,31 @@ def heal(pic, m, x, y):
             right = pic.rgb[y + r, b] if b < pic.rgb.shape[1] else left
             t = ((run + 1 - run[0]) / (len(run) + 1))[:, None]
             pic.rgb[y + r, x + run] = left * (1 - t) + right * t
+
+
+def soak(pic, m, x, y):
+    """Paint over mask m by letting the picture around it run in from every side."""
+    h, w = m.shape
+    pad = [slice(max(y - 1, 0), y + h + 1), slice(max(x - 1, 0), x + w + 1)]
+    area, gap = pic.rgb[tuple(pad)], np.zeros(pic.on.shape, bool)
+    gap[y:y + h, x:x + w] = m > 0
+    gap = gap[tuple(pad)]
+    while gap.any():
+        known, total = np.pad(~gap, 1).astype(float), np.pad(np.where(gap[:, :, None], 0, area), ((1, 1), (1, 1), (0, 0)))
+        near, sums = np.zeros(gap.shape), np.zeros(area.shape)
+        for dy, dx in ((0, 1), (1, 0), (1, 2), (2, 1)):
+            near += known[dy:dy + gap.shape[0], dx:dx + gap.shape[1]]
+            sums += total[dy:dy + gap.shape[0], dx:dx + gap.shape[1]]
+        ready = gap & (near > 0)
+        if not ready.any():
+            raise ValueError("nothing around the text to paint with")
+        area[ready] = sums[ready] / near[ready][:, None]
+        gap &= ~ready
+
+
+def pale(pic, x, y, w, h, over=200):
+    """The white text in a box: 1 where every channel is over `over`."""
+    return (pic.rgb[y:y + h, x:x + w].min(2) > over).astype(float)
 
 
 def blank(pic, x, y, w, h):
@@ -377,9 +415,7 @@ def missions(files):
         name = "And Then..." if n == 60 else name
         pic = files.screen(f"bg/mtittle_bg_{n:02d}")
         # the old name: everything pale or walled in by it, right of "Mission NN"
-        box = pic.rgb[108:166, 84:256]
-        pale = box.min(2) > 120
-        heal(pic, grow(pale[4:-4, 4:-4], 4), 84, 108)
+        heal(pic, grow(pale(pic, 78, 112, 174, 50, 120), 4), 74, 108)
         lines = [name]
         if mask(name, BARLOW, 24).shape[1] > 160:
             words = name.split()
@@ -390,7 +426,209 @@ def missions(files):
                   ((2, (120, 110, 90), .5), (1, (232, 232, 216))), 166)
 
 
-GROUPS = {"headers": headers, "missions": missions}
+WHITE, ORANGE = (248, 248, 248), (248, 72, 0)
+
+
+def icons(files):
+    """64x32 menu pictures: the place name at the bottom left, two white lines running from it to the edge."""
+    for name, text in {"arena": "Colosseum", "exit": "Sortie", "hanger": "Hangar", "hanger2": "Hangar",
+                       "office": "Headquarters", "save-load": "Mission Log", "station": "Mercenaries"}.items():
+        pic = files.cells(*[f"Base/Entrance/{name}_icon.mspr.pk"] * 3)[0]
+        lines = [y for y in range(20, 32) if pale(pic, 58, y, 6, 1, 180).all()]
+        colour = pic.rgb[lines[0], 60].copy()
+        white = pale(pic, 0, 18, 64, 14, 100)
+        white *= np.ptp(pic.rgb[18:32], 2) < 48
+        for y in lines:
+            white[y - 18] = 1
+        soak(pic, white, 0, 18)
+        _, end = write(pic, text, 2, 28, WHITE, ROBOTO, 11, around=((1, (16, 16, 16), .8),), room=60)
+        for y in lines:
+            pic.rgb[y, end + 2:] = colour
+
+
+def slots(pic):
+    """The setup screen's buttons: a word over the small English that is already there."""
+    left, middle, right, side = (8, "Shoulder", "Arm", "Grip", "Backpack"), (72, "Computer", "Body", "Legs"), \
+        (136, "Shoulder", "Arm", "Grip", "Item"), (200, "Color", "Resistance")
+    for (x, *words), top, pitch in ((left, 16, 32), (middle, 32, 32), (right, 16, 32), (side, 24, 40)):
+        for i, word in enumerate(words):
+            y = top + i * pitch
+            ink = (pic.rgb[y + 1:y + 16, x + 1:x + 47, 0] > 88).astype(float)
+            ink[:, 0] = ink[0] = ink[-1] = 0
+            for r, c in zip(*np.nonzero(ink)):  # the dark noise from under the clean top left corner
+                pic.rgb[y + 1 + r, x + 1 + c] = NOISE[(r * 5 + c * 3) % len(NOISE)] if x < 190 else (0, 0, 0)
+            write(pic, word, x + 45, y + 15, (240, 88, 16), BARLOW, 13, "r", room=44, squeeze=.86)
+
+
+NOISE = [(56, 16, 8), (56, 16, 8), (40, 16, 8), (56, 16, 8), (72, 24, 8), (56, 16, 8), (40, 16, 8)]
+LISTS = {  # picture: header, x of the list, y of the first row's top line, {row: text}
+    "image0001": (None, 9, 24, {0: "Setup", 1: "Sell Unequipped Parts", 2: "Parts Collection"}),
+    "image0002": ("Setup", 138, 24, {0: "Storm", 1: "Rain"}),
+    "image0004": ("Setup with Owned Parts", 138, 24, {}), "image0005": ("Setup with Owned Parts", 138, 24, {}),
+    "image0006": ("Buy and Setup", 138, 24, {}), "image0007": ("Buy and Setup", 138, 24, {}),
+    "image0008": ("Sell Parts", 138, 24, {}),
+    "image0009": ("Setup with Owned Parts", 138, 24, dict.fromkeys(range(4), "Empty")),
+    "image0010": ("Setup with Owned Parts", 138, 24, dict.fromkeys(range(1, 4), "Empty")),
+    "image0011": ("Setup with Owned Parts", 138, 24, {0: "Remove Item"}),
+    **{f"image00{n}": ("Setup with Owned Parts", 138, 24, {}) for n in range(12, 16)},
+    "tutorial_bg_04": (None, 138, 24, {0: "Move", 1: "Item"}),
+    "tutorial_bg_06": (None, 138, 24, {0: "Attack", 1: "Link Attack", 2: "Item", 3: "End"}),
+    "tutorial_bg_07": (None, 138, 24, {0: "Attack", 1: "Link Attack", 2: "Item", 3: "End"}),
+}
+
+
+def helps(files):
+    """The help and tutorial screenshots: the menus as the English game shows them."""
+    slots(files.screen("setup/BackGround/setup_bg"))
+    slots(files.screen("bg/image0003"))
+    for name, (title, x, y, rows) in LISTS.items():
+        pic = files.screen(f"bg/{name}")
+        if title:
+            header(pic, title)
+        for row, text in rows.items():
+            top = y + 16 * row
+            soak(pic, pale(pic, x, top + 2, 170 if x < 100 else 92, 12), x, top + 2)
+            write(pic, text, x, top + 13, WHITE)
+
+
+NARRATION = [["2089"], ["Huffman, an island in the Pacific."],
+             ["Nineteen years after the last war,", "the scent of battle hung over it once more."],
+             ["The two great powers that split the island", "hired many mercenaries to guard the border."],
+             ["Mercenaries whose names", "history would never record..."],
+             ["Among them were some who were drawn into", "the great powers' schemes, to strange fates."],
+             ["On this island at the border of madness,", "their battle now begins\u2014"]]
+ENDING = ["The fight of Delta and C.I.S.U.", "to uncover the truth bore fruit at last.",
+          "In 2094, both the O.C.U. and the U.S.N.", "admitted their part in",
+          "the Sakata Industries incident", "during the Second Huffman Conflict.",
+          "The conspiracy around the PS Plan,", "B Organization, and the weapon called B.D.",
+          "seemed to have come to light.", "", "But what shadow will the new B.D.",
+          "found by Delta cast upon the future...?", "They have yet to find out."]
+
+
+def narration(files):
+    """Pale text with a black line on nothing: the opening's cards, the ending's scroll."""
+    cards = [(f"AdDemo/Text{n:02d}", lines, 101 - 8 * (len(lines) - 1), 16) for n, lines in enumerate(NARRATION, 1)]
+    for stem, lines, y, pitch in cards + [("Ending/ed_text.msur.pk", ENDING, 212, 16)]:
+        pic = files.screen(stem, 256 if lines is ENDING else 0)
+        ink = pic.rgb[pic.on].max(0)
+        blank(pic, 0, 0, *pic.on.shape[::-1])
+        for i, line in enumerate(lines):
+            if line:
+                write(pic, line, 128, y + i * pitch, ink, align="c", around=((1, (0, 0, 0)),), room=250)
+
+
+def title(files):
+    """The katakana under the English logo goes; the brush strokes it stood on run through from above to below."""
+    pic = files.screen("title/title.msur.pk")
+    pic.rgb[121:132, 80:186] = pic.rgb[125, 70]
+    columns = np.arange(186, 240)
+    for y in range(121, 131):
+        t = (y - 120) / 11
+        above = pic.rgb[120, np.minimum(columns + round(20 * t), 255)]
+        below = pic.rgb[131, columns - round(20 * (1 - t))]
+        pic.rgb[y, columns] = above if t < .5 else below
+
+
+def result(files):
+    """The word pressed into the background of the result screen."""
+    pic = files.screen("result/ResultBG")
+    box = slice(70, 122), slice(4, 252)
+    grey = pic.rgb[box].sum(2)
+    smooth = np.median([np.roll(grey, (dy, dx), (0, 1)) for dy in range(-6, 7, 3) for dx in range(-6, 7, 3)], 0)
+    soak(pic, grow((np.abs(grey - smooth) > 9).astype(float)[2:-2, 2:-2], 2), 4, 70)
+    flat = pic.rgb.copy()
+    write(pic, "MISSION REPORT", 127, 111, (8, 16, 16), ROBOTO, 36, "c", squeeze=.92)
+    write(pic, "MISSION REPORT", 129, 113, (56, 72, 72), ROBOTO, 36, "c", squeeze=.92)
+    face = mask("MISSION REPORT", ROBOTO, 36, .92)
+    y, x = 112 - 54, 128 - face.shape[1] // 2
+    spot = slice(y, y + face.shape[0]), slice(x, x + face.shape[1])
+    pic.rgb[spot] = pic.rgb[spot] * (1 - face[:, :, None]) + flat[spot] * face[:, :, None]
+
+
+def sprites(files):
+    pic = files.cells(*["Base/Arena/noimage.mspr.pk"] * 3)[0]
+    clear(pic, 4, 3, 144, 15, 3)
+    write(pic, "Cannot Display WAP", 76, 16, (80, 72, 56), ROBOTO, 13, "c", room=140)
+    for name, text in (("1stattack", "First Attack"), ("2ndattack", "Second Attack")):
+        pic = files.cells(f"slg/global/{name}.NCBR", f"slg/global/{name}.NCER", f"slg/global/{name}.NCLR")[0]
+        pic.rgb[8:56, 8:152] = pic.rgb[10, 10]
+        write(pic, text, 80, 41, ORANGE, BARLOW, 26, "c", room=136)
+    for name, text in (("Attacker", "Attacker"), ("Commander", "Commander"), ("Missiler", "Missiler")):
+        pic = files.cells(*[f"bustup/{name}.NPK"] * 3)[0]
+        red = pic.rgb.sum(2) > 60
+        ink = pic.rgb[red & pic.on].max(0)
+        pic.rgb[red & pic.on] = 0
+        write(pic, text, 50, 100, ink, BARLOW, 12, "c", room=54)
+    pic = files.screen("bg/Mission01_Logo")
+    blank(pic, 0, 40, 256, 88)
+    write(pic, "Tutorial", 8, 100, (0, 0, 0), ROBOTO, 48)
+
+
+def names(files):
+    """Name entry, and the terrain panel."""
+    pics = files.cells("name/NameEntryEnv.NCGR", "name/NameEntryEnv.NCER", "name/NameEntryEnv.NCLR")
+    words = iter(("Erase", "Back", "OK", "Members"))
+    for pic in pics:
+        if pic.on.shape in ((16, 32), (16, 64)) and pic.on.sum() < 200:
+            ink = pic.rgb[pic.on].max(0)
+            blank(pic, 0, 0, *pic.on.shape[::-1])
+            write(pic, next(words), pic.on.shape[1] // 2, 13, ink, align="c", room=pic.on.shape[1])
+    pic = files.sheet("name/EntryCheck_ncg.bin", "name/EntryCheck_ncl.bin", 32)
+    ink = pic.rgb[pic.on].max(0)
+    blank(pic, 0, 0, 256, 32)
+    write(pic, "Pilot name confirmed: Callsign", 2, 13, ink)
+    write(pic, "Mission briefing file: Open", 2, 29, ink)
+    pic = files.cells("slg/ge/GeInfoMsg.NCGR", "slg/ge/GeInfoMsg.NCER", "slg/ge/GeInfoMsg.NCLR")[0]
+    ink = pic.rgb[pic.on].min(0)
+    blank(pic, 0, 0, 80, 16)
+    write(pic, "Terrain Effect:", 1, 13, ink, BARLOW, 14, room=78)
+    for x, y, text in ((4, 28, "Normal:"), (64, 28, "Hover:"), (4, 44, "Tank:"), (64, 44, "Tire:")):
+        blank(pic, x - 4, y - 12, 36, 16)
+        write(pic, text, x, y, ink, ROBOTO, 10, room=32, cut=.55)
+
+
+TINY = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,:-&'", (  # 3x5 capitals drawn for this project, five rows of three bits each
+    "25755 65656 34443 65556 74647 74644 34553 55755 72227 11153 55655 44447 57755 65555 25552 65644 25563 65655 34216 "
+    "72222 55557 55552 55775 55255 55222 71247 75557 26227 61247 61216 55711 74616 34652 71222 25252 25316 00002 00024 "
+    "02020 00700 25253 22000").split()))
+MENU = ["ISLAND BASICS", "TRAVEL ADVICE", "SIGHTSEEING", "MAJOR CITIES", "TRANSPORT", "CLIMATE", "INSTITUTIONS", "GALLERY",
+        "CONGLOMERATES", "LINKS"]
+
+
+def tiny(pic, text, x, y, colour):
+    """3x5 letters for print that is only decoration; y is the top row."""
+    for i, c in enumerate(text):
+        for r, bits in enumerate(TINY.get(c, "00000")):
+            for b in range(3):
+                if int(bits) >> (2 - b) & 1:
+                    pic.rgb[y + r, x + 4 * i + b] = colour
+
+
+def web(files):
+    """The island's home page Rain shows (two copies)."""
+    for n in (48, 61):
+        pic = files.screen(f"bg/mtittle_bg_{n}")
+        for i, text in enumerate(MENU):
+            y = 21 + round(7.2 * i)
+            soak(pic, np.ones((7, 50)), 9, y - 1)
+            tiny(pic, text, 9, y, ORANGE if i == 0 else WHITE if i < 7 else (0, 24, 80))
+        soak(pic, np.ones((8, 64)), 90, 43)
+        write(pic, "Huffman Island Basics", 91, 51, WHITE, ROBOTO, 10)
+        white, ink = (248, 248, 248), (40, 48, 72)
+        for x, y, w, h in ((15, 161, 32, 9), (171, 161, 18, 9), (3, 172, 153, 20), (160, 172, 92, 20)):
+            pic.rgb[y:y + h, x:x + w] = white
+        tiny(pic, "HUFFMAN ISLAND", 16, 163, ink)
+        tiny(pic, "DATA", 172, 163, ink)
+        for y, left, name, value in ((173, "A VOLCANIC ISLAND BORN IN THE PACIFIC", "NAME", "HUFFMAN ISLAND"),
+                                     (180, "OCEAN, NOW SPLIT BETWEEN THE O.C.U.", "SITE", "PACIFIC OCEAN"),
+                                     (187, "AND THE U.S.N. ALONG THE MAIL RIVER.", "AREA", "SEE THE MAP")):
+            tiny(pic, left, 4, y, ink)
+            tiny(pic, name, 161, y, ink)
+            tiny(pic, ":" + value, 187, y, ink)
+
+
+GROUPS = {"web": web, "headers": headers, "missions": missions, "icons": icons, "helps": helps, "narration": narration,
+          "title": title, "result": result, "sprites": sprites, "names": names}
 
 
 def apply(rom, only="*"):

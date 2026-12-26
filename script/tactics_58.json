@@ -37,7 +37,7 @@
  {
   "id": "tactics_58:005",
   "jp": "グレイ：[n]まだ犠牲を増やそうと言うのか…。",
-  "en": "They still want to add to the victims...?",
+  "en": "They still want more victims...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -136,7 +136,7 @@
  {
   "id": "tactics_58:019",
   "jp": "オッドアイ：[n]以前の機体とは明らかに動きが違います。",
-  "en": "It's moving, like, totally differently from the one before.",
+  "en": "It's moving nothing like the last one, Captain.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -283,7 +283,7 @@
  {
   "id": "tactics_58:040",
   "jp": "ギルモア：[n]気は確かなのか…？[n]コアシステムは未完成だ。[n]搭載した瞬間暴走するぞ…！[n]テストパイロットでなんとかしろ！[n]（なるほど良い動きだ。ドクターブラウンが[n]逃げ出しちまった以上、ここでの研究は[n]終わりだろう。[n]この混乱に紛れて俺も脱走するか…。）",
-  "en": "Are you out of your mind...? The Core System isn't finished. They'll run wild the instant you load it...! Make do with the test pilots! (Hm, they do move well. With Dr. Brown gone and run off, the research here is as good as over. Maybe I'll slip away in the confusion myself...)",
+  "en": "Are you out of your mind...? The Core System isn't finished. They'll run wild the instant you load it...! Make do with the test pilots! (Hm, that squad does move well. Now that Dr. Brown's run off, the research here is as good as over. Maybe I'll slip away in the confusion myself...)",
   "box": "tactics",
   "speaker": "ギルモア"
  },
@@ -458,7 +458,7 @@
  {
   "id": "tactics_58:065",
   "jp": "[v0]：[n]…なるほど。[n]あの施設か。[n]奴ら得意の証拠潰しを利用した、[n]情報操作だろう…。[n]しかし、真実はどうあれ、停戦条約が[n]破られた。[n]これを機に戦争が始まると見て[n]間違い無いだろうな。",
-  "en": "...I see. That facility. They have taken their usual trick of destroying the evidence and used it to manipulate information... However, whatever the truth may be, the ceasefire has been broken. I have no doubt that this will be the start of a war.",
+  "en": "...I see. That facility. I suspect they are manipulating the news by doing what they do best, destroying evidence... However, whatever the truth may be, the ceasefire has been broken. I have no doubt that this will be the start of a war.",
   "box": "tactics",
   "speaker": "[v0]"
  },

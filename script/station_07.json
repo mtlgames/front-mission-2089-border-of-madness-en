@@ -113,7 +113,7 @@
  {
   "id": "station_07:015",
   "jp": "チャンプ：[n]そうだよなぁ。[n]トレーニングは自分のペースってのが[n]重要だ！[n]ここで腹筋していて怒られるかと思ったぜ。[n]隊長がそう言ってくれるなら、[n]気にせず腹筋だ！[n]よーし！フンッ！フンッ！",
-  "en": "Yeah, that's right! Goin' at your own pace, that's what trainin's all about! Here I thought you'd chew me out for doin' sit-ups in here. But if you say so, Captain, I'm gonna sit-up all I want! Alright! Hngh! Hngh!",
+  "en": "Yeah, that's right! Goin' at your own pace, that's what trainin's all about! Here I thought you'd chew me out for doin' sit-ups in here. But if you say so, Captain, I'm gonna do all the sit-ups I want! Alright! Hngh! Hngh!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:015"
@@ -121,7 +121,7 @@
  {
   "id": "station_07:016",
   "jp": "レイン：[n]自分のペースが重要でも…。[n]何も開き直ってこんなところで[n]腹筋しなくても…。",
-  "en": "His own pace may be important, but... that's no reason to brazenly do sit-ups in a place like this...",
+  "en": "Going at your own pace is important, but... does he have to do sit-ups right here like he owns the place?",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:016"
@@ -185,7 +185,7 @@
  {
   "id": "station_07:024",
   "jp": "[v0]：[n]たしかに。[n]様々な地形や作戦内容に対して、[n]情報と経験によってセットアップし、[n]実戦で運用する事で、多種多様な[n]ミッションで活躍できる兵器だ。",
-  "en": "True. Set up with good information and experience to suit the terrain and the operation, then used in live combat, it is a weapon that can excel in all kinds of missions.",
+  "en": "True. We use intelligence and experience to tailor the setup to the terrain and the operation. That allows a WAP to excel in combat on a wide range of missions.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_05:024"
@@ -201,7 +201,7 @@
  {
   "id": "station_07:026",
   "jp": "[v0]：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_05:026"
@@ -328,7 +328,7 @@
  {
   "id": "station_07:042",
   "jp": "オッドアイ：[n]えーと、確かにWAPは兵器ですが、[n]なんと言うか…。[n]二足歩行兵器って、旧世代の兵器に無い[n]ロマンがあるじゃないですか。",
-  "en": "Umm, okay, WAPs are weapons, but... how do I put this... A weapon that walks on two legs has a romance the old-generation ones just don't, you know?",
+  "en": "Umm, okay, WAPs are weapons, but... how do I put this... There's something magical about a weapon that walks on two legs! Older weapons just don't have that, you know?",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:042"
@@ -543,7 +543,7 @@
  {
   "id": "station_07:069",
   "jp": "陰気なガブリエル：[n]…オッドアイとは…うまく話…[n]かみあわない…",
-  "en": "...Me and Oddeye... can't talk right... We don't match...",
+  "en": "...I try talking... to Oddeye... We just don't click...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
@@ -585,7 +585,7 @@
  {
   "id": "station_07:075",
   "jp": "[v0]：[n]了解。[n][v0]隊、出撃する。",
-  "en": "Understood. [v0]'s squad, moving out.",
+  "en": "Mission understood. [v0] squad moving out.",
   "box": "station",
   "speaker": "[v0]"
  },

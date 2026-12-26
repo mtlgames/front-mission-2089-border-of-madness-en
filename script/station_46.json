@@ -37,7 +37,7 @@
  {
   "id": "station_46:005",
   "jp": "グレイ：[n]そうだな。[n]…ところで隊長、その後オッドアイと[n]ヘパイストの行方は掴めたんでしょうか？",
-  "en": "Yeah, let's. ...By the way, Captain, have you found out where Oddeye and Hephaestus went after that?",
+  "en": "Yeah, let's. ...By the way, Captain, any word yet on where they took Oddeye and Hephaestus?",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -100,7 +100,7 @@
  {
   "id": "station_46:014",
   "jp": "チャンプ：[n]前隊の壊滅時…か。[n]バイオジャマー…。[n]奴らなんて研究してやがるんだ。",
-  "en": "The first bein' when her previous unit got wiped out, huh...? The Bio-Jammer... What the heck kinda stuff are those guys researchin'?",
+  "en": "When her previous unit got wiped out, huh...? The Bio-Jammer... What the hell kinda research are those guys doin'?",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -114,7 +114,7 @@
  {
   "id": "station_46:016",
   "jp": "チャンプ：[n]バイオジャマー…。[n]奴らなんて研究してやがるんだ。",
-  "en": "The Bio-Jammer... What the heck kinda stuff are those guys researchin'?",
+  "en": "The Bio-Jammer... What the hell kinda research are those guys doin'?",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -214,7 +214,7 @@
  {
   "id": "station_46:030",
   "jp": "ロイ：[n]それにしても組織が混沌としている…。[n]情報が錯綜している。[n]何か大変なことが起きたようだ。[n][v0]隊長、港では魔道士隊が[n]控えている。",
-  "en": "Even so, their organization is in chaos... The information is hopelessly entangled. It seems something serious has happened. Captain [v0], the Mage Squad is waiting at the port.",
+  "en": "Still, their organization is in chaos... We're getting a tangle of conflicting reports. It seems something serious has happened. Captain [v0], the Mage Squad is waiting at the port.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -228,7 +228,7 @@
  {
   "id": "station_46:032",
   "jp": "ロイ：[n]私も向かう。[n]現地で落ち合おう…。",
-  "en": "I am heading there, too. Let us meet up on site...",
+  "en": "I'm on my way, too. I'll meet you there...",
   "box": "station",
   "speaker": "ロイ"
  },

@@ -100,7 +100,7 @@
  {
   "id": "tactics_47:014",
   "jp": "ロイ：[n]（くそっ…[n][v0]たちを[n]待つのも限界だ。）[n]（命に代えても、二人を…）[n][n]リッチ！！",
-  "en": "(Damn it... I can't wait for [v0] and the others any longer.) (Even if it costs me my life, those two will...)[n]Lich!!",
+  "en": "(Damn it... I can't wait for [v0] and the others any longer.) (I have to save them both, even if it costs me...)[n]Lich!!",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -121,7 +121,7 @@
  {
   "id": "tactics_47:017",
   "jp": "リッチ：[n]逆に利用させてもらったけどな。[n]お前を泳がせて軍の情報を[n]かなりもらったよ。",
-  "en": "Yeah, well, I put you to good use instead. Let you swim around free, and got a whole lot of military intel out of it.",
+  "en": "Yeah, well, I turned the tables on you. Let you think you were in the clear and got a whole lot of military intel out of it.",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -149,7 +149,7 @@
  {
   "id": "tactics_47:021",
   "jp": "リッチ：[n]あーでも、クライアントは別の[n]プロジェクトにシフトするってさ。[n]まぁ、俺はそのプロジェクトに、[n]X︀ｰ00と、そこの素材を土産に[n]身を売るつもりだがね。",
-  "en": "Ahh, but the client says they're shifting over to another project. Well, I plan on selling myself to that project, with X-00 and that material over there as a little gift.",
+  "en": "Ahh, but the client says they're moving on to another project. Me, I'm gonna offer 'em my services, with X-00 and that material over there as a little gift.",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -402,14 +402,14 @@
  {
   "id": "tactics_47:057",
   "jp": "ヴァンパイア：[n]…命令は拒絶する。[n]ア、アガァァァァァァア！！！",
-  "en": "...Orders... refused. A-AGAAAAAAAAAH!!!",
+  "en": "...I refuse that order. A-AGAAAAAAAAAH!!!",
   "box": "tactics",
   "speaker": "ヴァンパイア"
  },
  {
   "id": "tactics_47:058",
   "jp": "リッチ：[n]くそっ！[n]精神崩壊しやがったか…。[n]しょうがねぇ。[n]俺が行く…。",
-  "en": "Damn it! Its mind's gone and collapsed... Guess there's no helping it. I'll go myself...",
+  "en": "Damn it! Looks like its mind finally snapped... Oh, well. I'll go myself...",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -430,7 +430,7 @@
  {
   "id": "tactics_47:061",
   "jp": "オッドアイ：[n]レイン…さん…。[n]なんだか、みんな…[n]みんな死んじゃいました！！",
-  "en": "Rain...-san... It's like, everybody's... Everybody's dead!!",
+  "en": "Rain-san... They're all... Everybody's dead!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -465,7 +465,7 @@
  {
   "id": "tactics_47:066",
   "jp": "オッドアイ：[n]…隊長ぉ…。[n]遅いですよぉ…。",
-  "en": "...Captaaain... You're laaate...",
+  "en": "...Captain... You're too late...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -486,7 +486,7 @@
  {
   "id": "tactics_47:069",
   "jp": "[v0]：[n]ロイとの会話は聞かせてもらった。[n]こいつらを粉砕する。[n]各機、行くぞ！！",
-  "en": "I heard your conversation with Roy. We will crush them. All units, let's go!!",
+  "en": "I heard Lich's conversation with Roy. We will crush them. All units, attack!!",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -570,7 +570,7 @@
  {
   "id": "tactics_47:081",
   "jp": "リッチ：[n]すっきりしたか？[n]B︀ATSを潰したのは俺だ。[n]ほら、ヤバイ実験色々してたろ？[n]内務調査の奴らがウザくてさ、[n]軍では扱いきれなくなって、[n]俺がサカタに売ったのさ。[n]あんたは最後まで反対してたがな。",
-  "en": "Feel better now? I'm the one who took BATS apart. Come on, you remember all those nasty experiments we ran. The internal investigation guys were getting on my nerves, and it got too hot for the military to handle, so I sold it to Sakata. You were against it to the very end, though.",
+  "en": "Feel better now? I'm the one who took BATS apart. Remember all those nasty experiments we ran? The internal investigation guys were getting on my nerves, and the research got too hot for the military to handle, so I sold it to Sakata. You were against it to the very end, though.",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -598,7 +598,7 @@
  {
   "id": "tactics_47:085",
   "jp": "リッチ：[n]へぇ、驚いたな。[n]あんた怒ってんのか？[n]感情の起伏も無い、世俗も知らない、[n]ただの戦闘マシーンだったのにな！",
-  "en": "Heh, now there's a surprise. Are you angry? You had no ups and downs, you knew nothing about the world. You were just a fighting machine!",
+  "en": "Heh, now there's a surprise. You're angry? You never showed a trace of emotion, you knew nothing of the world. You were just a fighting machine!",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -612,7 +612,7 @@
  {
   "id": "tactics_47:087",
   "jp": "リッチ：[n]俺は抵抗するがね。",
-  "en": "Well, I'm going to resist.",
+  "en": "Well, I won't make it easy.",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -739,7 +739,7 @@
  {
   "id": "tactics_47:105",
   "jp": "レイン：[n]この証拠を、全て本国に[n]届けさせてもらうわ。",
-  "en": "We'll be delivering every last bit of this evidence to the home country.",
+  "en": "We'll see that every last bit of this evidence gets back home.",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -767,7 +767,7 @@
  {
   "id": "tactics_47:109",
   "jp": "チャンプ：[n]全力で抵抗するぜ。",
-  "en": "Then we'll resist with everything we got.",
+  "en": "Then we'll fight 'em with all we got.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -795,7 +795,7 @@
  {
   "id": "tactics_47:113",
   "jp": "リッチ：[n]…ハーハッハッハ！[n]そうか…！[n]…逆に鍛えてしまったのか。[n]…俺は間接的に最強の兵士を[n]作ったってのか！[n]ハーハッハッ！[n]傑作じゃないか！[n]あの戦闘マシーンだったバレットを[n]更に強化しちまったって事か！！",
-  "en": "...Haahahaha! So that's it...! ...All we did was toughen you up. ...You're telling me I helped make the strongest soldier of them all!? Haahahaha! Oh, that's a masterpiece! Bullet was already a fighting machine, and I went and made him even stronger!!",
+  "en": "...Haahahaha! So that's it...! ...All we did was toughen you up. ...You're telling me I helped make the strongest soldier of them all!? Haahahaha! Now that's rich! Bullet was already a fighting machine, and I went and made him even stronger!!",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -809,7 +809,7 @@
  {
   "id": "tactics_47:115",
   "jp": "リッチ：[n]お前は目障りだったが…兵士としては[n]俺の理想だった…だから…。[n]…もう離れろ。爆発に巻き込まれるぞ！",
-  "en": "You were an eyesore, but... as a soldier, you were my ideal... So... ...Get away from me, now. You'll be caught in the blast!",
+  "en": "I couldn't stand the sight of you, but... as a soldier, you were my ideal... So... ...Get clear, now. You'll be caught in the blast!",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -914,14 +914,14 @@
  {
   "id": "tactics_47:130",
   "jp": "[v0]：[n]対ヴァンパイアズ作戦[v0]隊、[n]作戦完了…。[n]ロイ機ならびにフェイスレス機を回収。[n]これより帰投する！",
-  "en": "Anti-Vampires operation, [v0]'s squad. Mission complete... Roy's machine and Faceless's machine have been recovered. We are returning to base!",
+  "en": "This is [v0]'s squad. Mission against the Vampires complete... We have recovered Roy's and Faceless's machines. We are returning to base!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:131",
   "jp": "リッチ：[n]バレット[v0]！！[n]―緒に行こうぜ！",
-  "en": "Bullet [v0]!! Come along with me!",
+  "en": "Bullet [v0]!! You're coming with me!",
   "box": "tactics",
   "speaker": "リッチ"
  },

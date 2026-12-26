@@ -261,7 +261,7 @@
  {
   "id": "city_common:042",
   "jp": "[v4][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数[v5]　︀",
-  "en": "[v4][n]Ammo left: [v5]",
+  "en": "[v4]  Left: [v5]",
   "box": "city_common"
  },
  {

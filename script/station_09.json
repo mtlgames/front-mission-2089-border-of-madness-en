@@ -37,7 +37,7 @@
  {
   "id": "station_09:005",
   "jp": "[v0]：[n]…ああ、2年ほど前から時々発作的に[n]激しい頭痛があるのだ。[n]医務室でもらった鎮痛剤のおかげで、[n]今は落ち着いているが。",
-  "en": "...Yes. For about two years now, I have had sudden attacks of violent headaches. The painkillers I got from the infirmary have it under control for now.",
+  "en": "...Yes. For about two years now, I have had sudden, severe headaches from time to time. The painkillers from the infirmary have the pain under control for now.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -129,7 +129,7 @@
  {
   "id": "station_09:018",
   "jp": "[v0]：[n]私もだ。朝から肉は真似できない。",
-  "en": "Nor I what you do. I could never eat meat in the morning.",
+  "en": "The feeling is mutual. I could never eat meat for breakfast.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -329,7 +329,7 @@
  {
   "id": "station_09:046",
   "jp": "エレン：[n]ああ、その件…。[n]あなたも被害者だってことまで[n]知ってるわよ。",
-  "en": "Oh, that... I even know that you were one of the victims.",
+  "en": "Oh, that... They even know you were one of the victims.",
   "box": "station",
   "speaker": "エレン"
  },
@@ -357,14 +357,14 @@
  {
   "id": "station_09:050",
   "jp": "エレン：[n]国境調査の命令が出たときに[n]言われたのよ。[n]極力その件については接触を[n]避けるようにって。",
-  "en": "When I got my orders for the border inspection, I was told to avoid any contact with that matter as far as possible.",
+  "en": "When I got my orders for the border inspection, they told me to steer clear of the whole thing as much as possible.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_09:051",
   "jp": "レイン：[n]そんな…。[n]国境を守るために傭兵を雇っているのに、[n]行方不明になっても調査をしないなんて[n]矛盾してませんか！？",
-  "en": "But that's... They hire mercenaries to protect the border, and then when we go missing, they don't even investigate? Isn't that a contradiction!?",
+  "en": "But that's... They hire mercenaries to protect the border, then won't even investigate when we go missing! Isn't that completely backwards!?",
   "box": "station",
   "speaker": "レイン"
  },
@@ -441,14 +441,14 @@
  {
   "id": "station_09:062",
   "jp": "[v0]：[n]傭兵契約58条、任務外行動は[n]契約破棄とみなし、脱走扱いとなり、[n]場合によっては懸賞金を科される。[n]…彼らの逮捕が任務か？",
-  "en": "Mercenary contract, article 58. Acting outside a mission is deemed a breach of contract and treated as desertion. In some cases, a bounty is imposed. ...Our mission is to arrest them?",
+  "en": "Mercenary contract, article 58. Acting outside a mission is deemed a breach of contract and treated as desertion. A bounty may be placed on the deserter's head. ...Our mission is to arrest them?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:063",
   "jp": "ファルコン：[n]無論、投降を促してもいいが、[n]抵抗するようならWAPごと撃破しても[n]構わない。",
-  "en": "You may urge them to surrender, of course. But if they resist, I do not mind if you destroy them along with their WAPs.",
+  "en": "You may urge them to surrender, of course. But if they resist, you are authorized to destroy them along with their WAPs.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -483,7 +483,7 @@
  {
   "id": "station_09:068",
   "jp": "[v0]：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_05:026"
@@ -498,7 +498,7 @@
  {
   "id": "station_09:070",
   "jp": "[v0]：[n]了解。直ちに出撃する。",
-  "en": "Understood. We will move out at once.",
+  "en": "Mission understood. Moving out.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -534,7 +534,7 @@
  {
   "id": "station_09:075",
   "jp": "？？？：[n]なんだよその勘の鋭い奴ってのは？[n]気になる事があるならちゃんと報告しろ。",
-  "en": "What's this about sharp instincts? If something's bothering you, report it properly.",
+  "en": "Who's this guy with the sharp instincts? If something's bothering you, report it properly.",
   "box": "station",
   "speaker": "？？？"
  },

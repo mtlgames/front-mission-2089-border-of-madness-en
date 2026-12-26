@@ -23,7 +23,7 @@
  {
   "id": "station_59:003",
   "jp": "レイン：[n]ありえます。[n]何者かがマスメディアを利用し、[n]大衆の意識を操作しているかも[n]しれませんね。[n]私達の報告はどうなったんでしょうか…。[n]調査官を通じて本国に[n]渡っているはずですが。",
-  "en": "It's possible. Someone may be using the mass media to manipulate public opinion. I wonder what became of our report... It should have reached the home country through the Investigator.",
+  "en": "It's possible. Someone may be using the mass media to manipulate public opinion. I wonder what became of our report... The Investigator should have passed it on to the authorities back home.",
   "box": "station",
   "speaker": "レイン"
  },
@@ -51,7 +51,7 @@
  {
   "id": "station_59:007",
   "jp": "ウインガー准将：[n]…U.S.N.領ラーカス地区の[n]軍需工場が、〇.C.U.所属の[n]ヴァンツァー4機の攻撃により破壊され、[n]62名の作業員の尊い命が失われました。[n]…今尚、緊張の絶えないこの[n]ハフマン島で、我々人類の福祉、[n]幸福すらも蹂躙したこの事件を、[n]〇.C.U.軍の宣戦布告と断定し、[n]…数年にわたる停戦条約、[n]我々はこれを破棄します。",
-  "en": "...A munitions factory in the Larcus district of U.S.N. territory has been destroyed in an attack by four O.C.U. wanzers, and the precious lives of 62 workers have been lost. ...Here on Huffman Island, where tensions persist to this day, this incident has trampled upon the welfare and the very happiness of mankind. We judge it to be a declaration of war by the O.C.U. military... and hereby renounce the ceasefire of these several years.",
+  "en": "...A munitions factory in the Larcus district of U.S.N. territory has been destroyed in an attack by four O.C.U. wanzers, and the precious lives of 62 workers have been lost. ...Here on Huffman Island, where tensions persist to this day, this incident has trampled upon the welfare and the very happiness of mankind. We judge it to be a declaration of war by the O.C.U. military... and hereby renounce the ceasefire agreement that has stood for years.",
   "box": "station",
   "speaker": "ウインガー准将"
  },
@@ -65,7 +65,7 @@
  {
   "id": "station_59:009",
   "jp": "ウインガー准将：[n]…さらに、停戦条約にも関わらず、[n]我が軍の現地基地では、既に[n]〇.C.U.の傭兵や、反抗勢力により、[n]度重なる攻撃を受け、その戦闘により[n]多くの尊い将兵の命を失いました…。[n]…我々はこれに対し、本国から2万の兵、[n]及び物資の派遣を決定し、徹底抗戦に[n]備える意向とします。",
-  "en": "...Furthermore, despite the ceasefire, our bases on the island have already come under repeated attack by O.C.U. mercenaries and rebel forces, and many precious officers and men have lost their lives in the fighting... ...In response, we have decided to send 20,000 troops and supplies from the home country, and will prepare for all-out resistance.",
+  "en": "...Furthermore, despite the ceasefire, our bases on the island have already come under repeated attack by O.C.U. mercenaries and rebel forces. The fighting has claimed the precious lives of many of our officers and men... ...In response, we have decided to send 20,000 troops and supplies from home and will prepare for all-out resistance.",
   "box": "station",
   "speaker": "ウインガー准将"
  },
@@ -79,7 +79,7 @@
  {
   "id": "station_59:011",
   "jp": "[v0]：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_05:026"
@@ -206,7 +206,7 @@
  {
   "id": "station_59:029",
   "jp": "アイシャ：[n]とうとう戦争になるんですね。[n]この島の楽園と言われている部分…。[n]結局知らないままでした。",
-  "en": "So it's finally going to be war. The part of this island they call a paradise... I never did get to know it.",
+  "en": "So it's finally come to war. People call this island a paradise... I never did get to see that side of it.",
   "box": "station",
   "speaker": "アイシャ"
  },
@@ -234,7 +234,7 @@
  {
   "id": "station_59:033",
   "jp": "物知り顔のジョン：[n]やはり情報は正しかったか……[n]ロイド･クライブの部隊、[n]良いように使われたな……。[n]ん？　︀ああ、ロイドってのは、[n]前にも言った正規軍の優秀な兵士さ。[n]戦争のきっかけにされちまったらしい。[n]彼の部隊の処遇が気になるな…。",
-  "en": "So the information was right after all...... Royd Clive's unit got played but good...... Hm? Oh, Royd's that crack regular army soldier I told you about before. Just between us, they used him as the trigger for the war. Makes me wonder what'll happen to his unit...",
+  "en": "So the information was right after all...... Royd Clive's unit got played but good...... Hm? Oh, Royd's that crack regular army soldier I told you about before. Just between us, word is they used his unit to start the war. Makes me wonder what'll happen to his unit...",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
@@ -269,7 +269,7 @@
  {
   "id": "station_59:038",
   "jp": "ロイ：[n]耳が痛い。[n]今後、前線の維持は正規軍の[n]仕事になる。[n]本国からは戻って来いとのお達しが来た。",
-  "en": "That stings. From now on, holding the front line will be the regular army's job. I've received word from the home country that I'm to come back.",
+  "en": "That stings. From now on, holding the front line will be the regular army's job. I've been ordered to return home.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -325,7 +325,7 @@
  {
   "id": "station_59:046",
   "jp": "ロイ：[n]そうだな。[n]よし、皆が良ければ、[n]私直属の実行部隊として、全員を[n]雇うことにしよう。[n]共に本国に渡ることになる。",
-  "en": "True enough. Very well. If everyone is willing, I'll hire all of you as an action unit under my direct command. You'll be crossing over to the home country with me.",
+  "en": "True enough. Very well. If everyone's willing, I'll hire all of you as a field unit under my direct command. You'll be coming home with me.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -353,14 +353,14 @@
  {
   "id": "station_59:050",
   "jp": "ロイ：[n]マスコミだよ。[n]我々がU.S.N.の兵士を倒すシーンは[n]ワールドネットやテレビを通じて、[n]全世界に放送される。[n]初戦の手柄を立てた部隊として[n]本国に印象付ける。",
-  "en": "The media. The sight of us defeating U.S.N. soldiers will be broadcast to the entire world over the World Net and television. We'll impress ourselves on the home country as the unit that won glory in the first battle.",
+  "en": "The media. The whole world will see us defeat U.S.N. soldiers on the World Net and television. Back home, they'll remember us as the unit that distinguished itself in the opening battle.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:051",
   "jp": "[v0]：[n]なるほど。[n]相変わらず抜け目が無いようだ。",
-  "en": "I see. You never miss a trick, as always.",
+  "en": "I see. You still never miss a trick.",
   "box": "station",
   "speaker": "[v0]"
  },

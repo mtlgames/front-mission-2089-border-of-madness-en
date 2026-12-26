@@ -16,7 +16,7 @@
  {
   "id": "tactics_09:002",
   "jp": "オッドアイ：[n]傭兵達の共食いみたいなものですよね？[n]こちらも腕試しをされてるみたいで[n]嫌な感じです。",
-  "en": "It's like mercenaries eating each other, isn't it? And it kind of feels like we're being tested, too. I don't like it.",
+  "en": "It's like we're mercenaries eating our own, isn't it? And it feels like they're testing our skills, too. I don't like it.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -30,7 +30,7 @@
  {
   "id": "tactics_09:004",
   "jp": "チャンプ：[n]いや、参加だ。[n]他の奴が行ったら、[n]ただの殺し合いになるしな。",
-  "en": "Nah, I'm in. If somebody else goes, it's just gonna turn into a killin' match.",
+  "en": "Nah, I'm in. If somebody else goes, it's just gonna be a bloodbath.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -164,7 +164,7 @@
  {
   "id": "tactics_09:023",
   "jp": "バギー：[n]生きて帰れるだけマシなのかもな…。",
-  "en": "Maybe they're better off just getting to go back alive, y'know...",
+  "en": "Guess they're lucky just to be going home alive, y'know...",
   "box": "tactics",
   "speaker": "バギー"
  }

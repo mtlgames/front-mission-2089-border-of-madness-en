@@ -100,7 +100,7 @@
  {
   "id": "tactics_21:014",
   "jp": "キマイラ：[n]B︀ブロックの格納庫以外を砲撃した。[n]計算通り、動けるのはあの部隊だけだ。",
-  "en": "We shelled every hangar except Block B's. As calculated, that squad is the only one able to move.",
+  "en": "We shelled everything except the hangar in Block B. As calculated, only that squad can move.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
@@ -149,7 +149,7 @@
  {
   "id": "tactics_21:021",
   "jp": "キマイラ：[n]…わかっている。[n]私の身体には資金が必要だ。[n]契約を破棄されては困る…。",
-  "en": "...I know. My body requires funds. I cannot have them cancel the contract...",
+  "en": "...I know. I need the money for this body. I cannot afford to lose the contract...",
   "box": "tactics",
   "speaker": "キマイラ"
  },
@@ -255,7 +255,7 @@
  {
   "id": "tactics_21:036",
   "jp": "オッドアイ：[n]わざわざ狙って襲ってくるなんて…。[n]それに、あの見たことの無い機体…[n]―体どこのモノなの？　︀",
-  "en": "They went out of their way to come after us... And those machines I've never seen before... Just whose ARE they?",
+  "en": "They went out of their way to come after us... And those machines... I've never seen anything else like them. Whose ARE they?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },

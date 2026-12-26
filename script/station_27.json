@@ -16,7 +16,7 @@
  {
   "id": "station_27:002",
   "jp": "レイン：[n]確かにそうですね。[n]この間のミッションでも行きましたが、[n]ハフマンの主要都市には、[n]大規模な闘技場、アリーナが[n]建設されていますね。",
-  "en": "That's certainly true. We saw one on our last mission, too, but they're building large-scale versions of the Colosseum, the Arenas, in all of Huffman's major cities.",
+  "en": "That's true. They're building Arenas like the one we saw on our last mission in all of Huffman's major cities. They're like our Colosseum on a much larger scale.",
   "box": "station",
   "speaker": "レイン"
  },
@@ -194,7 +194,7 @@
  {
   "id": "station_27:027",
   "jp": "グレイ：[n]アリーナのエントリーパイロット、[n]とりわけレベルの高い者は、[n]軍からスカウトされるかもしれませんね。",
-  "en": "The pilots entered in the Arena, especially the high-level ones, might even get scouted by the military.",
+  "en": "The military might even scout some of the Arena pilots, especially the really talented ones.",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -251,13 +251,13 @@
  {
   "id": "station_27:035",
   "jp": "アリーナ爆破阻止",
-  "en": "Arena bombing",
+  "en": "Save the Arena",
   "box": "station"
  },
  {
   "id": "station_27:036",
   "jp": "ジャーナリスト救助",
-  "en": "Rescue reporter",
+  "en": "Save reporters",
   "box": "station"
  },
  {
@@ -277,7 +277,7 @@
  {
   "id": "station_27:039",
   "jp": "ジャーナリスト救助",
-  "en": "Rescue reporter",
+  "en": "Save reporters",
   "box": "station",
   "dup": "station_27:036"
  },
@@ -298,21 +298,21 @@
  {
   "id": "station_27:042",
   "jp": "アリーナ爆破阻止",
-  "en": "Arena bombing",
+  "en": "Save the Arena",
   "box": "station",
   "dup": "station_27:035"
  },
  {
   "id": "station_27:043",
   "jp": "アリーナ爆破阻止",
-  "en": "Arena bombing",
+  "en": "Save the Arena",
   "box": "station",
   "dup": "station_27:035"
  },
  {
   "id": "station_27:044",
   "jp": "ジャーナリスト救助",
-  "en": "Rescue reporter",
+  "en": "Save reporters",
   "box": "station",
   "dup": "station_27:036"
  },
@@ -368,7 +368,7 @@
  {
   "id": "station_27:052",
   "jp": "ファルコン：[n]そのようだな。[n]今回は爆弾処理班も同行する。[n]爆発物処理車で設置してある爆弾を[n]無力化しつつ、敵WAPを駆逐せよ。[n]しかし、奴らも必死だ。場合によっては、[n]敵の増援も考えられる。",
-  "en": "So it seems. A bomb disposal squad will accompany you this time. Destroy the enemy WAPs while their disposal vehicle neutralizes the bombs that have been planted. But they are desperate, too. Depending on how things go, you may face enemy reinforcements.",
+  "en": "So it seems. A bomb disposal squad will accompany you this time. Destroy the enemy WAPs while the squad's disposal vehicle neutralizes the bombs that have been planted. The enemy is desperate, however. You may face reinforcements.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -410,7 +410,7 @@
  {
   "id": "station_27:058",
   "jp": "[v0]：[n]WAPが必要な任務なのか？[n]迎えの車輌かヘリを送った方が[n]スマートのようだが。",
-  "en": "Does this mission require WAPs? It would seem neater to send a vehicle or a helicopter to pick them up.",
+  "en": "Does this mission require WAPs? Would it not be simpler to send a vehicle or helicopter to pick them up?",
   "box": "station",
   "speaker": "[v0]"
  },

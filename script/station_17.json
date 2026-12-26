@@ -59,7 +59,7 @@
  {
   "id": "station_17:008",
   "jp": "アルケミスト：[n]いや、なんでもありません。[n]…[n]…さすがにお見通しか。[n]下手な芝居もここまでのようだ。",
-  "en": "No, it is nothing at all. ... ...I see. No fooling you, of course. It seems this clumsy act of mine ends here.",
+  "en": "No, it's nothing, sir. ... ...Saw right through me, did you? Guess that's it for my lousy act.",
   "box": "station",
   "speaker": "アルケミスト"
  },
@@ -73,7 +73,7 @@
  {
   "id": "station_17:010",
   "jp": "アルケミスト：[n]さすがに推測できる範囲も[n]そこまでだろうな。[n]ふふっ。[n]答える必要は無い。[n]が、知られたからには…！",
-  "en": "So even you can guess no further than that. Heh heh. There is no need for me to answer. But now that you've found out...!",
+  "en": "So that's as far as even you can get, huh? Heh heh. I don't have to answer that. But now that you know...!",
   "box": "station",
   "speaker": "アルケミスト"
  },
@@ -94,7 +94,7 @@
  {
   "id": "station_17:013",
   "jp": "[v0]：[n]答える必要は無いが…[n]戦場で生きる術は、[n]―通り身につけている。[n]司令部に連行する。[n]抵抗はするな。",
-  "en": "There is no need for me to answer, but... I have learned every skill it takes to survive on the battlefield. I am taking you to Headquarters. Do not resist.",
+  "en": "I do not have to answer that, but... I have been trained in the basics of battlefield survival. I am taking you to Headquarters. Do not resist.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -171,7 +171,7 @@
  {
   "id": "station_17:024",
   "jp": "ファルコン：[n]最悪、死亡もやむを得ない。[n]スパイがアルケミストなら、[n]かなりの腕前だ。[n]警戒を怠るな。",
-  "en": "If it comes to the worst, his death cannot be helped. If the spy is Alchemist, he is highly skilled. Do not let your guard down.",
+  "en": "Use lethal force only as a last resort. If the spy is Alchemist, you are up against a highly skilled opponent. Do not let your guard down.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -185,7 +185,7 @@
  {
   "id": "station_17:026",
   "jp": "ファルコン：[n]最悪、死亡もやむを得ない。[n]スパイがアルケミストなら、[n]かなりの腕前だ。[n]警戒を怠るな。",
-  "en": "If it comes to the worst, his death cannot be helped. If the spy is Alchemist, he is highly skilled. Do not let your guard down.",
+  "en": "Use lethal force only as a last resort. If the spy is Alchemist, you are up against a highly skilled opponent. Do not let your guard down.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_17:024"

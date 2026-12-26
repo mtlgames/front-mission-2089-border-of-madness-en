@@ -86,7 +86,7 @@
  {
   "id": "station_47:012",
   "jp": "ファルコン：[n]格納庫に寄ってみてくれ。[n]頼んでおいた新しい武器などが[n]入荷している。[n]…司令とは不甲斐ないものだ…。[n]この程度の手助けしかできない。",
-  "en": "Stop by the Hangar. The new weapons and other items I requested have come in. ...What a worthless thing a commander is... This is all the help I can give you.",
+  "en": "Stop by the Hangar. The new weapons and other items I requested have come in. ...What a poor commander I make... This is all the help I can give you.",
   "box": "station",
   "speaker": "ファルコン"
  },

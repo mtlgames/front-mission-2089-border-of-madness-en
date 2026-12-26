@@ -128,7 +128,7 @@
  {
   "id": "tactics_42:018",
   "jp": "デーモン：[n]やはりダークナイトか…。[n]各機、ダークナイト機は敵だ。[n]友軍信号にだまされるなよ。[n]傭兵部隊共に殲滅する。",
-  "en": "So it is Dark Knight... All units, Dark Knight's machine is an enemy. Do not be fooled by its friendly signal. We will annihilate it together with the mercenary unit.",
+  "en": "So it is Dark Knight... All units, Dark Knight's machine is hostile. Do not be fooled by its friendly signal. Destroy it along with the mercenary unit.",
   "box": "tactics",
   "speaker": "デーモン"
  },
@@ -149,14 +149,14 @@
  {
   "id": "tactics_42:021",
   "jp": "ドラグーン：[n]デーモン、構わないでくれ。[n]私の正義に対する決着をつけたいのだ。",
-  "en": "Demon, leave me be. I wish to settle the matter of my own sense of justice.",
+  "en": "Demon, leave me be. I must decide once and for all what justice means to me.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_42:022",
   "jp": "デーモン：[n]貴様の自己満足に付き合う余裕は無い。[n]今は貴様1機とて無駄には出来んのだ。[n]私と連携しろ。[n]単機で挑んで勝てる相手かどうか、[n]見極めるのだ。",
-  "en": "I have no time to humor your self-satisfaction. Right now we cannot afford to waste even your one machine. Work together with me. Judge for yourself whether this is an enemy you can beat alone.",
+  "en": "I have no time to indulge you. Right now we cannot afford to lose a single machine, even yours. Work with me. Judge for yourself whether you can beat them alone.",
   "box": "tactics",
   "speaker": "デーモン"
  },
@@ -177,7 +177,7 @@
  {
   "id": "tactics_42:025",
   "jp": "デーモン：[n]この橋の戦力を全てぶつけ、[n]消耗したところを―気に叩く。[n]いいなドラグーン？",
-  "en": "We throw all the forces on this bridge at them, then strike in one blow once they are worn down. Is that clear, Dragoon?",
+  "en": "We throw all the forces on this bridge at them, then finish them off in one blow when they tire. Is that clear, Dragoon?",
   "box": "tactics",
   "speaker": "デーモン"
  },
@@ -226,7 +226,7 @@
  {
   "id": "tactics_42:032",
   "jp": "リッチ：[n]動くだろうさ。[n]元が優秀な兵だしな。[n]ナンバーズ2機はポイントＧまで[n]後退してくれ。",
-  "en": "Oh, it'll move, all right. It used to be a top-notch soldier, after all. You two Numbers, fall back to Point G for me.",
+  "en": "Oh, it'll move, all right. We had a top-notch soldier to work with, after all. You two Numbers, fall back to Point G for me.",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -304,7 +304,7 @@
  {
   "id": "tactics_42:043",
   "jp": "ロイ：[n]思い当たるモノがある。[n]B︀2試作機と呼ばれていたが…[n]使用できるとなればかなりの脅威となる。[n]だがヴァンツァーと違い操縦できる[n]パイロットが限られると聞いていたが。",
-  "en": "One thing does come to mind. They called it the B2 prototype... If it's fit for use, it will be a considerable threat. But I'd heard that, unlike a wanzer, only a limited few pilots can operate it.",
+  "en": "One thing does come to mind. They called it the B2 prototype... If it's operational, it'll be a considerable threat. But I heard it's different from a wanzer. Only a handful of pilots can operate it.",
   "box": "tactics",
   "speaker": "ロイ"
  },

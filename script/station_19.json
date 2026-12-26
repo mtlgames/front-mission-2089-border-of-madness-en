@@ -2,7 +2,7 @@
  {
   "id": "station_19:000",
   "jp": "レイン：[n]たしかに医療メーカーも軍事技術に[n]協力してるけど…。",
-  "en": "It's true that medical makers cooperate on military technology, too, but...",
+  "en": "It's true that medical supply companies help develop military technology, too, but...",
   "box": "station",
   "speaker": "レイン"
  },
@@ -79,7 +79,7 @@
  {
   "id": "station_19:011",
   "jp": "オッドアイ：[n]えぇ～、どうせならミステリアスな[n]展開を期待したいです…。",
-  "en": "Awww, if it's gonna happen anyway, I was hoping for a more mysterious plot twist...",
+  "en": "Awww, I was kinda hoping for a mysterious plot twist or something...",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -135,7 +135,7 @@
  {
   "id": "station_19:019",
   "jp": "レイン：[n]たまに話題がズレちゃうのよね、[n]このコ…。",
-  "en": "She does wander off topic now and then, this girl...",
+  "en": "That girl does get sidetracked sometimes...",
   "box": "station",
   "speaker": "レイン"
  },
@@ -259,7 +259,7 @@
  {
   "id": "station_19:036",
   "jp": "[v0]：[n]了解だ。[n]しかし、最近そのエリアで他の部隊が[n]消息を絶ったという噂を耳にしているが、[n]何か情報は？",
-  "en": "Understood. However, I have heard rumors that another unit recently disappeared in that area. Do you have any information?",
+  "en": "Understood. However, I have heard rumors that other units recently disappeared in that area. Do you have any information?",
   "box": "station",
   "speaker": "[v0]"
  },

@@ -129,7 +129,7 @@
  {
   "id": "tactics_19:018",
   "jp": "レイン：[n]待ってください。[n]以前戦闘した大型機と…[n]データに無い機体が2機です！",
-  "en": "Please wait. It's the large machine we fought before, and... two machines that aren't in our data!",
+  "en": "Please wait. It's the heavy machine we fought before, and... two machines that aren't in our data!",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -178,7 +178,7 @@
  {
   "id": "tactics_19:025",
   "jp": "バーサーカー：[n]さすがリッチだ。[n]上手く誘き出してくれた。[n]各機、隊長機に注意しろ。[n]こちらは機体のテストも兼ねている。[n]可能な限り消耗は避けるぞ。",
-  "en": "Impressive as ever, Lich. You have lured them out nicely. All units, beware of the captain's machine. This is also a test of our own machines. Avoid attrition as far as possible.",
+  "en": "Lich has done well, as always. He lured them right to us. All units, beware of the captain's machine. This is also a test of our own machines. Avoid attrition as far as possible.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
@@ -323,7 +323,7 @@
  {
   "id": "tactics_19:045",
   "jp": "グレイ：[n]見たことも無い機体だったな…。",
-  "en": "I've never seen machines like those before...",
+  "en": "I'd never seen those other two machines before...",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -337,7 +337,7 @@
  {
   "id": "tactics_19:047",
   "jp": "[v0]：[n]間違いなくパイロットは[n]ベテラン揃いのようだな。[n]おそらく、あの機体の慣熟操縦でも[n]していたのだろう…。[n]こちらもかなり消耗した。[n]全機、帰投する。[n]レイン、この件は私から司令に報告する。",
-  "en": "There is no doubt that their pilots are all veterans. They were most likely familiarizing themselves with those machines... We have taken considerable losses ourselves. All units, return to base. Rain, I will report this matter to the Commander myself.",
+  "en": "There is no doubt that their pilots are all veterans. They were most likely familiarizing themselves with those machines... The battle has taken quite a toll on us as well. All units, return to base. Rain, I will report this matter to the Commander myself.",
   "box": "tactics",
   "speaker": "[v0]"
  },

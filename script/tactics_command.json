@@ -86,37 +86,37 @@
  {
   "id": "tactics_command:014",
   "jp": "[v4][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v5]　︀",
-  "en": "[v4][n]Ammo left: [v5]",
+  "en": "[v4]  Left: [v5]",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:015",
   "jp": "[v8][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v9]",
-  "en": "[v8][n]Ammo left: [v9]",
+  "en": "[v8]  Left: [v9]",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:016",
   "jp": "[v10][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v11]",
-  "en": "[v10][n]Ammo left: [v11]",
+  "en": "[v10]  Left: [v11]",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:017",
   "jp": "[v12][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v13]",
-  "en": "[v12][n]Ammo left: [v13]",
+  "en": "[v12]  Left: [v13]",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:018",
   "jp": "[v14][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v15]",
-  "en": "[v14][n]Ammo left: [v15]",
+  "en": "[v14]  Left: [v15]",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:019",
   "jp": "[v6][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v7]",
-  "en": "[v6][n]Ammo left: [v7]",
+  "en": "[v6]  Left: [v7]",
   "box": "tactics_command"
  },
  {

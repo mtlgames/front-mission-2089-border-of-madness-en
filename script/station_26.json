@@ -16,7 +16,7 @@
  {
   "id": "station_26:002",
   "jp": "レイン：[n]またレーションですか…。[n]そういえば、前のミッションの[n]敵の件はどうなりました？",
-  "en": "Rations again...? By the way, what became of the matter of that enemy from our last mission?",
+  "en": "Rations again...? By the way, did you hear anything more about that enemy from our last mission?",
   "box": "station",
   "speaker": "レイン"
  },
@@ -345,7 +345,7 @@
  {
   "id": "station_26:048",
   "jp": "太り気味のマット：[n]スレッシュは、ピーターが死んでから、[n]いろいろ考えることが多くなったみたいだ。[n]整備班といえど、[n]戦場にいることを実感したのかもしれん。",
-  "en": "Thresh has had a lot on his mind since Peter died. We may only be the maintenance crew, but maybe it's sunk in that we're on a battlefield too.",
+  "en": "Thresh has had a lot on his mind since Peter died. Maybe it's finally sunk in that even the maintenance crew's on the battlefield.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
@@ -408,7 +408,7 @@
  {
   "id": "station_26:057",
   "jp": "[v0]：[n]了解。[n]装備を整え次第出撃する。",
-  "en": "Understood. We will move out as soon as our equipment is ready.",
+  "en": "Mission understood. Moving out as soon as our equipment is ready.",
   "box": "station",
   "speaker": "[v0]"
  },

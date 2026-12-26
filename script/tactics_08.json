@@ -9,21 +9,21 @@
  {
   "id": "tactics_08:001",
   "jp": "レイン：[n]各機、ヘリはレコン機の撃墜を優先で。",
-  "en": "All units, when it comes to the helicopters, shoot down the recons first.",
+  "en": "All units, give priority to shooting down the recon helicopters.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_08:002",
   "jp": "アルケミスト：[n]我々は、ミサイル装甲車輌で援護します。",
-  "en": "We will cover you from the missile carriers.",
+  "en": "We will cover you from armored missile carriers.",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_08:003",
   "jp": "レイン：[n]バギー、傷は大丈夫？",
-  "en": "Buggy, are your wounds all right?",
+  "en": "Buggy, how are you healing up?",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -136,7 +136,7 @@
  {
   "id": "tactics_08:019",
   "jp": "バギー：[n]呑みなら俺もいくぜ？[n]レインも行くんだろ？[n]なんせ前隊―の酒豪だったしな。",
-  "en": "If there's drinks, count me in. You're coming too, right, Rain? After all, you were the heaviest drinker in our old unit.",
+  "en": "Count me in for drinks. You're coming too, right, Rain? You were the heaviest drinker in our previous unit, after all.",
   "box": "tactics",
   "speaker": "バギー"
  },

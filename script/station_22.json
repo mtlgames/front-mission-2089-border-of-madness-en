@@ -106,7 +106,7 @@
  {
   "id": "station_22:015",
   "jp": "オッドアイ：[n]レーションならあるし、シャワーは海岸で[n]借りるから平気です。[n]しかもWAPで行けば―石二鳥です！",
-  "en": "We've got rations, and I'll just borrow a shower down at the beach, so I'm fine. And if I go by WAP, that's two birds with one stone!",
+  "en": "We've got rations, and I can just use the showers down at the beach, so I'm fine. And if I go by WAP, that's two birds with one stone!",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -246,7 +246,7 @@
  {
   "id": "station_22:035",
   "jp": "エレン：[n]ええ、報告はしておいたわ。[n]ただ私達の国境調査任務は終了になったの。[n]だからファルコン司令に挨拶に寄ったのよ。",
-  "en": "Yes, I've put in my report, too. But our border investigation assignment has been ended. That's why I stopped by, to say goodbye to Commander Falcon.",
+  "en": "Yes, I've put in my report, too. But they've called off our border investigation. That's why I stopped by to say goodbye to Commander Falcon.",
   "box": "station",
   "speaker": "エレン"
  },
@@ -302,7 +302,7 @@
  {
   "id": "station_22:043",
   "jp": "陰気なガブリエル：[n]…ユウジは…休暇に入った…[n]整備班は…こんなときに新製品が届いて[n]おおわらわだ…[n]そりゃあ…愚痴も出るよ…",
-  "en": "...Yuji's... gone on leave... Maintenance crew... new products came in, now of all times... it's chaos... Yeah... no wonder they gripe...",
+  "en": "...Yuji's... on leave... New gear... just came in... Now of all times... Maintenance is swamped... No wonder... they're grumbling...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
@@ -316,7 +316,7 @@
  {
   "id": "station_22:045",
   "jp": "[v0]：[n]パイロットや整備兵たちまで駆り出しての[n]作業だ。[n]スタッフのぼやきが聞こえるほどのな。",
-  "en": "You have even the pilots and the mechanics working on it. Enough that one can hear the staff grumbling.",
+  "en": "You have even put the pilots and mechanics to work. I can hear the staff grumbling from here.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -365,7 +365,7 @@
  {
   "id": "station_22:052",
   "jp": "ファルコン：[n]この状況、このタイミングで攻撃を[n]仕掛けてくるとなると、[n]前線に配備されつつある拠点制圧用の[n]大型WAPを中心とする部隊だと思われる。",
-  "en": "If they are attacking in this situation, at this moment, I believe it is a unit built around the heavy WAPs for seizing bases that are now being deployed to the front.",
+  "en": "Given the timing of this attack, I believe their main force consists of the heavy WAPs designed to seize bases. Those machines are now entering service at the front.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -386,7 +386,7 @@
  {
   "id": "station_22:055",
   "jp": "[v0]：[n]大型WAPのスタミナ切れを作戦に[n]組み込むと言うことか。[n]了解だ。[n]出撃準備にかかる。",
-  "en": "So we will work the heavy WAPs' lack of stamina into our plan. Understood. We will prepare to sortie.",
+  "en": "So our plan depends on the heavy WAPs running out of power. Understood. We will prepare to sortie.",
   "box": "station",
   "speaker": "[v0]"
  },

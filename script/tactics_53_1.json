@@ -156,7 +156,7 @@
  {
   "id": "tactics_53_1:022",
   "jp": "[v0]：[n]（そう言われても…これが自然だ…。）",
-  "en": "(Even if you say that... This is natural for me...)",
+  "en": "(You say that, but... this is natural for me...)",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -198,7 +198,7 @@
  {
   "id": "tactics_53_1:028",
   "jp": "[v0]：[n]別に怪しい者ではないが、[n]聞きたい事がある。[n]最近行方不明になったり、[n]人の出入りが多くなったりとか…[n]ありますか？",
-  "en": "We are not suspicious persons, but there is something I will ask you. Recently, persons going missing, or an increase in persons coming and going... Might you kindly have any, sir?",
+  "en": "We are not suspicious persons, but I have a question. Have there been any recent disappearances, or an increase in the number of persons coming and going... sir?",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -352,7 +352,7 @@
  {
   "id": "tactics_53_1:050",
   "jp": "オッドアイ：[n]あ、ホントに大丈夫ですよ。[n]警備兵Aさんまたです～！",
-  "en": "Oh, we'll be totally fine, honest. See you again, Mr. Guard A!",
+  "en": "Oh, we'll be totally fine, honest. See you again, Guard A-san!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -473,7 +473,7 @@
  {
   "id": "tactics_53_1:067",
   "jp": "レイン：[n]だって…。[n]でも、次があったら、隊長はWAPで[n]留守番ですね…。",
-  "en": "Well, I couldn't help it... But if there's a next time, Captain, you'll be minding the WAPs...",
+  "en": "Well, I couldn't help it... But if there's a next time, Captain, you'll be staying behind in your WAP...",
   "box": "tactics",
   "speaker": "レイン"
  },

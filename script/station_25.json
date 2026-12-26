@@ -221,7 +221,7 @@
  {
   "id": "station_25:031",
   "jp": "オッドアイ：[n]はい、とある島で[n]レーダー観測をしていました。[n]―度は日本警察に入ったんですけど…。",
-  "en": "Yep, I did radar observation on a certain island. I did join the Japanese police first, though...",
+  "en": "Yep, I was on radar duty on a certain island. I joined the Japanese police first, though...",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -242,14 +242,14 @@
  {
   "id": "station_25:034",
   "jp": "グレイ：[n]…ドラマの見すぎというか、動機が[n]不純というか…。[n]でも、どっちもそんなに簡単に[n]入れないだろう？",
-  "en": "...You've watched too many cop shows, or your motives are a bit impure, or... But neither of those is all that easy to get into, are they?",
+  "en": "...Too many cop shows, or maybe you joined for all the wrong reasons... But it's pretty hard to get into either one, isn't it?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:035",
   "jp": "[v0]：[n]そうだな。[n]特に日防軍オペレータは他国よりも基準が[n]厳しいと聞いた。[n]コミュニケーションに必要な言語が[n]8ヶ国語以上…と聞いたことがある…。",
-  "en": "No, they are not. I have heard that the standards for Japan Defense Force operators are especially strict compared with other countries. The languages needed for communication number eight or more... or so I once heard...",
+  "en": "Yes, it is. I have heard that the Japan Defense Force sets stricter standards for operators than other countries do. They must be able to communicate in at least eight languages... or so I have heard...",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -277,7 +277,7 @@
  {
   "id": "station_25:039",
   "jp": "[v0]：[n]せっかくなので私も答えられる範囲ならば[n]答えたいのだが…。[n]以前に話したとは思うが、当時、[n]部隊を壊滅させた事がある。[n]しかし、その頃を思い出そうとすると、[n]激しい頭痛に襲われるのでな…。[n]その部隊では主にWAPの[n]テストパイロットをやっていた。",
-  "en": "Since we are on the subject, I would like to answer as well, as far as I am able... I believe I have told you this before, but at that time, I caused my unit to be wiped out. However, whenever I try to recall those days, I am struck by a violent headache... In that unit, I served mainly as a WAP test pilot.",
+  "en": "Since we are on the subject, I would like to answer as well, as far as I am able... I believe I have told you this before, but I once wiped out my own unit. However, whenever I try to recall those days, I am struck by a violent headache... In that unit, I served mainly as a WAP test pilot.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -335,14 +335,14 @@
  {
   "id": "station_25:047",
   "jp": "[v0]：[n]（―人でいると、あの部隊を思い出す。）[n]（頭痛が起きるくせに、忘れぬよう、[n]部隊章を肩に刻んだ。[n]頭と体が矛盾しているな。）",
-  "en": "(When I am alone, I remember that unit.) (It gives me headaches, and yet I carved its emblem into my shoulder so that I would not forget. My head and my body contradict each other.)",
+  "en": "(When I am alone, I remember that unit.) (It gives me headaches, yet I had its emblem tattooed on my shoulder so I would not forget. My mind and body are at odds.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:048",
   "jp": "[v0]：[n]（またあの過去を思い出してしまったか…。）[n]（だが皆がいるおかげで、気が紛れる。）",
-  "en": "(So I have recalled that past yet again...) (But thanks to everyone being here, it is taken off my mind.)",
+  "en": "(I am thinking about those days again...) (But having everyone around helps take my mind off it.)",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -385,7 +385,7 @@
  {
   "id": "station_25:054",
   "jp": "チャンプ：[n]……[n]……[n]ち、中尉！？[n]し、し、し、失礼しました！[n]あの、中尉殿は、なんで食糧を[n]必要としてるんで、ありますのでしょうか？",
-  "en": "...... ...... L-Lieutenant!? I-I-I beg your most humble pardon, sir! Um, might the Lieutenant, sir, be so kind as to why it is that you are requiring of the foodstuffs, sir?",
+  "en": "...... ...... L-Lieutenant!? I-I-I beg your most humble pardon, sir! Um, might I most respectfully inquire as to why the Lieutenant requires these foodstuffs, sir?",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -441,14 +441,14 @@
  {
   "id": "station_25:062",
   "jp": "ファルコン：[n]上層部がその本隊の位置をつかんだ。",
-  "en": "The top brass have located their main force.",
+  "en": "High command has located their main force.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_25:063",
   "jp": "[v0]：[n]積荷を奪われ、本部も必死というところか。[n]場所は判明しているのか？",
-  "en": "With its cargo being stolen, headquarters must be desperate as well. Is the location known?",
+  "en": "With its cargo being stolen, headquarters must be desperate as well. Where is their main force?",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -490,7 +490,7 @@
  {
   "id": "station_25:069",
   "jp": "[v0]：[n]報酬につながるならな。[n]了解だ。[n]装備が整い次第出撃する。",
-  "en": "If it adds to our pay. Understood. We will move out as soon as our equipment is ready.",
+  "en": "If it adds to our pay. Mission understood. Moving out as soon as our equipment is ready.",
   "box": "station",
   "speaker": "[v0]"
  },

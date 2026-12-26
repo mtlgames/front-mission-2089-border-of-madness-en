@@ -37,7 +37,7 @@
  {
   "id": "station_45:005",
   "jp": "[v0]：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_05:026"
@@ -80,7 +80,7 @@
  {
   "id": "station_45:011",
   "jp": "グレッグ：[n]違わないだろ？[n]これはあんたが考えた作戦だ。[n]あんたがハズレを引いたんだろ？[n]あんたの時代は終わったんだ。",
-  "en": "Oh, but it isn't, is it? This is the operation you came up with. And you're the one who drew the dud, right? Your time is over.",
+  "en": "What do you mean, \"no\"? You came up with this plan. You're the one who drew the dud, right? Your time's over.",
   "box": "station",
   "speaker": "グレッグ"
  },
@@ -150,7 +150,7 @@
  {
   "id": "station_45:021",
   "jp": "[v0]：[n]…傭兵が囚われた場合、[n]軍は―切介入しない。[n]しかし登録先のアドレスに保証金が[n]支払われる。[n]…58条、[n]任務外行動は契約破棄とみなし、[n]脱走扱いとなり、場合によっては[n]懸賞金を科される。[n]レイン、今は大事な作戦中だが、[n]私は傭兵契約を破棄するつもりだ。",
-  "en": "...\"If a mercenary is captured, the military will not intervene in any way. However, a guarantee will be paid to the registered address.\" ...Article 58. \"Acting outside of a mission is regarded as breach of contract and treated as desertion, and in some cases a bounty will be imposed.\" Rain, we are in the middle of an important operation, but I intend to break my mercenary contract.",
+  "en": "...\"If a mercenary is captured, the military will not intervene in any way. However, compensation will be sent to the registered address.\" ...Article 58. \"Acting outside one's assigned mission constitutes a breach of contract and is treated as desertion. In some cases, a bounty may be placed on the deserter's head.\" Rain, we are in the middle of an important operation, but I intend to break my mercenary contract.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -234,7 +234,7 @@
  {
   "id": "station_45:033",
   "jp": "ファルコン：[n]…レインの容体は？",
-  "en": "...How is Rain's condition?",
+  "en": "...What is Rain's condition?",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -311,7 +311,7 @@
  {
   "id": "station_45:044",
   "jp": "[v0]：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_05:026"
@@ -354,7 +354,7 @@
  {
   "id": "station_45:050",
   "jp": "[v0]：[n]…いやそれで十分だ。[n]しかし、司令は軍人だ。[n]ただでは済まないはずだ…。",
-  "en": "...No, it is more than enough. But you are a military man, Commander. You will not get away with this unpunished...",
+  "en": "...No, it is more than enough. But you are a military man, Commander. You are bound to face disciplinary action for this...",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -396,7 +396,7 @@
  {
   "id": "station_45:056",
   "jp": "[v0]：[n]了解だ。[n]出撃する。",
-  "en": "Understood. I will sortie.",
+  "en": "Mission understood. Moving out.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_01:032"

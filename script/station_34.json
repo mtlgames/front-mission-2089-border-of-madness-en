@@ -2,7 +2,7 @@
  {
   "id": "station_34:000",
   "jp": "グレイ：[n]なんだろう、この気まずい空気は…。",
-  "en": "What's with this awkward air in here...?",
+  "en": "Why's it so awkward in here...?",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -76,7 +76,7 @@
  {
   "id": "station_34:010",
   "jp": "グレイ：[n]なんだろう、この気まずい空気は…。",
-  "en": "What's with this awkward air in here...?",
+  "en": "Why's it so awkward in here...?",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_34:000"
@@ -120,7 +120,7 @@
  {
   "id": "station_34:016",
   "jp": "オッドアイ：[n]…それも特殊部隊のルールとかですよね。[n]記録が不自然に抹消されていましたから、[n]私にはわかりました…。[n]…そういうの、かっこいいつもりですか？[n]…どうせまた何も言わないまま[n]居なくなるんですよね？[n]…私との約束は忘れたんですか！？",
-  "en": "...That's another one of those special forces rules, right? The records were erased so unnaturally, I could tell... ...Do you think that makes you look cool? ...You're just going to disappear without a word again, aren't you? ...Did you forget your promise to me!?",
+  "en": "...That's another one of those special forces rules, right? I could tell... There was no way those gaps in the records were an accident. ...Do you think that makes you look cool? ...You're just going to disappear without a word again, aren't you? ...Did you forget our promise!?",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -219,7 +219,7 @@
  {
   "id": "station_34:030",
   "jp": "ファルコン：[n]軍上層部からの要請で、[n]特殊部隊との合同作戦だ。",
-  "en": "At the request of the military's top brass, this will be a joint operation with special forces.",
+  "en": "At the request of high command, this will be a joint operation with special forces.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -261,7 +261,7 @@
  {
   "id": "station_34:036",
   "jp": "ファルコン：[n]しかし正規軍が介入していると[n]知れ渡れば、この緊迫した時期、[n]国家間の問題にもつながる恐れもある。[n]その為の傭兵偽装と言う事だ。[n]しかも、特殊部隊の腕前なら、[n]パイロット能力を欲している奴らも[n]黙ってはいないだろう。[n]直ちに現地に行って特殊部隊に[n]作戦指示を受けてくれ。",
-  "en": "However, if it became known that the regular army was involved, it could turn into a problem between nations in these tense times. That is why they are disguised as mercenaries. Moreover, with skill like theirs, the enemy, who hunger for piloting ability, will hardly sit still. Head to the site at once and take your orders for the operation from the special forces.",
+  "en": "However, if word gets out that the regular army is involved, it could cause an international incident in these tense times. That is why our special forces are posing as mercenaries. The enemy is looking for skilled pilots. A team of that caliber should draw them out. Head to the site at once and take your orders from the special forces.",
   "box": "station",
   "speaker": "ファルコン"
  },

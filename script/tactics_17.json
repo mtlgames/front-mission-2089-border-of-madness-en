@@ -190,7 +190,7 @@
  {
   "id": "tactics_17:027",
   "jp": "アルケミスト：[n]くっ、この機体はもうだめか…。",
-  "en": "Kh, so this machine is finished...",
+  "en": "Damn... This machine's had it...",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
@@ -204,7 +204,7 @@
  {
   "id": "tactics_17:029",
   "jp": "アルケミスト：[n]グリフォンアイ、投降して[n]自白させられる訳にも行かない。[n]…対要塞ミサイルの用意だ。[n]私の機体をターゲットしろ。",
-  "en": "Gryphon Eye, I cannot very well surrender and be made to confess. ...Ready an anti-fortress missile. Target my machine.",
+  "en": "Gryphon Eye, I can't just surrender and let them force a confession out of me. ...Ready an anti-fortress missile. Target my machine.",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
@@ -218,7 +218,7 @@
  {
   "id": "tactics_17:031",
   "jp": "アルケミスト：[n]構わん。撃て。[n]…こうなったら奴も道連れだ。",
-  "en": "I don't care. Fire. ...If it has come to this, I'm taking him with me.",
+  "en": "Go ahead. Fire. ...If I'm going down, I'm taking him with me.",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
@@ -246,7 +246,7 @@
  {
   "id": "tactics_17:035",
   "jp": "レイン：[n]隊長、熱源接近！[n]出力の大きいミサイルです！[n]回避してください！",
-  "en": "Captain, heat source approaching! It's a high-powered missile! Please evade!",
+  "en": "Captain, incoming heat signature! It's a high-powered missile! Take evasive action!",
   "box": "tactics",
   "speaker": "レイン"
  },

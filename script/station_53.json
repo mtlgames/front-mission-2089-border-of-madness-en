@@ -313,7 +313,7 @@
  {
   "id": "station_53:045",
   "jp": "[v0]：[n]オッドアイがデコイプロセスを解析した。[n]これがそのデータらしい。",
-  "en": "Oddeye has analyzed how the decoy was done. This is the data.",
+  "en": "Oddeye has analyzed how the decoy worked. Here is the data.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -384,7 +384,7 @@
  {
   "id": "station_53:055",
   "jp": "[v0]：[n]オッドアイがデコイプロセスを解析した。[n]これがそのデータらしい。",
-  "en": "Oddeye has analyzed how the decoy was done. This is the data.",
+  "en": "Oddeye has analyzed how the decoy worked. Here is the data.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_53:045"

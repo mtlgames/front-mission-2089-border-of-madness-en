@@ -186,7 +186,7 @@
  {
   "id": "station_56:026",
   "jp": "アイシャ：[n]うん、そのはずだけど。[n]正常な人間があの脳波コントロールを[n]受けると、…[v0]隊長のように[n]激しい頭痛や、記憶障害、酷い時には[n]精神崩壊を引き起こします。",
-  "en": "Yeah, that should be the case. If a healthy person is subjected to that brain wave control... it causes severe headaches, like Captain [v0]'s, memory loss, and at worst, mental collapse.",
+  "en": "Yeah, I think so. A healthy person subjected to that brain wave control can develop... severe headaches and memory loss, like Captain [v0]. At worst, it can cause mental collapse.",
   "box": "station",
   "speaker": "アイシャ"
  },
@@ -228,7 +228,7 @@
  {
   "id": "station_56:032",
   "jp": "オッドアイ：[n]…ヴァンパイアズから救出した時、[n]デビットは精神崩壊を起こしてました。[n]でも、最後はちゃんと記憶を取り戻して、[n]本国で安らかに眠ったんです。",
-  "en": "...When we rescued David from the Vampires, his mind had collapsed. But at the very end he got his memories back, and he passed away peacefully in his home country.",
+  "en": "...When we rescued David from the Vampires, his mind was shattered. But at the very end he got his memories back, and he passed away peacefully back home.",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -242,7 +242,7 @@
  {
   "id": "station_56:034",
   "jp": "オッドアイ：[n]ううん、アイシャは悪くないです。[n]本来なら、居なくなってしまったあの人の[n]言葉を聞けずに、―生会う事も[n]なかったかもしれません。[n]それに、脳死だったはずのあの人から[n]お別れの言葉も聞けたんですよ！[n]ありがとう、アイシャのおかげです！",
-  "en": "No, it's not your fault, Aisha. He was already gone. I might've lived my whole life without ever seeing him or hearing his voice again. And he was supposed to be brain-dead, but I even got to hear him say goodbye! Thank you. It's all because of you, Aisha!",
+  "en": "No, it's not your fault, Aisha. After he went missing, I might've gone my whole life without seeing him or hearing his voice again. And even though he was supposed to be brain-dead, I got to hear him say goodbye! Thank you, Aisha! You made that possible!",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -263,7 +263,7 @@
  {
   "id": "station_56:037",
   "jp": "オッドアイ：[n]そうですよ。[n]アイシャは気にしちゃダメです。",
-  "en": "That's right. You mustn't let it get to you, Aisha.",
+  "en": "That's right. Don't blame yourself, Aisha.",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -291,7 +291,7 @@
  {
   "id": "station_56:041",
   "jp": "オッドアイ：[n]アイシャがここに居るだけで、[n]B︀組織の研究は止まるんですよね？[n]だったら、ここに居るだけで十分に[n]役立ってますよ！",
-  "en": "Just by you being here, Aisha, B Organization's research stops, right? Then being here is already plenty of help!",
+  "en": "B Organization's research stops as long as you're here, right? Then you're already helping just by being here, Aisha!",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -305,7 +305,7 @@
  {
   "id": "station_56:043",
   "jp": "オッドアイ：[n]だって、わたし達は傭兵ですよ。[n]戦うことが今できる事なんです。[n]それに、「おかえりなさい」って[n]言ってくれる人がいると、[n]絶対戻ってくるぞって気持ちになります！",
-  "en": "Well, we're mercenaries. Fighting is what we can do right now. And besides, when there's someone here to tell us \"Welcome back,\" it makes us feel like we'll make it home no matter what!",
+  "en": "Well, we're mercenaries. Fighting is what we can do right now. And when someone's waiting to say \"Welcome back,\" you think, \"I'm coming home, no matter what!\"",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -382,7 +382,7 @@
  {
   "id": "station_56:054",
   "jp": "ロイ：[n]WAPで撮影した記録映像を確認中だが、[n]証拠らしい証拠は撮られていないようだ。",
-  "en": "We are going through the video your WAPs recorded, but there appears to be nothing in it worthy of the name evidence.",
+  "en": "We are going through the footage your WAPs recorded, but so far there seems to be no real evidence in it.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -396,7 +396,7 @@
  {
   "id": "station_56:056",
   "jp": "ロイ：[n]…やはり、それだけでは[n]背後関係を洗う事は難しい。",
-  "en": "...As I thought, that alone will make it difficult to trace who is behind them.",
+  "en": "...As I thought, it will be difficult to trace who is behind them with so little to go on.",
   "box": "station",
   "speaker": "ロイ"
  },

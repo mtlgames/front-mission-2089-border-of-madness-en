@@ -182,14 +182,14 @@
  {
   "id": "station_38:025",
   "jp": "オッドアイ：[n]みかたは？",
-  "en": "Andfriends?",
+  "en": "Friends?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:026",
   "jp": "チャンプ：[n]みかたはなぐれ…ない？[n]あれ？",
-  "en": "Friendspun... don't punch? Huh?",
+  "en": "Friends! Punch... or don't? Huh?",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -210,7 +210,7 @@
  {
   "id": "station_38:029",
   "jp": "オッドアイ：[n]ないです。[n]それは。",
-  "en": "Nope. Not that.",
+  "en": "Nope. Just you.",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -318,7 +318,7 @@
  {
   "id": "station_38:044",
   "jp": "ヘパイスト：[n]隊長には、それに勝る功績がある。[n]それに、部隊も強い。部隊を信じ、[n]たまには休憩すれば良いのじゃ。",
-  "en": "You've achievements enough to outweigh that, Captain. And your unit's strong, too. Trust in them and take a rest now and then, eh?",
+  "en": "You've done more than enough to make up for that, Captain. And your unit's strong, too. Trust them and take a rest now and then, eh?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
@@ -415,7 +415,7 @@
  {
   "id": "station_38:058",
   "jp": "ファルコン：[n]いや、君と君の隊はそれ以上に[n]功績を残している。[n]頭痛の事は気にしなくて良い。[n]さて、上層部から[v0]隊に対し、[n]特別な依頼が来ている。",
-  "en": "No, the achievements of you and your unit far outweigh that. There is no need to worry about the headaches. Now then, a special request for [v0]'s unit has come in from the top brass.",
+  "en": "No, what you and your unit have accomplished far outweighs that. There is no need to worry about the headaches. Now then, high command has a special request for [v0]'s unit.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -429,7 +429,7 @@
  {
   "id": "station_38:060",
   "jp": "ファルコン：[n]君たちの多数の報告と、デルタの被害で[n]上層部もようやく重い腰を上げたようだ。[n]軍は正式に「ヴァンパイアズ」の存在を[n]認識し、敵と判断した。[n]このヴァンパイアズと傭兵失踪事件の[n]関係を調査し、対応策にでるようだ。",
-  "en": "Your many reports and the losses to Delta seem to have moved the top brass at last. The military has officially recognized the \"Vampires\" and judged them an enemy. It will investigate their link to the mercenary disappearances and take countermeasures.",
+  "en": "Your many reports and the casualties Delta suffered seem to have finally stirred high command to action. The military has officially recognized the \"Vampires\" and judged them an enemy. It will investigate their link to the mercenary disappearances and take countermeasures.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -443,7 +443,7 @@
  {
   "id": "station_38:062",
   "jp": "ファルコン：[n]いや停戦協定があって、正規軍の介入は[n]厳しい。[n]そこで、[v0]隊は[n]「対ヴァンパイアズ作戦」に加入して[n]貰いたいという依頼だ。[n]今後、[v0]隊の主な任務は[n]ヴァンパイアズのエリート集団[n]「ナンバーズ」の撃破となる。[n]もちろん、契約金は弾むそうだ。",
-  "en": "No. Because of the ceasefire agreement, it is difficult for the regular army to intervene. So they are requesting that [v0]'s unit join the \"Anti-Vampires Operation.\" From now on, the main task of [v0]'s unit will be to defeat the \"Numbers,\" the elite group of the Vampires. Naturally, I am told the contract money will be generous.",
+  "en": "No. Because of the ceasefire agreement, it is difficult for the regular army to intervene. So they are requesting that [v0]'s unit join the \"Anti-Vampires Operation.\" From now on, the main task of [v0]'s unit will be to defeat the \"Numbers,\" the elite group of the Vampires. Naturally, I am told the contract pays very well.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -457,7 +457,7 @@
  {
   "id": "station_38:064",
   "jp": "ファルコン：[n]そうだ。[n]なお、今回の作戦を立案しているのは、[n]軍ではなく、政府の組織だ。[n]当然機密性が高い。[n]どうやら上層部で何かが[n]起きているようだが…[n]我々に伝えられた内容はここまでだ。",
-  "en": "Correct. Also, this operation was planned not by the military, but by a government body. Naturally, it is highly classified. It seems that something is going on among the top brass... But this is all that we have been told.",
+  "en": "Correct. Also, this operation was planned not by the military, but by a government body. Naturally, it is highly classified. Something appears to be happening within high command... But this is all that we have been told.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -485,7 +485,7 @@
  {
   "id": "station_38:068",
   "jp": "ファルコン：[n]敵の前線基地という事は戦力も[n]充実しているだろう。",
-  "en": "As it is an enemy forward base, it will be well stocked with forces.",
+  "en": "An enemy forward base is likely to be heavily defended.",
   "box": "station",
   "speaker": "ファルコン"
  },

@@ -137,21 +137,21 @@
  {
   "id": "station_35:019",
   "jp": "ファルコン：[n]軍上層部よりデルタ隊員の[n]救出依頼が発せられている。[n]既にこの任務を知ったオッドアイには[n]偵察を許可した。",
-  "en": "The top brass has issued a request to rescue the Delta members. Oddeye had already learned of the mission, so I gave her permission to scout ahead.",
+  "en": "High command has issued a request to rescue the Delta members. Oddeye had already learned of the mission, so I gave her permission to scout ahead.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_35:020",
   "jp": "[v0]：[n]それで出撃したのか…。[n]ファルコン、報告書を読んでいないのか？[n]なぜ単身出撃を許可したのだ。[n]情報の漏洩を前提に行動しなければ、[n]単独行動は死を意味する事になる。",
-  "en": "So that is why she sortied... Falcon, have you not read the report? Why did you permit her to sortie alone? Unless we act on the assumption that information is being leaked, going out alone means death.",
+  "en": "So that is why she sortied... Falcon, have you not read the report? Why did you let her go alone? We must assume there is a leak. Under those conditions, going out alone means death.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_35:021",
   "jp": "ファルコン：[n]報告書はすでに上層部に転送済みだ。[n]だが、その上層部が情報漏洩を[n]認めていないのだ…！",
-  "en": "I have already forwarded the report to the top brass. But the top brass refuses to acknowledge that there is a leak...!",
+  "en": "I have already forwarded the report to high command. But high command refuses to acknowledge that there is a leak...!",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -179,14 +179,14 @@
  {
   "id": "station_35:025",
   "jp": "ファルコン：[n]本当に特殊部隊の情報が[n]漏洩しているのか？[n]だとしたら、この基地の情報も危ない…。",
-  "en": "Is information on the special forces really being leaked? If so, then this base's information is in danger, too...",
+  "en": "Is information about the special forces really being leaked? If so, this base's security may be compromised, too...",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_35:026",
   "jp": "ファルコン：[n]本当に特殊部隊の情報が[n]漏洩しているのか？[n]だとしたら、この基地の情報も危ない…。",
-  "en": "Is information on the special forces really being leaked? If so, then this base's information is in danger, too...",
+  "en": "Is information about the special forces really being leaked? If so, this base's security may be compromised, too...",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_35:025"

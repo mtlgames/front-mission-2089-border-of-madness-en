@@ -23,7 +23,7 @@
  {
   "id": "station_50:003",
   "jp": "オッドアイ：[n]ううん。[n]…―人でいっぱい泣きました。[n]でもあの人に誓ったんです。[n]これ以上、あの事件のような犠牲者を[n]増やしたくないんです…[n]今はそれで戦えます。[n]あ、隊長！[n]アイシャ見ませんでした？",
-  "en": "Uh-uh. ...I cried lots and lots, all alone. But I made him a promise. I don't want there to be any more victims like in that incident... That's what lets me fight now. Oh, Captain! Have you seen Aisha?",
+  "en": "No. ...I cried a lot when I was alone. But I made him a promise. I don't want anyone else to fall victim to something like that... That's what lets me fight now. Oh, Captain! Have you seen Aisha?",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -51,7 +51,7 @@
  {
   "id": "station_50:007",
   "jp": "オッドアイ：[n]はい、アイシャがこの黒猫ペンダントを[n]見て欲しがったので、アイシャを[n]イメージして白猫バージョンを[n]作ってみました！",
-  "en": "Yes, sir! Aisha really wanted to see this black cat pendant of mine, so I made a white cat version with Aisha in mind!",
+  "en": "Yes, sir! Aisha saw my black cat pendant and wanted one of her own, so I made a white cat version with her in mind!",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -255,7 +255,7 @@
  {
   "id": "station_50:036",
   "jp": "グレイ：[n]…。[n]また温泉か…。[n]チャンプと温泉に行くと、[n]筋肉自慢されるんですよ…。",
-  "en": "... The hot spring again... Whenever I go to the hot spring with Champ, he just shows off his muscles at me...",
+  "en": "...The hot spring again... Whenever I go with Champ, he spends the whole time showing off his muscles...",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -311,7 +311,7 @@
  {
   "id": "station_50:044",
   "jp": "ロイ：[n]すまんな[v0]、[n]先に事情を聞いていた。",
-  "en": "Sorry, [v0]. I went ahead and started hearing her account.",
+  "en": "Sorry, [v0]. I went ahead and got her side of the story.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -339,7 +339,7 @@
  {
   "id": "station_50:048",
   "jp": "アイシャ：[n]私が行っていたのは、主に制御システムの[n]研究でした。[n]B︀1実装後の事故で、避難した後、[n]完成体を見ていませんが…。[n]それから、組織が解体された後、[n]研究スタッフの大勢が[n]どこかに移送されて…。",
-  "en": "My work was mainly research on the control system. There was an accident after B1 was fitted, and I was evacuated, so I never saw the finished unit... Then, after the organization was dissolved, most of the research staff were transferred off somewhere...",
+  "en": "My work was mainly research on the control system. There was an accident after B1 was fitted, and I was evacuated, so I never saw the finished unit... Then, after the organization was dissolved, many of the research staff were transferred somewhere...",
   "box": "station",
   "speaker": "アイシャ"
  },
@@ -387,7 +387,7 @@
  {
   "id": "station_50:055",
   "jp": "ロイ：[n]すまないが、その辺りの話は[n]後にしてもらおうか。[n]本部と話をしたのだが、彼女の身柄を[n]保護する事を決定した。[n]本国では両親も待っているらしい。[n]彼女を無事空港まで送り届けて欲しい。",
-  "en": "I'm sorry, but let us leave that part of the story for later. I have spoken with headquarters, and it's been decided that we will take her into protection. I'm told her parents are waiting for her in her home country. I want you to deliver her safely to the airport.",
+  "en": "Sorry, but the rest will have to wait. I've spoken with headquarters. We've decided to take her under our protection. I'm told her parents are waiting for her back home. I want you to get her to the airport safely.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -430,7 +430,7 @@
  {
   "id": "station_50:061",
   "jp": "ロイ：[n]本部と話をしたのだが、[n]彼女の身柄を保護する事を決定した。[n]本国では両親も待っているらしい。[n]彼女を無事空港まで送り届けて欲しい。",
-  "en": "I have spoken with headquarters, and it's been decided that we will take her into protection. I'm told her parents are waiting for her in her home country. I want you to deliver her safely to the airport.",
+  "en": "I've spoken with headquarters. We've decided to take her under our protection. I'm told her parents are waiting for her back home. I want you to get her to the airport safely.",
   "box": "station",
   "speaker": "ロイ"
  }

@@ -2,7 +2,7 @@
  {
   "id": "tactics_51:000",
   "jp": "将校：[n]今の研究に成人の脳を制御するプランを[n]導入できないか？",
-  "en": "Could a plan for controlling the adult brain be introduced into your current research?",
+  "en": "Could you expand your current research to include control of the adult brain?",
   "box": "tactics",
   "speaker": "将校"
  },
@@ -44,14 +44,14 @@
  {
   "id": "tactics_51:006",
   "jp": "将校：[n]紹介するまでも無いようだな。[n]彼女は別プランのメイン研究員でね。[n]そちらで成人の脳を制御することに[n]成功していたようだ。",
-  "en": "I see no introduction is necessary. She was the lead researcher on a separate plan, you see. It seems they succeeded in controlling the adult brain.",
+  "en": "I see no introduction is necessary. She was the lead researcher on a separate project, you see. It seems they succeeded in controlling the adult brain.",
   "box": "tactics",
   "speaker": "将校"
  },
  {
   "id": "tactics_51:007",
   "jp": "アイシャ：[n]制御は可能です。[n]でも…。[n]別プランでは実験機が暴走して、[n]惨事になりました。",
-  "en": "Control is possible. But... In that other plan, the experimental machine went out of control, and it ended in disaster.",
+  "en": "Control is possible. But... On that other project, the experimental machine went out of control, and it ended in disaster.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
@@ -65,14 +65,14 @@
  {
   "id": "tactics_51:009",
   "jp": "アイシャ：[n]…だめ。[n]やっぱり、あれはやってはいけない…。",
-  "en": "...No. It's something we must never do, after all...",
+  "en": "...No. I was right. We must never do that again...",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_51:010",
   "jp": "将校：[n]葛藤はわかる。[n]しかし医学の進歩にも繋がるのだ。[n]この組織の莫大な資金で、プランを[n]続けてくれないか？",
-  "en": "I understand your inner conflict. But this will also lead to advances in medicine. With this organization's vast funds behind you, won't you continue the plan?",
+  "en": "I understand your misgivings. But this will also lead to advances in medicine. With this organization's vast funds behind you, won't you continue the project?",
   "box": "tactics",
   "speaker": "将校"
  },
@@ -184,7 +184,7 @@
  {
   "id": "tactics_51:026",
   "jp": "謎の部隊：[n]抵抗戦力出現。[n]守備隊のWAP数機と交戦中。",
-  "en": "Resistance has appeared. The garrison's WAPs are engaging.",
+  "en": "Enemy forces sighted. Several garrison WAPs have engaged.",
   "box": "tactics",
   "speaker": "謎の部隊"
  },
@@ -198,7 +198,7 @@
  {
   "id": "tactics_51:028",
   "jp": "謎の部隊：[n]了解。[n]守備隊は増援到着まで死守します。",
-  "en": "Roger. The garrison will hold to the death until reinforcements arrive.",
+  "en": "Roger. The garrison will hold at all costs until reinforcements arrive.",
   "box": "tactics",
   "speaker": "謎の部隊"
  },
@@ -310,7 +310,7 @@
  {
   "id": "tactics_51:044",
   "jp": "アイシャ：[n]…みんな。",
-  "en": "...Everyone.",
+  "en": "You guys...",
   "box": "tactics",
   "speaker": "アイシャ"
  },

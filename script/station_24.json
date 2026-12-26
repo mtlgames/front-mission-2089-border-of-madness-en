@@ -194,7 +194,7 @@
  {
   "id": "station_24:028",
   "jp": "[v0]：[n]何処と無く秘めたものが気になるがな。",
-  "en": "Though there is something hidden about her that makes me wonder.",
+  "en": "Still, I do wonder what she is hiding.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -236,7 +236,7 @@
  {
   "id": "station_24:034",
   "jp": "汗かきのスレッシュ：[n]ピーターとは…親友だった…。[n]ピーターの奴、[n]あんたのために武器を強化してたんだ。[n]あいつの形見だと思って、[n]これもらってくれよ。",
-  "en": "Me and Peter... we were best friends... Peter, he was powering up a weapon for you, see. Think of it as something to remember him by and take it, will you?",
+  "en": "Me and Peter... we were best friends... Peter, he was upgrading a weapon for you, see. Take it, will you? Something to remember him by.",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
@@ -306,14 +306,14 @@
  {
   "id": "station_24:044",
   "jp": "[v0]：[n]了解。[n]キルハウスに向かう。",
-  "en": "Understood. We will head for the kill house.",
+  "en": "Mission understood. Moving out to the kill house.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:045",
   "jp": "ファルコン：[n]バックパックの実戦形式でのテストだ。[n]尚、君とオッドアイの2名で[n]参加してくると良い。",
-  "en": "It is a test of a backpack under combat conditions. You and Oddeye should go and take part, the two of you.",
+  "en": "You and Oddeye will test a backpack in simulated combat. Just the two of you.",
   "box": "station",
   "speaker": "ファルコン"
  }

@@ -46,7 +46,7 @@
  {
   "id": "station_14:006",
   "jp": "チャンプ：[n]ちょっと待ってくれ！[n]ストライカーも追加してくれ！[n]どう考えても俺1機じゃ足りないだろ！",
-  "en": "Hold on a sec! Add another Striker, too! No way you look at it is just me gonna be enough!",
+  "en": "Hold on a sec! Add another Striker, too! There's no way I can handle it all by myself!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_12:006"
@@ -213,7 +213,7 @@
  {
   "id": "station_14:027",
   "jp": "オッドアイ：[n]へぇ、そんな使い方するんですね。[n]あ、そういえば、ショットガンも[n]入荷してましたね。[n]私も買ってみます！",
-  "en": "Ohh, so that's how you use them. Oh, that reminds me, some shotguns came in, too. I'm gonna try buying one!",
+  "en": "Ohh, so that's how you use them. Oh, that reminds me, some shotguns came in, too. I think I'll buy one myself!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_12:027"
@@ -221,7 +221,7 @@
  {
   "id": "station_14:028",
   "jp": "オッドアイ：[n]ショットガンかぁ。[n]私も買ってみます！",
-  "en": "A shotgun, huh? I'm gonna try buying one!",
+  "en": "A shotgun, huh? I'll buy one, too!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_12:028"
@@ -333,7 +333,7 @@
  {
   "id": "station_14:042",
   "jp": "チャンプ：[n]それは丁度良い。[n]たまには―緒にどうだ？[n]体がなまると、ろくな事無ぇしな。[n]俺なんか現役を引退しても、[n]トレーニングをサボると[n]翌朝だるくてだるくて。",
-  "en": "Perfect timing, then. How about joinin' me for once? Nothin' good ever comes of lettin' your body go soft. Even now that I'm retired, if I slack off on my trainin', I feel like dead weight the next mornin'.",
+  "en": "Perfect timing, then. How about joinin' me for once? Nothin' good ever comes of lettin' your body go soft. Even now that I'm retired, if I slack off on my trainin', I can barely drag myself outta bed the next mornin'.",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_12:042"
@@ -451,7 +451,7 @@
  {
   "id": "station_14:057",
   "jp": "オッドアイ：[n]えぇ？300万人中のT〇Pですよ…？[n]知らないんですか！[n]ゲームの世界では300万人が[n]私を知ってるんですよ？[n]あ、これですね…[n]チャンプの気持ちが少しわかったかも…。",
-  "en": "Whaaat? I'm at the top out of three million people, you know...? You've never heard of me!? In the gaming world, three million people know who I am! Oh, so this is what it's like... I think I get how Champ feels a little now...",
+  "en": "Whaaat? I'm number one out of three million players, you know...? You've never heard of me!? In the gaming world, three million people know who I am! Oh, so this is what it's like... I think I'm starting to understand how Champ feels...",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_12:057"
@@ -499,7 +499,7 @@
  {
   "id": "station_14:063",
   "jp": "グレイ：[n]傭兵の詰所か。[n]みんなここに居たんですね。",
-  "en": "So this is the mercenaries' ready room. This is where everyone was.",
+  "en": "So these are the Mercenary Quarters. So that's where everyone's been.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:063"
@@ -587,7 +587,7 @@
  {
   "id": "station_14:074",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]前回のミッションは[n]かなり派手にやらかしたな。[n]まあ、いくらぶっ壊しても整備班総出で[n]直してやるから安心してくれ。",
-  "en": "Hey, [v0]. You guys sure made a mess of things last mission. Well, wreck 'em all you like, the whole maintenance crew will pitch in and fix 'em, so don't worry.",
+  "en": "Hey, [v0]. You guys sure tore things up last mission. Well, wreck 'em all you like, the whole maintenance crew will pitch in and fix 'em, so don't worry.",
   "box": "station",
   "speaker": "きさくなピーター"
  },

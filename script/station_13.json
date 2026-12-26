@@ -65,7 +65,7 @@
  {
   "id": "station_13:009",
   "jp": "[v0]：[n]彼らは腕が立つが、まともな軍事訓練は[n]受けてはいない。[n]そんな彼らに軍的な束縛で[n]緊張感を強いるのは、任務遂行に[n]悪影響だと考えている。",
-  "en": "They are skilled, but they have had no proper military training. I believe that keeping such people tense with military restrictions would have a bad effect on our missions.",
+  "en": "They are skilled, but they have had no proper military training. I believe the strain of imposing strict military discipline on them would hurt our performance in the field.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -150,7 +150,7 @@
  {
   "id": "station_13:021",
   "jp": "チャンプ：[n]だろ？レイン。[n]やぁ。[n]君達のようなファンが居てこその[n]チャンプさ。[n]はっはっは！",
-  "en": "Right, Rain? Hey there. A champ's only a champ 'cause he's got fans like you. Hahaha!",
+  "en": "Right, Rain? Well, I wouldn't be Champ without fans like you. Hahaha!",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -164,14 +164,14 @@
  {
   "id": "station_13:023",
   "jp": "グレイ：[n]オッドアイ…。[n]だからプロレスじゃないって…。",
-  "en": "Oddeye... Like we told you, it's not pro wrestling...",
+  "en": "Oddeye... It's still not pro wrestling...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_13:024",
   "jp": "チャンプ：[n]つーか、ムーンサルトってなんだよ！[n]全部反則だぞ！[n]あれ？　︀オッドアイ、[n]プロレス好きだったのか…？",
-  "en": "What the heck's a moonsault doin' in there!? All of that's against the rules! Huh? Oddeye, were you into pro wrestling...?",
+  "en": "What the heck's a moonsault, anyway!? All of that's against the rules! Huh? Oddeye, you a pro wrestling fan...?",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -376,14 +376,14 @@
  {
   "id": "station_13:053",
   "jp": "[v0]：[n]いや、構わない。[n]特殊部隊経験があれば、その人物の[n]雰囲気でわかるし、仲間意識も[n]生まれるものだ。[n]この部隊章を知らないのも無理はない。[n]活動は比較的短期間で、[n]すでに無くなった部隊だからな。",
-  "en": "No, I do not mind. Those who have been in the special forces can tell by a person's air, and it creates a sense of fellowship. It is no wonder that you do not know this emblem. The unit was active for a fairly short time, and it no longer exists.",
+  "en": "No, I do not mind. Those of us who served in the special forces recognize one another by our bearing. It gives us a sense of fellowship. It is no wonder you do not know this emblem. The unit was active for a fairly short time, and it no longer exists.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_13:054",
   "jp": "グレイ：[n]無くなった？[n]…しかし、隊長クラスの腕があって、[n]なぜ傭兵部隊に？",
-  "en": "It no longer exists? ...But with skills good enough for a captain, why join a mercenary unit?",
+  "en": "It no longer exists? ...But with your skills, Captain, why join a mercenary unit?",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -469,7 +469,7 @@
  {
   "id": "station_13:066",
   "jp": "ファルコン：[n]最前線であるパルンタ砂漠西渓谷エリアの[n]友軍から支援要請が届いた。[n]彼らに貸しを作る良い機会だ。",
-  "en": "Friendly forces in the West Valley area of the Parunta Desert, on the front line, have asked for support. It is a good chance to have them owe us.",
+  "en": "Friendly forces in the West Valley area of the Parunta Desert, on the front line, have asked for support. This is a good opportunity to put them in our debt.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -497,7 +497,7 @@
  {
   "id": "station_13:070",
   "jp": "ファルコン：[n]先の作戦で敵は補給物資に[n]困窮しているようだ。[n]叩くなら今がチャンス、と言う事だろう。",
-  "en": "It seems the last operation has left the enemy desperately short of supplies. In other words, if we are going to strike, now is our chance.",
+  "en": "It seems an earlier operation has left the enemy desperately short of supplies. In other words, if we are going to strike, now is our chance.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -532,7 +532,7 @@
  {
   "id": "station_13:075",
   "jp": "[v0]：[n]了解。[n]出撃の準備をしよう。",
-  "en": "Understood. We will prepare to sortie.",
+  "en": "Mission understood. Moving out.",
   "box": "station",
   "speaker": "[v0]"
  },

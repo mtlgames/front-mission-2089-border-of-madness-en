@@ -30,7 +30,7 @@
  {
   "id": "tactics_33:004",
   "jp": "オッドアイ：[n]輸送部隊、沢山いますね。[n]守りきれますかね…。",
-  "en": "That's a whole bunch of transports. I wonder if we can protect them all...",
+  "en": "That's one big transport unit! I wonder if we can protect them all...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -134,7 +134,7 @@
  {
   "id": "tactics_33:019",
   "jp": "オッドアイ：[n]（あ、あの人…。）",
-  "en": "(Oh, that's him...)",
+  "en": "(I-Is that him...?)",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -233,7 +233,7 @@
  {
   "id": "tactics_33:033",
   "jp": "フェイスレス：[n][v0]隊、護衛任務ご苦労。[n]そのまま帰投してくれてかまわない。[n]後処理はデルタが行う。",
-  "en": "[v0]'s unit, good work on the escort mission. You may return to base as you are. Delta will handle the rest.",
+  "en": "[v0]'s unit, good work on the escort mission. You may return to base now. Delta will handle the rest.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },

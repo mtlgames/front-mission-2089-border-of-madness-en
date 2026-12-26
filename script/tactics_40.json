@@ -51,7 +51,7 @@
  {
   "id": "tactics_40:007",
   "jp": "[v0]：[n]了解。[n]Aチームは1分待って、作戦を始める。[n]B︀チームは予定通り作戦を開始してくれ。",
-  "en": "Roger. Team A will wait one minute, then begin the operation. Team B, begin the operation as planned.",
+  "en": "Roger. Team A will start one minute behind you. Team B, begin the operation as planned.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -92,7 +92,7 @@
  {
   "id": "tactics_40:013",
   "jp": "レイン：[n]あの巨大突撃槍…。[n]やはりランサー隊長…。[n]チャンプ、グレイ、ナンバーズを確認。",
-  "en": "That giant assault lance... So it really is Captain Lancer... Champ, Gray, Numbers sighted.",
+  "en": "That giant assault lance... So it really is Captain Lancer... Champ, Gray, it's one of the Numbers!",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -135,7 +135,7 @@
  {
   "id": "tactics_40:019",
   "jp": "レイン：[n]構わないわ。[n]敵に寝返った人など…。",
-  "en": "I don't mind. Not a man who's gone over to the enemy...",
+  "en": "Go ahead. Why should I care about a traitor...?",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -212,7 +212,7 @@
  {
   "id": "tactics_40:030",
   "jp": "レイン：[n]こちらB︀チーム。[n]空挺基地を制圧しました。",
-  "en": "This is Team B. We have captured the airborne base.",
+  "en": "This is Team B. Control tower captured. Airbase secured.",
   "box": "tactics",
   "speaker": "レイン"
  },

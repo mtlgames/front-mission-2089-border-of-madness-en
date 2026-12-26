@@ -22,10 +22,10 @@ def speakers():
 
 def speaker(e):
     """The English label of the entry's speaker; "" outside dialogue (menus have "heading:" lines of the same form).
-    KeyError: add the label to tbl/speakers.tsv."""
+    KeyError: add the label to tbl/speakers.tsv. An entry's own "label" wins: the original names the wrong speaker."""
     if not e.get("speaker") or e["box"] not in DIALOGUE:
         return ""
-    return speakers()[re.sub("[\ufe00-\ufe0f]", "", e["speaker"])]  # without the marks of second glyphs
+    return e.get("label") or speakers()[re.sub("[\ufe00-\ufe0f]", "", e["speaker"])]  # without the marks of second glyphs
 
 
 # the font draws these with look-alikes (docs/re/text.md); readers and the glossary check get the real characters

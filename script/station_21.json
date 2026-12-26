@@ -86,7 +86,7 @@
  {
   "id": "station_21:012",
   "jp": "[v0]：[n]…フォームがなっていない。[n]手を貸そう。[n]利き目の右目はつむるな。[n]両目を開き、サイト越しにターゲットに[n]集中しろ。[n]体重は両足にかけた方が良い。[n]肘は伸ばしきるな。[n]緊張するな。[n]力が入りすぎてもターゲットには[n]当たらない。",
-  "en": "...Your form is poor. Let me help you. Do not shut your right eye, the dominant one. Keep both eyes open and focus on the target through the sights. It is better to put your weight on both feet. Do not lock your elbows. Do not tense up. Too much force, and you will not hit the target, either.",
+  "en": "...Your form is poor. Let me help you. Do not shut your right eye, the dominant one. Keep both eyes open and focus on the target through the sights. Distribute your weight over both feet. Do not lock your elbows. Relax. If your muscles are too tense, you will miss the target.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -128,14 +128,14 @@
  {
   "id": "station_21:018",
   "jp": "[v0]：[n]拳銃と言うものは、技術と鍛練が必要だ。[n]難しくて当たり前だと思って良い。[n]その―連の動作を3秒以内に[n]済ませるよう練習するんだな。[n]これを身体に馴染ませれば[n]WAPの射撃においても有効だ。",
-  "en": "A handgun demands technique and discipline. You may take it for granted that it is difficult. Practice until you can do that whole sequence within three seconds. Once your body has learned it, it will also help your shooting in a WAP.",
+  "en": "A handgun demands technique and discipline. It is only natural to find it difficult. Practice until you can complete the whole sequence within three seconds. Once it becomes second nature, it will also help your shooting in a WAP.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:019",
   "jp": "レイン：[n]色々アドバイスありがとうございました。[n]以前から、もっと射撃の訓練をしろと[n]言われていたのですが、ようやく[n]やる気になりました。",
-  "en": "Thank you for all the advice. I have been told for a long time that I should do more shooting practice, and now I finally feel motivated to.",
+  "en": "Thank you for all the advice. I have been told for some time that I need more shooting practice. Now I finally feel motivated to train.",
   "box": "station",
   "speaker": "レイン"
  },
@@ -261,14 +261,14 @@
  {
   "id": "station_21:037",
   "jp": "オッドアイ：[n]たまにストレス解消に撃ってますよ。",
-  "en": "I come and shoot now and then to blow off stress.",
+  "en": "I come here now and then to blow off steam.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:038",
   "jp": "[v0]：[n]ほう、…45□径か。[n]オッドアイ、銃を見せてくれ。",
-  "en": "Oh, ...a .45. Oddeye, show me your gun.",
+  "en": "Oh... A .45. Oddeye, show me your gun.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -282,7 +282,7 @@
  {
   "id": "station_21:040",
   "jp": "[v0]：[n]ビンテージ…。[n]コルトM1911A1がベースか。[n]恐ろしいほどチューンを施してあるな。[n]現在でも通用する信頼性が高い銃の―つだ。その完成度の高さは唯―無二。[n]そのコンセプトは近代銃の基礎でもある。",
-  "en": "Vintage... Based on a Colt M1911A1. It has been tuned to a frightening degree. One of the few guns reliable enough to serve even today. Its perfection is unrivaled, and its concept is the foundation of modern firearms.",
+  "en": "Vintage... Based on a Colt M1911A1. It has been tuned to a frightening degree. A highly reliable gun that still holds up today. Its refinement is unrivaled, and its design laid the foundation for modern firearms.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -303,7 +303,7 @@
  {
   "id": "station_21:043",
   "jp": "オッドアイ：[n]でもこだわりたいところなのです…。[n]それにしても隊長詳しいですね。[n]あ、隊長の銃も見せてもらっても[n]良いですか？",
-  "en": "But I WANT to insist on it, sir... You sure know your stuff, though, Captain. Oh, can I see your gun, too?",
+  "en": "But I'm picky about that, sir... You sure know your stuff, though, Captain. Oh, can I see your gun, too?",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -501,7 +501,7 @@
  {
   "id": "station_21:071",
   "jp": "ファルコン：[n]先の奇襲作戦で収集された敵の情報は、[n]上層部に送っておいた。[n]しかし現在、わかっているのは[n]〇.C.U.でもU.S.N.でもない…[n]つまり軍属では無いという事くらいだ。",
-  "en": "The information on the enemy gathered in the recent ambush has been sent to the top brass. At present, however, all we know is that they are neither O.C.U. nor U.S.N... In other words, that they do not belong to any military.",
+  "en": "The information on the enemy gathered in the recent ambush has been sent to high command. At present, however, all we know is that they are neither O.C.U. nor U.S.N... In other words, they do not belong to any military.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -529,7 +529,7 @@
  {
   "id": "station_21:075",
   "jp": "ファルコン：[n]この件については調査中だ。[n]何しろ情報がまるで無いのだ…。[n]奴らがこの基地に目的があるとしたら、[n]今後も狙われる可能性は0では[n]無さそうだが。",
-  "en": "That matter is under investigation. The trouble is, we have no information at all... If they have some objective at this base, the chance that we will be targeted again does not appear to be zero.",
+  "en": "That matter is under investigation. The trouble is, we have no information at all... If they are after something at this base, I cannot rule out another attack.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -564,7 +564,7 @@
  {
   "id": "station_21:080",
   "jp": "[v0]：[n]格納庫の被害と守備隊の状況はわかるか？[n]迎撃しようにも、WAPがすでに[n]破壊されているかもしれん。",
-  "en": "Do you know the damage to the hangars and the state of the garrison? We may wish to intercept, but our WAPs may already have been destroyed.",
+  "en": "How badly were the hangars hit? What is the status of the garrison? Our WAPs may already have been destroyed, making interception impossible.",
   "box": "station",
   "speaker": "[v0]"
  },

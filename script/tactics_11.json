@@ -91,7 +91,7 @@
  {
   "id": "tactics_11:013",
   "jp": "オッドアイ：[n]それにしてもデルタ1の声…。[n]偶然かな…。",
-  "en": "Still, that voice, Delta 1's... Maybe it's just a coincidence...",
+  "en": "Still, Delta 1's voice... Maybe it's just a coincidence...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -194,7 +194,7 @@
  {
   "id": "tactics_11:028",
   "jp": "フェイスレス：[n]こちらデルタ1。[n]脱出ポイントAに到着。[n][v0]隊、敵の増援を[n]こちらでもキャッチした。[n]かなりの数だ。[n]援護は必要か？",
-  "en": "This is Delta 1. We have reached Escape Point A. [v0]'s unit, we have also picked up the enemy reinforcements. There are a great many of them. Do you need cover?",
+  "en": "This is Delta 1. We have reached Escape Point A. [v0]'s unit, we have also detected enemy reinforcements. A sizable force. Do you need cover?",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
@@ -208,7 +208,7 @@
  {
   "id": "tactics_11:030",
   "jp": "フェイスレス：[n]すまん、甘えさせてもらうぞ。[n]しかし、さすが戦争屋だな。[n]手際がいい。",
-  "en": "Sorry. We will take you up on that. Still, that is a professional soldier for you. Efficient work.",
+  "en": "Sorry. We will take you up on that. You mercenaries certainly know your trade. Efficient work.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },

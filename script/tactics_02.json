@@ -2,7 +2,7 @@
  {
   "id": "tactics_02:000",
   "jp": "ファルコン：[n][v0]機がポイントB︀に到着するか、[n]3機とも戦闘不能になった時点で[n]少尉達の負けだ。[n]今後の配属にも影響する重要な演習だ。[n]心してかかってくれ。",
-  "en": "If [v0] reaches Point B, or once all three of you are out of action, you second lieutenants lose. This is an important exercise that will also affect your postings. Give it everything you have.",
+  "en": "If [v0] reaches Point B or all three of your machines are disabled, your side loses, Second Lieutenant. This is an important exercise that will also affect your postings. Give it everything you have.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
@@ -72,7 +72,7 @@
  {
   "id": "tactics_02:010",
   "jp": "[v0]：[n]…セットアップがなってない。[n]アサルト、近距離戦闘なら各火器の[n]特性を理解しろ。[n]無数の銃弾をばら撒き、[n]その衝撃で装甲を削るショットガン。[n]そして単発の威力は小さいが、[n]多弾を撃ちこめるマシンガン。[n]装甲を物理的に燃焼させ、[n]内部機能を破壊する火炎放射器。[n]基本はこの3種類だ。[n]それぞれの装甲の属性にも気を配れ。",
-  "en": "...Your setup is poor. You are an Assault. If you fight at close range, understand the traits of each weapon. The shotgun scatters countless pellets and strips away armor with the impact. The machine gun has little power per shot, but can pour in many rounds. The flamethrower burns the armor itself and destroys the systems inside. These three are the basics. Pay attention to the resistance of each armor as well.",
+  "en": "...Your setup is poor. You are an Assault. If you fight at close range, understand the traits of each weapon. The shotgun scatters countless pellets and strips away armor with the impact. The machine gun has little power per shot, but can pour in many rounds. The flamethrower burns the armor itself and destroys the systems inside. These three are the basics. Pay attention to each armor type's resistance as well.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -86,7 +86,7 @@
  {
   "id": "tactics_02:012",
   "jp": "[v0]：[n]機体の仕様に合わせ、[n]性能を向上させるC〇Mの特性にも[n]注意しろ。",
-  "en": "Watch the traits of your computer as well. It improves performance to match the machine's specifications.",
+  "en": "Consider your computer's features as well. Choose one that enhances performance for your machine's configuration.",
   "box": "tactics",
   "speaker": "[v0]"
  },

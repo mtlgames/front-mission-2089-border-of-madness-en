@@ -9,7 +9,7 @@
  {
   "id": "tactics_37:001",
   "jp": "[v0]：[n]了解…。[n]うっ…。[n]あ、あ…。",
-  "en": "Roger... Urgh... Ah, a...",
+  "en": "Roger... Urgh... Ah... ah...",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -114,7 +114,7 @@
  {
   "id": "tactics_37:016",
   "jp": "チャンプ：[n]逃亡前に…！",
-  "en": "Not before we get 'em...!",
+  "en": "Gotta get 'em first...!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -142,7 +142,7 @@
  {
   "id": "tactics_37:020",
   "jp": "チャンプ：[n]ちっ、取り逃がしちまったか。",
-  "en": "Tch, they got away from us, huh.",
+  "en": "Tch, we let one get away, huh.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -325,7 +325,7 @@
  {
   "id": "tactics_37:046",
   "jp": "ヘパイスト：[n]うむ。[n]隊長も疲労がたまっとるんだろ。[n]基地でゆっくり休むと良い。",
-  "en": "Aye. You've got fatigue piled up too, Captain. Have yourself a good, long rest at the base.",
+  "en": "Aye. You're probably worn out too, Captain. Have yourself a good, long rest at the base.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },

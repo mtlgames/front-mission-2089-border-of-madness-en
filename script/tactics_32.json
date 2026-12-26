@@ -127,7 +127,7 @@
  {
   "id": "tactics_32:018",
   "jp": "グレイ：[n]奴か…。",
-  "en": "So it's that one...",
+  "en": "It's that sniper...",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -177,14 +177,14 @@
  {
   "id": "tactics_32:025",
   "jp": "レイチェル：[n]ここまで来れば…。",
-  "en": "If I've made it this far...",
+  "en": "Now that I've made it here...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:026",
   "jp": "グレイ：[n]ふぅ…。[n]たどり着けたのか。",
-  "en": "Phew... Did she make it there?",
+  "en": "Phew... So she made it.",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -213,14 +213,14 @@
  {
   "id": "tactics_32:030",
   "jp": "デス：[n]ターゲット捕捉不能…。[n]戦線を離脱してしまったようだな。[n]任務は失敗だが、傭兵部隊には[n]死を与えなくてはならない…。",
-  "en": "Unable to acquire target... It appears to have left the front. Mission failed. The mercenary unit, however, must be given death...",
+  "en": "Target lost... Appears to have left the combat zone. Mission failed. I must still deliver death to the mercenaries...",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_32:031",
   "jp": "デス：[n]ターゲットの破壊を確認。[n]任務達成。[n]これで全ては闇の中に。",
-  "en": "Target confirmed destroyed. Mission accomplished. With this, all is buried in darkness.",
+  "en": "Target confirmed destroyed. Mission accomplished. The truth dies with her.",
   "box": "tactics",
   "speaker": "デス"
  },
@@ -401,7 +401,7 @@
  {
   "id": "tactics_32:057",
   "jp": "[v0]：[n]君がどんな目的でここに来たのかは知らん。[n]だが、今ハフマンで起きている事件を[n]取材した唯―の記者だ。[n]…命を大事にな。",
-  "en": "I do not know what purpose brought you here. But you are the only reporter who has covered the incidents now taking place in Huffman. ...Value your life.",
+  "en": "I do not know what brought you here. But you are the only reporter who has covered the incidents now taking place on Huffman. ...Take care of yourself.",
   "box": "tactics",
   "speaker": "[v0]"
  }

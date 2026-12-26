@@ -2,7 +2,7 @@
  {
   "id": "station_57:000",
   "jp": "チャンプ：[n]それにしても奴ら…。[n]人の命を何だと思ってやがる。",
-  "en": "Man, those guys... What the hell do they think a human life is?",
+  "en": "Man, those guys... Do human lives mean a damn thing to 'em?",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -114,7 +114,7 @@
  {
   "id": "station_57:016",
   "jp": "[v0]：[n]そうか。[n]ただここに居るより、彼女なりに[n]仕事をしていたいのだろう。",
-  "en": "I see. Rather than simply being here, she must want to do some work of her own.",
+  "en": "I see. She must want to do her part instead of simply sitting here.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -128,7 +128,7 @@
  {
   "id": "station_57:018",
   "jp": "[v0]：[n]彼女は特にオッドアイと相性が[n]良いようだ。[n]友人として何かしてやりたい気持ちは[n]わかるが、オッドアイには前線での[n]仕事がある。[n]それで十分だろう。",
-  "en": "She seems to get along especially well with you, Oddeye. I understand wanting to do something for her as a friend, but you have your work on the front line. That is quite enough.",
+  "en": "She seems to get along especially well with you, Oddeye. I understand wanting to do something for her as a friend, but you have your work on the front line. You are already doing enough.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -170,7 +170,7 @@
  {
   "id": "station_57:024",
   "jp": "堅物のサム：[n]敵は追い詰められると[n]自爆するんだって？[n]昔、そんなアニメ番組を見た覚えがあるよ。[n]敵もなんか狙ってるのかな？",
-  "en": "So the enemy blows itself up when it's cornered? I recall seeing a cartoon like that, years ago. I wonder if they're after something, too.",
+  "en": "So the enemy blows itself up when it's cornered? I recall seeing a cartoon like that years ago. I wonder if they're going for the same effect.",
   "box": "station",
   "speaker": "堅物のサム"
  },

@@ -30,7 +30,7 @@
  {
   "id": "tactics_46:004",
   "jp": "[v0]：[n]そう簡単に行くとは思えないが。[n]…ロイの機体も確認出来ないな。",
-  "en": "I do not think it will go that easily. ...I cannot confirm Roy's machine, either.",
+  "en": "I do not think it will go that easily. ...I cannot locate Roy's machine, either.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -226,7 +226,7 @@
  {
   "id": "tactics_46:032",
   "jp": "ロイ：[n]すまない、組織崩壊の煽りで[n]情報が錯綜していたようだ。[n]隙を見て奴を抑え込むつもりだが、[n]君らが来るまで待てるかどうか…。",
-  "en": "Sorry. It seems the information got entangled when the organization fell apart. I intend to find an opening and pin him down, but I don't know if I can wait until you get here...",
+  "en": "Sorry. The collapse of the organization seems to have left us with a tangle of conflicting reports. I intend to find an opening and pin him down, but I don't know if I can wait until you get here...",
   "box": "tactics",
   "speaker": "ロイ"
  },

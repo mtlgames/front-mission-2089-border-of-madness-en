@@ -8,7 +8,7 @@
  {
   "id": "station_02:001",
   "jp": "規則だ。",
-  "en": "Discipline.",
+  "en": "Rules.",
   "box": "station"
  },
  {
@@ -28,7 +28,7 @@
  {
   "id": "station_02:004",
   "jp": "レイン：[n]ここに来る前は、[n]「ある部隊で功績を挙げていた」と[n]資料にありましたが、どの様な戦場を[n]経験されてきたのですか？",
-  "en": "Your file says that before coming here, you \"distinguished yourself in a certain unit\". What kind of battlefields have you been through?",
+  "en": "Your file says that before coming here, you \"distinguished yourself in a certain unit\". What sort of combat have you seen?",
   "box": "station",
   "speaker": "レイン"
  },
@@ -70,28 +70,28 @@
  {
   "id": "station_02:010",
   "jp": "[v0]：[n]いや。運だ。[n]どんな屈強なベテラン兵でも、流れ弾を[n]―発食らったら戦死する。[n]戦場を飛び交う無数の弾丸を全て[n]見切れる奴などはいない。[n]流れ弾に当たらないように、テクニックで[n]確率を下げる事は可能だろう。[n]しかし、100%生き残れる保証は[n]どこにもない。",
-  "en": "No. It is luck. Even the toughest veteran dies if he takes a single stray bullet. No one can see through every one of the countless bullets flying across a battlefield. With technique, it may be possible to lower the odds of being hit by one. But nowhere is there a guarantee that you will survive 100% of the time.",
+  "en": "No. It is luck. Even the toughest veteran dies if he takes a single stray bullet. No one can track every one of the countless bullets flying across a battlefield. With skill, one may be able to reduce the chances of being hit by a stray bullet. But there is no guarantee of survival, no matter how skilled you are.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:011",
   "jp": "レイン：[n]最強の兵などいない…。[n]だからWAP操縦のテクニックを磨き、[n]実戦を潜り抜けてきたのですね。",
-  "en": "There's no such thing as the strongest soldier... So that is why you honed your WAP technique and made it through real combat.",
+  "en": "No soldier is invincible... So that's why you honed your WAP piloting skills. That's how you survived in real combat.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:012",
   "jp": "[v0]：[n]規則だ。[n]答えるわけにはいかない。",
-  "en": "Discipline. The rules do not allow me to answer.",
+  "en": "Rules. I am not at liberty to answer.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:013",
   "jp": "レイン：[n]そうですね。[n]申し訳ありません…。[n]任務や規則に忠実だからこそ、[n]戦場を生き延びられた[n]という事なのですね。",
-  "en": "You're right. I apologize... So you survived the battlefield precisely because you are faithful to your missions and the rules.",
+  "en": "You're right. I apologize... So it was your strict adherence to your orders and the rules that kept you alive on the battlefield.",
   "box": "station",
   "speaker": "レイン"
  },
@@ -203,7 +203,7 @@
  {
   "id": "station_02:029",
   "jp": "ファルコン：[n]3機の小隊だ。[n]実戦の雰囲気を掴ませるため、[n]実弾を装填した火器を装備させてある。[n]今回は、下士官機を攻撃不能にしつつ、[n]ポイントB︀に到着すれば君の勝利と[n]いうことになる。",
-  "en": "A platoon of three. To give them a feel for real combat, I have had them equipped with firearms loaded with live rounds. This time, you win if you reach Point B while leaving the officers' machines unable to attack.",
+  "en": "A platoon of three. To give them a feel for real combat, I have had their weapons loaded with live rounds. This time, you win if you reach Point B, disabling the junior officers' machines as you go.",
   "box": "station",
   "speaker": "ファルコン"
  },

@@ -58,7 +58,7 @@
  {
   "id": "station_52:008",
   "jp": "グレイ：[n]部隊章も、陣営も[n]マーキングしていない機体…。[n]特殊部隊の類かと思ってたんですが、[n]あの練度からすると、[n]そうは思えないんですね。[n]しかし、あの数…。",
-  "en": "Machines with no unit insignia and no markings to show which side they're on... I figured they were some kind of special forces, but going by their level of training, I can't see it. And then there's the sheer number of them...",
+  "en": "Machines with no unit insignia and no markings to show which side they're on... I figured they were some kind of special forces, but they're too disciplined for that. And then there's the sheer number of them...",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -130,7 +130,7 @@
  {
   "id": "station_52:018",
   "jp": "賭け事好きのディーン：[n]ロイ調査官、本当は君らと[n]出撃したくてたまらないんだ。[n]現場で働きたくて実行部隊を[n]志願した人だからね。[n]また格納庫に新製品が入ったのも[n]調査官の発注なんだけど…[n]ときどきキルハウスで試し撃ちとか[n]してるらしいよ。",
-  "en": "Investigator Roy's actually itching to sortie with you guys. After all, he's the one who volunteered for the action unit because he wanted to work in the field. There's new merchandise in the Hangar again, and that was his order, too... I hear he even does some test firing in the kill house now and then.",
+  "en": "Investigator Roy's actually itching to sortie with you guys. He volunteered for a combat unit because he wanted to be out in the field. That new gear in the Hangar was his order, too... I hear he even tries it out in the kill house now and then.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },

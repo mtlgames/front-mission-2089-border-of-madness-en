@@ -37,7 +37,7 @@
  {
   "id": "station_39:005",
   "jp": "[v0]：[n]…。[n]傭兵間では起こりやすいトラブルの[n]―つだ。[n]ゆえに傭兵間のコミュニケーションは[n]最低限に。[n]過去や、志願の動機を詮索しあわないと[n]暗黙の了解になっている。",
-  "en": "... It is a kind of trouble that happens easily among mercenaries. That is why we keep communication between us to a minimum. It is an unspoken rule that we do not pry into each other's pasts or reasons for volunteering.",
+  "en": "... It is a common problem among mercenaries. That is why we keep communication between us to a minimum. It is an unspoken rule that we do not pry into each other's pasts or reasons for volunteering.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -342,7 +342,7 @@
  {
   "id": "station_39:048",
   "jp": "汗かきのスレッシュ：[n]ランサーが黒色の部隊だったとは…。[n]彼にはいろいろ世話になったんだ…。",
-  "en": "So Lancer was in the black unit... He did a lot for me, you know...",
+  "en": "So Lancer's with the black unit... He did a lot for me, you know...",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
@@ -391,7 +391,7 @@
  {
   "id": "station_39:055",
   "jp": "ファルコン：[n]現在は作戦準備中のようだ。[n]その前に、本作戦用に、[n]対ヴァンパイアズ戦に対応した[n]特殊パーツの開発を依頼していた。[n]今回はその試作パーツのテストを[n]行って欲しい。",
-  "en": "It seems he is still preparing the operation. In the meantime, we had commissioned special parts designed for fighting the Vampires, to be used in this operation. This time, I want you to test the prototypes of those parts.",
+  "en": "It seems he is still preparing the operation. We commissioned special parts for use against the Vampires in that operation. Before we proceed, I want you to test the prototypes.",
   "box": "station",
   "speaker": "ファルコン"
  },

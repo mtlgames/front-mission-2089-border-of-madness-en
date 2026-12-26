@@ -16,7 +16,7 @@
  {
   "id": "station_16:002",
   "jp": "レイン：[n]さっき、アルケミストに前隊の話を[n]聞かれました。[n]珍しいですね…。",
-  "en": "Alchemist asked me about your previous unit just now. That's unusual for him...",
+  "en": "Alchemist just asked me about the previous unit. That's unusual for him...",
   "box": "station",
   "speaker": "レイン"
  },
@@ -198,14 +198,14 @@
  {
   "id": "station_16:028",
   "jp": "[v0]：[n]陸揚げ作業の守備が我々の任務か？",
-  "en": "Then our mission is to guard the unloading work?",
+  "en": "Then our mission is to guard the unloading operation?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:029",
   "jp": "ファルコン：[n]そうだ。[n]パーツを積んだ輸送車輌がエリア外に[n]脱出するまで護衛してくれ。[n]彼らが全滅することは許されない。",
-  "en": "That's right. Escort the transport vehicles carrying the parts until they get out of the area. We cannot allow them to be wiped out.",
+  "en": "That's right. Escort the transports carrying the parts until they get out of the area. We cannot allow them to be wiped out.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -226,14 +226,14 @@
  {
   "id": "station_16:032",
   "jp": "[v0]：[n]陽動の可能性も想定できるな。",
-  "en": "We can also assume the possibility of a diversion.",
+  "en": "We must also consider the possibility of a diversion.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:033",
   "jp": "ファルコン：[n]うむ。[n]…それと、正体不明の大型WAPも[n]観測されている。[n]正確な情報ではないが警戒しておいた方が[n]よさそうだ。",
-  "en": "Yes. ...One more thing. A large WAP of unknown origin has also been observed. The information is not precise, but you would do well to be on your guard.",
+  "en": "Yes. ...One more thing. An unidentified heavy WAP has also been observed. The information is not precise, but you would do well to be on your guard.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -247,7 +247,7 @@
  {
   "id": "station_16:035",
   "jp": "ファルコン：[n]輸送車輌がエリア外に脱出するまで[n]護衛してくれ。[n]彼らが全滅することは許されない。",
-  "en": "Escort the transport vehicles until they get out of the area. We cannot allow them to be wiped out.",
+  "en": "Escort the transports until they get out of the area. We cannot allow them to be wiped out.",
   "box": "station",
   "speaker": "ファルコン"
  }

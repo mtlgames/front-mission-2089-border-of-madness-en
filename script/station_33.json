@@ -9,7 +9,7 @@
  {
   "id": "station_33:001",
   "jp": "[v0]：[n]ハフマンでは珍しい話では無い。[n]傭兵である我々は気にする事も無いだろう。",
-  "en": "That is not unusual in Huffman. We are mercenaries. It need not concern us.",
+  "en": "That is not unusual on Huffman. We are mercenaries. It need not concern us.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -23,7 +23,7 @@
  {
   "id": "station_33:003",
   "jp": "[v0]：[n]ハフマンでの傭兵は、領土の国境維持に[n]貢献している。[n]しかし、それを崩すまでの力は[n]与えられていない。[n]その力の準備のための盾に過ぎん。",
-  "en": "In Huffman, mercenaries help to maintain the borders of the territory. However, we have not been given the strength to break that balance. We are merely a shield while that strength is being prepared.",
+  "en": "On Huffman, mercenaries help hold the border. But we are not given enough power to upset the balance. We are merely a shield while the army builds up its strength.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -37,7 +37,7 @@
  {
   "id": "station_33:005",
   "jp": "[v0]：[n]真意はわからんが、誰もが推測できる[n]範囲と言う事だ。[n]我々に居場所が無くなれば、ハフマンを[n]離れるだけの話だ。[n]きな臭い場所は幾らでもある。",
-  "en": "I do not know their true intentions, but it is within the range of what anyone could guess. If there is no longer a place for us, we simply leave Huffman. There is no shortage of places that smell of gunpowder.",
+  "en": "I cannot say what they intend, but anyone could draw that conclusion. If there is no place for us here, we will simply leave Huffman. There are plenty of other places where war is brewing.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -173,7 +173,7 @@
  {
   "id": "station_33:024",
   "jp": "チャンプ：[n]オッドアイは俺を知らないとして…。[n]レインめ！[n]っつーか、みんな俺を誰だと[n]思ってやがるんだ？[n]俺様はなぁっ！[n]異種格闘技三冠を征しベルトを[n]統合した初代王者！[n]しかも12回防衛記録を持った偉大なるっ！",
-  "en": "Okay, Oddeye, you don't know who I am, but... Damn that Rain! Heck, who do you all think I am!? I'm the great Champ! I took the triple crown of mixed martial arts and unified the belts, the first champion ever! With a record twelve title defenses, the one, the only, the mighty--",
+  "en": "Okay, Oddeye, you don't know me, but... Damn that Rain! Just who the hell do you all think I am!? I won the triple crown in mixed martial arts! First champ ever to unify the belts! A record twelve title defenses! I'm the one, the only, the mighty--",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -216,7 +216,7 @@
  {
   "id": "station_33:030",
   "jp": "オッドアイ：[n]隊長にダメ出しされたので、[n]もうちょっと短い名前考えておきます。",
-  "en": "The captain shot it down, so I'll think up a shorter name for you.",
+  "en": "The captain shot it down, so I'll think up a shorter name for Champ.",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -301,7 +301,7 @@
  {
   "id": "station_33:042",
   "jp": "[v0]：[n]了解。[n]耐貫通装甲が必須のようだな。[n]準備が整い次第出撃する。",
-  "en": "Understood. Pierce-resistant armor will be essential, it seems. We will sortie as soon as we are ready.",
+  "en": "Mission understood. It seems we will need Pierce-Resistant armor. We will move out as soon as we are ready.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -316,7 +316,7 @@
  {
   "id": "station_33:044",
   "jp": "僕らが身を挺して守った情報は、[n]レイチェルとともに本国に送られた。[n][n]ハフマン島で、今起きている事件。[n]暗躍する黒色の部隊。[n]見え隠れする背後の組織。[n]そして隊長の言っていたレイチェルが[n]本当に探していたもの。[n]これらが公に発表されれば、事件の[n]肥大化を未然に防ぐことも[n]できたかもしれない。[n][n]しかし、レイチェルがニュースを[n]公表することはなかった…。",
-  "en": "The information we'd protected with our own bodies was sent back home along with Rachel.[n][n]The incidents happening now on Huffman Island. The black unit operating in the shadows. The organization we kept glimpsing behind it. And the thing the captain said Rachel had really been looking for. If all of that had been made public, maybe we could've kept the whole affair from swelling any further.[n][n]But Rachel's news never came out...",
+  "en": "The information we'd risked our lives to protect went back home with Rachel.[n][n]What was happening on Huffman Island. The black unit operating in the shadows. The glimpses we'd caught of the organization behind it. And what Rachel had really come for, something even the captain said he didn't know. If all of that had been made public, maybe we could've kept things from getting out of hand.[n][n]But Rachel's story never aired...",
   "box": "station"
  }
 ]

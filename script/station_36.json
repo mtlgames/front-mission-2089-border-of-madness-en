@@ -87,7 +87,7 @@
  {
   "id": "station_36:012",
   "jp": "オッドアイ：[n]デビットが消息を絶った数日後、[n]軍のデータベースを調べたんです。[n]数日で不自然な死亡記録が書き込まれ、[n]さらには個人データそのものが[n]消失していきました。",
-  "en": "A few days after David disappeared, I looked through the military's database. Within days, an unnatural death record had been entered, and then his personal data itself started vanishing.",
+  "en": "A few days after David disappeared, I checked the military database. Within days, a suspicious entry listed him as dead, and then even his personal data started disappearing.",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -122,21 +122,21 @@
  {
   "id": "station_36:017",
   "jp": "[v0]：[n]彼は特殊部隊の中でもエリート部隊の[n]隊長だ。[n]全てを捨てて任務を遂行する覚悟を[n]していたはずだ。[n]しかし、戦場で君に再会し、[n]言葉をもらえた。[n]それだけで人として幸せだったはずだ。",
-  "en": "He is the captain of a unit that is elite even among the special forces. He must have been prepared to give up everything to carry out his mission. But he met you again on the battlefield, and you had words for him. That alone must have made him happy, as a human being.",
+  "en": "He commands an elite unit even by special forces standards. He must have been prepared to give up everything to carry out his mission. But he saw you again on the battlefield, and you spoke to him. He is still human. That alone must have made him happy.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:018",
   "jp": "オッドアイ：[n]特殊部隊はあの人の目標でも[n]あったんです。[n]昔のわたしも―緒に応援していました…。[n]でも、あの―言でしか言えず…。[n]それなのに…。[n]幸せだったんでしょうか…。[n]生きていてくれてよかったと、[n]おかえりなさいって言って[n]あげたかったはずなのに…。",
-  "en": "The special forces were his dream, too. Back then, I was cheering him on... But that one thing was all I could say to him... And even so... Was he really happy, I wonder... I should have wanted to tell him I was glad he was alive. I should have wanted to say \"Welcome back\"...",
+  "en": "Joining the special forces was his dream, too. Back then, I was cheering him on... But all I could manage was that one remark... Even after that... Was he really happy, I wonder... All I wanted was to tell him how glad I was he was alive. To say \"Welcome back\"...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:019",
   "jp": "[v0]：[n]もう―度会った時に、言えば良い。[n]想いは伝わるはずだ。",
-  "en": "You can say it when you meet him again. Your feelings will reach him.",
+  "en": "You can say it when you meet him again. He will understand how you feel.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -164,13 +164,13 @@
  {
   "id": "station_36:023",
   "jp": "残念だが、あの身体じゃもう[n]お前を抱く事なんかできそうにないわ。[n]…ほとんどの奴が途中で死んじまったが、[n]隊長らしき奴は、しぶとかったぞ。",
-  "en": "Too bad, but with that body of his, he won't be holding you in his arms anymore. ...Most of 'em croaked partway through, but the one who looked like their captain, he was a tough one.",
+  "en": "Too bad. In the shape he's in, he won't be takin' you to bed anymore. ...Most of 'em croaked partway through, but the one who looked like their captain, he was a tough one.",
   "box": "station"
  },
  {
   "id": "station_36:024",
   "jp": "[v0]：[n]そうだ。[n]あのパイロットは異常な性格の[n]持ち主だったが、死んだとは[n]言っていない。[n]現にあの場所で遺体を[n]確認出来なかったしな。",
-  "en": "Yes. That pilot had an abnormal personality, but he never said that Faceless was dead. And in fact, we could not find his body there.",
+  "en": "Yes. That pilot was clearly disturbed, but he never said that Faceless was dead. And we could not find his body there.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -198,7 +198,7 @@
  {
   "id": "station_36:028",
   "jp": "[v0]：[n]…内容は把握した。[n]しかしオッドアイ、これは君宛ての手紙だ。[n]君が持っていたほうがいい。",
-  "en": "...I have grasped the contents. But Oddeye, this letter is addressed to you. You should be the one to keep it.",
+  "en": "...I understand what it says. But Oddeye, this letter is addressed to you. You should be the one to keep it.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -219,7 +219,7 @@
  {
   "id": "station_36:031",
   "jp": "オッドアイ：[n]…出撃、了解です。",
-  "en": "...Sortie, understood.",
+  "en": "...Roger. Moving out.",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -233,7 +233,7 @@
  {
   "id": "station_36:033",
   "jp": "陰気なガブリエル：[n]…オッドアイ…声をかけるべきか…[n]遠慮するべきか…",
-  "en": "...Oddeye... Should I talk to her... or leave her be...",
+  "en": "...Oddeye... Talk to her... or hang back...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
@@ -303,7 +303,7 @@
  {
   "id": "station_36:043",
   "jp": "[v0]：[n]ヘパイスト…鍛冶の神か。[n]任務さえこなせば、性格のクセなど[n]どうでもいいことだ。[n]了解した。[n]直ちに出撃する。",
-  "en": "Hephaestus... The god of the forge. As long as he carries out his missions, his quirks do not matter. Understood. We will move out at once.",
+  "en": "Hephaestus... The god of the forge. As long as he carries out his missions, his quirks do not matter. Mission understood. Moving out.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -317,19 +317,19 @@
  {
   "id": "station_36:045",
   "jp": "フェイスレスの手記[n]〇.C.U.独立傭兵部隊[v0]隊、[n]WAPパイロット、オッドアイ。[n]いや、親愛なるケイト･S･北条へ。[n][n]私は軍の内務調査任務のため、[n]記録上死亡したことにして、姿を隠した。[n]任務が終わった時、[n]事情を打ち明けようとしたが、今度は[n]君が除隊して姿をくらましていた。[n]君の友人のヒナタから、[n]「ケイトがひどく傷心していた」と[n]さんざん聞かされたよ。[n][n]その後デルタに入隊した私は、[n]仕事に没頭した。[n]君を捜そうとも考えたが、[n]どうやって君に謝れば良いのか…[n]そう考えているうちに月日が[n]経ってしまった。[n]まさか君がハフマンで、傭兵を[n]やっていたとは。[n]しかし、死ぬ前にまた会うことが[n]出来て良かった。",
-  "en": "Faceless's Note[n]To Oddeye, WAP pilot of [v0]'s unit, an independent O.C.U. mercenary unit. No. To my dear Kate S. Hojo.[n][n]For an internal investigation in the military, I had myself recorded as dead and went into hiding. When the mission was over, I meant to tell you everything, but by then you had left the service and disappeared. Your friend Hinata told me again and again how \"Kate was terribly heartbroken.\"[n][n]After that I joined Delta and buried myself in my work. I thought of searching for you, but I did not know how I could ever apologize... While I went on thinking about it, the months and years slipped by. I never imagined that you were on Huffman, working as a mercenary. But I am glad that I could see you again before I died.",
+  "en": "Faceless's Note[n]To Oddeye, WAP pilot of [v0]'s unit, an independent O.C.U. mercenary unit. No. To my dear Kate S. Hojo.[n][n]For an internal investigation in the military, I had myself recorded as dead and went into hiding. When the mission was over, I meant to tell you everything, but by then you had left the service and disappeared. Your friend Hinata must have told me a hundred times, \"Kate was heartbroken.\"[n][n]After that I joined Delta and buried myself in my work. I thought of searching for you, but I did not know how I could ever apologize... While I went on thinking about it, the months and years slipped by. I never imagined that you were on Huffman, working as a mercenary. But I am glad I got to see you again before I die.",
   "box": "station"
  },
  {
   "id": "station_36:046",
   "jp": "君がこの手記を見ることがあったら、[n]既に私はこの世に居ないだろう。[n]この作戦で、私の得た情報を書き残そう。[n]この情報のほとんどは親友ロイから[n]得たものだ。[n]彼に会う事があったら、[n]礼を言っていたと伝えて欲しい。[n]黒い部隊はサカタインダストリィ[n]私設傭兵部隊ヴァンパイアズ。[n]部隊の目的は優秀な[n]WAPパイロットを集める事。[n]主にWAP傭兵を敵前逃亡と[n]見せかけ捕獲する。[n]部隊の背後では、捕獲した傭兵に[n]なんらかの生体実験を施し、それを元に[n]次世代兵器の開発を行っている疑いがある。[n]もっとも傭兵達は、それ以上の話は[n]知らされていないようだ。[n][n]しかし、我々の情報でさえ[n]漏洩していたと言う事は、[n]軍上層部からの力添えがあると思う。[n]証拠は無いが、我々の想像以上に[n]強力な組織と言える。",
-  "en": "If you are reading this note, I am most likely no longer in this world. I will write down the information I gained in this operation. Most of it came from my best friend, Roy. If you ever meet him, please tell him that I thanked him. The black unit is the Vampires, a private mercenary unit of Sakata Industries. Its purpose is to collect skilled WAP pilots. Its main method is to capture WAP mercenaries and make it look as if they deserted in the face of the enemy. Behind the unit, someone is suspected of performing biological experiments of some kind on the captured mercenaries and using the results to develop next-generation weapons. The unit's own mercenaries, however, do not seem to have been told any more than that.[n][n]But if even our information was being leaked, I believe they have help from the military's top brass. I have no proof, but this organization is more powerful than we imagined.",
+  "en": "If you are reading this note, I am most likely no longer in this world. I will write down the information I gained in this operation. Most of it came from my best friend, Roy. If you ever meet him, please tell him how grateful I was. The black unit is the Vampires, a private mercenary unit of Sakata Industries. Its purpose is to collect skilled WAP pilots. Its main method is to capture WAP mercenaries and make it look as if they deserted in the face of the enemy. I suspect the people behind the unit are conducting some kind of biological experiments on the captured mercenaries and using the results to develop next-generation weapons. The unit's own mercenaries, however, do not seem to have been told any more than that.[n][n]But if even our information was being leaked, I believe they have help from the military's top brass. I have no proof, but this organization is more powerful than we imagined.",
   "box": "station"
  },
  {
   "id": "station_36:047",
   "jp": "ケイト、こんな狂気の事件で[n]君を失いたくは無い。[n]君がアキバで買い物をしている時の[n]表情が大好きだった。[n]最後のわがままだ。[n]傭兵を辞め、国に帰ってくれ。[n]約束を守れなくてすまない。[n][n]ケイト愛している。",
-  "en": "Kate, I do not want to lose you to this insane affair. I loved the look on your face when you were shopping in Akihabara. This is my last selfish request. Quit being a mercenary and go home to your country. I am sorry that I could not keep our promise.[n][n]Kate, I love you.",
+  "en": "Kate, I do not want to lose you to this madness. I loved the look on your face when you were shopping in Akihabara. This is my last selfish request. Please, give up mercenary work and go home. I am sorry that I could not keep our promise.[n][n]Kate, I love you.",
   "box": "station"
  }
 ]

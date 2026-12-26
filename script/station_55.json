@@ -80,7 +80,7 @@
  {
   "id": "station_55:011",
   "jp": "[v0]：[n]彼らがヴァンパイアズの拠点を[n]墜としたらしい。",
-  "en": "It seems they are the ones who took down the Vampires base.",
+  "en": "It seems they are the ones who took down the Vampires' main base.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -241,7 +241,7 @@
  {
   "id": "station_55:034",
   "jp": "アイシャ：[n]しばらくここで厄介になります。[n]みなさんよろしくおねがいしますね。",
-  "en": "I'll be imposing on you here for a while. I'm looking forward to it, everyone.",
+  "en": "I'll be staying here for a while. Thanks for having me, everyone!",
   "box": "station",
   "speaker": "アイシャ"
  },
@@ -276,7 +276,7 @@
  {
   "id": "station_55:039",
   "jp": "アイシャ：[n]しばらくここで厄介になります。[n]みなさんよろしくおねがいしますね。",
-  "en": "I'll be imposing on you here for a while. I'm looking forward to it, everyone.",
+  "en": "I'll be staying here for a while. Thanks for having me, everyone!",
   "box": "station",
   "speaker": "アイシャ",
   "dup": "station_55:034"
@@ -305,7 +305,7 @@
  {
   "id": "station_55:043",
   "jp": "物知り顔のジョン：[n]なぜ君達が集められたのか…[n]そもそもヴァンパイアズを倒すため[n]だったのかも知れないな。[n]つまり彼らの証拠を消すために、[n]わざわざ集められたのかも[n]しれないということだ。",
-  "en": "The reason you were all brought together... Maybe it was to take down the Vampires in the first place. In other words, someone may have gone to the trouble of gathering you to get rid of the evidence of what they were.",
+  "en": "Why were you all brought together...? Maybe the plan all along was for you to take down the Vampires. In other words, someone may have gone to all that trouble just to erase every trace of them.",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
@@ -368,7 +368,7 @@
  {
   "id": "station_55:052",
   "jp": "ロイ：[n]正確には行方不明だ。[n]しかし拠点崩壊後、物的証拠が[n]何―つ残っていない。[n]もし生存しているとしたら、[n]あのリッチよりも厄介な相手であると[n]言うことは間違いない。",
-  "en": "Strictly speaking, whereabouts unknown. But after the base fell, not one piece of physical evidence was left behind. If this one is still alive, we are without question dealing with someone even more troublesome than that Lich.",
+  "en": "Strictly speaking, that Number is missing. But after the base fell, there wasn't a shred of physical evidence left. If that pilot is still alive, there's no doubt we're dealing with someone even more troublesome than Lich.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -410,7 +410,7 @@
  {
   "id": "station_55:058",
   "jp": "ロイ：[n]確かに。[n]だが手がかりが残っている可能性が[n]ある以上、調査しないわけにもいくまい。[n]ただし、敵が出現した場合、君達の[n]部隊以外、まともに戦える奴らがいない。[n]そういうことだ。",
-  "en": "True. But as long as there may be a clue left, we can hardly not investigate. However, should the enemy appear, there is no one but your squad who can put up a decent fight. That is how things stand.",
+  "en": "True. But if there is any chance a clue remains, we have to investigate. However, should the enemy appear, only your squad can put up a decent fight. That is how things stand.",
   "box": "station",
   "speaker": "ロイ"
  },

@@ -121,7 +121,7 @@
  {
   "id": "station_54:017",
   "jp": "チャンプ：[n]ほう、あの時の別働隊と―緒か。[n]どんな奴らだろうな。[n]すぐに準備しておくぜ！",
-  "en": "Ho, so we're with that other team from back then? Wonder what kinda guys they are. I'll be ready in no time!",
+  "en": "Oh, so we're with that other team from back then? Wonder what kinda guys they are. I'll be ready in no time!",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -142,7 +142,7 @@
  {
   "id": "station_54:020",
   "jp": "グレイ：[n]僕もそれほど演技とかは[n]得意じゃないんですよね。[n]隊長、次もあるようなら頑張ってください…。",
-  "en": "I'm not all that good at acting myself, you see. If there's a next time, Captain, please do your best...",
+  "en": "I'm not much of an actor myself. Good luck if there's a next time, Captain...",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -163,14 +163,14 @@
  {
   "id": "station_54:023",
   "jp": "賭け事好きのディーン：[n]アイシャの救出頑張ってくれよ。[n]俺の2000H$がかかってるんだ。",
-  "en": "Do your best rescuing Aisha, will ya? I've got 2000 H$ riding on it.",
+  "en": "You guys better get Aisha outta there! I've got 2000 H$ riding on it.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_54:024",
   "jp": "物知り顔のジョン：[n]君以外の隊員の過去も調べたが、[n]これといって敵に狙われる要因は[n]無かった…。[n]ただ、君達は意図的に集められた[n]形跡があるな。[n]特に君とオッドアイ、チャンプは、[n]別な傭兵基地に送られるところを、[n]直前で変更されていたよ。",
-  "en": "I looked into the pasts of your team members too, but I found no particular reason for the enemy to target them... However, there are signs that you were all brought together on purpose. You, Oddeye and Champ in particular were about to be sent to other mercenary bases when it was changed at the last minute.",
+  "en": "I looked into the pasts of your other squad members, too, but I found no particular reason for the enemy to target them... Still, it looks like someone brought you all together on purpose. You, Oddeye and Champ were due to go to other mercenary bases until your orders were changed at the last minute.",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
@@ -298,7 +298,7 @@
  {
   "id": "station_54:042",
   "jp": "チャンプ：[n]ほう、あの時の別働隊と―緒か。[n]どんな奴らだろうな。[n]すぐに準備しておくぜ！",
-  "en": "Ho, so we're with that other team from back then? Wonder what kinda guys they are. I'll be ready in no time!",
+  "en": "Oh, so we're with that other team from back then? Wonder what kinda guys they are. I'll be ready in no time!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_54:017"
@@ -322,7 +322,7 @@
  {
   "id": "station_54:045",
   "jp": "グレイ：[n]僕もそれほど演技とかは[n]得意じゃないんですよね。[n]隊長、次もあるようなら頑張ってください…。",
-  "en": "I'm not all that good at acting myself, you see. If there's a next time, Captain, please do your best...",
+  "en": "I'm not much of an actor myself. Good luck if there's a next time, Captain...",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_54:020"
@@ -353,7 +353,7 @@
  {
   "id": "station_54:049",
   "jp": "物知り顔のジョン：[n]君以外の隊員の過去も調べたが、[n]これといって敵に狙われる要因は[n]無かった…。[n]ただ、君達は意図的に集められた[n]形跡があるな。[n]特に君とオッドアイ、チャンプは、[n]別な傭兵基地に送られるところを、[n]直前で変更されていたよ。",
-  "en": "I looked into the pasts of your team members too, but I found no particular reason for the enemy to target them... However, there are signs that you were all brought together on purpose. You, Oddeye and Champ in particular were about to be sent to other mercenary bases when it was changed at the last minute.",
+  "en": "I looked into the pasts of your other squad members, too, but I found no particular reason for the enemy to target them... Still, it looks like someone brought you all together on purpose. You, Oddeye and Champ were due to go to other mercenary bases until your orders were changed at the last minute.",
   "box": "station",
   "speaker": "物知り顔のジョン",
   "dup": "station_54:024"
@@ -389,7 +389,7 @@
  {
   "id": "station_54:054",
   "jp": "ロイ：[n]以前、ヴァンパイアズの拠点を[n]墜とした部隊と言えば、[n]腕は信用してもらえるかな？[n]彼らの機体識別信号を君達の[n]WAPに転送させる。[n]同士討ちは無いはずだ。[n]何としてもドクターアイシャを[n]奪還して欲しい。",
-  "en": "If I tell you that this is the unit that once took down a Vampires base, will you trust their skill? I will have their identification signals transferred to your WAPs, so there should be no friendly fire. Whatever it takes, I want you to get Dr. Aisha back.",
+  "en": "If I tell you this is the unit that took down the Vampires' main base, will you trust their skill? I will have their identification signals transferred to your WAPs, so there should be no friendly fire. Whatever it takes, I want you to get Dr. Aisha back.",
   "box": "station",
   "speaker": "ロイ"
  },
