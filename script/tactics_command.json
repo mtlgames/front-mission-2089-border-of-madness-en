@@ -1,0 +1,874 @@
+[
+ {
+  "id": "tactics_command:000",
+  "jp": "移動",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:001",
+  "jp": "移動を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:002",
+  "jp": "攻撃",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:003",
+  "jp": "攻撃を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:004",
+  "jp": "アイテム",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:005",
+  "jp": "アイテムを使用します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:006",
+  "jp": "終了",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:007",
+  "jp": "行動を終了します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:008",
+  "jp": "リンク攻撃",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:009",
+  "jp": "リンク攻撃を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:010",
+  "jp": "修理",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:011",
+  "jp": "ＨＰを回復させます。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:012",
+  "jp": "補給",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:013",
+  "jp": "弾薬の補給を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:014",
+  "jp": "[e801]の[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]い　︀",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:015",
+  "jp": "[e801]し[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]ン",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:016",
+  "jp": "[e801]な[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]１",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:017",
+  "jp": "[e801]ー[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]て",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:018",
+  "jp": "[e801]か[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]で",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:019",
+  "jp": "[e801]イ[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]、",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:020",
+  "jp": "[e801]ー",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:021",
+  "jp": "[e801]か",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:022",
+  "jp": "体当たり",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:023",
+  "jp": "体当たり：格[n]自分と敵、双方にダメージを与える[n]体当たり攻撃を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:024",
+  "jp": "なし",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:025",
+  "jp": "∞",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:026",
+  "jp": "防御",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:027",
+  "jp": "防御を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:028",
+  "jp": "キャンセル",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:029",
+  "jp": "キャンセル",
+  "en": "",
+  "box": "tactics_command",
+  "dup": "tactics_command:028"
+ },
+ {
+  "id": "tactics_command:030",
+  "jp": "フェイズエンド",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:031",
+  "jp": "自軍の行動を終了します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:032",
+  "jp": "コンフィグ",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:033",
+  "jp": "ゲーム設定を変更します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:034",
+  "jp": "ゲームの中断",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:035",
+  "jp": "これまでの記録をセーブし[n]ゲームを中断します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:036",
+  "jp": "中断データが存在します。[n]上書きしてもよろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:037",
+  "jp": "中断データが破損しています。[n]上書きしてもよろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:038",
+  "jp": "セーブ中[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:039",
+  "jp": "セーブ中･[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:040",
+  "jp": "セーブ中･･[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:041",
+  "jp": "セーブ中･･･[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:042",
+  "jp": "データをセーブしました。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:043",
+  "jp": "B︀o︀d︀y︀",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:044",
+  "jp": "胴体パーツを対象とします。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:045",
+  "jp": "Ar︀m︀ｰL",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:046",
+  "jp": "左腕パーツを対象とします。[e801]　",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:047",
+  "jp": "Ar︀m︀ｰR",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:048",
+  "jp": "右腕パーツを対象とします。[e801]。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:049",
+  "jp": "Le︀g︀s︀",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:050",
+  "jp": "脚部パーツを対象とします。[e801]：",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:051",
+  "jp": "[n]修復できません。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:052",
+  "jp": "[e804]の[c7]⚠[c6]Wa︀r︀n︀i︀n︀g︀！！[n][e805]ー[c9]対象者が範囲内にいません。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:053",
+  "jp": "[e801]でを[n]どの機体に使用しますか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:054",
+  "jp": "パーツを入手しました。[n][e801]で",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:055",
+  "jp": "はい",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:056",
+  "jp": "いいえ",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:057",
+  "jp": "選択対象にアイテムを使用します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:058",
+  "jp": "自軍の行動を終了します。",
+  "en": "",
+  "box": "tactics_command",
+  "dup": "tactics_command:031"
+ },
+ {
+  "id": "tactics_command:058b",
+  "jp": "ＭＳＧ_ＳＬＧ_ＳYＳＴＥＭ_ＰＨＡＳＥ_ＥＮD_ＳＥＬＥＣＴ_Y_Ｈ",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:059",
+  "jp": "自軍の行動終了をキャンセルします。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:060",
+  "jp": "これまでの記録をセーブし[n]ゲームを中断します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:061",
+  "jp": "[e804]の[c8]⚠[c7]Ⅰn︀f︀o︀r︀m︀a︀t︀i︀o︀n︀[c9][n][e805]ー状態異常の為、行動できません。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:062",
+  "jp": "移動範囲の表示",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:063",
+  "jp": "移動範囲を表示します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:064",
+  "jp": "ＳＴＵＮ　︀Ｌv１",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:065",
+  "jp": "DＯＵBＬＥ　︀Ｌv１",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:066",
+  "jp": "FｌＲＳＴ　︀Ｌv１",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:067",
+  "jp": "DＵＥＬ　︀Ｌv１",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:068",
+  "jp": "ＳW︀ｌＴＣＨ　︀Ｌv１",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:069",
+  "jp": "ＳＰＥＥD　︀Ｌv１",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:070",
+  "jp": "ＧＵｌDＥ　︀Ｌv１",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:071",
+  "jp": "ＬｌＮK",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:072",
+  "jp": "スタン　︀Ｌv１：格[n]攻撃対象ユニットをスタン状態にします。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:073",
+  "jp": "ダブル　︀Ｌv１：格[n]両手が格闘武器の場合、２回攻撃します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:074",
+  "jp": "ファースト　︀Ｌv１：格[n]先制攻撃を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:075",
+  "jp": "デュエル　︀Ｌv１：近[n]敵部位パーツを狙うことができます。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:076",
+  "jp": "スイッチ　︀Ｌv１：近[n]両手が近距離武器の場合、[n]２回攻撃できます。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:077",
+  "jp": "スピード　︀Ｌv１：近[n]複数回攻撃武器の攻撃回数を増加します。[n]攻撃回数　︀＋１",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:078",
+  "jp": "ガイド　︀Ｌv１：遠[n]敵部位パーツを狙うことができます。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:079",
+  "jp": "リンク攻撃：特[n]攻撃対象ユニットへ[n]仲間と同時攻撃を行います。[n]",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:080",
+  "jp": "ＳＴＵＮ　︀Ｌv２",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:081",
+  "jp": "DＯＵBＬＥ　︀Ｌv２",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:082",
+  "jp": "FｌＲＳＴ　︀Ｌv２",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:083",
+  "jp": "DＵＥＬ　︀Ｌv２",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:084",
+  "jp": "ＳW︀ｌＴＣＨ　︀Ｌv２",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:085",
+  "jp": "ＳＰＥＥD　︀Ｌv２",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:086",
+  "jp": "ＧＵｌDＥ　︀Ｌv２",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:087",
+  "jp": "スタン　︀Ｌv２：格[n]攻撃対象ユニットをスタン状態にします。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:088",
+  "jp": "ダブル　︀Ｌv２：格[n]両手が格闘武器の場合、２回攻撃します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:089",
+  "jp": "ファースト　︀Ｌv２：格[n]先制攻撃を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:090",
+  "jp": "デュエル　︀Ｌv２：近[n]敵部位パーツを狙うことができます。[n]",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:091",
+  "jp": "スイッチ　︀Ｌv２：近[n]両手が近距離武器の場合、[n]２回攻撃できます。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:092",
+  "jp": "スピード　︀Ｌv２：近[n]複数回攻撃武器の攻撃回数を増加します。[n]攻撃回数　︀＋２",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:093",
+  "jp": "ガイド　︀Ｌv２：遠[n]敵部位パーツを狙うことができます。[n]",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:094",
+  "jp": "ＳＴＵＮ　︀Ｌv３",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:095",
+  "jp": "DＯＵBＬＥ　︀Ｌv３",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:096",
+  "jp": "FｌＲＳＴ　︀Ｌv３",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:097",
+  "jp": "DＵＥＬ　︀Ｌv３",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:098",
+  "jp": "ＳW︀ｌＴＣＨ　︀Ｌv３",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:099",
+  "jp": "ＳＰＥＥD　︀Ｌv３",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:100",
+  "jp": "ＧＵｌDＥ　︀Ｌv３",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:101",
+  "jp": "スタン　︀Ｌv３：格[n]攻撃対象ユニットをスタン状態にします。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:102",
+  "jp": "ダブル　︀Ｌv３：格[n]両手が格闘武器の場合、２回攻撃します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:103",
+  "jp": "ファースト　︀Ｌv３：格[n]先制攻撃を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:104",
+  "jp": "デュエル　︀Ｌv３：近[n]敵部位パーツを狙うことができます。[n]",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:105",
+  "jp": "スイッチ　︀Ｌv３：近[n]両手が近距離武器の場合、[n]２回攻撃できます。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:106",
+  "jp": "スピード　︀Ｌv３：近[n]複数回攻撃武器の攻撃回数を増加します。[n]攻撃回数　︀＋３",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:107",
+  "jp": "ガイド　︀Ｌv３：遠[n]敵部位パーツを狙うことができます。[n]",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:108",
+  "jp": "ＳＴＵＮ　︀Ｌast",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:109",
+  "jp": "DＯＵBＬＥ　︀Ｌast",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:110",
+  "jp": "FｌＲＳＴ　︀Ｌast",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:111",
+  "jp": "DＵＥＬ　︀Ｌast",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:112",
+  "jp": "ＳW︀ｌＴＣＨ　︀Ｌast",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:113",
+  "jp": "ＳＰＥＥD　︀Ｌast",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:114",
+  "jp": "ＧＵｌDＥ　︀Ｌast",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:115",
+  "jp": "スタン　︀Ｌast：格[n]攻撃対象ユニットをスタン状態にします。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:116",
+  "jp": "ダブル　︀Ｌast：格[n]両手が格闘武器の場合、２回攻撃します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:117",
+  "jp": "ファースト　︀Ｌast：格[n]先制攻撃を行います。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:118",
+  "jp": "デュエル　︀Ｌast：近[n]敵部位パーツを狙うことができます。[n]",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:119",
+  "jp": "スイッチ　︀Ｌast：近[n]両手が近距離武器の場合、[n]２回攻撃します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:120",
+  "jp": "スピード　︀Ｌast：近[n]複数回攻撃武器の攻撃回数を増加します。[n]攻撃回数　︀＋３",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:121",
+  "jp": "ガイド　︀Ｌast：遠[n]敵部位パーツを狙うことができます。[n]",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:122",
+  "jp": "ＳＥＥ　︀",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:123",
+  "jp": "BＡＣK",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:124",
+  "jp": "ＮＯ　︀DＵＥＬ",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:125",
+  "jp": "ＮＯ　︀ＧＵｌDＥ",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:126",
+  "jp": "ＳKｌＰ",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:127",
+  "jp": "取得済みスキル―覧を見ます。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:128",
+  "jp": "取得可能スキル―覧に戻ります。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:129",
+  "jp": "デュエルを使用せずに攻撃します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:130",
+  "jp": "ガイドを使用せずに攻撃します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:131",
+  "jp": "スキルを取得せずに終了します。",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:132",
+  "jp": "スキルを取得せずに終了します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:133",
+  "jp": "[e801]か[n]このスキルを取得します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:134",
+  "jp": "ＬｌＮK[n]このスキルを取得します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:135",
+  "jp": "ＳＴＵＮ　︀Ｌv１[n]このスキルを取得します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:136",
+  "jp": "DＯＵBＬＥ　︀Ｌv１[n]このスキルを取得します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:137",
+  "jp": "FｌＲＳＴ　︀Ｌv１[n]このスキルを取得します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:138",
+  "jp": "DＵＥＬ　︀Ｌv１[n]このスキルを取得します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:139",
+  "jp": "ＳW︀ｌＴＣＨ　︀Ｌv１[n]このスキルを取得します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:140",
+  "jp": "ＳＰＥＥD　︀Ｌv１[n]このスキルを取得します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:141",
+  "jp": "ＧＵｌDＥ　︀Ｌv１[n]このスキルを取得します。[n]よろしいですか？",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:142",
+  "jp": "狙撃",
+  "en": "",
+  "box": "tactics_command"
+ },
+ {
+  "id": "tactics_command:143",
+  "jp": "ＳＬＧマップ上で相手を即死させます。",
+  "en": "",
+  "box": "tactics_command"
+ }
+]

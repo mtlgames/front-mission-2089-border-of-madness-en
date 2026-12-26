@@ -1,0 +1,1482 @@
+[
+ {
+  "id": "parts_menu_body:000",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:001",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_body",
+  "dup": "parts_menu_body:000"
+ },
+ {
+  "id": "parts_menu_body:003",
+  "jp": "ＧＡＬVＯ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:004",
+  "jp": "ZＥＮｌＴＨ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:005",
+  "jp": "ＧＵＳＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:006",
+  "jp": "ＣＡＬＭ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:007",
+  "jp": "ZＯＬＡ-３Ａ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:008",
+  "jp": "BｌZＡＮＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:009",
+  "jp": "ＧｌZＥＨ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:010",
+  "jp": "ＴYＰＥ　９０X",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:011",
+  "jp": "ＨＵＳKY　Ｍk.Ⅲ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:012",
+  "jp": "ＭＯＴＨ　VＲ.５",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:013",
+  "jp": "ＧＲＯＰＰＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:014",
+  "jp": "ＰＡBＯＴＴＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:015",
+  "jp": "ＰＡBＯＴＴＥ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:016",
+  "jp": "ＣＲＡBＥＳＡＮＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:017",
+  "jp": "ＣＲＡBＥＳＡＮＴ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:018",
+  "jp": "ZＥＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:019",
+  "jp": "ＰＲｌＳＯＭＥＡ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:020",
+  "jp": "ＯＲＣＵＳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:021",
+  "jp": "ＴＥＮDＵＳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:022",
+  "jp": "ТИP︀A︀H︀",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:023",
+  "jp": "ＳＴＯＲK",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:024",
+  "jp": "ＡＲＰＥＧＧｌＯ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:025",
+  "jp": "ＰＥＧＡＳＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:026",
+  "jp": "ＡVＥＮｌＲ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:027",
+  "jp": "ZｌＮＣ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:028",
+  "jp": "VＡＬＳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:029",
+  "jp": "FＲＯＳＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:030",
+  "jp": "ＴYＰＥ　１０３",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:031",
+  "jp": "ＴYＰＥ　６５",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:032",
+  "jp": "ＴYＰＥ　１５０",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:033",
+  "jp": "W︀ｌＬD　ＧＯＡＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:034",
+  "jp": "VＡＰＯＲ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:035",
+  "jp": "ＴＥＭＰＥＳＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:036",
+  "jp": "ZｌＧＬＥ-６B",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:037",
+  "jp": "ZｌＧＬＥ-１１Ａ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:038",
+  "jp": "ZＥＬｌＡ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:039",
+  "jp": "ZＥＮｌＴＨ　V",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:040",
+  "jp": "ＧＡＬVＯ　ＳV",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:041",
+  "jp": "ＧＡＬVＯ　ＭＲX",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:042",
+  "jp": "ＨＵＳKY　Ｍk.Ⅳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:043",
+  "jp": "ＧＥｌＮ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:044",
+  "jp": "ＧＥＮＥＭ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:045",
+  "jp": "ＰＥＲＥＧＲｌＮＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:046",
+  "jp": "ＧＲＯＰＰＥ　ＳＰV",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:047",
+  "jp": "ZｌKＡDＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:048",
+  "jp": "ＣｌＣＡDＡ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:049",
+  "jp": "ＣＲＯF",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:050",
+  "jp": "ｌＮDＯＳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:051",
+  "jp": "BＯＮＡＲＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:052",
+  "jp": "VＡＳＡ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:053",
+  "jp": "ＳＴＯＲK　Ｍk.Ⅳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:054",
+  "jp": "ＭＥＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:055",
+  "jp": "ＮＯVＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:056",
+  "jp": "ＯＲＣＵＳ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:057",
+  "jp": "Ｓ-ＯＲＣＵＳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:058",
+  "jp": "BＬｌZZＡｌＡ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:059",
+  "jp": "BＬｌZZＡｌＡ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:060",
+  "jp": "ＰＲＯZｌＯＮ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:061",
+  "jp": "ＰＥＲZＥＡ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:062",
+  "jp": "ＴYＰＥ　６７",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:063",
+  "jp": "ＴYＰＥ　６７Ｃ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:064",
+  "jp": "ＲＡＴＭＯＵＮＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:065",
+  "jp": "Desert　Ｕnit　Ａ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:066",
+  "jp": "FＬＵＧＥＬ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:067",
+  "jp": "ZＥＲＯＡ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:068",
+  "jp": "ＴYＰＥ　９０",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:069",
+  "jp": "ＴYＰＥ　１０５",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:070",
+  "jp": "VＡＬｌＡＮＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:071",
+  "jp": "ＥＬDＯＳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:072",
+  "jp": "K︁OP︀OЛД",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:073",
+  "jp": "ＯＲＧＥＬ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:074",
+  "jp": "Doriscoｌ︀　Ｐart　Ａ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:075",
+  "jp": "ＧＬＯＳＴＥＲ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:076",
+  "jp": "ＡＬＧＥＭ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:077",
+  "jp": "ＧＲＯW︀ＮｌＮＧ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:078",
+  "jp": "ＣＬｌＮＴＯＮ　ＴYＰＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:079",
+  "jp": "Ｓuppｌ︀y　Ｕnit",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:080",
+  "jp": "ＳＡＭ　Ｌauncher",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:081",
+  "jp": "BＡＮYＡＮ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:082",
+  "jp": "ｌＮＮＯVＡ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:083",
+  "jp": "ＳＥＡKｌＮＧ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:084",
+  "jp": "ＧＡVＥＬ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:085",
+  "jp": "ＡＲＭＯＲＥD　ＣＡＲ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:086",
+  "jp": "ＳＡKＡＴＡ　ＨＥＬｌ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:087",
+  "jp": "BＲＯW︀ＮＳ　ＣＡＲ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:088",
+  "jp": "ｌＧＥＬ　ＥｌＮＳ　Ｈ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:089",
+  "jp": "VＡJＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:090",
+  "jp": "ZＥＬＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:091",
+  "jp": "ＮＵＭＳＥKＡＲ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:092",
+  "jp": "ＳＴＲＥＧＡ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:093",
+  "jp": "ＰｌＯＵＳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:094",
+  "jp": "FＲＯＳＴ　ＨW︀",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:095",
+  "jp": "ＧｌＧＡＳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:096",
+  "jp": "ＰＲＯＴＯＴYＰＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:097",
+  "jp": "Ｓuppｌ︀y　Ｕnit２",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:098",
+  "jp": "ＰＨＥＡＳＡＮＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:099",
+  "jp": "ＰＨＡＮＴＯＭ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:100",
+  "jp": "BＵＲＥＮ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:101",
+  "jp": "Ｔ.Ｃ.K.　ＡＳＳＡＵＬＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:102",
+  "jp": "ＨＡＨ０４　ＣＡＳＳＯW︀ＡＲY",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:103",
+  "jp": "ＣＯＮＲＡDＯ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:104",
+  "jp": "ZＥＮｌＴＨ　ＧＬＥＮ　ＣＵＳＴＯＭ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:105",
+  "jp": "ＭＡＬＥ　DＡＭ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:106",
+  "jp": "JＥＥＰ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:107",
+  "jp": "ＡＡＨ２４Ｃ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:108",
+  "jp": "ＳＣＯＵＴ　ＨＥＲｌ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:109",
+  "jp": "BＴ０１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:110",
+  "jp": "type　１０",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:111",
+  "jp": "ＭＭＧ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:112",
+  "jp": "ＴW︀ｌＮ　FＯＲＣＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:113",
+  "jp": "ＯＵＴＰＯＳＴ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:114",
+  "jp": "２０mmＡＡＣ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:115",
+  "jp": "K.Ｏ.Ｎ.Ｇ.",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:116",
+  "jp": "F１５-Ｅ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:117",
+  "jp": "ＲＡDＡＲ　DＯＭＥ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:118",
+  "jp": "X-００　︀v.a.m.p　　　",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:119",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ　",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:120",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:121",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:122",
+  "jp": "ＴYＰＥ-X",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:123",
+  "jp": "Ｃontainer",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:124",
+  "jp": "ＧＡＬVＯ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:125",
+  "jp": "ZＥＮｌＴＨ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:126",
+  "jp": "ＧＵＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:127",
+  "jp": "ＣＡＬＭ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:128",
+  "jp": "ZＯＬＡ-３Ａ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:129",
+  "jp": "BｌZＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:130",
+  "jp": "ＧｌZＥＨ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:131",
+  "jp": "ＴYＰＥ　９０X＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:132",
+  "jp": "ＨＵＳKY　Ｍk.Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:133",
+  "jp": "ＭＯＴＨ　VＲ.５＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:134",
+  "jp": "ＧＲＯＰＰＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:135",
+  "jp": "ＰＡBＯＴＴＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:136",
+  "jp": "ＰＡBＯＴＴＥ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:137",
+  "jp": "ＣＲＡBＥＳＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:138",
+  "jp": "ＣＲＡBＥＳＡＮＴ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:139",
+  "jp": "ZＥＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:140",
+  "jp": "ＰＲｌＳＯＭＥＡ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:141",
+  "jp": "ＯＲＣＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:142",
+  "jp": "ＴＥＮDＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:143",
+  "jp": "ТИP︀A︀H︀＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:144",
+  "jp": "ＳＴＯＲK＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:145",
+  "jp": "ＡＲＰＥＧＧｌＯ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:146",
+  "jp": "ＰＥＧＡＳＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:147",
+  "jp": "ＡVＥＮｌＲ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:148",
+  "jp": "ZｌＮＣ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:149",
+  "jp": "VＡＬＳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:150",
+  "jp": "FＲＯＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:151",
+  "jp": "ＴYＰＥ　１０３＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:152",
+  "jp": "ＴYＰＥ　６５＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:153",
+  "jp": "ＴYＰＥ　１５０＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:154",
+  "jp": "W︀ｌＬD　ＧＯＡＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:155",
+  "jp": "VＡＰＯＲ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:156",
+  "jp": "ＴＥＭＰＥＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:157",
+  "jp": "ZｌＧＬＥ-６B＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:158",
+  "jp": "ZｌＧＬＥ-１１Ａ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:159",
+  "jp": "ZＥＬｌＡ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:160",
+  "jp": "ZＥＮｌＴＨ　V＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:161",
+  "jp": "ＧＡＬVＯ　ＳV＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:162",
+  "jp": "ＧＡＬVＯ　ＭＲX＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:163",
+  "jp": "ＨＵＳKY　Ｍk.Ⅳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:164",
+  "jp": "ＧＥｌＮ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:165",
+  "jp": "ＧＥＮＥＭ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:166",
+  "jp": "ＰＥＲＥＧＲｌＮＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:167",
+  "jp": "ＧＲＯＰＰＥ　ＳＰV＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:168",
+  "jp": "ZｌKＡDＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:169",
+  "jp": "ＣｌＣＡDＡ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:170",
+  "jp": "ＣＲＯF＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:171",
+  "jp": "ｌＮDＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:172",
+  "jp": "BＯＮＡＲＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:173",
+  "jp": "VＡＳＡ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:174",
+  "jp": "ＳＴＯＲK　Ｍk.Ⅳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:175",
+  "jp": "ＭＥＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:176",
+  "jp": "ＮＯVＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:177",
+  "jp": "ＯＲＣＵＳ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:178",
+  "jp": "Ｓ-ＯＲＣＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:179",
+  "jp": "BＬｌZZＡｌＡ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:180",
+  "jp": "BＬｌZZＡｌＡ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:181",
+  "jp": "ＰＲＯZｌＯＮ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:182",
+  "jp": "ＰＥＲZＥＡ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:183",
+  "jp": "ＴYＰＥ　６７＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:184",
+  "jp": "ＴYＰＥ　６７Ｃ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:185",
+  "jp": "ＲＡＴＭＯＵＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:186",
+  "jp": "Desert　Ｕnit　Ａ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:187",
+  "jp": "FＬＵＧＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:188",
+  "jp": "ZＥＲＯＡ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:189",
+  "jp": "ＴYＰＥ　９０＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:190",
+  "jp": "ＴYＰＥ　１０５＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:191",
+  "jp": "VＡＬｌＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:192",
+  "jp": "ＥＬDＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:193",
+  "jp": "K︁OP︀OЛД＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:194",
+  "jp": "ＯＲＧＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:195",
+  "jp": "Doriscoｌ︀　Ｐart　Ａ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:196",
+  "jp": "ＧＬＯＳＴＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:197",
+  "jp": "ＡＬＧＥＭ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:198",
+  "jp": "ＧＲＯW︀ＮｌＮＧ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:199",
+  "jp": "ＣＬｌＮＴＯＮ　ＴYＰＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:200",
+  "jp": "Ｓuppｌ︀y　Ｕnit＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:201",
+  "jp": "ＳＡＭ　Ｌauncher＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:202",
+  "jp": "BＡＮYＡＮ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:203",
+  "jp": "ｌＮＮＯVＡ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:204",
+  "jp": "ＳＥＡKｌＮＧ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:205",
+  "jp": "ＧＡVＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:206",
+  "jp": "ＡＲＭＯＲＥD　ＣＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:207",
+  "jp": "ＳＡKＡＴＡ　ＨＥＬｌ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:208",
+  "jp": "BＲＯW︀ＮＳ　ＣＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:209",
+  "jp": "ｌＧＥＬ　ＥｌＮＳ　Ｈ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:210",
+  "jp": "VＡJＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:211",
+  "jp": "ZＥＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:212",
+  "jp": "ＮＵＭＳＥKＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:213",
+  "jp": "ＳＴＲＥＧＡ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:214",
+  "jp": "ＰｌＯＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:215",
+  "jp": "ＧｌＧＡＳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:216",
+  "jp": "ＰＲＯＴＯＴYＰＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:217",
+  "jp": "Ｓuppｌ︀y　Ｕnit２＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:218",
+  "jp": "ＰＨＥＡＳＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:219",
+  "jp": "ＰＨＡＮＴＯＭ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:220",
+  "jp": "BＵＲＥＮ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:221",
+  "jp": "Ｔ.Ｃ.K.　ＡＳＳＡＵＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:222",
+  "jp": "ＨＡＨ０４　ＣＡＳＳＯW︀ＡＲY＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:223",
+  "jp": "ＣＯＮＲＡDＯ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:224",
+  "jp": "ZＥＮｌＴＨ　ＧＬＥＮ　ＣＵＳＴＯＭ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:225",
+  "jp": "ＭＡＬＥ　DＡＭ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:226",
+  "jp": "JＥＥＰ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:227",
+  "jp": "ＡＡＨ２４Ｃ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:228",
+  "jp": "ＳＣＯＵＴ　ＨＥＲｌ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:229",
+  "jp": "BＴ０１＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:230",
+  "jp": "type　１０＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:231",
+  "jp": "ＭＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:232",
+  "jp": "ＴW︀ｌＮ　FＯＲＣＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:233",
+  "jp": "ＯＵＴＰＯＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:234",
+  "jp": "２０mmＡＡＣ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:235",
+  "jp": "K.Ｏ.Ｎ.Ｇ.＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:236",
+  "jp": "F１５-Ｅ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:237",
+  "jp": "ＲＡDＡＲ　DＯＭＥ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:238",
+  "jp": "X-００　︀v.a.m.p＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:239",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:240",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:241",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:242",
+  "jp": "ＴYＰＥ-X＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:243",
+  "jp": "Ｃontainer＋１",
+  "en": "",
+  "box": "parts_menu_body"
+ },
+ {
+  "id": "parts_menu_body:244",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_body",
+  "dup": "parts_menu_body:000"
+ },
+ {
+  "id": "parts_menu_body:245",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_body",
+  "dup": "parts_menu_body:000"
+ },
+ {
+  "id": "parts_menu_body:246",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_body",
+  "dup": "parts_menu_body:000"
+ }
+]

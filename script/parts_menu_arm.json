@@ -1,0 +1,2651 @@
+[
+ {
+  "id": "parts_menu_arm:002",
+  "jp": "ＧＡＬVＯ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:003",
+  "jp": "ZＥＮｌＴＨ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:004",
+  "jp": "ＧＵＳＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:007",
+  "jp": "ＧＡＬVＯ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:002"
+ },
+ {
+  "id": "parts_menu_arm:008",
+  "jp": "ZＥＮｌＴＨ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:003"
+ },
+ {
+  "id": "parts_menu_arm:009",
+  "jp": "ＧＵＳＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:004"
+ },
+ {
+  "id": "parts_menu_arm:010",
+  "jp": "ＣＡＬＭ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:011",
+  "jp": "ＣＡＬＭ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:010"
+ },
+ {
+  "id": "parts_menu_arm:012",
+  "jp": "ZＯＬＡ-３Ａ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:013",
+  "jp": "ZＯＬＡ-３Ａ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:012"
+ },
+ {
+  "id": "parts_menu_arm:014",
+  "jp": "BｌZＡＮＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:015",
+  "jp": "BｌZＡＮＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:014"
+ },
+ {
+  "id": "parts_menu_arm:016",
+  "jp": "ＧｌZＥＨ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:017",
+  "jp": "ＧｌZＥＨ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:016"
+ },
+ {
+  "id": "parts_menu_arm:018",
+  "jp": "ＴYＰＥ　９０X",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:019",
+  "jp": "ＴYＰＥ　９０X",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:018"
+ },
+ {
+  "id": "parts_menu_arm:020",
+  "jp": "ＨＵＳKY　Ｍk.Ⅲ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:021",
+  "jp": "ＨＵＳKY　Ｍk.Ⅲ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:020"
+ },
+ {
+  "id": "parts_menu_arm:022",
+  "jp": "ＭＯＴＨ　VＲ.５",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:023",
+  "jp": "ＭＯＴＨ　VＲ.５",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:022"
+ },
+ {
+  "id": "parts_menu_arm:024",
+  "jp": "ＧＲＯＰＰＥ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:025",
+  "jp": "ＧＲＯＰＰＥ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:024"
+ },
+ {
+  "id": "parts_menu_arm:026",
+  "jp": "ＰＡBＯＴＴＥ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:027",
+  "jp": "ＰＡBＯＴＴＥ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:026"
+ },
+ {
+  "id": "parts_menu_arm:028",
+  "jp": "ＰＡBＯＴＴＥ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:029",
+  "jp": "ＰＡBＯＴＴＥ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:028"
+ },
+ {
+  "id": "parts_menu_arm:030",
+  "jp": "ＣＲＡBＥＳＡＮＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:031",
+  "jp": "ＣＲＡBＥＳＡＮＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:030"
+ },
+ {
+  "id": "parts_menu_arm:032",
+  "jp": "ＣＲＡBＥＳＡＮＴ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:033",
+  "jp": "ＣＲＡBＥＳＡＮＴ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:032"
+ },
+ {
+  "id": "parts_menu_arm:034",
+  "jp": "ZＥＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:035",
+  "jp": "ZＥＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:034"
+ },
+ {
+  "id": "parts_menu_arm:036",
+  "jp": "ＰＲｌＳＯＭＥＡ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:037",
+  "jp": "ＰＲｌＳＯＭＥＡ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:036"
+ },
+ {
+  "id": "parts_menu_arm:038",
+  "jp": "ＯＲＣＵＳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:039",
+  "jp": "ＯＲＣＵＳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:038"
+ },
+ {
+  "id": "parts_menu_arm:040",
+  "jp": "ＴＥＮDＵＳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:041",
+  "jp": "ＴＥＮDＵＳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:040"
+ },
+ {
+  "id": "parts_menu_arm:042",
+  "jp": "ТИP︀A︀H︀",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:043",
+  "jp": "ТИP︀A︀H︀",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:042"
+ },
+ {
+  "id": "parts_menu_arm:044",
+  "jp": "ＳＴＯＲK",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:045",
+  "jp": "ＳＴＯＲK",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:044"
+ },
+ {
+  "id": "parts_menu_arm:046",
+  "jp": "ＡＲＰＥＧＧｌＯ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:047",
+  "jp": "ＡＲＰＥＧＧｌＯ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:046"
+ },
+ {
+  "id": "parts_menu_arm:048",
+  "jp": "ＰＥＧＡＳＥ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:049",
+  "jp": "ＰＥＧＡＳＥ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:048"
+ },
+ {
+  "id": "parts_menu_arm:050",
+  "jp": "ＡVＥＮｌＲ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:051",
+  "jp": "ＡVＥＮｌＲ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:050"
+ },
+ {
+  "id": "parts_menu_arm:052",
+  "jp": "ZｌＮＣ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:053",
+  "jp": "ZｌＮＣ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:052"
+ },
+ {
+  "id": "parts_menu_arm:054",
+  "jp": "VＡＬＳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:055",
+  "jp": "VＡＬＳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:054"
+ },
+ {
+  "id": "parts_menu_arm:056",
+  "jp": "FＲＯＳＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:057",
+  "jp": "FＲＯＳＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:056"
+ },
+ {
+  "id": "parts_menu_arm:058",
+  "jp": "ＴYＰＥ　１０３",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:059",
+  "jp": "ＴYＰＥ　１０３",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:058"
+ },
+ {
+  "id": "parts_menu_arm:060",
+  "jp": "ＴYＰＥ　６５",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:061",
+  "jp": "ＴYＰＥ　６５",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:060"
+ },
+ {
+  "id": "parts_menu_arm:062",
+  "jp": "ＴYＰＥ　１５０",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:063",
+  "jp": "ＴYＰＥ　１５０",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:062"
+ },
+ {
+  "id": "parts_menu_arm:064",
+  "jp": "W︀ｌＬD　ＧＯＡＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:065",
+  "jp": "W︀ｌＬD　ＧＯＡＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:064"
+ },
+ {
+  "id": "parts_menu_arm:066",
+  "jp": "DＡＳＬＥＲ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:067",
+  "jp": "DＡＳＬＥＲ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:066"
+ },
+ {
+  "id": "parts_menu_arm:068",
+  "jp": "VＡＰＯＲ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:069",
+  "jp": "VＡＰＯＲ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:068"
+ },
+ {
+  "id": "parts_menu_arm:070",
+  "jp": "ＴＥＭＰＥＳＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:071",
+  "jp": "ＴＥＭＰＥＳＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:070"
+ },
+ {
+  "id": "parts_menu_arm:072",
+  "jp": "ZｌＧＬＥ-６B",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:073",
+  "jp": "ZｌＧＬＥ-６B",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:072"
+ },
+ {
+  "id": "parts_menu_arm:074",
+  "jp": "ZｌＧＬＥ-１１Ａ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:075",
+  "jp": "ZｌＧＬＥ-１１Ａ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:074"
+ },
+ {
+  "id": "parts_menu_arm:076",
+  "jp": "ZＥＬｌＡ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:077",
+  "jp": "ZＥＬｌＡ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:076"
+ },
+ {
+  "id": "parts_menu_arm:078",
+  "jp": "ZＥＮｌＴＨ　V",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:079",
+  "jp": "ZＥＮｌＴＨ　V",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:078"
+ },
+ {
+  "id": "parts_menu_arm:080",
+  "jp": "ＧＡＬVＯ　ＳV",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:081",
+  "jp": "ＧＡＬVＯ　ＳV",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:080"
+ },
+ {
+  "id": "parts_menu_arm:082",
+  "jp": "ＧＡＬVＯ　ＭＲX",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:083",
+  "jp": "ＧＡＬVＯ　ＭＲX",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:082"
+ },
+ {
+  "id": "parts_menu_arm:084",
+  "jp": "ＨＵＳKY　Ｍk.Ⅳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:085",
+  "jp": "ＨＵＳKY　Ｍk.Ⅳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:084"
+ },
+ {
+  "id": "parts_menu_arm:086",
+  "jp": "ＧＥｌＮ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:087",
+  "jp": "ＧＥｌＮ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:086"
+ },
+ {
+  "id": "parts_menu_arm:088",
+  "jp": "ＧＥＮＥＭ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:089",
+  "jp": "ＧＥＮＥＭ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:088"
+ },
+ {
+  "id": "parts_menu_arm:090",
+  "jp": "ＰＥＲＥＧＲｌＮＥ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:091",
+  "jp": "ＰＥＲＥＧＲｌＮＥ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:090"
+ },
+ {
+  "id": "parts_menu_arm:092",
+  "jp": "ＧＲＯＰＰＥ　ＳＰV",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:093",
+  "jp": "ＧＲＯＰＰＥ　ＳＰV",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:092"
+ },
+ {
+  "id": "parts_menu_arm:094",
+  "jp": "ZｌKＡDＥ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:095",
+  "jp": "ZｌKＡDＥ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:094"
+ },
+ {
+  "id": "parts_menu_arm:096",
+  "jp": "ＣｌＣＡDＡ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:097",
+  "jp": "ＣｌＣＡDＡ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:096"
+ },
+ {
+  "id": "parts_menu_arm:098",
+  "jp": "ＣＲＯF",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:099",
+  "jp": "ＣＲＯF",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:098"
+ },
+ {
+  "id": "parts_menu_arm:100",
+  "jp": "ｌＮDＯＳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:101",
+  "jp": "ｌＮDＯＳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:100"
+ },
+ {
+  "id": "parts_menu_arm:102",
+  "jp": "BＯＮＡＲＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:103",
+  "jp": "BＯＮＡＲＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:102"
+ },
+ {
+  "id": "parts_menu_arm:104",
+  "jp": "VＡＳＡ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:105",
+  "jp": "VＡＳＡ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:104"
+ },
+ {
+  "id": "parts_menu_arm:106",
+  "jp": "ＳＴＯＲK　Ｍk.Ⅳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:107",
+  "jp": "ＳＴＯＲK　Ｍk.Ⅳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:106"
+ },
+ {
+  "id": "parts_menu_arm:108",
+  "jp": "ＭＥＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:109",
+  "jp": "ＭＥＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:108"
+ },
+ {
+  "id": "parts_menu_arm:110",
+  "jp": "ＮＯVＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:111",
+  "jp": "ＮＯVＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:110"
+ },
+ {
+  "id": "parts_menu_arm:112",
+  "jp": "ＯＲＣＵＳ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:113",
+  "jp": "ＯＲＣＵＳ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:112"
+ },
+ {
+  "id": "parts_menu_arm:114",
+  "jp": "Ｓ-ＯＲＣＵＳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:115",
+  "jp": "Ｓ-ＯＲＣＵＳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:114"
+ },
+ {
+  "id": "parts_menu_arm:116",
+  "jp": "BＬｌZZＡｌＡ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:117",
+  "jp": "BＬｌZZＡｌＡ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:116"
+ },
+ {
+  "id": "parts_menu_arm:118",
+  "jp": "BＬｌZZＡｌＡ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:119",
+  "jp": "BＬｌZZＡｌＡ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:118"
+ },
+ {
+  "id": "parts_menu_arm:120",
+  "jp": "ＰＲＯZｌＯＮ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:121",
+  "jp": "ＰＲＯZｌＯＮ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:120"
+ },
+ {
+  "id": "parts_menu_arm:122",
+  "jp": "ＰＥＲZＥＡ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:123",
+  "jp": "ＰＥＲZＥＡ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:122"
+ },
+ {
+  "id": "parts_menu_arm:124",
+  "jp": "ＴYＰＥ　６７",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:125",
+  "jp": "ＴYＰＥ　６７",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:124"
+ },
+ {
+  "id": "parts_menu_arm:126",
+  "jp": "ＴYＰＥ　６７Ｃ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:127",
+  "jp": "ＴYＰＥ　６７Ｃ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:126"
+ },
+ {
+  "id": "parts_menu_arm:128",
+  "jp": "ＲＡＴＭＯＵＮＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:129",
+  "jp": "ＲＡＴＭＯＵＮＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:128"
+ },
+ {
+  "id": "parts_menu_arm:130",
+  "jp": "Desert　Ｕnit　Ａ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:131",
+  "jp": "Desert　Ｕnit　Ａ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:130"
+ },
+ {
+  "id": "parts_menu_arm:132",
+  "jp": "FＬＵＧＥＬ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:133",
+  "jp": "FＬＵＧＥＬ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:132"
+ },
+ {
+  "id": "parts_menu_arm:134",
+  "jp": "ZＥＲＯＡ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:135",
+  "jp": "ZＥＲＯＡ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:134"
+ },
+ {
+  "id": "parts_menu_arm:136",
+  "jp": "ＴYＰＥ　９０",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:137",
+  "jp": "ＴYＰＥ　９０",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:136"
+ },
+ {
+  "id": "parts_menu_arm:138",
+  "jp": "ＴYＰＥ　１０５",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:139",
+  "jp": "ＴYＰＥ　１０５",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:138"
+ },
+ {
+  "id": "parts_menu_arm:140",
+  "jp": "VＡＬｌＡＮＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:141",
+  "jp": "VＡＬｌＡＮＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:140"
+ },
+ {
+  "id": "parts_menu_arm:142",
+  "jp": "ＥＬDＯＳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:143",
+  "jp": "ＥＬDＯＳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:142"
+ },
+ {
+  "id": "parts_menu_arm:144",
+  "jp": "K︁OP︀OЛД",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:145",
+  "jp": "K︁OP︀OЛД",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:144"
+ },
+ {
+  "id": "parts_menu_arm:146",
+  "jp": "ＯＲＧＥＬ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:147",
+  "jp": "ＯＲＧＥＬ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:146"
+ },
+ {
+  "id": "parts_menu_arm:148",
+  "jp": "Doriscoｌ︀　Ｐart　Ａ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:149",
+  "jp": "Doriscoｌ︀　Ｐart　Ａ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:148"
+ },
+ {
+  "id": "parts_menu_arm:150",
+  "jp": "Doriscoｌ︀　Ｐart　B",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:151",
+  "jp": "Doriscoｌ︀　Ｐart　B",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:150"
+ },
+ {
+  "id": "parts_menu_arm:152",
+  "jp": "Doriscoｌ︀　Ｐart　Ｃ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:153",
+  "jp": "Doriscoｌ︀　Ｐart　Ｃ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:152"
+ },
+ {
+  "id": "parts_menu_arm:154",
+  "jp": "Doriscoｌ︀　Ｐart　D",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:155",
+  "jp": "Doriscoｌ︀　Ｐart　D",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:154"
+ },
+ {
+  "id": "parts_menu_arm:156",
+  "jp": "Doriscoｌ︀　Ｐart　Ｅ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:157",
+  "jp": "Doriscoｌ︀　Ｐart　Ｅ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:156"
+ },
+ {
+  "id": "parts_menu_arm:158",
+  "jp": "ＧＬＯＳＴＥＲ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:159",
+  "jp": "ＧＬＯＳＴＥＲ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:158"
+ },
+ {
+  "id": "parts_menu_arm:160",
+  "jp": "ＡＬＧＥＭ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:161",
+  "jp": "ＡＬＧＥＭ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:160"
+ },
+ {
+  "id": "parts_menu_arm:162",
+  "jp": "ＧＲＯW︀ＮｌＮＧ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:163",
+  "jp": "ＧＲＯW︀ＮｌＮＧ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:162"
+ },
+ {
+  "id": "parts_menu_arm:164",
+  "jp": "ＣＬｌＮＴＯＮ　ＴYＰＥ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:165",
+  "jp": "Boss　Ａrm",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:166",
+  "jp": "DＡＳＬＥＲ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:167",
+  "jp": "DＡＳＬＥＲ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:166"
+ },
+ {
+  "id": "parts_menu_arm:168",
+  "jp": "DＡＳＬＥＲ　Ⅲ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:169",
+  "jp": "DＡＳＬＥＲ　Ⅲ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:168"
+ },
+ {
+  "id": "parts_menu_arm:170",
+  "jp": "W︀ｌＬD　ＧＯＡＴ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:171",
+  "jp": "W︀ｌＬD　ＧＯＡＴ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:170"
+ },
+ {
+  "id": "parts_menu_arm:172",
+  "jp": "VＡＬＳ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:173",
+  "jp": "VＡＬＳ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:172"
+ },
+ {
+  "id": "parts_menu_arm:174",
+  "jp": "K︁OP︀OЛДⅡ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:175",
+  "jp": "K︁OP︀OЛДⅡ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:174"
+ },
+ {
+  "id": "parts_menu_arm:176",
+  "jp": "ZＥＮｌＴＨ　V-ＳＰ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:177",
+  "jp": "ZＥＮｌＴＨ　V-ＳＰ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:176"
+ },
+ {
+  "id": "parts_menu_arm:178",
+  "jp": "BｌZＡＮＴ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:179",
+  "jp": "BｌZＡＮＴ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:178"
+ },
+ {
+  "id": "parts_menu_arm:180",
+  "jp": "ＴYＰＥ　１０５Ｃ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:181",
+  "jp": "ＴYＰＥ　１０５Ｃ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:180"
+ },
+ {
+  "id": "parts_menu_arm:182",
+  "jp": "ｌＧＥＬ　ＥｌＮＳ　Ｈ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:183",
+  "jp": "ｌＧＥＬ　ＥｌＮＳ　Ｈ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:182"
+ },
+ {
+  "id": "parts_menu_arm:184",
+  "jp": "VＡJＥ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:185",
+  "jp": "VＡJＥ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:184"
+ },
+ {
+  "id": "parts_menu_arm:186",
+  "jp": "ZＥＬＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:187",
+  "jp": "ZＥＬＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:186"
+ },
+ {
+  "id": "parts_menu_arm:188",
+  "jp": "ＮＵＭＳＥKＡＲ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:189",
+  "jp": "ＮＵＭＳＥKＡＲ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:188"
+ },
+ {
+  "id": "parts_menu_arm:190",
+  "jp": "ＳＴＲＥＧＡ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:191",
+  "jp": "ＳＴＲＥＧＡ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:190"
+ },
+ {
+  "id": "parts_menu_arm:192",
+  "jp": "ＰｌＯＵＳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:193",
+  "jp": "ＰｌＯＵＳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:192"
+ },
+ {
+  "id": "parts_menu_arm:194",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:195",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:194"
+ },
+ {
+  "id": "parts_menu_arm:196",
+  "jp": "FＲＯＳＴ　ＨW︀",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:197",
+  "jp": "FＲＯＳＴ　ＨW︀",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:196"
+ },
+ {
+  "id": "parts_menu_arm:198",
+  "jp": "BＵＲＥＮ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:199",
+  "jp": "Ｔ.Ｃ.K.　ＡＳＳＡＵＬＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:200",
+  "jp": "Ｔ.Ｃ.K.　ＡＳＳＡＵＬＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:199"
+ },
+ {
+  "id": "parts_menu_arm:201",
+  "jp": "ＰＨＥＡＳＡＮＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:202",
+  "jp": "ＰＨＥＡＳＡＮＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:201"
+ },
+ {
+  "id": "parts_menu_arm:203",
+  "jp": "ＰＨＡＮＴＯＭ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:204",
+  "jp": "ＰＨＡＮＴＯＭ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:203"
+ },
+ {
+  "id": "parts_menu_arm:205",
+  "jp": "ＨＯＲＮＥＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:206",
+  "jp": "ＨＯＲＮＥＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:205"
+ },
+ {
+  "id": "parts_menu_arm:207",
+  "jp": "ＳＰＨｌＮX",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:208",
+  "jp": "ＳＰＨｌＮX",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:207"
+ },
+ {
+  "id": "parts_menu_arm:209",
+  "jp": "VＡＭＰｌＲＥ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:210",
+  "jp": "VＡＭＰｌＲＥ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:209"
+ },
+ {
+  "id": "parts_menu_arm:211",
+  "jp": "ＳＰＲｌＧＧＡＮ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:212",
+  "jp": "ＳＰＲｌＧＧＡＮ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:211"
+ },
+ {
+  "id": "parts_menu_arm:213",
+  "jp": "BＯＧＧＡＲＴ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:214",
+  "jp": "BＯＧＧＡＲＴ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:213"
+ },
+ {
+  "id": "parts_menu_arm:215",
+  "jp": "ZＥＮｌＴＨ　ＧＬＥＮ　ＣＵＳＴＯＭ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:216",
+  "jp": "ZＥＮｌＴＨ　ＧＬＥＮ　ＣＵＳＴＯＭ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:215"
+ },
+ {
+  "id": "parts_menu_arm:217",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ　",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:218",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ　",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:217"
+ },
+ {
+  "id": "parts_menu_arm:219",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:220",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:219"
+ },
+ {
+  "id": "parts_menu_arm:221",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:222",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:221"
+ },
+ {
+  "id": "parts_menu_arm:223",
+  "jp": "ＴYＰＥ-X",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:224",
+  "jp": "ＴYＰＥ-X",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:223"
+ },
+ {
+  "id": "parts_menu_arm:225",
+  "jp": "X-００　︀v.a.m.p　　　",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:226",
+  "jp": "X-００　︀v.a.m.p　　　",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:225"
+ },
+ {
+  "id": "parts_menu_arm:227",
+  "jp": "ＧＡＬVＯ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:228",
+  "jp": "ＧＡＬVＯ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:227"
+ },
+ {
+  "id": "parts_menu_arm:229",
+  "jp": "ZＥＮｌＴＨ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:230",
+  "jp": "ZＥＮｌＴＨ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:229"
+ },
+ {
+  "id": "parts_menu_arm:231",
+  "jp": "ＧＵＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:232",
+  "jp": "ＧＵＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:231"
+ },
+ {
+  "id": "parts_menu_arm:233",
+  "jp": "ＣＡＬＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:234",
+  "jp": "ＣＡＬＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:233"
+ },
+ {
+  "id": "parts_menu_arm:235",
+  "jp": "ZＯＬＡ-３Ａ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:236",
+  "jp": "ZＯＬＡ-３Ａ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:235"
+ },
+ {
+  "id": "parts_menu_arm:237",
+  "jp": "ＧｌZＥＨ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:238",
+  "jp": "ＧｌZＥＨ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:237"
+ },
+ {
+  "id": "parts_menu_arm:239",
+  "jp": "ＴYＰＥ　９０X＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:240",
+  "jp": "ＴYＰＥ　９０X＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:239"
+ },
+ {
+  "id": "parts_menu_arm:241",
+  "jp": "ＨＵＳKY　Ｍk.Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:242",
+  "jp": "ＨＵＳKY　Ｍk.Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:241"
+ },
+ {
+  "id": "parts_menu_arm:243",
+  "jp": "ＭＯＴＨ　VＲ.５＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:244",
+  "jp": "ＭＯＴＨ　VＲ.５＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:243"
+ },
+ {
+  "id": "parts_menu_arm:245",
+  "jp": "ＧＲＯＰＰＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:246",
+  "jp": "ＧＲＯＰＰＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:245"
+ },
+ {
+  "id": "parts_menu_arm:247",
+  "jp": "ＰＡBＯＴＴＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:248",
+  "jp": "ＰＡBＯＴＴＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:247"
+ },
+ {
+  "id": "parts_menu_arm:249",
+  "jp": "ＰＡBＯＴＴＥ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:250",
+  "jp": "ＰＡBＯＴＴＥ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:249"
+ },
+ {
+  "id": "parts_menu_arm:251",
+  "jp": "ＣＲＡBＥＳＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:252",
+  "jp": "ＣＲＡBＥＳＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:251"
+ },
+ {
+  "id": "parts_menu_arm:253",
+  "jp": "ＣＲＡBＥＳＡＮＴ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:254",
+  "jp": "ＣＲＡBＥＳＡＮＴ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:253"
+ },
+ {
+  "id": "parts_menu_arm:255",
+  "jp": "ZＥＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:256",
+  "jp": "ZＥＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:255"
+ },
+ {
+  "id": "parts_menu_arm:257",
+  "jp": "ＰＲｌＳＯＭＥＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:258",
+  "jp": "ＰＲｌＳＯＭＥＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:257"
+ },
+ {
+  "id": "parts_menu_arm:259",
+  "jp": "ＯＲＣＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:260",
+  "jp": "ＯＲＣＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:259"
+ },
+ {
+  "id": "parts_menu_arm:261",
+  "jp": "ＴＥＮDＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:262",
+  "jp": "ＴＥＮDＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:261"
+ },
+ {
+  "id": "parts_menu_arm:263",
+  "jp": "ＳＴＯＲK＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:264",
+  "jp": "ＳＴＯＲK＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:263"
+ },
+ {
+  "id": "parts_menu_arm:265",
+  "jp": "ＡＲＰＥＧＧｌＯ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:266",
+  "jp": "ＡＲＰＥＧＧｌＯ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:265"
+ },
+ {
+  "id": "parts_menu_arm:267",
+  "jp": "ＰＥＧＡＳＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:268",
+  "jp": "ＰＥＧＡＳＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:267"
+ },
+ {
+  "id": "parts_menu_arm:269",
+  "jp": "ＡVＥＮｌＲ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:270",
+  "jp": "ＡVＥＮｌＲ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:269"
+ },
+ {
+  "id": "parts_menu_arm:271",
+  "jp": "ZｌＮＣ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:272",
+  "jp": "ZｌＮＣ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:271"
+ },
+ {
+  "id": "parts_menu_arm:273",
+  "jp": "VＡＬＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:274",
+  "jp": "VＡＬＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:273"
+ },
+ {
+  "id": "parts_menu_arm:275",
+  "jp": "FＲＯＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:276",
+  "jp": "FＲＯＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:275"
+ },
+ {
+  "id": "parts_menu_arm:277",
+  "jp": "ＴYＰＥ　１０３＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:278",
+  "jp": "ＴYＰＥ　１０３＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:277"
+ },
+ {
+  "id": "parts_menu_arm:279",
+  "jp": "ＴYＰＥ　１５０＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:280",
+  "jp": "ＴYＰＥ　１５０＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:279"
+ },
+ {
+  "id": "parts_menu_arm:281",
+  "jp": "DＡＳＬＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:282",
+  "jp": "DＡＳＬＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:281"
+ },
+ {
+  "id": "parts_menu_arm:283",
+  "jp": "ＴＥＭＰＥＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:284",
+  "jp": "ＴＥＭＰＥＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:283"
+ },
+ {
+  "id": "parts_menu_arm:285",
+  "jp": "ZｌＧＬＥ-６B＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:286",
+  "jp": "ZｌＧＬＥ-６B＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:285"
+ },
+ {
+  "id": "parts_menu_arm:287",
+  "jp": "ZｌＧＬＥ-１１Ａ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:288",
+  "jp": "ZｌＧＬＥ-１１Ａ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:287"
+ },
+ {
+  "id": "parts_menu_arm:289",
+  "jp": "ZＥＬｌＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:290",
+  "jp": "ZＥＬｌＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:289"
+ },
+ {
+  "id": "parts_menu_arm:291",
+  "jp": "ZＥＮｌＴＨ　V＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:292",
+  "jp": "ZＥＮｌＴＨ　V＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:291"
+ },
+ {
+  "id": "parts_menu_arm:293",
+  "jp": "ＧＡＬVＯ　ＳV＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:294",
+  "jp": "ＧＡＬVＯ　ＳV＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:293"
+ },
+ {
+  "id": "parts_menu_arm:295",
+  "jp": "ＧＡＬVＯ　ＭＲX＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:296",
+  "jp": "ＧＡＬVＯ　ＭＲX＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:295"
+ },
+ {
+  "id": "parts_menu_arm:297",
+  "jp": "ＨＵＳKY　Ｍk.Ⅳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:298",
+  "jp": "ＨＵＳKY　Ｍk.Ⅳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:297"
+ },
+ {
+  "id": "parts_menu_arm:299",
+  "jp": "ＧＥｌＮ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:300",
+  "jp": "ＧＥｌＮ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:299"
+ },
+ {
+  "id": "parts_menu_arm:301",
+  "jp": "ＧＥＮＥＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:302",
+  "jp": "ＧＥＮＥＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:301"
+ },
+ {
+  "id": "parts_menu_arm:303",
+  "jp": "ＰＥＲＥＧＲｌＮＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:304",
+  "jp": "ＰＥＲＥＧＲｌＮＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:303"
+ },
+ {
+  "id": "parts_menu_arm:305",
+  "jp": "ＧＲＯＰＰＥ　ＳＰV＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:306",
+  "jp": "ＧＲＯＰＰＥ　ＳＰV＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:305"
+ },
+ {
+  "id": "parts_menu_arm:307",
+  "jp": "ZｌKＡDＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:308",
+  "jp": "ZｌKＡDＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:307"
+ },
+ {
+  "id": "parts_menu_arm:309",
+  "jp": "ＣｌＣＡDＡ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:310",
+  "jp": "ＣｌＣＡDＡ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:309"
+ },
+ {
+  "id": "parts_menu_arm:311",
+  "jp": "BＯＮＡＲＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:312",
+  "jp": "BＯＮＡＲＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:311"
+ },
+ {
+  "id": "parts_menu_arm:313",
+  "jp": "VＡＳＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:314",
+  "jp": "VＡＳＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:313"
+ },
+ {
+  "id": "parts_menu_arm:315",
+  "jp": "ＳＴＯＲK　Ｍk.Ⅳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:316",
+  "jp": "ＳＴＯＲK　Ｍk.Ⅳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:315"
+ },
+ {
+  "id": "parts_menu_arm:317",
+  "jp": "ＭＥＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:318",
+  "jp": "ＭＥＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:317"
+ },
+ {
+  "id": "parts_menu_arm:319",
+  "jp": "ＮＯVＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:320",
+  "jp": "ＮＯVＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:319"
+ },
+ {
+  "id": "parts_menu_arm:321",
+  "jp": "ＯＲＣＵＳ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:322",
+  "jp": "ＯＲＣＵＳ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:321"
+ },
+ {
+  "id": "parts_menu_arm:323",
+  "jp": "Ｓ-ＯＲＣＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:324",
+  "jp": "Ｓ-ＯＲＣＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:323"
+ },
+ {
+  "id": "parts_menu_arm:325",
+  "jp": "BＬｌZZＡｌＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:326",
+  "jp": "BＬｌZZＡｌＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:325"
+ },
+ {
+  "id": "parts_menu_arm:327",
+  "jp": "BＬｌZZＡｌＡ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:328",
+  "jp": "BＬｌZZＡｌＡ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:327"
+ },
+ {
+  "id": "parts_menu_arm:329",
+  "jp": "ＰＲＯZｌＯＮ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:330",
+  "jp": "ＰＲＯZｌＯＮ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:329"
+ },
+ {
+  "id": "parts_menu_arm:331",
+  "jp": "ＰＥＲZＥＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:332",
+  "jp": "ＰＥＲZＥＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:331"
+ },
+ {
+  "id": "parts_menu_arm:333",
+  "jp": "Desert　Ｕnit　Ａ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:334",
+  "jp": "Desert　Ｕnit　Ａ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:333"
+ },
+ {
+  "id": "parts_menu_arm:335",
+  "jp": "FＬＵＧＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:336",
+  "jp": "FＬＵＧＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:335"
+ },
+ {
+  "id": "parts_menu_arm:337",
+  "jp": "ZＥＲＯＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:338",
+  "jp": "ZＥＲＯＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:337"
+ },
+ {
+  "id": "parts_menu_arm:339",
+  "jp": "ＴYＰＥ　９０＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:340",
+  "jp": "ＴYＰＥ　９０＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:339"
+ },
+ {
+  "id": "parts_menu_arm:341",
+  "jp": "ＴYＰＥ　１０５＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:342",
+  "jp": "ＴYＰＥ　１０５＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:341"
+ },
+ {
+  "id": "parts_menu_arm:343",
+  "jp": "VＡＬｌＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:344",
+  "jp": "VＡＬｌＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:343"
+ },
+ {
+  "id": "parts_menu_arm:345",
+  "jp": "ＥＬDＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:346",
+  "jp": "ＥＬDＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:345"
+ },
+ {
+  "id": "parts_menu_arm:347",
+  "jp": "ＯＲＧＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:348",
+  "jp": "ＯＲＧＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:347"
+ },
+ {
+  "id": "parts_menu_arm:349",
+  "jp": "Doriscoｌ︀　Ｐart　Ａ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:350",
+  "jp": "Doriscoｌ︀　Ｐart　Ａ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:349"
+ },
+ {
+  "id": "parts_menu_arm:351",
+  "jp": "Doriscoｌ︀　Ｐart　B＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:352",
+  "jp": "Doriscoｌ︀　Ｐart　B＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:351"
+ },
+ {
+  "id": "parts_menu_arm:353",
+  "jp": "Doriscoｌ︀　Ｐart　Ｃ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:354",
+  "jp": "Doriscoｌ︀　Ｐart　Ｃ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:353"
+ },
+ {
+  "id": "parts_menu_arm:355",
+  "jp": "Doriscoｌ︀　Ｐart　D＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:356",
+  "jp": "Doriscoｌ︀　Ｐart　D＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:355"
+ },
+ {
+  "id": "parts_menu_arm:357",
+  "jp": "Doriscoｌ︀　Ｐart　Ｅ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:358",
+  "jp": "Doriscoｌ︀　Ｐart　Ｅ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:357"
+ },
+ {
+  "id": "parts_menu_arm:359",
+  "jp": "ＧＬＯＳＴＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:360",
+  "jp": "ＧＬＯＳＴＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:359"
+ },
+ {
+  "id": "parts_menu_arm:361",
+  "jp": "ＡＬＧＥＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:362",
+  "jp": "ＡＬＧＥＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:361"
+ },
+ {
+  "id": "parts_menu_arm:363",
+  "jp": "ＧＲＯW︀ＮｌＮＧ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:364",
+  "jp": "ＧＲＯW︀ＮｌＮＧ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:363"
+ },
+ {
+  "id": "parts_menu_arm:365",
+  "jp": "ＣＬｌＮＴＯＮ　ＴYＰＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:366",
+  "jp": "Boss　Ａrm＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:367",
+  "jp": "DＡＳＬＥＲ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:368",
+  "jp": "DＡＳＬＥＲ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:367"
+ },
+ {
+  "id": "parts_menu_arm:369",
+  "jp": "DＡＳＬＥＲ　Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:370",
+  "jp": "DＡＳＬＥＲ　Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:369"
+ },
+ {
+  "id": "parts_menu_arm:371",
+  "jp": "VＡＬＳ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:372",
+  "jp": "VＡＬＳ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:371"
+ },
+ {
+  "id": "parts_menu_arm:373",
+  "jp": "ZＥＮｌＴＨ　V-ＳＰ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:374",
+  "jp": "ZＥＮｌＴＨ　V-ＳＰ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:373"
+ },
+ {
+  "id": "parts_menu_arm:375",
+  "jp": "ＴYＰＥ　１０５Ｃ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:376",
+  "jp": "ＴYＰＥ　１０５Ｃ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:375"
+ },
+ {
+  "id": "parts_menu_arm:377",
+  "jp": "ｌＧＥＬ　ＥｌＮＳ　Ｈ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:378",
+  "jp": "ｌＧＥＬ　ＥｌＮＳ　Ｈ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:377"
+ },
+ {
+  "id": "parts_menu_arm:379",
+  "jp": "VＡJＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:380",
+  "jp": "VＡJＥ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:379"
+ },
+ {
+  "id": "parts_menu_arm:381",
+  "jp": "ZＥＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:382",
+  "jp": "ZＥＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:381"
+ },
+ {
+  "id": "parts_menu_arm:383",
+  "jp": "ＮＵＭＳＥKＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:384",
+  "jp": "ＮＵＭＳＥKＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:383"
+ },
+ {
+  "id": "parts_menu_arm:385",
+  "jp": "ＳＴＲＥＧＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:386",
+  "jp": "ＳＴＲＥＧＡ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:385"
+ },
+ {
+  "id": "parts_menu_arm:387",
+  "jp": "ＰｌＯＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:388",
+  "jp": "ＰｌＯＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:387"
+ },
+ {
+  "id": "parts_menu_arm:389",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:390",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:389"
+ },
+ {
+  "id": "parts_menu_arm:391",
+  "jp": "BＵＲＥＮ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:392",
+  "jp": "Ｔ.Ｃ.K.　ＡＳＳＡＵＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:393",
+  "jp": "Ｔ.Ｃ.K.　ＡＳＳＡＵＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:392"
+ },
+ {
+  "id": "parts_menu_arm:394",
+  "jp": "ＰＨＥＡＳＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:395",
+  "jp": "ＰＨＥＡＳＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:394"
+ },
+ {
+  "id": "parts_menu_arm:396",
+  "jp": "ＰＨＡＮＴＯＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:397",
+  "jp": "ＰＨＡＮＴＯＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:396"
+ },
+ {
+  "id": "parts_menu_arm:398",
+  "jp": "ZＥＮｌＴＨ　ＧＬＥＮ　ＣＵＳＴＯＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:399",
+  "jp": "ZＥＮｌＴＨ　ＧＬＥＮ　ＣＵＳＴＯＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:398"
+ },
+ {
+  "id": "parts_menu_arm:400",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:401",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:400"
+ },
+ {
+  "id": "parts_menu_arm:402",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:403",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:402"
+ },
+ {
+  "id": "parts_menu_arm:404",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:405",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:404"
+ },
+ {
+  "id": "parts_menu_arm:406",
+  "jp": "ＴYＰＥ-X＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:407",
+  "jp": "ＴYＰＥ-X＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:406"
+ },
+ {
+  "id": "parts_menu_arm:408",
+  "jp": "X-００　︀v.a.m.p＋１",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:409",
+  "jp": "X-００　︀v.a.m.p＋１",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:408"
+ },
+ {
+  "id": "parts_menu_arm:410",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_arm"
+ },
+ {
+  "id": "parts_menu_arm:411",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_arm",
+  "dup": "parts_menu_arm:410"
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "id": "station_17:000",
+  "jp": "[name]：[n]（誰も居ないとは珍しいな。）",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:001",
+  "jp": "[name]：[n]（ん？あれはアルケミストか。）",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:002",
+  "jp": "[name]：[n]（…隊員達は格納庫か？）",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:003",
+  "jp": "[name]：[n]（…隊員達は格納庫か？）",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_17:002"
+ },
+ {
+  "id": "station_17:004",
+  "jp": "アルケミスト：[n]…以上だ。[n]通信を切る。",
+  "en": "",
+  "box": "station",
+  "speaker": "アルケミスト"
+ },
+ {
+  "id": "station_17:005",
+  "jp": "[name]：[n]通信か。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:006",
+  "jp": "アルケミスト：[n]！！[n][name]…隊長…。",
+  "en": "",
+  "box": "station",
+  "speaker": "アルケミスト"
+ },
+ {
+  "id": "station_17:007",
+  "jp": "[name]：[n]感情を出さない君が、[n]えらく慌てているな。[n]…どこに連絡をしていた？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:008",
+  "jp": "アルケミスト：[n]いや、なんでもありません。[n]…[n]…さすがにお見通しか。[n]下手な芝居もここまでのようだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "アルケミスト"
+ },
+ {
+  "id": "station_17:009",
+  "jp": "[name]：[n]無論察しは付く。[n]U.S.N.の者か？[n]こんな傭兵基地をスパイして、[n]何かメリットがあるのか？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:010",
+  "jp": "アルケミスト：[n]さすがに推測できる範囲も[n]そこまでだろうな。[n]ふふっ。[n]答える必要は無い。[n]が、知られたからには…！",
+  "en": "",
+  "box": "station",
+  "speaker": "アルケミスト"
+ },
+ {
+  "id": "station_17:011",
+  "jp": "[name]：[n]無駄だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:012",
+  "jp": "アルケミスト：[n]ぐはっ…。[n]ファストドロウだとっ！！[n]ただのWAPパイロットじゃないのか…。",
+  "en": "",
+  "box": "station",
+  "speaker": "アルケミスト"
+ },
+ {
+  "id": "station_17:013",
+  "jp": "[name]：[n]答える必要は無いが…[n]戦場で生きる術は、[n]―通り身につけている。[n]司令部に連行する。[n]抵抗はするな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:014",
+  "jp": "アルケミスト：[n]拘束具も持たず、連行だと？[n]笑わせる…。",
+  "en": "",
+  "box": "station",
+  "speaker": "アルケミスト"
+ },
+ {
+  "id": "station_17:015",
+  "jp": "[name]：[n]爆弾が仕掛けられていたというのか。[n]逃がしてしまったようだな…。[n]急所は外したとは言え、[n]そう遠くへは逃げられまい…。[n]しかし、格納庫をやられたようだが…。[n]司令部は無事か？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:016",
+  "jp": "ファルコン：[n][name]隊長。[n]すまんが急いでWAPで出撃してくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "station_17:017",
+  "jp": "[name]：[n]格納庫の付近で爆発が起こったようだな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:018",
+  "jp": "ファルコン：[n]どうやら潜んでいたスパイによる[n]破壊工作と推測される。[n]スパイは[name]隊のWAPを奪い、[n]基地内を逃走中だ。[n]なんとしても取り押さえて欲しい。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "station_17:019",
+  "jp": "[name]：[n]…アルケミストだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:020",
+  "jp": "ファルコン：[n]なんだと？[n]いったい何の目的で…。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "station_17:021",
+  "jp": "[name]：[n]それはわからん。[n]基地の封鎖状況は？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:022",
+  "jp": "ファルコン：[n]東ゲートの―部がすでに[n]破壊されたようだ。[n]外に出られると追跡は困難だ。[n]可能なかぎり敷地内で対処してくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "station_17:023",
+  "jp": "[name]：[n]了解だ。[n]状況は思わしく無いようだな。[n]逮捕できない場合は？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:024",
+  "jp": "ファルコン：[n]最悪、死亡もやむを得ない。[n]スパイがアルケミストなら、[n]かなりの腕前だ。[n]警戒を怠るな。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "station_17:025",
+  "jp": "[name]：[n]無論だ。[n]ただちに格納庫に向かう。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_17:026",
+  "jp": "ファルコン：[n]最悪、死亡もやむを得ない。[n]スパイがアルケミストなら、[n]かなりの腕前だ。[n]警戒を怠るな。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_17:024"
+ }
+]

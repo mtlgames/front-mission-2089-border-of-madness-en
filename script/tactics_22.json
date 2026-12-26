@@ -1,0 +1,195 @@
+[
+ {
+  "id": "tactics_22:000",
+  "jp": "ファルコン：[n]敵機動部隊が接近中だ。[n]今、この基地は裸同然。[n]侵入されたらひとたまりも無い、[n][name]隊頼んだぞ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "tactics_22:001",
+  "jp": "[name]：[n]了解。[n]予定通り10ターンを目標に防衛する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_22:002",
+  "jp": "チャンプ：[n]なぁ司令、守りきったらボーナスを[n]弾んでもらわないとって、グレイが[n]言ってたぜ？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_22:003",
+  "jp": "グレイ：[n]チャンプは詰所のメニューをもっと[n]旨いものにしてくれって言ってたじゃ[n]ないか！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_22:004",
+  "jp": "オッドアイ：[n]あ、わたしは休暇が欲しいです～。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_22:005",
+  "jp": "レイン：[n]―緒に新パーツの発注をお願いします。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_22:006",
+  "jp": "ファルコン：[n]…解った。[n]可能な限り、前向きに検討しておく…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "tactics_22:007",
+  "jp": "[name]：[n]よし。[n]防衛任務を開始する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_22:008",
+  "jp": "勝利条件：10ターンの間、基地を防衛。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:009",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_22:010",
+  "jp": "レイン：[n]敵部隊沈黙しました。[n]敵残存戦力の反応ありません。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_22:011",
+  "jp": "[name]：[n]任務完了。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]",
+  "dup": "tactics_02:021"
+ },
+ {
+  "id": "tactics_22:012",
+  "jp": "チャンプ：[n]よしっ！[n]旨いメシ頂きだぜ！[n]グレイ、ボーナスの使い道考えとけよ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_22:013",
+  "jp": "オッドアイ：[n]久しぶりの休暇です～。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_22:014",
+  "jp": "[name]：[n]ファルコン。[n]後は任せる。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_22:015",
+  "jp": "ファルコン：[n]う、うむ…。[n]仕方あるまい。[n]各部署に申請してみよう…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "tactics_22:016",
+  "jp": "レイン：[n]敵残存戦力撤退します。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_22:017",
+  "jp": "[name]：[n]任務完了。[n]ファルコン。[n]成功報酬については、良い返事を期待する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_22:018",
+  "jp": "ファルコン：[n]う、うむ…。[n]最善を尽くす…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "tactics_22:019",
+  "jp": "基地防衛完了まで残り1ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:020",
+  "jp": "基地防衛完了まで残り2ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:021",
+  "jp": "基地防衛完了まで残り3ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:022",
+  "jp": "基地防衛完了まで残り4ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:023",
+  "jp": "基地防衛完了まで残り5ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:024",
+  "jp": "基地防衛完了まで残り6ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:025",
+  "jp": "基地防衛完了まで残り7ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:026",
+  "jp": "基地防衛完了まで残り8ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:027",
+  "jp": "基地防衛完了まで残り9ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_22:028",
+  "jp": "基地防衛完了まで残り10ターン。",
+  "en": "",
+  "box": "tactics"
+ }
+]

@@ -1,0 +1,243 @@
+[
+ {
+  "id": "tactics_13:000",
+  "jp": "レイン：[n]パルンタ砂漠西渓谷エリアに[n]到着しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_13:001",
+  "jp": "オッドアイ：[n]話には聞いていましたけど、[n]兵器の残骸が山のようにありますね。[n]使えるパーツがいっぱい[n]ありそうだけど…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_13:002",
+  "jp": "[name]：[n]これが鉄屑の谷と呼ばれている所以だ。[n]立ち止まっていては流れ弾を[n]くらう可能性がある。[n]各機、速やかに作戦を開始する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_13:003",
+  "jp": "グレイ：[n]了解！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ",
+  "dup": "tactics_11:034"
+ },
+ {
+  "id": "tactics_13:004",
+  "jp": "レイン：[n]隊長！[n]ローター音感知。[n]戦闘ヘリです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_13:005",
+  "jp": "チャンプ：[n]敵の反応が早いな。[n]隊長どうする？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_13:006",
+  "jp": "[name]：[n]ヘリを先に墜とす。[n]各機、連携する事を忘れるな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_13:007",
+  "jp": "レイン：[n]了解、陣形に注意します。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_13:008",
+  "jp": "補給部隊：[n]消耗したら補給車輌の隣に来てくれ。[n]弾薬の補給と修理を行う。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "補給部隊"
+ },
+ {
+  "id": "tactics_13:009",
+  "jp": "オッドアイ：[n]了解です、頼りにしてます！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_13:010",
+  "jp": "[name]：[n]戦闘開始だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_13:011",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_13:012",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_13:013",
+  "jp": "レイン：[n]敵WAPを確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_13:014",
+  "jp": "チャンプ：[n]来やがった。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_13:015",
+  "jp": "グレイ：[n]敵の数が多いな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_13:016",
+  "jp": "[name]：[n]各機、補給車輌を守れ。[n]補給が絶たれると、我々も鉄屑になる。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_13:017",
+  "jp": "レイン：[n]さらに敵WAPの反応…。[n]4機です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_13:018",
+  "jp": "オッドアイ：[n]もう、次から次へと…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_13:019",
+  "jp": "グレイ：[n]これが鉄屑の谷…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_13:020",
+  "jp": "レイン：[n]敵部隊完全に沈黙しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン",
+  "dup": "tactics_07:017"
+ },
+ {
+  "id": "tactics_13:021",
+  "jp": "チャンプ：[n]さすがにこれ以上敵の増援は無さそうだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_13:022",
+  "jp": "グレイ：[n]なんとか片付きましたね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_13:023",
+  "jp": "チャンプ：[n]グレイ、特殊部隊は[n]伊達じゃないようだな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_13:024",
+  "jp": "グレイ：[n]この程度ならなんとか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_13:025",
+  "jp": "レイン：[n]隊長。[n]司令部より帰還命令が入りました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_13:026",
+  "jp": "[name]：[n]よし、任務完了だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_13:027",
+  "jp": "レイン：[n]周囲に敵の反応ありません。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_13:028",
+  "jp": "[name]：[n]これだけの戦闘は久しぶりだ。[n]各機異常はないか。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_13:029",
+  "jp": "オッドアイ：[n]装甲は穴だらけですが大丈夫です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_13:030",
+  "jp": "グレイ：[n]…なんとか生きてます。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_13:031",
+  "jp": "チャンプ：[n]グレイ、特殊部隊は[n]伊達じゃないようだな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ",
+  "dup": "tactics_13:023"
+ },
+ {
+  "id": "tactics_13:032",
+  "jp": "レイン：[n]みんなおつかれさま。[n]丁度、司令部より帰還命令が入りました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_13:033",
+  "jp": "[name]：[n]まだ運には見放されていないようだ。[n]よし、任務完了だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ }
+]

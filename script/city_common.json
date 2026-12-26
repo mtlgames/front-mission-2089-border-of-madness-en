@@ -1,0 +1,704 @@
+[
+ {
+  "id": "city_common:000",
+  "jp": "はい",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:001",
+  "jp": "いいえ",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:002",
+  "jp": "どこに行きますか？[n]【司令部】へ行く。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:003",
+  "jp": "どこに行きますか？[n]【傭兵詰所】へ行く。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:004",
+  "jp": "どこに行きますか？[n]【格納庫】へ行く。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:005",
+  "jp": "どこに行きますか？[n]【闘技場】へ行く。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:006",
+  "jp": "どこに行きますか？[n]【作戦の記録】を残す。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:007",
+  "jp": "どこに行きますか？[n]【街を出て出撃】をする。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:008",
+  "jp": "どこに行きますか？（出撃可能）[n]【司令部】へ行く。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:009",
+  "jp": "どこに行きますか？（出撃可能）[n]【傭兵詰所】へ行く。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:010",
+  "jp": "どこに行きますか？（出撃可能）[n]【格納庫】へ行く。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:011",
+  "jp": "どこに行きますか？（出撃可能）[n]【闘技場】へ行く。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:012",
+  "jp": "どこに行きますか？（出撃可能）[n]【作戦の記録】を残す。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:013",
+  "jp": "どこに行きますか？（出撃可能）[n]【基地を出て出撃】する。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:014",
+  "jp": "【基地を出て出撃】します。[n]よろしいですか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:015",
+  "jp": "どこに行きますか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:016",
+  "jp": "どこに行きますか？（出撃可能）",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:017",
+  "jp": "ＮＥXＴ　ＭｌＳＳｌＯＮ：[n][e801]。",
+  "en": "",
+  "box": "city_common",
+  "speaker": "ＮＥXＴ　ＭｌＳＳｌＯＮ"
+ },
+ {
+  "id": "city_common:018",
+  "jp": "ミッションを請けていません。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:019",
+  "jp": "選択肢を選択してください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:020",
+  "jp": "はい",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:000"
+ },
+ {
+  "id": "city_common:021",
+  "jp": "いいえ",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:001"
+ },
+ {
+  "id": "city_common:022",
+  "jp": "話し掛ける相手を選んでください。[n]選択中の相手は[e801]　です。[n]Ａボタンか下画面をタッチして選択できます。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:023",
+  "jp": "話し掛ける相手を選んでください。[n]選択中の相手は[name]です。[n]Ａボタンか下画面をタッチして選択できます。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:024",
+  "jp": "[e801]　に話し掛けています。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:025",
+  "jp": "[name]のひとりごと。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:026",
+  "jp": "[e801]　に質問をされました。[n]答えを選択してください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:027",
+  "jp": "傭兵詰所から出ますか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:028",
+  "jp": "ＡボタンかBボタンを押すか[n]Backパネルをタッチすることで[n]傭兵詰所から出ることができます。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:029",
+  "jp": "はい",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:000"
+ },
+ {
+  "id": "city_common:030",
+  "jp": "いいえ",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:001"
+ },
+ {
+  "id": "city_common:031",
+  "jp": "はい",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:000"
+ },
+ {
+  "id": "city_common:032",
+  "jp": "いいえ",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:001"
+ },
+ {
+  "id": "city_common:033",
+  "jp": "give　up　",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:034",
+  "jp": "出場するメンバーを選択してください。[n]キャラクターを―度選択するとエントリー[n]もう―度選択するとエントリー解除です。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:035",
+  "jp": "出場するキャラクターが選択されています。[n]Ｇoパネルにカーソルを合わせＡボタンか[n]タッチすることで決定します。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:036",
+  "jp": "闘技場から出ますか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:037",
+  "jp": "ＡボタンかBボタンを押すか[n]Backパネルをタッチすることで[n]闘技場から出ることができます。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:038",
+  "jp": "対戦相手を選択してください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:039",
+  "jp": "賭け金を選択してください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:040",
+  "jp": "戦闘を開始します。[n]こちらの内容でよろしいですか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:041",
+  "jp": "―つ前の選択内容に戻ります。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:042",
+  "jp": "[e801]の[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数[e801]い　︀",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:043",
+  "jp": "防御を行います。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:044",
+  "jp": "ギブアップします。[n]",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:045",
+  "jp": "ギブアップすると賭け金が失われます。[n]よろしいですか？[n]",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:046",
+  "jp": "Ｇoパネル：エントリーキャラクター出場[n]Backパネル：施設から出る",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:047",
+  "jp": "[e801]　の対戦相手です。[n]オッズ[e801]。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:048",
+  "jp": "[e801]　の対戦相手です。[n]オッズ[e801]。　︀　︀　︀賭け金[e801]：Ｈ$︀",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:049",
+  "jp": "おめでとうございます。[n]あなたの勝利です！",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:050",
+  "jp": "あなたの負けです。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:051",
+  "jp": "はい",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:000"
+ },
+ {
+  "id": "city_common:052",
+  "jp": "いいえ",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:001"
+ },
+ {
+  "id": "city_common:053",
+  "jp": "出撃するメンバーを選択してください。[n]キャラクターを―度選択するとエントリー[n]もう―度選択するとエントリー解除です。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:054",
+  "jp": "[name]は[n]必ず出撃です。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:055",
+  "jp": "[e801]　は[n]必ず出撃です。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:056",
+  "jp": "戦闘を開始します。[n]こちらの内容でよろしいですか？",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:040"
+ },
+ {
+  "id": "city_common:057",
+  "jp": "Ｇoパネル：エントリーキャラクター出撃[n]",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:058",
+  "jp": "セーブ",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:059",
+  "jp": "ロード",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:060",
+  "jp": "はい",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:000"
+ },
+ {
+  "id": "city_common:061",
+  "jp": "いいえ",
+  "en": "",
+  "box": "city_common",
+  "dup": "city_common:001"
+ },
+ {
+  "id": "city_common:062",
+  "jp": "[e801]　[e805]／[e801]。[e805]W[e801]：[e805]大[e801]の",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:063",
+  "jp": "[e801]　[e805]／Ｅpiｌ︀og[e805]W[e801]：[e805]大[e801]の",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:064",
+  "jp": "Q.DＡＴＡ",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:065",
+  "jp": "DＡＴＡ１",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:066",
+  "jp": "DＡＴＡ２",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:067",
+  "jp": "DＡＴＡ３",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:068",
+  "jp": "DＡＴＡ４",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:069",
+  "jp": "DＡＴＡ５",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:070",
+  "jp": "DＡＴＡ６",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:071",
+  "jp": "DＡＴＡ７",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:072",
+  "jp": "DＡＴＡ８",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:073",
+  "jp": "Ｍ-",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:074",
+  "jp": "ＣＬＥＡＲＥD",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:075",
+  "jp": "ＮＯ　︀DＡＴＡ",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:076",
+  "jp": "セーブします。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:077",
+  "jp": "ロードします。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:078",
+  "jp": "セーブするファイルを選択してください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:079",
+  "jp": "ロードするファイルを選択してください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:080",
+  "jp": "データを上書きしてもよろしいですか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:081",
+  "jp": "セーブ中[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:082",
+  "jp": "データをセーブしました。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:083",
+  "jp": "セーブ中･[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:084",
+  "jp": "セーブ中･･[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:085",
+  "jp": "セーブ中･･･[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:086",
+  "jp": "ロードしてもよろしいですか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:087",
+  "jp": "ロード中[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:088",
+  "jp": "データをロードしました。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:089",
+  "jp": "ロード中･[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:090",
+  "jp": "ロード中･･[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:091",
+  "jp": "ロード中･･･[n]電源をＯFFにしたり、カードを[n]抜き差ししないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:092",
+  "jp": "ＡボタンかBボタンを押すか[n]Backパネルをタッチすることで[n]作戦の記録を終了することができます。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:093",
+  "jp": "作戦の記録を終了しますか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:094",
+  "jp": "クリアデータを保存せずに終了します。[n]よろしいですか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:095",
+  "jp": "データのセーブに失敗しました。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:096",
+  "jp": "データのロードに失敗しました。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:097",
+  "jp": "セーブデータが壊れています。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:098",
+  "jp": "データが壊れています。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:099",
+  "jp": "データの初期化を行います。[n]Ａボタンを押すか、[n]タッチスクリーンをタッチしてください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:100",
+  "jp": "データの初期化中[n]電源を切ったり、カードを抜いたり[n]しないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:101",
+  "jp": "データの初期化中･[n]電源を切ったり、カードを抜いたり[n]しないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:102",
+  "jp": "データの初期化中･･[n]電源を切ったり、カードを抜いたり[n]しないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:103",
+  "jp": "データの初期化中･･･[n]電源を切ったり、カードを抜いたり[n]しないでください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:104",
+  "jp": "データの初期化が終了しました。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:105",
+  "jp": "データを読めません。[n]電源を切って、正しくカードを[n]差し込み直してください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:106",
+  "jp": "データを書き込めません。[n]電源を切って、正しくカードを[n]差し込み直してください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:107",
+  "jp": "BＲＯKＥＮ",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:108",
+  "jp": "出撃するメンバーを選択してください。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:109",
+  "jp": "作戦の記録を終了します。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:110",
+  "jp": "破損したデータを見つけました。[n]Ａボタンを押すか下画面をタッチすると[n]全ての破損したデータを削除します。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:111",
+  "jp": "破損したデータを削除しますか？",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:112",
+  "jp": "破損したデータを削除しました。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:113",
+  "jp": "破損したデータの削除に失敗しました。",
+  "en": "",
+  "box": "city_common"
+ },
+ {
+  "id": "city_common:114",
+  "jp": "破損したデータを見つけました。",
+  "en": "",
+  "box": "city_common"
+ }
+]

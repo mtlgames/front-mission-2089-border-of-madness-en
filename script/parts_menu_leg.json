@@ -1,0 +1,2957 @@
+[
+ {
+  "id": "parts_menu_leg:002",
+  "jp": "ＧＡＬVＯ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:003",
+  "jp": "ZＥＮｌＴＨ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:004",
+  "jp": "ＧＵＳＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:005",
+  "jp": "ＣＡＬＭ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:005b",
+  "jp": "ガルボ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:006",
+  "jp": "ZＯＬＡ-３Ａ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:006b",
+  "jp": "ゼニス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:007",
+  "jp": "BｌZＡＮＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:007b",
+  "jp": "ガスト　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:008",
+  "jp": "ＧｌZＥＨ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:008b",
+  "jp": "カーム　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:009",
+  "jp": "ＴYＰＥ　９０X",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:009b",
+  "jp": "ゾラ3A　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:010",
+  "jp": "ＨＵＳKY　Ｍk.Ⅲ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:010b",
+  "jp": "ビザント　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:011",
+  "jp": "ＭＯＴＨ　VＲ.５",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:011b",
+  "jp": "ギザ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:012",
+  "jp": "ＧＲＯＰＰＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:012b",
+  "jp": "サカタ90X︀式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:013",
+  "jp": "ＰＡBＯＴＴＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:013b",
+  "jp": "ハスキーMk︀.︀Ⅲ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:014",
+  "jp": "ＧＡＲＯＬＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:014b",
+  "jp": "モスV︀R.︀5　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:015",
+  "jp": "ＣＲＡBＥＳＡＮＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:015b",
+  "jp": "グロップ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:016",
+  "jp": "ＣＲＡBＥＳＡＮＴ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:016b",
+  "jp": "パボット　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:017",
+  "jp": "ZＥＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:017b",
+  "jp": "ガロール　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:018",
+  "jp": "ＰＲｌＳＯＭＥＡ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:018b",
+  "jp": "クラブサン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:019",
+  "jp": "ＯＲＣＵＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:019b",
+  "jp": "クラブサンⅡ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:020",
+  "jp": "ＴＥＮDＵＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:020b",
+  "jp": "ゼアレイド　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:021",
+  "jp": "ТИP︀A︀H︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:021b",
+  "jp": "プリソメア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:022",
+  "jp": "ＳＴＯＲK",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:022b",
+  "jp": "オルクス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:023",
+  "jp": "ＡＲＰＥＧＧｌＯ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:023b",
+  "jp": "テンダス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:024",
+  "jp": "ＰＥＧＡＳＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:024b",
+  "jp": "テラーン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:025",
+  "jp": "ＡVＥＮｌＲ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:025b",
+  "jp": "ストーク　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:026",
+  "jp": "ZｌＮＣ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:026b",
+  "jp": "アルペジオ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:027",
+  "jp": "VＡＬＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:027b",
+  "jp": "ペガース　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:028",
+  "jp": "FＲＯＳＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:028b",
+  "jp": "アブニール　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:029",
+  "jp": "ＴYＰＥ　１０３",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:029b",
+  "jp": "ジンク　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:030",
+  "jp": "ＴYＰＥ　６５",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:030b",
+  "jp": "バルス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:031",
+  "jp": "ＴYＰＥ　１５０",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:031b",
+  "jp": "フロスト　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:032",
+  "jp": "W︀ｌＬD　ＧＯＡＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:032b",
+  "jp": "サカタ103式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:033",
+  "jp": "VＡＰＯＲ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:033b",
+  "jp": "サカタ65式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:034",
+  "jp": "ＴＥＭＰＥＳＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:034b",
+  "jp": "サカタ150式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:035",
+  "jp": "ZｌＧＬＥ-６B",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:035b",
+  "jp": "ワイルドゴート　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:036",
+  "jp": "ZｌＧＬＥ-１１Ａ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:036b",
+  "jp": "ヴェイパー　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:037",
+  "jp": "ZＥＬｌＡ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:037b",
+  "jp": "テンペスト　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:038",
+  "jp": "ZＥＮｌＴＨ　V",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:038b",
+  "jp": "ジグル6B︀　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:039",
+  "jp": "ＧＡＬVＯ　ＳV",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:039b",
+  "jp": "ジグル11A　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:040",
+  "jp": "ＧＡＬVＯ　ＭＲX",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:040b",
+  "jp": "ゼリア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:041",
+  "jp": "ＨＵＳKY　Ｍk.Ⅳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:041b",
+  "jp": "ゼニスV︁　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:042",
+  "jp": "ＧＥｌＮ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:042b",
+  "jp": "ガルボSV︀　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:043",
+  "jp": "ＧＥＮＥＭ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:043b",
+  "jp": "ガルボMRX︀　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:044",
+  "jp": "ＰＥＲＥＧＲｌＮＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:044b",
+  "jp": "ハスキーMk︀.︀Ⅳ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:045",
+  "jp": "ＧＲＯＰＰＥ　ＳＰV",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:045b",
+  "jp": "ゲイン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:046",
+  "jp": "ZｌKＡDＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:046b",
+  "jp": "ゲネム　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:047",
+  "jp": "ＣｌＣＡDＡ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:047b",
+  "jp": "ペレグリン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:048",
+  "jp": "ＣＲＯF",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:048b",
+  "jp": "グロップSPｰV︀　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:049",
+  "jp": "ｌＮDＯＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:049b",
+  "jp": "ツィカーデ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:050",
+  "jp": "BＯＮＡＲＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:050b",
+  "jp": "シケイダⅡ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:051",
+  "jp": "VＡＳＡ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:051b",
+  "jp": "クロフ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:052",
+  "jp": "ＳＴＯＲK　Ｍk.Ⅳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:052b",
+  "jp": "インドス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:053",
+  "jp": "ＭＥＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:053b",
+  "jp": "ボナート　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:054",
+  "jp": "ＮＯVＡＲＡｌD",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:054b",
+  "jp": "ヴァーサ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:055",
+  "jp": "ＯＲＣＵＳ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:055b",
+  "jp": "ストークMk︀.︀Ⅳ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:056",
+  "jp": "Ｓ-ＯＲＣＵＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:056b",
+  "jp": "メアレイド　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:057",
+  "jp": "BＬｌZZＡｌＡ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:057b",
+  "jp": "ノヴァレイド　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:058",
+  "jp": "BＬｌZZＡｌＡ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:058b",
+  "jp": "オルクスⅡ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:059",
+  "jp": "ＰＲＯZｌＯＮ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:059b",
+  "jp": "Sオルクス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:060",
+  "jp": "ＰＥＲZＥＡ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:060b",
+  "jp": "ブリザイア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:061",
+  "jp": "ＴYＰＥ　６７",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:061b",
+  "jp": "ブリザイアⅡ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:062",
+  "jp": "ＴYＰＥ　６７Ｃ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:062b",
+  "jp": "プロジオン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:063",
+  "jp": "ＲＡＴＭＯＵＮＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:063b",
+  "jp": "ペルゼア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:064",
+  "jp": "Desert　Ｕnit　Ａ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:064b",
+  "jp": "サカタ67式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:065",
+  "jp": "FＬＵＧＥＬ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:065b",
+  "jp": "サカタ67式改　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:066",
+  "jp": "ZＥＲＯＡ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:066b",
+  "jp": "ラットマウント　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:067",
+  "jp": "ＴYＰＥ　９０",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:067b",
+  "jp": "砂兵　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:068",
+  "jp": "ＴYＰＥ　１０５",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:068b",
+  "jp": "フリューゲル　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:069",
+  "jp": "VＡＬｌＡＮＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:069b",
+  "jp": "ゼロア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:070",
+  "jp": "ＥＬDＯＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:070b",
+  "jp": "サカタ90式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:071",
+  "jp": "K︁OP︀OЛД",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:071b",
+  "jp": "サカタ105式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:072",
+  "jp": "ＯＲＧＥＬ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:072b",
+  "jp": "ヴァリアント　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:073",
+  "jp": "Doriscoｌ︀　Ｐart　Ａ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:073b",
+  "jp": "エルドス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:074",
+  "jp": "ＧＬＯＳＴＥＲ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:074b",
+  "jp": "カローク　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:075",
+  "jp": "ＡＬＧＥＭ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:075b",
+  "jp": "オルゲル　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:076",
+  "jp": "ＧＲＯW︀ＮｌＮＧ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:076b",
+  "jp": "レイヴン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:077",
+  "jp": "ＣＬｌＮＴＯＮ　ＴYＰＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:077b",
+  "jp": "グロスター(ＯＣＵ０４　エビ）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:078",
+  "jp": "ＳＡＭ　Ｌauncher",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:078b",
+  "jp": "クリントンタイプ(ＯＣＵ０６）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:079",
+  "jp": "ＬＯＮＧ　FＯＲＣＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:079b",
+  "jp": "補給車２(ＨＰ２１０）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:080",
+  "jp": "DＥFＥＮＣＥ　ＣＡＮＮＯＮ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:080b",
+  "jp": "ミサイル車（味方用）",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:081",
+  "jp": "BＡＮYＡＮ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:081b",
+  "jp": "大型砲台（味方用）",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:082",
+  "jp": "ｌＮＮＯVＡ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:082b",
+  "jp": "小型砲台(ＯＣＵ１５小型砲台）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:083",
+  "jp": "ＳＥＡKｌＮＧ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:083b",
+  "jp": "小型砲台（味方用）",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:084",
+  "jp": "ＧＡVＥＬ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:084b",
+  "jp": "バンヤン(ＯＣＵ２５カニ）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:085",
+  "jp": "ＡＲＭＯＲＥD　ＣＡＲ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:085b",
+  "jp": "イノーヴァ(ＵＳＮ２９カニ）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:086",
+  "jp": "ＳＡKＡＴＡ　ＨＥＬｌ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:086b",
+  "jp": "ガベル",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:087",
+  "jp": "ＧＡＲＯＬＥ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:088",
+  "jp": "ＰＲｌＳＯＭＥＡ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:088b",
+  "jp": "坂田ヘリ(偵察ヘリ１）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:089",
+  "jp": "ТИP︀A︀H︀Ⅱ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:089b",
+  "jp": "アルペジオⅡレッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:090",
+  "jp": "ZＯＬＡ-５Ａ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:090b",
+  "jp": "ガロールⅡレッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:091",
+  "jp": "ｌＧＥＬ　ＥｌＮＳ　Ｈ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:091b",
+  "jp": "プリソメアⅡレッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:092",
+  "jp": "VＡJＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:092b",
+  "jp": "テラーンⅡレッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:093",
+  "jp": "ZＥＬＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:093b",
+  "jp": "ゾラ5A　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:094",
+  "jp": "ＮＵＭＳＥKＡＲ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:094b",
+  "jp": "イーゲルアイン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:095",
+  "jp": "ＳＴＲＥＧＡ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:095b",
+  "jp": "バジェ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:096",
+  "jp": "ＰｌＯＵＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:096b",
+  "jp": "ゼルト　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:097",
+  "jp": "FＲＯＳＴ　ＨW︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:097b",
+  "jp": "ナムスカル　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:098",
+  "jp": "ＧｌＧＡＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:098b",
+  "jp": "イノーヴァ(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:099",
+  "jp": "K.Ｏ.Ｎ.Ｇ.",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:099b",
+  "jp": "シーキング(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:100",
+  "jp": "ＰＲＯＴＯＴYＰＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:100b",
+  "jp": "ガベル(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:101",
+  "jp": "BＵＲＥＮ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:101b",
+  "jp": "ギガス(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:102",
+  "jp": "Ｔ.Ｃ.K.　ＡＳＳＡＵＬＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:102b",
+  "jp": "コング(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:103",
+  "jp": "ＰＨＥＡＳＡＮＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:103b",
+  "jp": "Ｔ.Ｃ.K　アサルト(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:104",
+  "jp": "ＰＨＡＮＴＯＭ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:104b",
+  "jp": "補給車４(ＨＰ１００）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:105",
+  "jp": "ＯＵＲＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:105b",
+  "jp": "補給車３(ＨＰ２１０）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:106",
+  "jp": "ＧＯDW︀ｌＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:106b",
+  "jp": "フェザント　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:107",
+  "jp": "ＨＡＨ０４　ＣＡＳＳＯW︀ＡＲY",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:107b",
+  "jp": "ファントム　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:108",
+  "jp": "ＣＯＮＲＡDＯ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:108b",
+  "jp": "ゴッドウィット　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:109",
+  "jp": "ZＥＮｌＴＨ　ＧＬＥＮ　ＣＵＳＴＯＭ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:109b",
+  "jp": "重戦闘ヘリ（味方用）",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:110",
+  "jp": "ＭＡＬＥ　DＡＭ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:111",
+  "jp": "ＡＡＨ２４Ｃ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:111b",
+  "jp": "コンラード（味方用）",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:112",
+  "jp": "ＳＣＯＵＴ　ＨＥＲｌ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:113",
+  "jp": "BＴ０１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:113b",
+  "jp": "戦闘ヘリ（味方用）",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:114",
+  "jp": "type　１０",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:114b",
+  "jp": "偵察ヘリ２（味方用）",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:115",
+  "jp": "ＭＭＧ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:115b",
+  "jp": "主力戦車（味方用）",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:116",
+  "jp": "ＴW︀ｌＮ　FＯＲＣＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:116b",
+  "jp": "軽戦車（味方用）",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:117",
+  "jp": "ＯＵＴＰＯＳＴ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:118",
+  "jp": "２０mmＡＡＣ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:118b",
+  "jp": "ギガス(ＵＳＮ試作）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:119",
+  "jp": "F１５-Ｅ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:120",
+  "jp": "ＲＡDＡＲ　DＯＭＥ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:120b",
+  "jp": "コング(ＯＣＵ大型W︀ＡＰ）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:121",
+  "jp": "JＥＥＰ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:121b",
+  "jp": "プロトタイプ(ＵＳＮ０１試作機）︀",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:122",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ　",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:123",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:124",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:125",
+  "jp": "ＴYＰＥ-X　Ｈ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:126",
+  "jp": "ＴYＰＥ-X　Ａ",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:127",
+  "jp": "X-００　︀v.a.m.p　　　",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:128",
+  "jp": "ＧＡＬVＯ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:129",
+  "jp": "ZＥＮｌＴＨ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:130",
+  "jp": "ＧＵＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:131",
+  "jp": "ＣＡＬＭ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:131b",
+  "jp": "ガルボ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:005b"
+ },
+ {
+  "id": "parts_menu_leg:132",
+  "jp": "ZＯＬＡ-３Ａ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:132b",
+  "jp": "ゼニス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:006b"
+ },
+ {
+  "id": "parts_menu_leg:133",
+  "jp": "BｌZＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:133b",
+  "jp": "ガスト　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:007b"
+ },
+ {
+  "id": "parts_menu_leg:134",
+  "jp": "ＧｌZＥＨ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:134b",
+  "jp": "カーム　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:008b"
+ },
+ {
+  "id": "parts_menu_leg:135",
+  "jp": "ＴYＰＥ　９０X＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:135b",
+  "jp": "ゾラ3A　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:009b"
+ },
+ {
+  "id": "parts_menu_leg:136",
+  "jp": "ＨＵＳKY　Ｍk.Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:136b",
+  "jp": "ビザント　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:010b"
+ },
+ {
+  "id": "parts_menu_leg:137",
+  "jp": "ＭＯＴＨ　VＲ.５＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:137b",
+  "jp": "ギザ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:011b"
+ },
+ {
+  "id": "parts_menu_leg:138",
+  "jp": "ＧＲＯＰＰＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:138b",
+  "jp": "サカタ90X︀式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:012b"
+ },
+ {
+  "id": "parts_menu_leg:139",
+  "jp": "ＰＡBＯＴＴＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:139b",
+  "jp": "ハスキーMk︀.︀Ⅲ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:013b"
+ },
+ {
+  "id": "parts_menu_leg:140",
+  "jp": "ＧＡＲＯＬＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:140b",
+  "jp": "モスV︀R.︀5　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:014b"
+ },
+ {
+  "id": "parts_menu_leg:141",
+  "jp": "ＣＲＡBＥＳＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:141b",
+  "jp": "グロップ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:015b"
+ },
+ {
+  "id": "parts_menu_leg:142",
+  "jp": "ＣＲＡBＥＳＡＮＴ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:142b",
+  "jp": "パボット　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:016b"
+ },
+ {
+  "id": "parts_menu_leg:143",
+  "jp": "ZＥＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:143b",
+  "jp": "ガロール　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:017b"
+ },
+ {
+  "id": "parts_menu_leg:144",
+  "jp": "ＰＲｌＳＯＭＥＡ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:144b",
+  "jp": "クラブサン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:018b"
+ },
+ {
+  "id": "parts_menu_leg:145",
+  "jp": "ＯＲＣＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:145b",
+  "jp": "クラブサンⅡ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:019b"
+ },
+ {
+  "id": "parts_menu_leg:146",
+  "jp": "ＴＥＮDＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:146b",
+  "jp": "ゼアレイド　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:020b"
+ },
+ {
+  "id": "parts_menu_leg:147",
+  "jp": "ТИP︀A︀H︀＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:147b",
+  "jp": "プリソメア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:021b"
+ },
+ {
+  "id": "parts_menu_leg:148",
+  "jp": "ＳＴＯＲK＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:148b",
+  "jp": "オルクス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:022b"
+ },
+ {
+  "id": "parts_menu_leg:149",
+  "jp": "ＡＲＰＥＧＧｌＯ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:149b",
+  "jp": "テンダス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:023b"
+ },
+ {
+  "id": "parts_menu_leg:150",
+  "jp": "ＰＥＧＡＳＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:150b",
+  "jp": "テラーン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:024b"
+ },
+ {
+  "id": "parts_menu_leg:151",
+  "jp": "ＡVＥＮｌＲ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:151b",
+  "jp": "ストーク　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:025b"
+ },
+ {
+  "id": "parts_menu_leg:152",
+  "jp": "ZｌＮＣ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:152b",
+  "jp": "アルペジオ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:026b"
+ },
+ {
+  "id": "parts_menu_leg:153",
+  "jp": "VＡＬＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:153b",
+  "jp": "ペガース　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:027b"
+ },
+ {
+  "id": "parts_menu_leg:154",
+  "jp": "FＲＯＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:154b",
+  "jp": "アブニール　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:028b"
+ },
+ {
+  "id": "parts_menu_leg:155",
+  "jp": "ＴYＰＥ　１０３＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:155b",
+  "jp": "ジンク　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:029b"
+ },
+ {
+  "id": "parts_menu_leg:156",
+  "jp": "ＴYＰＥ　６５＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:156b",
+  "jp": "バルス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:030b"
+ },
+ {
+  "id": "parts_menu_leg:157",
+  "jp": "ＴYＰＥ　１５０＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:157b",
+  "jp": "フロスト　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:031b"
+ },
+ {
+  "id": "parts_menu_leg:158",
+  "jp": "W︀ｌＬD　ＧＯＡＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:158b",
+  "jp": "サカタ103式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:032b"
+ },
+ {
+  "id": "parts_menu_leg:159",
+  "jp": "VＡＰＯＲ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:159b",
+  "jp": "サカタ65式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:033b"
+ },
+ {
+  "id": "parts_menu_leg:160",
+  "jp": "ＴＥＭＰＥＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:160b",
+  "jp": "サカタ150式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:034b"
+ },
+ {
+  "id": "parts_menu_leg:161",
+  "jp": "ZｌＧＬＥ-６B＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:161b",
+  "jp": "ワイルドゴート　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:035b"
+ },
+ {
+  "id": "parts_menu_leg:162",
+  "jp": "ZｌＧＬＥ-１１Ａ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:162b",
+  "jp": "ヴェイパー　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:036b"
+ },
+ {
+  "id": "parts_menu_leg:163",
+  "jp": "ZＥＬｌＡ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:163b",
+  "jp": "テンペスト　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:037b"
+ },
+ {
+  "id": "parts_menu_leg:164",
+  "jp": "ZＥＮｌＴＨ　V＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:164b",
+  "jp": "ジグル6B︀　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:038b"
+ },
+ {
+  "id": "parts_menu_leg:165",
+  "jp": "ＧＡＬVＯ　ＳV＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:165b",
+  "jp": "ジグル11A　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:039b"
+ },
+ {
+  "id": "parts_menu_leg:166",
+  "jp": "ＧＡＬVＯ　ＭＲX＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:166b",
+  "jp": "ゼリア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:040b"
+ },
+ {
+  "id": "parts_menu_leg:167",
+  "jp": "ＨＵＳKY　Ｍk.Ⅳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:167b",
+  "jp": "ゼニスV︁　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:041b"
+ },
+ {
+  "id": "parts_menu_leg:168",
+  "jp": "ＧＥｌＮ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:168b",
+  "jp": "ガルボSV︀　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:042b"
+ },
+ {
+  "id": "parts_menu_leg:169",
+  "jp": "ＧＥＮＥＭ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:169b",
+  "jp": "ガルボMRX︀　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:043b"
+ },
+ {
+  "id": "parts_menu_leg:170",
+  "jp": "ＰＥＲＥＧＲｌＮＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:170b",
+  "jp": "ハスキーMk︀.︀Ⅳ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:044b"
+ },
+ {
+  "id": "parts_menu_leg:171",
+  "jp": "ＧＲＯＰＰＥ　ＳＰV＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:171b",
+  "jp": "ゲイン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:045b"
+ },
+ {
+  "id": "parts_menu_leg:172",
+  "jp": "ZｌKＡDＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:172b",
+  "jp": "ゲネム　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:046b"
+ },
+ {
+  "id": "parts_menu_leg:173",
+  "jp": "ＣｌＣＡDＡ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:173b",
+  "jp": "ペレグリン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:047b"
+ },
+ {
+  "id": "parts_menu_leg:174",
+  "jp": "ＣＲＯF＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:174b",
+  "jp": "グロップSPｰV︀　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:048b"
+ },
+ {
+  "id": "parts_menu_leg:175",
+  "jp": "ｌＮDＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:175b",
+  "jp": "ツィカーデ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:049b"
+ },
+ {
+  "id": "parts_menu_leg:176",
+  "jp": "BＯＮＡＲＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:176b",
+  "jp": "シケイダⅡ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:050b"
+ },
+ {
+  "id": "parts_menu_leg:177",
+  "jp": "VＡＳＡ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:177b",
+  "jp": "クロフ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:051b"
+ },
+ {
+  "id": "parts_menu_leg:178",
+  "jp": "ＳＴＯＲK　Ｍk.Ⅳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:178b",
+  "jp": "インドス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:052b"
+ },
+ {
+  "id": "parts_menu_leg:179",
+  "jp": "ＭＥＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:179b",
+  "jp": "ボナート　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:053b"
+ },
+ {
+  "id": "parts_menu_leg:180",
+  "jp": "ＮＯVＡＲＡｌD＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:180b",
+  "jp": "ヴァーサ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:054b"
+ },
+ {
+  "id": "parts_menu_leg:181",
+  "jp": "ＯＲＣＵＳ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:181b",
+  "jp": "ストークMk︀.︀Ⅳ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:055b"
+ },
+ {
+  "id": "parts_menu_leg:182",
+  "jp": "Ｓ-ＯＲＣＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:182b",
+  "jp": "メアレイド　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:056b"
+ },
+ {
+  "id": "parts_menu_leg:183",
+  "jp": "BＬｌZZＡｌＡ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:183b",
+  "jp": "ノヴァレイド　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:057b"
+ },
+ {
+  "id": "parts_menu_leg:184",
+  "jp": "BＬｌZZＡｌＡ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:184b",
+  "jp": "オルクスⅡ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:058b"
+ },
+ {
+  "id": "parts_menu_leg:185",
+  "jp": "ＰＲＯZｌＯＮ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:185b",
+  "jp": "Sオルクス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:059b"
+ },
+ {
+  "id": "parts_menu_leg:186",
+  "jp": "ＰＥＲZＥＡ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:186b",
+  "jp": "ブリザイア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:060b"
+ },
+ {
+  "id": "parts_menu_leg:187",
+  "jp": "ＴYＰＥ　６７＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:187b",
+  "jp": "ブリザイアⅡ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:061b"
+ },
+ {
+  "id": "parts_menu_leg:188",
+  "jp": "ＴYＰＥ　６７Ｃ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:188b",
+  "jp": "プロジオン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:062b"
+ },
+ {
+  "id": "parts_menu_leg:189",
+  "jp": "ＲＡＴＭＯＵＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:189b",
+  "jp": "ペルゼア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:063b"
+ },
+ {
+  "id": "parts_menu_leg:190",
+  "jp": "Desert　Ｕnit　Ａ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:190b",
+  "jp": "サカタ67式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:064b"
+ },
+ {
+  "id": "parts_menu_leg:191",
+  "jp": "FＬＵＧＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:191b",
+  "jp": "サカタ67式改　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:065b"
+ },
+ {
+  "id": "parts_menu_leg:192",
+  "jp": "ZＥＲＯＡ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:192b",
+  "jp": "ラットマウント　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:066b"
+ },
+ {
+  "id": "parts_menu_leg:193",
+  "jp": "ＴYＰＥ　９０＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:193b",
+  "jp": "砂兵　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:067b"
+ },
+ {
+  "id": "parts_menu_leg:194",
+  "jp": "ＴYＰＥ　１０５＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:194b",
+  "jp": "フリューゲル　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:068b"
+ },
+ {
+  "id": "parts_menu_leg:195",
+  "jp": "VＡＬｌＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:195b",
+  "jp": "ゼロア　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:069b"
+ },
+ {
+  "id": "parts_menu_leg:196",
+  "jp": "ＥＬDＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:196b",
+  "jp": "サカタ90式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:070b"
+ },
+ {
+  "id": "parts_menu_leg:197",
+  "jp": "K︁OP︀OЛД＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:197b",
+  "jp": "サカタ105式　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:071b"
+ },
+ {
+  "id": "parts_menu_leg:198",
+  "jp": "ＯＲＧＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:198b",
+  "jp": "ヴァリアント　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:072b"
+ },
+ {
+  "id": "parts_menu_leg:199",
+  "jp": "Doriscoｌ︀　Ｐart　Ａ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:199b",
+  "jp": "エルドス　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:073b"
+ },
+ {
+  "id": "parts_menu_leg:200",
+  "jp": "ＧＬＯＳＴＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:200b",
+  "jp": "カローク　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:074b"
+ },
+ {
+  "id": "parts_menu_leg:201",
+  "jp": "ＡＬＧＥＭ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:201b",
+  "jp": "オルゲル　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:075b"
+ },
+ {
+  "id": "parts_menu_leg:202",
+  "jp": "ＧＲＯW︀ＮｌＮＧ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:202b",
+  "jp": "レイヴン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:076b"
+ },
+ {
+  "id": "parts_menu_leg:203",
+  "jp": "ＣＬｌＮＴＯＮ　ＴYＰＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:203b",
+  "jp": "グロスター(ＯＣＵ０４　エビ）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:077b"
+ },
+ {
+  "id": "parts_menu_leg:204",
+  "jp": "ＳＡＭ　Ｌauncher＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:204b",
+  "jp": "クリントンタイプ(ＯＣＵ０６）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:078b"
+ },
+ {
+  "id": "parts_menu_leg:205",
+  "jp": "ＬＯＮＧ　FＯＲＣＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:205b",
+  "jp": "補給車２(ＨＰ２１０）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:079b"
+ },
+ {
+  "id": "parts_menu_leg:206",
+  "jp": "DＥFＥＮＣＥ　ＣＡＮＮＯＮ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:206b",
+  "jp": "ミサイル車（味方用）",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:080b"
+ },
+ {
+  "id": "parts_menu_leg:207",
+  "jp": "BＡＮYＡＮ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:207b",
+  "jp": "大型砲台（味方用）",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:081b"
+ },
+ {
+  "id": "parts_menu_leg:208",
+  "jp": "ｌＮＮＯVＡ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:208b",
+  "jp": "小型砲台(ＯＣＵ１５小型砲台）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:082b"
+ },
+ {
+  "id": "parts_menu_leg:209",
+  "jp": "ＳＥＡKｌＮＧ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:209b",
+  "jp": "小型砲台（味方用）",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:083b"
+ },
+ {
+  "id": "parts_menu_leg:210",
+  "jp": "ＧＡVＥＬ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:210b",
+  "jp": "バンヤン(ＯＣＵ２５カニ）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:084b"
+ },
+ {
+  "id": "parts_menu_leg:211",
+  "jp": "ＡＲＭＯＲＥD　ＣＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:211b",
+  "jp": "イノーヴァ(ＵＳＮ２９カニ）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:085b"
+ },
+ {
+  "id": "parts_menu_leg:212",
+  "jp": "ＳＡKＡＴＡ　ＨＥＬｌ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:212b",
+  "jp": "ガベル",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:086b"
+ },
+ {
+  "id": "parts_menu_leg:213",
+  "jp": "ＧＡＲＯＬＥ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:214",
+  "jp": "ＰＲｌＳＯＭＥＡ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:214b",
+  "jp": "坂田ヘリ(偵察ヘリ１）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:088b"
+ },
+ {
+  "id": "parts_menu_leg:215",
+  "jp": "ТИP︀A︀H︀Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:215b",
+  "jp": "アルペジオⅡレッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:089b"
+ },
+ {
+  "id": "parts_menu_leg:216",
+  "jp": "ZＯＬＡ-５Ａ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:216b",
+  "jp": "ガロールⅡレッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:090b"
+ },
+ {
+  "id": "parts_menu_leg:217",
+  "jp": "ｌＧＥＬ　ＥｌＮＳ　Ｈ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:217b",
+  "jp": "プリソメアⅡレッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:091b"
+ },
+ {
+  "id": "parts_menu_leg:218",
+  "jp": "VＡJＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:218b",
+  "jp": "テラーンⅡレッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:092b"
+ },
+ {
+  "id": "parts_menu_leg:219",
+  "jp": "ZＥＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:219b",
+  "jp": "ゾラ5A　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:093b"
+ },
+ {
+  "id": "parts_menu_leg:220",
+  "jp": "ＮＵＭＳＥKＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:220b",
+  "jp": "イーゲルアイン　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:094b"
+ },
+ {
+  "id": "parts_menu_leg:221",
+  "jp": "ＳＴＲＥＧＡ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:221b",
+  "jp": "バジェ　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:095b"
+ },
+ {
+  "id": "parts_menu_leg:222",
+  "jp": "ＰｌＯＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:222b",
+  "jp": "ゼルト　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:096b"
+ },
+ {
+  "id": "parts_menu_leg:223",
+  "jp": "ＧｌＧＡＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:223b",
+  "jp": "イノーヴァ(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:098b"
+ },
+ {
+  "id": "parts_menu_leg:224",
+  "jp": "K.Ｏ.Ｎ.Ｇ.＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:224b",
+  "jp": "シーキング(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:099b"
+ },
+ {
+  "id": "parts_menu_leg:225",
+  "jp": "ＰＲＯＴＯＴYＰＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:225b",
+  "jp": "ガベル(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:100b"
+ },
+ {
+  "id": "parts_menu_leg:226",
+  "jp": "BＵＲＥＮ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:226b",
+  "jp": "ギガス(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:101b"
+ },
+ {
+  "id": "parts_menu_leg:227",
+  "jp": "Ｔ.Ｃ.K.　ＡＳＳＡＵＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:227b",
+  "jp": "コング(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:102b"
+ },
+ {
+  "id": "parts_menu_leg:228",
+  "jp": "ＰＨＥＡＳＡＮＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:228b",
+  "jp": "Ｔ.Ｃ.K　アサルト(味方用）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:103b"
+ },
+ {
+  "id": "parts_menu_leg:229",
+  "jp": "ＰＨＡＮＴＯＭ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:229b",
+  "jp": "補給車４(ＨＰ１００）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:104b"
+ },
+ {
+  "id": "parts_menu_leg:230",
+  "jp": "ＯＵＲＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:230b",
+  "jp": "補給車３(ＨＰ２１０）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:105b"
+ },
+ {
+  "id": "parts_menu_leg:231",
+  "jp": "ＧＯDW︀ｌＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:231b",
+  "jp": "フェザント　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:106b"
+ },
+ {
+  "id": "parts_menu_leg:232",
+  "jp": "ＨＡＨ０４　ＣＡＳＳＯW︀ＡＲY＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:232b",
+  "jp": "ファントム　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:107b"
+ },
+ {
+  "id": "parts_menu_leg:233",
+  "jp": "ＣＯＮＲＡDＯ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:233b",
+  "jp": "ゴッドウィット　︀レッグ",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:108b"
+ },
+ {
+  "id": "parts_menu_leg:234",
+  "jp": "ZＥＮｌＴＨ　ＧＬＥＮ　ＣＵＳＴＯＭ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:234b",
+  "jp": "重戦闘ヘリ（味方用）",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:109b"
+ },
+ {
+  "id": "parts_menu_leg:235",
+  "jp": "ＭＡＬＥ　DＡＭ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:236",
+  "jp": "ＡＡＨ２４Ｃ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:236b",
+  "jp": "コンラード（味方用）",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:111b"
+ },
+ {
+  "id": "parts_menu_leg:237",
+  "jp": "ＳＣＯＵＴ　ＨＥＲｌ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:238",
+  "jp": "BＴ０１＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:238b",
+  "jp": "戦闘ヘリ（味方用）",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:113b"
+ },
+ {
+  "id": "parts_menu_leg:239",
+  "jp": "type　１０＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:239b",
+  "jp": "偵察ヘリ２（味方用）",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:114b"
+ },
+ {
+  "id": "parts_menu_leg:240",
+  "jp": "ＭＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:240b",
+  "jp": "主力戦車（味方用）",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:115b"
+ },
+ {
+  "id": "parts_menu_leg:241",
+  "jp": "ＴW︀ｌＮ　FＯＲＣＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:241b",
+  "jp": "軽戦車（味方用）",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:116b"
+ },
+ {
+  "id": "parts_menu_leg:242",
+  "jp": "ＯＵＴＰＯＳＴ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:243",
+  "jp": "２０mmＡＡＣ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:243b",
+  "jp": "ギガス(ＵＳＮ試作）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:118b"
+ },
+ {
+  "id": "parts_menu_leg:244",
+  "jp": "F１５-Ｅ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:245",
+  "jp": "ＲＡDＡＲ　DＯＭＥ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:245b",
+  "jp": "コング(ＯＣＵ大型W︀ＡＰ）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:120b"
+ },
+ {
+  "id": "parts_menu_leg:246",
+  "jp": "JＥＥＰ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:246b",
+  "jp": "プロトタイプ(ＵＳＮ０１試作機）︀",
+  "en": "",
+  "box": "parts_menu_leg",
+  "dup": "parts_menu_leg:121b"
+ },
+ {
+  "id": "parts_menu_leg:247",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ　＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:248",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:249",
+  "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:250",
+  "jp": "ＴYＰＥ-X　Ｈ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:251",
+  "jp": "ＴYＰＥ-X　Ａ＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ },
+ {
+  "id": "parts_menu_leg:252",
+  "jp": "X-００　︀v.a.m.p＋１",
+  "en": "",
+  "box": "parts_menu_leg"
+ }
+]

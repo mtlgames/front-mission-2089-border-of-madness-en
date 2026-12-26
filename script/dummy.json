@@ -1,0 +1,158 @@
+[
+ {
+  "id": "dummy:001",
+  "jp": "左把武器",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:002",
+  "jp": "右把武器",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:003",
+  "jp": "左肩武器",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:004",
+  "jp": "右肩武器",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:005",
+  "jp": "体当たり",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:019",
+  "jp": "はい",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:020",
+  "jp": "いいえ",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:023",
+  "jp": "選択肢1",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:024",
+  "jp": "選択肢2",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:025",
+  "jp": "選択肢3",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:026",
+  "jp": "選択肢4",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:027",
+  "jp": "選択肢5",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:030",
+  "jp": "[name]",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:031",
+  "jp": "コール[e801]　戻る",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:032",
+  "jp": "W︀ＨｌＴＥ",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:033",
+  "jp": "ＲＥD",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:034",
+  "jp": "BＬＬＵＥ",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:035",
+  "jp": "ＧＲＥＥＮ",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:036",
+  "jp": "ＡＣｌD",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:037",
+  "jp": "FＬＡＳＨ",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:038",
+  "jp": "ＲＥＰＡｌＲ",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:039",
+  "jp": "左把武器で攻撃を行います",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:040",
+  "jp": "右把武器で攻撃を行います",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:041",
+  "jp": "左肩武器で攻撃を行います",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:042",
+  "jp": "右肩武器で攻撃を行います",
+  "en": "",
+  "box": "dummy"
+ },
+ {
+  "id": "dummy:043",
+  "jp": "体当たりを行います",
+  "en": "",
+  "box": "dummy"
+ }
+]

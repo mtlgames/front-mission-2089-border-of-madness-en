@@ -1,0 +1,1313 @@
+[
+ {
+  "id": "name:000",
+  "jp": "ＮoＰiｌ︀ot",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:001",
+  "jp": "Ｓtorm",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:002",
+  "jp": "Ｒain",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:003",
+  "jp": "Ｏddeye",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:004",
+  "jp": "Ｃhamp",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:005",
+  "jp": "Ｇray",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:006",
+  "jp": "Ｇray",
+  "en": "",
+  "box": "name",
+  "dup": "name:005"
+ },
+ {
+  "id": "name:007",
+  "jp": "Ｈepaist",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:008",
+  "jp": "Ａisha",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:009",
+  "jp": "FＡＬＣＯＮ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:010",
+  "jp": "BＵＧＧY",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:011",
+  "jp": "ＡＲＣＨＥＭｌＳＴ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:012",
+  "jp": "YＵJｌ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:013",
+  "jp": "ＳｌＲＮＡ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:014",
+  "jp": "ＬYＣＯV",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:015",
+  "jp": "ＧＲYＰＨＯＮ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:016",
+  "jp": "ＲＥＳＥＡＲＣＨＥＲ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:017",
+  "jp": "ＧｌＲＭＯＲＥ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:018",
+  "jp": "ＧＲYＰＨＯＮ　ＥYＥ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:019",
+  "jp": "JＨＯＮＳＴＯＮ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:020",
+  "jp": "ＧＵＡＲDＭＡＮ　Ａ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:021",
+  "jp": "ＧＵＡＲDＭＡＮ　B",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:022",
+  "jp": "ＯFFｌＣＥＲ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:023",
+  "jp": "DＲ.BＲＯW︀Ｎ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:024",
+  "jp": "ＴＨＯＭＡＳ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:025",
+  "jp": "ＥＬＬＥＮ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:026",
+  "jp": "ＣＯＮＴＡｌＮＥＲ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:027",
+  "jp": "ＮＡＰＡＭ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:028",
+  "jp": "ＰＥＴＥＲ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:029",
+  "jp": "ＭＡＴ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:030",
+  "jp": "ＧＡBＲｌＥＬ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:031",
+  "jp": "ＳＲＥＳＨ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:032",
+  "jp": "ＳＡＭ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:033",
+  "jp": "DＥＡＮ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:034",
+  "jp": "JＯＮ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:035",
+  "jp": "Ｔornado",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:036",
+  "jp": "Ｍissiｌ︀eer",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:037",
+  "jp": "Ｈeｌ︀icopter",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:038",
+  "jp": "Baggy",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:039",
+  "jp": "Ａｌ︀chemist",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:040",
+  "jp": "Faceｌ︀ess",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:041",
+  "jp": "Ｓoｌ︀dier",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:042",
+  "jp": "Ｃhimera",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:043",
+  "jp": "Berserker",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:044",
+  "jp": "W︀izard",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:045",
+  "jp": "Ｇoｌ︀em",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:046",
+  "jp": "commander",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:047",
+  "jp": "Ｒemote",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:048",
+  "jp": "DarkKnight",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:049",
+  "jp": "DarkKnight",
+  "en": "",
+  "box": "name",
+  "dup": "name:048"
+ },
+ {
+  "id": "name:050",
+  "jp": "Ｏgre",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:051",
+  "jp": "Ｏgre",
+  "en": "",
+  "box": "name",
+  "dup": "name:050"
+ },
+ {
+  "id": "name:052",
+  "jp": "Ｍonk",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:053",
+  "jp": "Ｍanticore",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:054",
+  "jp": "Ａttakcker",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:055",
+  "jp": "Death",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:056",
+  "jp": "Ｒacheｌ︀",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:057",
+  "jp": "Ｎightmare",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:058",
+  "jp": "Ｓaｌ︀amander",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:059",
+  "jp": "Ａmy",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:060",
+  "jp": "Ｕkobach",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:061",
+  "jp": "Ｓhaytan",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:062",
+  "jp": "Ｌaycov",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:063",
+  "jp": "Dragoon",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:064",
+  "jp": "Demon",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:065",
+  "jp": "Ｒich",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:066",
+  "jp": "Vampire",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:067",
+  "jp": "Ｒoy",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:068",
+  "jp": "Ｕndead",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:069",
+  "jp": "Ｓazaｌ︀and",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:070",
+  "jp": "Ｒudensky",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:071",
+  "jp": "Jorg",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:072",
+  "jp": "Ａｌ︀exander",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:073",
+  "jp": "W︀ere　W︀oｌ︀f",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:074",
+  "jp": "Ａdam",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:075",
+  "jp": "Jimmy",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:076",
+  "jp": "Demon.V",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:077",
+  "jp": "Bｌ︀eaker",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:078",
+  "jp": "Jango",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:079",
+  "jp": "Ｈansen",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:080",
+  "jp": "Ｃharｌ︀y",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:081",
+  "jp": "Kenny",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:082",
+  "jp": "Ｓnow　Bird",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:083",
+  "jp": "Ｓmorker",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:084",
+  "jp": "Fork",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:085",
+  "jp": "Ｌich",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:086",
+  "jp": "Ｍarty",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:087",
+  "jp": "Fox",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:088",
+  "jp": "Ｏrden",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:089",
+  "jp": "Bringer",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:090",
+  "jp": "Joe　the　Ａpach",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:091",
+  "jp": "Voｌ︀cano",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:092",
+  "jp": "Bｌ︀ue　Ｅye",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:093",
+  "jp": "Ｌong　Bow",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:094",
+  "jp": "Ｒaｌ︀ｌ︀y",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:095",
+  "jp": "Brian",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:096",
+  "jp": "Ｒocky",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:097",
+  "jp": "Ford",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:098",
+  "jp": "Ｍobs",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:099",
+  "jp": "Ｌayｌ︀a",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:100",
+  "jp": "ｌfｌ︀it",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:101",
+  "jp": "Ｕnknown",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:102",
+  "jp": "Ｈyun",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:103",
+  "jp": "Bacchus",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:104",
+  "jp": "Ｓhaman",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:105",
+  "jp": "Ｎecromancer",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:106",
+  "jp": "Druid",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:107",
+  "jp": "W︀itch",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:108",
+  "jp": "ＲｌＣK",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:109",
+  "jp": "ストーム",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:110",
+  "jp": "レイン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:111",
+  "jp": "オッドアイ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:112",
+  "jp": "チャンプ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:113",
+  "jp": "グレイ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:114",
+  "jp": "グレイ",
+  "en": "",
+  "box": "name",
+  "dup": "name:113"
+ },
+ {
+  "id": "name:115",
+  "jp": "ヘパイスト",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:116",
+  "jp": "アイシャ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:117",
+  "jp": "ファルコン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:118",
+  "jp": "バギー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:119",
+  "jp": "アルケミスト",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:120",
+  "jp": "ユウジ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:121",
+  "jp": "サーナ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:122",
+  "jp": "ライコフ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:123",
+  "jp": "グリフォン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:124",
+  "jp": "研究員",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:125",
+  "jp": "ギルモア",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:126",
+  "jp": "グリフォンアイ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:127",
+  "jp": "ジョンストン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:128",
+  "jp": "警備員Ａ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:129",
+  "jp": "警備員B",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:130",
+  "jp": "将校",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:131",
+  "jp": "Dr.ブラウン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:132",
+  "jp": "トマス",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:133",
+  "jp": "エレン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:134",
+  "jp": "コンテナ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:135",
+  "jp": "ナパーム",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:136",
+  "jp": "ピーター",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:137",
+  "jp": "マット",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:138",
+  "jp": "ガブリエル",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:139",
+  "jp": "スレッシュ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:140",
+  "jp": "サム",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:141",
+  "jp": "ディーン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:142",
+  "jp": "ジョン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:143",
+  "jp": "トーネード",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:144",
+  "jp": "ミサイラ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:145",
+  "jp": "ヘリコプター",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:146",
+  "jp": "バギー",
+  "en": "",
+  "box": "name",
+  "dup": "name:118"
+ },
+ {
+  "id": "name:147",
+  "jp": "アルケミスト",
+  "en": "",
+  "box": "name",
+  "dup": "name:119"
+ },
+ {
+  "id": "name:148",
+  "jp": "フェイスレス",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:149",
+  "jp": "ソルジャー？",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:150",
+  "jp": "キマイラ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:151",
+  "jp": "バーサーカー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:152",
+  "jp": "ウィザード",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:153",
+  "jp": "ゴーレム",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:154",
+  "jp": "コマンダー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:155",
+  "jp": "リモート",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:156",
+  "jp": "ダークナイト",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:157",
+  "jp": "ダークナイト",
+  "en": "",
+  "box": "name",
+  "dup": "name:156"
+ },
+ {
+  "id": "name:158",
+  "jp": "オーガ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:159",
+  "jp": "オーガ",
+  "en": "",
+  "box": "name",
+  "dup": "name:158"
+ },
+ {
+  "id": "name:160",
+  "jp": "モンク",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:161",
+  "jp": "マンティコア",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:162",
+  "jp": "アタッカー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:163",
+  "jp": "デス",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:164",
+  "jp": "レイチェル",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:165",
+  "jp": "ナイトメア",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:166",
+  "jp": "サラマンダー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:167",
+  "jp": "アーミー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:168",
+  "jp": "ウコバク",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:169",
+  "jp": "シャイターン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:170",
+  "jp": "レイコブ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:171",
+  "jp": "ドラグーン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:172",
+  "jp": "デーモン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:173",
+  "jp": "リッチ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:174",
+  "jp": "バンパイア",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:175",
+  "jp": "ロイ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:176",
+  "jp": "アンデッド",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:177",
+  "jp": "サザランド",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:178",
+  "jp": "ルーデンスカイ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:179",
+  "jp": "ジョージ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:180",
+  "jp": "アレクサンダー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:181",
+  "jp": "ウェアウルフ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:182",
+  "jp": "アダム",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:183",
+  "jp": "ジミー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:184",
+  "jp": "デーモンV︁",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:185",
+  "jp": "ブレーカー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:186",
+  "jp": "ジャンゴ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:187",
+  "jp": "ハンセン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:188",
+  "jp": "チャーリー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:189",
+  "jp": "ケニー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:190",
+  "jp": "スノーバード",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:191",
+  "jp": "スモーカー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:192",
+  "jp": "フォーク",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:193",
+  "jp": "リッチ",
+  "en": "",
+  "box": "name",
+  "dup": "name:173"
+ },
+ {
+  "id": "name:194",
+  "jp": "マーティ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:195",
+  "jp": "フォックス",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:196",
+  "jp": "オルデン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:197",
+  "jp": "ブリンガー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:198",
+  "jp": "ジョー　ディ　アパッチ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:199",
+  "jp": "ヴォルカノ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:200",
+  "jp": "ブルーアイ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:201",
+  "jp": "ロングボウ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:202",
+  "jp": "ラリー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:203",
+  "jp": "ブライアン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:204",
+  "jp": "ロッキー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:205",
+  "jp": "フォード",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:206",
+  "jp": "モービス",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:207",
+  "jp": "レイラ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:208",
+  "jp": "イフリート",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:209",
+  "jp": "アンノウン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:210",
+  "jp": "ヒュン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:211",
+  "jp": "バッカス",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:212",
+  "jp": "シャーマン",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:213",
+  "jp": "ネクロマンサー",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:214",
+  "jp": "ドルイド",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:215",
+  "jp": "ウィッチ",
+  "en": "",
+  "box": "name"
+ },
+ {
+  "id": "name:216",
+  "jp": "リック",
+  "en": "",
+  "box": "name"
+ }
+]

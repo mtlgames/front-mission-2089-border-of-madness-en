@@ -1,0 +1,494 @@
+[
+ {
+  "id": "tactics_53_1:000",
+  "jp": "[name]：[n]あの建物がその施設か。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:001",
+  "jp": "オッドアイ：[n]私服でミッションなんて初めてですね！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:002",
+  "jp": "レイン：[n]こう見ると二人とも傭兵っぽくないですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:003",
+  "jp": "グレイ：[n]なるほど、だから隊長と[n]オッドアイなのか。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_53_1:004",
+  "jp": "オッドアイ：[n]ふふふっ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:005",
+  "jp": "レイン：[n]あーもう、隊長！オッドアイも！[n]ホルスター置いて行ってください！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:006",
+  "jp": "グレイ：[n]はははっ、確かに、[n]武装していたらばれますよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_53_1:007",
+  "jp": "[name]：[n]…ナイフは、問題無いか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:008",
+  "jp": "レイン：[n]ダメです！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:009",
+  "jp": "チャンプ：[n]素手で敵地に侵入か…。[n]俺もやってみたいぜ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_53_1:010",
+  "jp": "レイン：[n]チャンプは顔知られてるでしょ！？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:011",
+  "jp": "チャンプ：[n]くーっ、有名人はつらいぜ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_53_1:012",
+  "jp": "[name]：[n]戦闘にはならないと思うが、念のため[n]我々のWAPもすぐに起動できるように[n]準備しておいてくれ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:013",
+  "jp": "レイン：[n]了解、任せてください。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:014",
+  "jp": "オッドアイ：[n]あ、隊長、人影ですよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:015",
+  "jp": "[name]：[n]よし、任務を開始する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:016",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_53_1:017",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_53_1:018",
+  "jp": "オッドアイ：[n]こんにちはー。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:019",
+  "jp": "警備兵A：[n]ん？観光かな？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:020",
+  "jp": "[name]：[n]そんなところだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:021",
+  "jp": "オッドアイ：[n]（隊長…もっと自然に、自然にです！）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:022",
+  "jp": "[name]：[n]（そう言われても…これが自然だ…。）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:023",
+  "jp": "オッドアイ：[n]（…。）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:024",
+  "jp": "警備兵A：[n]ここは観光するような場所ではないよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:025",
+  "jp": "オッドアイ：[n]病院か何かですか？[n]随分綺麗な建物ですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:026",
+  "jp": "警備兵A：[n]病院というか…。[n]医療の研究をしている施設だな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:027",
+  "jp": "オッドアイ：[n]へぇ～そうなんですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:028",
+  "jp": "[name]：[n]別に怪しい者ではないが、[n]聞きたい事がある。[n]最近行方不明になったり、[n]人の出入りが多くなったりとか…[n]ありますか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:029",
+  "jp": "オッドアイ：[n]（た、隊長！ぎこちないですよ！）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:030",
+  "jp": "[name]：[n]（…気にするな。）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:031",
+  "jp": "警備兵A：[n]んー？[n]行方不明の話は聞いてないけど、[n]あんたら何者なんだ？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:032",
+  "jp": "[name]：[n]ただの通りすがりだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:033",
+  "jp": "オッドアイ：[n]（…モウ…ヤバイデス…。）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:034",
+  "jp": "警備兵A：[n]怪しいな。[n]ちょっと中まで来てもらおうか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:035",
+  "jp": "オッドアイ：[n]え、ああ！[n]この人、言葉に慣れてないのです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:036",
+  "jp": "警備兵A：[n]…ふ～ん。本当に観光？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:037",
+  "jp": "オッドアイ：[n]（…隊長、何語ならしゃべれますか？）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:038",
+  "jp": "[name]：[n]（…ロシア語、中東辺りの言語なら。）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:039",
+  "jp": "オッドアイ：[n]「…ロシア語了解です。」[n]（ロシア語）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:040",
+  "jp": "[name]：[n]「ほう、なかなか良い発音だな。」[n]（ロシア語）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:041",
+  "jp": "オッドアイ：[n]「おぉ！　隊長もすごいです！」[n]（ロシア語）",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:042",
+  "jp": "警備兵A：[n]あれ？何語だろ…。[n]なるほど、それでぎこちないのか。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:043",
+  "jp": "オッドアイ：[n]あ、はい、そうなのです！[n]実は、わたし達の友達がこの施設で[n]働いているんじゃないかなーって、[n]色んな医療施設を捜し歩いているんです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:044",
+  "jp": "[name]：[n]連絡がつかないのでな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:045",
+  "jp": "警備兵A：[n]あー、それだったら、[n]この先10k︀m︀にあるB︀棟じゃないかな？[n]B︀棟は最近数十人のスタッフが[n]増えたとか、清掃屋が言ってたよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:046",
+  "jp": "WAPパイロット：[n]…所属不明WAP3機侵入。[n]…警備兵Aは所定の場所へ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "WAPパイロット"
+ },
+ {
+  "id": "tactics_53_1:047",
+  "jp": "警備兵A：[n]こんなところに敵か？[n]お嬢さん達も中に入って。[n]戦闘が始まるかもしれない。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:048",
+  "jp": "[name]：[n]その必要はない。[n]我々はこれで失礼する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:049",
+  "jp": "警備兵A：[n]いや、さすがに危ないから。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:050",
+  "jp": "オッドアイ：[n]あ、ホントに大丈夫ですよ。[n]警備兵Aさんまたです～！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:051",
+  "jp": "警備兵A：[n]ちょっと、おーい！[n]…なんなんだ？[n]あの二人。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_53_1:052",
+  "jp": "[name]：[n]レイン、チャンプ、グレイ、状況は？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:053",
+  "jp": "チャンプ：[n]隊長、この施設ヤバイぜ。[n]ハンパじゃない量のセンサーが[n]設置されてる。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_53_1:054",
+  "jp": "レイン：[n]すいません…[n]油断してしまいました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:055",
+  "jp": "[name]：[n]了解。[n]こちらも有益な情報を入手した。[n]すぐに合流する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:056",
+  "jp": "グレイ：[n]了解！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ",
+  "dup": "tactics_11:034"
+ },
+ {
+  "id": "tactics_53_1:057",
+  "jp": "[name]：[n]敵の数は？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:058",
+  "jp": "レイン：[n]警備用のWAPが8機です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:059",
+  "jp": "[name]：[n]よし、応戦しつつ離脱する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:060",
+  "jp": "オッドアイ：[n]了解です！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ",
+  "dup": "tactics_05:021"
+ },
+ {
+  "id": "tactics_53_1:061",
+  "jp": "レイン：[n]全敵機の沈黙を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:062",
+  "jp": "[name]：[n]…やはりWAPでのミッションの方が[n]楽だな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:063",
+  "jp": "オッドアイ：[n]もう、隊長のおかげで心臓が[n]□からでるところでしたよ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_53_1:064",
+  "jp": "レイン：[n]こちらでも音声は聞いてましたが…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:065",
+  "jp": "グレイ：[n]レインさん笑いすぎだよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_53_1:066",
+  "jp": "チャンプ：[n]挙句に見つかっちまうしな！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_53_1:067",
+  "jp": "レイン：[n]だって…。[n]でも、次があったら、隊長はWAPで[n]留守番ですね…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_53_1:068",
+  "jp": "[name]：[n]すまん…そうさせてくれ…。[n]任務は完了した。[n]基地に帰投する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_53_1:069",
+  "jp": "オッドアイ：[n]了解です…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ }
+]

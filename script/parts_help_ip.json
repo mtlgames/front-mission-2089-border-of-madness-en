@@ -1,0 +1,969 @@
+[
+ {
+  "id": "parts_help_ip:000",
+  "jp": "ドラゴンハンド内蔵打撃機構：格[n]攻　１×９９　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:001",
+  "jp": "フェザント内蔵打撃機構：格[n]攻　１×８　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:002",
+  "jp": "ファントム内蔵打撃機構：格[n]攻　１×３６　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:003",
+  "jp": "イーゲルアインH内蔵打撃機構：格[n]攻　１×４０　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:004",
+  "jp": "ヴァジェ内蔵打撃機構：格[n]攻　１×５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:005",
+  "jp": "ゼルト内蔵打撃機構：格[n]攻　１×１０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:006",
+  "jp": "ナムスカル内蔵打撃機構：格[n]攻　１×４５　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:007",
+  "jp": "ストレーガ内蔵打撃機構：格[n]攻　１×２０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:008",
+  "jp": "パイウス内蔵打撃機構：格[n]攻　１×２５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:009",
+  "jp": "フロストHW内蔵打撃機構：格[n]攻　１×１５　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:010",
+  "jp": "ガルボ内蔵打撃機構：格[n]攻　１×５　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:011",
+  "jp": "ゼニス内蔵打撃機構：格[n]攻　１×５　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:012",
+  "jp": "カーム内蔵打撃機構：格[n]攻　１×７　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:013",
+  "jp": "ゾラ内蔵打撃機構：格[n]攻　１×４　　　的　８３　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:014",
+  "jp": "ギザ内蔵打撃機構：格[n]攻　１×６　　　的　８１　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:015",
+  "jp": "90X︀式内蔵打撃機構：格[n]攻　１×２０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:016",
+  "jp": "ハスキーⅢ内蔵打撃機構：格[n]攻　１×５　　　的　８３　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:017",
+  "jp": "モス内蔵打撃機構：格[n]攻　１×１１　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:018",
+  "jp": "グロップ内蔵打撃機構：格[n]攻　１×９　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:019",
+  "jp": "パボット内蔵打撃機構：格[n]攻　１×５　　　的　８１　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:020",
+  "jp": "パボットⅡ内蔵打撃機構：格[n]攻　１×７　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:021",
+  "jp": "クラブサン内蔵打撃機構：格[n]攻　１×９　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:022",
+  "jp": "クラブサンⅡ内蔵打撃機構：格[n]攻　１×１２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:023",
+  "jp": "ゼアレイド内蔵打撃機構：格[n]攻　１×１３　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:024",
+  "jp": "プリソメア内蔵打撃機構：格[n]攻　１×２２　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:025",
+  "jp": "オルクス内蔵打撃機構：格[n]攻　１×１２　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:026",
+  "jp": "テンダス内蔵打撃機構：格[n]攻　１×４　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:027",
+  "jp": "ストーク内蔵打撃機構：格[n]攻　１×１３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:028",
+  "jp": "アルペジオ内蔵打撃機構：格[n]攻　１×２５　　　的　８６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:029",
+  "jp": "ペガース内蔵打撃機構：格[n]攻　１×４０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:030",
+  "jp": "アブニール内蔵打撃機構：格[n]攻　１×１４　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:031",
+  "jp": "ジンク内蔵打撃機構：格[n]攻　１×２５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:032",
+  "jp": "バルス内蔵打撃機構：格[n]攻　１×４０　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:033",
+  "jp": "フロスト内蔵打撃機構：格[n]攻　１×１５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:034",
+  "jp": "103式内蔵打撃機構：格[n]攻　１×３０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:035",
+  "jp": "150式内蔵打撃機構：格[n]攻　１×３０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:036",
+  "jp": "ダスラーアイアンクロウ：格[n]攻　１×９６　　　的　９２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:037",
+  "jp": "テンペスト内蔵打撃機構：格[n]攻　１×６　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:038",
+  "jp": "ジグル6B︀内蔵打撃機構：格[n]攻　１×６　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:039",
+  "jp": "ジグル11A内蔵打撃機構：格[n]攻　１×７　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:040",
+  "jp": "ゼリア内蔵打撃機構：格[n]攻　１×３５　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:041",
+  "jp": "ゼニスV︁内蔵打撃機構：格[n]攻　１×４４　　　的　８６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:042",
+  "jp": "ガルボSV︀内蔵打撃機構：格[n]攻　１×７　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:043",
+  "jp": "ガルボMRX︀内蔵打撃機構：格[n]攻　１×８　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:044",
+  "jp": "ハスキーⅣ内蔵打撃機構：格[n]攻　１×７　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:045",
+  "jp": "ゲイン内蔵打撃機構：格[n]攻　１×１０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:046",
+  "jp": "ゲネム内蔵打撃機構：格[n]攻　１×１０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:047",
+  "jp": "ペレグリン内蔵打撃機構：格[n]攻　１×１５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:048",
+  "jp": "グロップSPV︀内蔵打撃機構：格[n]攻　１×２０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:049",
+  "jp": "ツィカーデ内蔵打撃機構：格[n]攻　１×１５　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:050",
+  "jp": "シケイダⅡ内蔵打撃機構：格[n]攻　１×２０　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:051",
+  "jp": "ボナート内蔵打撃機構：格[n]攻　１×１６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:052",
+  "jp": "ヴァーサ内蔵打撃機構：格[n]攻　１×１５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:053",
+  "jp": "ストークⅣ内蔵打撃機構：格[n]攻　１×１８　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:054",
+  "jp": "メアレイド内蔵打撃機構：格[n]攻　１×１９　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:055",
+  "jp": "ノヴァレイド内蔵打撃機構：格[n]攻　１×２０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:056",
+  "jp": "オルクスⅡ内蔵打撃機構：格[n]攻　１×１８　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:057",
+  "jp": "Sオルクス内蔵打撃機構：格[n]攻　１×２０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:058",
+  "jp": "ブリザイア内蔵打撃機構：格[n]攻　１×３５　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:059",
+  "jp": "ブリザイアⅡ内蔵打撃機構：格[n]攻　１×３５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:060",
+  "jp": "プロジオン内蔵打撃機構：格[n]攻　１×２０　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:061",
+  "jp": "ペルゼア内蔵打撃機構：格[n]攻　１×２５　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:062",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:063",
+  "jp": "フリューゲル内蔵打撃機構：格[n]攻　１×３５　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:064",
+  "jp": "ゼロア内蔵打撃機構：格[n]攻　１×３０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:065",
+  "jp": "90式内蔵打撃機構：格[n]攻　１×３５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:066",
+  "jp": "105式内蔵打撃機構：格[n]攻　１×４０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:067",
+  "jp": "ヴァリアント内蔵打撃機構：格[n]攻　１×４５　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:068",
+  "jp": "エルドス内蔵打撃機構：格[n]攻　１×４０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:069",
+  "jp": "オルゲル内蔵打撃機構：格[n]攻　１×３５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:070",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ip",
+  "dup": "parts_help_ip:062"
+ },
+ {
+  "id": "parts_help_ip:071",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ip",
+  "dup": "parts_help_ip:062"
+ },
+ {
+  "id": "parts_help_ip:072",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ip",
+  "dup": "parts_help_ip:062"
+ },
+ {
+  "id": "parts_help_ip:073",
+  "jp": "ダスラークローⅡ：格[n]攻　１×８２　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:074",
+  "jp": "ダスラークローⅢ：格[n]攻　１×４２　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:075",
+  "jp": "バルスⅡ内蔵打撃機構：格[n]攻　１×２５　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:076",
+  "jp": "ゼニスV︁SP内蔵打撃機構：格[n]攻　１×４５　　　的　９９　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:077",
+  "jp": "105式改内蔵打撃機構：格[n]攻　１×４５　　　的　７５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:078",
+  "jp": "ＴYＰＥ-X内蔵打撃機構：格[n]攻　１×２５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:079",
+  "jp": "X-００v.a.m.p内蔵打撃機構：格[n]攻　１×９９　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:080",
+  "jp": "ドラゴンハンド内蔵打撃機構＋１：格[n]攻　１×１００　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:081",
+  "jp": "フェザント内蔵打撃機構＋１：格[n]攻　１×９　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:082",
+  "jp": "ファントム内蔵打撃機構＋１：格[n]攻　１×３７　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:083",
+  "jp": "イーゲルアインH内蔵打撃機構＋１：格[n]攻　１×４１　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:084",
+  "jp": "ヴァジェ内蔵打撃機構＋１：格[n]攻　１×６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:085",
+  "jp": "ゼルト内蔵打撃機構＋１：格[n]攻　１×１１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:086",
+  "jp": "ナムスカル内蔵打撃機構＋１：格[n]攻　１×４６　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:087",
+  "jp": "ストレーガ内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:088",
+  "jp": "パイウス内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:089",
+  "jp": "フロストHW内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:090",
+  "jp": "ガルボ内蔵打撃機構＋１：格[n]攻　１×６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:091",
+  "jp": "ゼニス内蔵打撃機構＋１：格[n]攻　１×６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:092",
+  "jp": "カーム内蔵打撃機構＋１：格[n]攻　１×８　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:093",
+  "jp": "ゾラ内蔵打撃機構＋１：格[n]攻　１×５　　　的　８３　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:094",
+  "jp": "ギザ内蔵打撃機構＋１：格[n]攻　１×７　　　的　８１　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:095",
+  "jp": "90X︀式内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:096",
+  "jp": "ハスキーⅢ内蔵打撃機構＋１：格[n]攻　１×６　　　的　８３　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:097",
+  "jp": "モス内蔵打撃機構＋１：格[n]攻　１×１２　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:098",
+  "jp": "グロップ内蔵打撃機構＋１：格[n]攻　１×１０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:099",
+  "jp": "パボット内蔵打撃機構＋１：格[n]攻　１×６　　　的　８１　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:100",
+  "jp": "パボットⅡ内蔵打撃機構＋１：格[n]攻　１×８　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:101",
+  "jp": "クラブサン内蔵打撃機構＋１：格[n]攻　１×１０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:102",
+  "jp": "クラブサンⅡ内蔵打撃機構＋１：格[n]攻　１×１３　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:103",
+  "jp": "ゼアレイド内蔵打撃機構＋１：格[n]攻　１×１４　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:104",
+  "jp": "プリソメア内蔵打撃機構＋１：格[n]攻　１×２３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:105",
+  "jp": "オルクス内蔵打撃機構＋１：格[n]攻　１×１３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:106",
+  "jp": "テンダス内蔵打撃機構＋１：格[n]攻　１×５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:107",
+  "jp": "ストーク内蔵打撃機構＋１：格[n]攻　１×１４　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:108",
+  "jp": "アルペジオ内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:109",
+  "jp": "ペガース内蔵打撃機構＋１：格[n]攻　１×４１　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:110",
+  "jp": "アブニール内蔵打撃機構＋１：格[n]攻　１×１５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:111",
+  "jp": "ジンク内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:112",
+  "jp": "バルス内蔵打撃機構＋１：格[n]攻　１×４１　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:113",
+  "jp": "フロスト内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:114",
+  "jp": "103式内蔵打撃機構＋１：格[n]攻　１×３１　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:115",
+  "jp": "150式内蔵打撃機構＋１：格[n]攻　１×３１　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:116",
+  "jp": "ダスラーアイアンクロウ＋１：格[n]攻　１×９７　　　的　９２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:117",
+  "jp": "テンペスト内蔵打撃機構＋１：格[n]攻　１×７　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:118",
+  "jp": "ジグル6B︀内蔵打撃機構＋１：格[n]攻　１×７　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:119",
+  "jp": "ジグル11A内蔵打撃機構＋１：格[n]攻　１×８　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:120",
+  "jp": "ゼリア内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:121",
+  "jp": "ゼニスV︁内蔵打撃機構＋１：格[n]攻　１×４５　　　的　８６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:122",
+  "jp": "ガルボSV︀内蔵打撃機構＋１：格[n]攻　１×８　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:123",
+  "jp": "ガルボMRX︀内蔵打撃機構＋１：格[n]攻　１×９　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:124",
+  "jp": "ハスキーⅣ内蔵打撃機構＋１：格[n]攻　１×８　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:125",
+  "jp": "ゲイン内蔵打撃機構＋１：格[n]攻　１×１１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:126",
+  "jp": "ゲネム内蔵打撃機構＋１：格[n]攻　１×１１　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:127",
+  "jp": "ペレグリン内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:128",
+  "jp": "グロップSPV︀内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:129",
+  "jp": "ツィカーデ内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:130",
+  "jp": "シケイダⅡ内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:131",
+  "jp": "ボナート内蔵打撃機構＋１：格[n]攻　１×１７　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:132",
+  "jp": "ヴァーサ内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:133",
+  "jp": "ストークⅣ内蔵打撃機構＋１：格[n]攻　１×１９　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:134",
+  "jp": "メアレイド内蔵打撃機構＋１：格[n]攻　１×２０　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:135",
+  "jp": "ノヴァレイド内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:136",
+  "jp": "オルクスⅡ内蔵打撃機構＋１：格[n]攻　１×１９　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:137",
+  "jp": "Sオルクス内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:138",
+  "jp": "ブリザイア内蔵打撃機構＋１：格[n]攻　１×３６　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:139",
+  "jp": "ブリザイアⅡ内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:140",
+  "jp": "プロジオン内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:141",
+  "jp": "ペルゼア内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:142",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ip",
+  "dup": "parts_help_ip:062"
+ },
+ {
+  "id": "parts_help_ip:143",
+  "jp": "フリューゲル内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:144",
+  "jp": "ゼロア内蔵打撃機構＋１：格[n]攻　１×３１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:145",
+  "jp": "90式内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:146",
+  "jp": "105式内蔵打撃機構＋１：格[n]攻　１×４１　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:147",
+  "jp": "ヴァリアント内蔵打撃機構＋１：格[n]攻　１×４６　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:148",
+  "jp": "エルドス内蔵打撃機構＋１：格[n]攻　１×４１　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:149",
+  "jp": "オルゲル内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:150",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ip",
+  "dup": "parts_help_ip:062"
+ },
+ {
+  "id": "parts_help_ip:151",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ip",
+  "dup": "parts_help_ip:062"
+ },
+ {
+  "id": "parts_help_ip:152",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ip",
+  "dup": "parts_help_ip:062"
+ },
+ {
+  "id": "parts_help_ip:153",
+  "jp": "ダスラークローⅡ＋１：格[n]攻　１×８３　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:154",
+  "jp": "ダスラークローⅢ＋１：格[n]攻　１×４３　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:155",
+  "jp": "バルスⅡ内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:156",
+  "jp": "ゼニスV︁SP内蔵打撃機構＋１：格[n]攻　１×４６　　　的　９９　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:157",
+  "jp": "105式改内蔵打撃機構＋１：格[n]攻　１×４６　　　的　７５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:158",
+  "jp": "ＴYＰＥ-X内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ },
+ {
+  "id": "parts_help_ip:159",
+  "jp": "X-００v.a.m.p内蔵打撃機構＋１：格[n]攻　１×１００　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ip"
+ }
+]

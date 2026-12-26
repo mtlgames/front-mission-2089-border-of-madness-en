@@ -1,0 +1,43 @@
+[
+ {
+  "id": "parts_menu_d:000",
+  "jp": "Dummy",
+  "en": "",
+  "box": "parts_menu_d"
+ },
+ {
+  "id": "parts_menu_d:001",
+  "jp": "Dummy",
+  "en": "",
+  "box": "parts_menu_d",
+  "dup": "parts_menu_d:000"
+ },
+ {
+  "id": "parts_menu_d:002",
+  "jp": "Dummy",
+  "en": "",
+  "box": "parts_menu_d",
+  "dup": "parts_menu_d:000"
+ },
+ {
+  "id": "parts_menu_d:003",
+  "jp": "Dummy",
+  "en": "",
+  "box": "parts_menu_d",
+  "dup": "parts_menu_d:000"
+ },
+ {
+  "id": "parts_menu_d:004",
+  "jp": "Dummy",
+  "en": "",
+  "box": "parts_menu_d",
+  "dup": "parts_menu_d:000"
+ },
+ {
+  "id": "parts_menu_d:005",
+  "jp": "Dummy",
+  "en": "",
+  "box": "parts_menu_d",
+  "dup": "parts_menu_d:000"
+ }
+]

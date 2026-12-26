@@ -1,0 +1,171 @@
+[
+ {
+  "id": "tactics_09:000",
+  "jp": "チャンプ：[n]このはぐれ狩りっていうのは、[n]嫌なミッションだな…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_09:001",
+  "jp": "バギー：[n]ま、キツイ仕事だし、[n]逃げたい気持ちもわかるがね…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_09:002",
+  "jp": "オッドアイ：[n]傭兵達の共食いみたいなものですよね？[n]こちらも腕試しをされてるみたいで[n]嫌な感じです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_09:003",
+  "jp": "レイン：[n]気持ちはわかるけど、参加したくない者は、[n]このまま基地へ帰還したほうが良いわね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_09:004",
+  "jp": "チャンプ：[n]いや、参加だ。[n]他の奴が行ったら、[n]ただの殺し合いになるしな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_09:005",
+  "jp": "オッドアイ：[n]私ももちろん行きますよ。[n]うちの隊なら被害を出さずに[n]済むかもしれないです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_09:006",
+  "jp": "レイン：[n]わかったわ。[n]隊長、行きましょう。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_09:007",
+  "jp": "[name]：[n]よし、各機索敵行動開始。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_09:008",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_09:009",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_09:010",
+  "jp": "レイン：[n]脱走兵を発見。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_09:011",
+  "jp": "[name]：[n]逃げようとする相手も必死だ。[n]各機、十分警戒せよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_09:012",
+  "jp": "チャンプ：[n]了解だ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_09:013",
+  "jp": "チャンプ：[n]2機目を発見した！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_09:014",
+  "jp": "[name]：[n]残りは1機だ。[n]無理に―対―を挑まず、[n]僚機と連携して対処せよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_09:015",
+  "jp": "オッドアイ：[n]任せてください。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_09:016",
+  "jp": "オッドアイ：[n]最後の1機を発見しました！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_09:017",
+  "jp": "[name]：[n]各機、最後まで気を抜くな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_09:018",
+  "jp": "バギー：[n]ああ、もちろんだ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_09:019",
+  "jp": "レイン：[n]逃亡WAP全機、無力化させました。[n]投降シグナルを受信。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_09:020",
+  "jp": "[name]：[n]任務完了。[n]待機中の輸送ヘリに連絡だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_09:021",
+  "jp": "レイン：[n]了解。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン",
+  "dup": "tactics_01:022"
+ },
+ {
+  "id": "tactics_09:022",
+  "jp": "チャンプ：[n]奴ら、戻ったら本国へ強制送還か…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_09:023",
+  "jp": "バギー：[n]生きて帰れるだけマシなのかもな…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "parts_help_bp:000",
+  "jp": "チップマンク：背部[n]アイテム　０　　　射程　０　　　出　２０　　　重　１０",
+  "en": "",
+  "box": "parts_help_bp"
+ },
+ {
+  "id": "parts_help_bp:001",
+  "jp": "レイスホース：背部[n]アイテム　１　　　射程　０　　　出　３０　　　重　１０",
+  "en": "",
+  "box": "parts_help_bp"
+ },
+ {
+  "id": "parts_help_bp:002",
+  "jp": "ケルウス：背部[n]アイテム　２　　　射程　１　　　出　４０　　　重　１０",
+  "en": "",
+  "box": "parts_help_bp"
+ },
+ {
+  "id": "parts_help_bp:003",
+  "jp": "ティグレ：背部[n]アイテム　２　　　射程　１　　　出　５０　　　重　１０",
+  "en": "",
+  "box": "parts_help_bp"
+ },
+ {
+  "id": "parts_help_bp:004",
+  "jp": "エレパース：背部[n]アイテム　３　　　射程　１　　　出　６０　　　重　１０",
+  "en": "",
+  "box": "parts_help_bp"
+ },
+ {
+  "id": "parts_help_bp:005",
+  "jp": "ビゾン：背部[n]アイテム　３　　　射程　２　　　出　７０　　　重　１０",
+  "en": "",
+  "box": "parts_help_bp"
+ },
+ {
+  "id": "parts_help_bp:006",
+  "jp": "スクアーロ：背部[n]アイテム　４　　　射程　２　　　出　８０　　　重　１０",
+  "en": "",
+  "box": "parts_help_bp"
+ },
+ {
+  "id": "parts_help_bp:007",
+  "jp": "バッグワーム：背部[n]アイテム　４　　　射程　２　　　出　９０　　　重　１０",
+  "en": "",
+  "box": "parts_help_bp"
+ },
+ {
+  "id": "parts_help_bp:008",
+  "jp": "リフ：背部／リペア機能[n]アイテム　０　　　射程　０　　　出　０　　　重　２０",
+  "en": "",
+  "box": "parts_help_bp"
+ },
+ {
+  "id": "parts_help_bp:009",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_bp"
+ }
+]

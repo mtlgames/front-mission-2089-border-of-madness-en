@@ -1,0 +1,284 @@
+[
+ {
+  "id": "parts_menu_ig:000",
+  "jp": "ＧＬＯＳＴＥＲ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:001",
+  "jp": "ＧＬＯＳＴＥＲ　ＣＮ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:002",
+  "jp": "ＨＯＲＮＥＴ　BZ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:003",
+  "jp": "ＰＡＲＴＲｌDＧＥ　ＭＳ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:004",
+  "jp": "ＳＰＨｌＮX　BZ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:005",
+  "jp": "VＡＭＰｌＲＥ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:006",
+  "jp": "ＳＰＲｌＧＧＡＮ　ＳＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:007",
+  "jp": "BＯＧＧＡＲＴ　FＴ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:008",
+  "jp": "ＡＬＧＥＭ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:009",
+  "jp": "ＡＬＧＥＭ　ＣＮ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:010",
+  "jp": "ＧＵＳＴ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:011",
+  "jp": "BｌZＡＮＴ　ＣＮ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:012",
+  "jp": "ＧＡＲＯＬＥ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:013",
+  "jp": "ТИP︀A︀H︀　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:014",
+  "jp": "ＴYＰＥ６５　ＣＮ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:015",
+  "jp": "W︀ｌＬDＧＯＡＴ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:016",
+  "jp": "VＡＰＯＲ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:017",
+  "jp": "ＣＲＯF　ＣＮ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:018",
+  "jp": "ｌＮDＯＳ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:019",
+  "jp": "ＴYＰＥ６７　ＣＮ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:020",
+  "jp": "ＴYＰＥ６７Ｃ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:021",
+  "jp": "ＲＡＴＭＯＵＮＴ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:022",
+  "jp": "Desert　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:023",
+  "jp": "K︁OP︀OЛД　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:024",
+  "jp": "ＴYＰＥ１１　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:025",
+  "jp": "ＴYＰＥ１１　ＣＮ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:026",
+  "jp": "ＧＲＯW︀ＮｌＮＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:027",
+  "jp": "W︀ｌＬD　ＧＯＡＴ　ⅡＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:028",
+  "jp": "K︁OP︀OЛДⅡ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:029",
+  "jp": "BｌZＡＮＴⅡ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:030",
+  "jp": "ＴYＰＥ３０１XＭ　ＣＮ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:031",
+  "jp": "ＴYＰＥ３０１XＭ　ＳＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:032",
+  "jp": "ＴYＰＥ３０１XＮ　ＭＳ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:033",
+  "jp": "ＴYＰＥ３０１XＮ　ＣＮ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:034",
+  "jp": "ＴYＰＥ３０１ＲＳ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:035",
+  "jp": "ＧＬＯＳＴＥＲ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:036",
+  "jp": "ＧＬＯＳＴＥＲ　ＣＮ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:037",
+  "jp": "ＡＬＧＥＭ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:038",
+  "jp": "ＡＬＧＥＭ　ＣＮ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:039",
+  "jp": "ＧＵＳＴ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:040",
+  "jp": "ＧＡＲＯＬＥ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:041",
+  "jp": "ＧＲＯW︀ＮｌＮＧ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:042",
+  "jp": "ＴYＰＥ３０１XＭ　ＣＮ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:043",
+  "jp": "ＴYＰＥ３０１XＭ　ＳＧ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:044",
+  "jp": "ＴYＰＥ３０１XＮ　ＭＳ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:045",
+  "jp": "ＴYＰＥ３０１XＮ　ＣＮ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ },
+ {
+  "id": "parts_menu_ig:046",
+  "jp": "ＴYＰＥ３０１ＲＳ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_ig"
+ }
+]

@@ -1,0 +1,216 @@
+[
+ {
+  "id": "tactics_18:000",
+  "jp": "レイン：[n]まもなく輸送ヘリの墜落地点です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_18:001",
+  "jp": "グレイ：[n]随分静かだな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_18:002",
+  "jp": "[name]：[n]レイン、敵の反応は？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_18:003",
+  "jp": "レイン：[n]今の所反応ありません。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_18:004",
+  "jp": "チャンプ：[n]どうやらウチの隊が先についたようだ。[n]さて、お宝を回収しようぜ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_18:005",
+  "jp": "オッドアイ：[n]今のうちに全部回収しちゃいましょう！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_18:006",
+  "jp": "[name]：[n]よし、敵回収部隊が到着する前に、[n]行動を開始する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_18:007",
+  "jp": "グレイ：[n]了解！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ",
+  "dup": "tactics_11:034"
+ },
+ {
+  "id": "tactics_18:008",
+  "jp": "勝利条件：全敵の撃墜と[n]全コンテナの回収。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_18:009",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_18:010",
+  "jp": "レイン：[n]ローター音…敵機接近！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_18:011",
+  "jp": "オッドアイ：[n]ステルス仕様のようです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_18:012",
+  "jp": "チャンプ：[n]やっぱり来たな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_18:013",
+  "jp": "[name]：[n]各機、迎撃態勢を取りつつ、[n]回収作業を急げ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_18:014",
+  "jp": "オッドアイ：[n]了解です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ",
+  "dup": "tactics_04:009"
+ },
+ {
+  "id": "tactics_18:015",
+  "jp": "レイン：[n]コンテナを全て回収しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_18:016",
+  "jp": "[name]：[n]任務完了。[n]帰投するぞ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_18:017",
+  "jp": "オッドアイ：[n]あら？…この積荷、[n]このエンブレムはたしか…？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_18:018",
+  "jp": "チャンプ：[n]見たことのある医療メーカーの[n]エンブレムだな…。[n]あまりお宝って感じじゃねーな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_18:019",
+  "jp": "レイン：[n]この積荷…。[n]これは…動物の脊髄？[n]なにかしら？[n]兵器では無いようね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_18:020",
+  "jp": "オッドアイ：[n]新兵器かと思ったのに…。[n]なんかグロいですねこれ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_18:021",
+  "jp": "[name]：[n]サカタ…製品か…。[n]機密事項だ。[n]それ以上は見ないほうがいい。[n]各員見たものは忘れておけ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_18:022",
+  "jp": "オッドアイ：[n]はい…。[n]了解です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_18:023",
+  "jp": "レイン：[n]敵に奪われた物も含めて[n]全コンテナを回収しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_18:024",
+  "jp": "チャンプ：[n]結局いくつかのコンテナは、[n]敵ごと吹っ飛ばしちまったけどな…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_18:025",
+  "jp": "[name]：[n]ある程度はやむを得まい。[n]敵に奪取されるよりはましだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_18:026",
+  "jp": "レイン：[n]この積荷…。[n]これは…動物の脊髄？[n]なにかしら？[n]兵器では無いようね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン",
+  "dup": "tactics_18:019"
+ },
+ {
+  "id": "tactics_18:027",
+  "jp": "オッドアイ：[n]新兵器かと思ったのに…。[n]なんかグロいですねこれ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_18:028",
+  "jp": "[name]：[n]サカタ…製品か…。[n]機密事項だ。[n]それ以上は見ないほうがいい。[n]各員見たものは忘れておけ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]",
+  "dup": "tactics_18:021"
+ },
+ {
+  "id": "tactics_18:029",
+  "jp": "オッドアイ：[n]はい…。[n]了解です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ",
+  "dup": "tactics_18:022"
+ }
+]

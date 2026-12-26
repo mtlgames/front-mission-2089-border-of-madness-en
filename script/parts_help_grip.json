@@ -1,0 +1,3865 @@
+[
+ {
+  "id": "parts_help_grip:000",
+  "jp": "F︀ｰ1ロングトンファ：手武器／格[n]攻　１×１３　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:001",
+  "jp": "F︀ｰ1ロングトンファ：手武器／格[n]攻　１×１３　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:000"
+ },
+ {
+  "id": "parts_help_grip:002",
+  "jp": "F︀ｰ3ハンドロッド：手武器／格[n]攻　１×３４　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:003",
+  "jp": "F︀ｰ3ハンドロッド：手武器／格[n]攻　１×３４　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:002"
+ },
+ {
+  "id": "parts_help_grip:004",
+  "jp": "シージュ　︀MG：手武器／近[n]攻　５×２　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:005",
+  "jp": "シージュ　︀MG：手武器／近[n]攻　５×２　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:004"
+ },
+ {
+  "id": "parts_help_grip:006",
+  "jp": "エンパイヤ　︀ライフル：手武器／遠[n]攻　１×２４　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:007",
+  "jp": "エンパイヤ　︀ライフル：手武器／遠[n]攻　１×２４　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:006"
+ },
+ {
+  "id": "parts_help_grip:008",
+  "jp": "22SN　︀レオソシアル：手武器／近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:009",
+  "jp": "22SN　︀レオソシアル：手武器／近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:008"
+ },
+ {
+  "id": "parts_help_grip:010",
+  "jp": "アイビス　︀ライフル：手武器／遠[n]攻　１×２３　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:011",
+  "jp": "アイビス　︀ライフル：手武器／遠[n]攻　１×２３　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:010"
+ },
+ {
+  "id": "parts_help_grip:012",
+  "jp": "ダークホッグ　︀MG：手武器／近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:013",
+  "jp": "ダークホッグ　︀MG：手武器／近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:012"
+ },
+ {
+  "id": "parts_help_grip:014",
+  "jp": "レオスタン　︀MG：手武器／近[n]攻　４×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:015",
+  "jp": "レオスタン　︀MG：手武器／近[n]攻　４×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:014"
+ },
+ {
+  "id": "parts_help_grip:016",
+  "jp": "ウィニー　︀ライフル：手武器／遠[n]攻　１×１３　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:017",
+  "jp": "ウィニー　︀ライフル：手武器／遠[n]攻　１×１３　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:016"
+ },
+ {
+  "id": "parts_help_grip:018",
+  "jp": "ボア36　︀バズーカ：手武器／近／遠[n]攻　１×３２　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:019",
+  "jp": "ボア36　︀バズーカ：手武器／近／遠[n]攻　１×３２　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:018"
+ },
+ {
+  "id": "parts_help_grip:020",
+  "jp": "RⅠMｰ3　︀グレネード：手武器／近／遠[n]攻　１×１３　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:021",
+  "jp": "RⅠMｰ3　︀グレネード：手武器／近／遠[n]攻　１×１３　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:020"
+ },
+ {
+  "id": "parts_help_grip:022",
+  "jp": "モストロ24　︀MG：手武器／近[n]攻　５×５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:023",
+  "jp": "モストロ24　︀MG：手武器／近[n]攻　５×５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:022"
+ },
+ {
+  "id": "parts_help_grip:024",
+  "jp": "F︀V︀ｰ24　︀バルカン：手武器／近[n]攻　５×１１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:025",
+  "jp": "F︀V︀ｰ24　︀バルカン：手武器／近[n]攻　５×１１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:024"
+ },
+ {
+  "id": "parts_help_grip:026",
+  "jp": "イグチ5式　︀ライフル：手武器／遠[n]攻　１×１２　　　的　７５　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:027",
+  "jp": "イグチ5式　︀ライフル：手武器／遠[n]攻　１×１２　　　的　７５　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:026"
+ },
+ {
+  "id": "parts_help_grip:028",
+  "jp": "ツィーゲ　︀ライフル：手武器／遠[n]攻　１×９９　　　的　９９　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:029",
+  "jp": "ツィーゲ　︀ライフル：手武器／遠[n]攻　１×９９　　　的　９９　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:028"
+ },
+ {
+  "id": "parts_help_grip:030",
+  "jp": "セメテリー　︀MG：手武器／近[n]攻　４×５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:031",
+  "jp": "セメテリー　︀MG：手武器／近[n]攻　４×５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:030"
+ },
+ {
+  "id": "parts_help_grip:032",
+  "jp": "アールアッソー　︀MG：手武器／近[n]攻　３×１３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:033",
+  "jp": "アールアッソー　︀MG：手武器／近[n]攻　３×１３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:032"
+ },
+ {
+  "id": "parts_help_grip:034",
+  "jp": "PAP55　︀MG：手武器／近[n]攻　４×６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:035",
+  "jp": "PAP55　︀MG：手武器／近[n]攻　４×６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:034"
+ },
+ {
+  "id": "parts_help_grip:036",
+  "jp": "ズィーガー　︀ライフル：手武器／遠[n]攻　１×１０　　　的　７８　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:037",
+  "jp": "ズィーガー　︀ライフル：手武器／遠[n]攻　１×１０　　　的　７８　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:036"
+ },
+ {
+  "id": "parts_help_grip:038",
+  "jp": "ゲイル　︀SG：手武器／近[n]攻　６×５　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:039",
+  "jp": "ゲイル　︀SG：手武器／近[n]攻　６×５　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:038"
+ },
+ {
+  "id": "parts_help_grip:040",
+  "jp": "グレイブ　︀MG：手武器／近[n]攻　４×３　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:041",
+  "jp": "グレイブ　︀MG：手武器／近[n]攻　４×３　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:040"
+ },
+ {
+  "id": "parts_help_grip:042",
+  "jp": "グレイブｰS　︀MG：手武器／近[n]攻　４×８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:043",
+  "jp": "グレイブｰS　︀MG：手武器／近[n]攻　４×８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:042"
+ },
+ {
+  "id": "parts_help_grip:044",
+  "jp": "イグチ7式　︀グレネード：手武器／近／遠[n]攻　１×２４　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:045",
+  "jp": "イグチ7式　︀グレネード：手武器／近／遠[n]攻　１×２４　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:044"
+ },
+ {
+  "id": "parts_help_grip:046",
+  "jp": "ラプター　︀MG：手武器／近[n]攻　４×３　　　的　６２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:047",
+  "jp": "ラプター　︀MG：手武器／近[n]攻　４×３　　　的　６２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:046"
+ },
+ {
+  "id": "parts_help_grip:048",
+  "jp": "コングル　︀ライフル：手武器／遠[n]攻　１×２０　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:049",
+  "jp": "コングル　︀ライフル：手武器／遠[n]攻　１×２０　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:048"
+ },
+ {
+  "id": "parts_help_grip:050",
+  "jp": "ヘキサファイア　︀ライフル：手武器／遠[n]攻　１×３４　　　的　８４　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:051",
+  "jp": "ヘキサファイア　︀ライフル：手武器／遠[n]攻　１×３４　　　的　８４　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:050"
+ },
+ {
+  "id": "parts_help_grip:052",
+  "jp": "スマッシャー　︀バズーカ：手武器／近／遠[n]攻　１×２４　　　的　５９　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:053",
+  "jp": "スマッシャー　︀バズーカ：手武器／近／遠[n]攻　１×２４　　　的　５９　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:052"
+ },
+ {
+  "id": "parts_help_grip:054",
+  "jp": "フレイム　︀フォックス：手武器／近[n]攻　１×４３　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:055",
+  "jp": "フレイム　︀フォックス：手武器／近[n]攻　１×４３　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:054"
+ },
+ {
+  "id": "parts_help_grip:056",
+  "jp": "ネイルファイア：手武器／近[n]攻　１×２０　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:057",
+  "jp": "ネイルファイア：手武器／近[n]攻　１×２０　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:056"
+ },
+ {
+  "id": "parts_help_grip:058",
+  "jp": "バニッシュ　︀バズーカ：手武器／近／遠[n]攻　１×６１　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:059",
+  "jp": "バニッシュ　︀バズーカ：手武器／近／遠[n]攻　１×６１　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:058"
+ },
+ {
+  "id": "parts_help_grip:060",
+  "jp": "グノーツバズーカ：手武器／近／遠[n]攻　１×２７　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:061",
+  "jp": "グノーツバズーカ：手武器／近／遠[n]攻　１×２７　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:060"
+ },
+ {
+  "id": "parts_help_grip:062",
+  "jp": "キャッツレイ　︀SG：手武器／近[n]攻　６×４　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:063",
+  "jp": "キャッツレイ　︀SG：手武器／近[n]攻　６×４　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:062"
+ },
+ {
+  "id": "parts_help_grip:064",
+  "jp": "グロウタスク　︀ライフル：手武器／遠[n]攻　１×２１　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:065",
+  "jp": "グロウタスク　︀ライフル：手武器／遠[n]攻　１×２１　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:064"
+ },
+ {
+  "id": "parts_help_grip:066",
+  "jp": "F︀ｰ2ロングトンファ：手武器／格[n]攻　１×２６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:067",
+  "jp": "F︀ｰ2ロングトンファ：手武器／格[n]攻　１×２６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:066"
+ },
+ {
+  "id": "parts_help_grip:068",
+  "jp": "F︀ｰ4ハンドロッド：手武器／格[n]攻　１×３７　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:069",
+  "jp": "F︀ｰ4ハンドロッド：手武器／格[n]攻　１×３７　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:068"
+ },
+ {
+  "id": "parts_help_grip:070",
+  "jp": "ウラニオ　︀MG：手武器／近[n]攻　３×１９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:071",
+  "jp": "ウラニオ　︀MG：手武器／近[n]攻　３×１９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:070"
+ },
+ {
+  "id": "parts_help_grip:072",
+  "jp": "コブラ　︀ライフル：手武器／遠[n]攻　１×５６　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:073",
+  "jp": "コブラ　︀ライフル：手武器／遠[n]攻　１×５６　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:072"
+ },
+ {
+  "id": "parts_help_grip:074",
+  "jp": "24SRグレイアイ　︀MG：手武器／近[n]攻　３×２２　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:075",
+  "jp": "24SRグレイアイ　︀MG：手武器／近[n]攻　３×２２　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:074"
+ },
+ {
+  "id": "parts_help_grip:076",
+  "jp": "アイビスⅡ　︀ライフル：手武器／遠[n]攻　１×５８　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:077",
+  "jp": "アイビスⅡ　︀ライフル：手武器／遠[n]攻　１×５８　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:076"
+ },
+ {
+  "id": "parts_help_grip:078",
+  "jp": "ブラックスター　︀MG：手武器／近[n]攻　４×１９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:079",
+  "jp": "ブラックスター　︀MG：手武器／近[n]攻　４×１９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:078"
+ },
+ {
+  "id": "parts_help_grip:080",
+  "jp": "レオスタンB︀　︀MG：手武器／近[n]攻　４×２１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:081",
+  "jp": "レオスタンB︀　︀MG：手武器／近[n]攻　４×２１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:080"
+ },
+ {
+  "id": "parts_help_grip:082",
+  "jp": "スラブ　︀ライフル：手武器／遠[n]攻　１×３６　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:083",
+  "jp": "スラブ　︀ライフル：手武器／遠[n]攻　１×３６　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:082"
+ },
+ {
+  "id": "parts_help_grip:084",
+  "jp": "ボア40　︀バズーカ：手武器／近／遠[n]攻　１×８２　　　的　６２　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:085",
+  "jp": "ボア40　︀バズーカ：手武器／近／遠[n]攻　１×８２　　　的　６２　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:084"
+ },
+ {
+  "id": "parts_help_grip:086",
+  "jp": "RⅠMｰ4　︀グレネード：手武器／近／遠[n]攻　１×６０　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:087",
+  "jp": "RⅠMｰ4　︀グレネード：手武器／近／遠[n]攻　１×６０　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:086"
+ },
+ {
+  "id": "parts_help_grip:088",
+  "jp": "モストロⅢ　︀MG：手武器／近[n]攻　４×１８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:089",
+  "jp": "モストロⅢ　︀MG：手武器／近[n]攻　４×１８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:088"
+ },
+ {
+  "id": "parts_help_grip:090",
+  "jp": "F︀V︀ｰ24B︀　︀バルカン：手武器／近[n]攻　５×２０　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:091",
+  "jp": "F︀V︀ｰ24B︀　︀バルカン：手武器／近[n]攻　５×２０　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:090"
+ },
+ {
+  "id": "parts_help_grip:092",
+  "jp": "イグチ502式　︀ライフル：手武器／遠[n]攻　１×２８　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:093",
+  "jp": "イグチ502式　︀ライフル：手武器／遠[n]攻　１×２８　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:092"
+ },
+ {
+  "id": "parts_help_grip:094",
+  "jp": "セメテリー10　︀MG：手武器／近[n]攻　４×１５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:095",
+  "jp": "セメテリー10　︀MG：手武器／近[n]攻　４×１５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:094"
+ },
+ {
+  "id": "parts_help_grip:096",
+  "jp": "アールアッソーSP　︀MG：手武器／近[n]攻　３×２９　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:097",
+  "jp": "アールアッソーSP　︀MG：手武器／近[n]攻　３×２９　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:096"
+ },
+ {
+  "id": "parts_help_grip:098",
+  "jp": "PAP66　︀MG：手武器／近[n]攻　３×２２　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:099",
+  "jp": "PAP66　︀MG：手武器／近[n]攻　３×２２　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:098"
+ },
+ {
+  "id": "parts_help_grip:100",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:101",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:102",
+  "jp": "サーキュラー　︀SG：手武器／近[n]攻　６×１３　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:103",
+  "jp": "サーキュラー　︀SG：手武器／近[n]攻　６×１３　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:102"
+ },
+ {
+  "id": "parts_help_grip:104",
+  "jp": "グレイブⅡ　︀MG：手武器／近[n]攻　４×１４　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:105",
+  "jp": "グレイブⅡ　︀MG：手武器／近[n]攻　４×１４　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:104"
+ },
+ {
+  "id": "parts_help_grip:106",
+  "jp": "グレイブｰSⅡ　︀MG：手武器／近[n]攻　４×２０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:107",
+  "jp": "グレイブｰSⅡ　︀MG：手武器／近[n]攻　４×２０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:106"
+ },
+ {
+  "id": "parts_help_grip:108",
+  "jp": "イグチ702式　︀グレネード：手武器／近／遠[n]攻　１×６４　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:109",
+  "jp": "イグチ702式　︀グレネード：手武器／近／遠[n]攻　１×６４　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:108"
+ },
+ {
+  "id": "parts_help_grip:110",
+  "jp": "ラプターF︀X︀　︀MG：手武器／近[n]攻　５×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:111",
+  "jp": "ラプターF︀X︀　︀MG：手武器／近[n]攻　５×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:110"
+ },
+ {
+  "id": "parts_help_grip:112",
+  "jp": "アナコンダ　︀ライフル：手武器／遠[n]攻　１×４３　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:113",
+  "jp": "アナコンダ　︀ライフル：手武器／遠[n]攻　１×４３　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:112"
+ },
+ {
+  "id": "parts_help_grip:114",
+  "jp": "ヘキサファイアMk︀ｰⅡ：手武器／遠[n]攻　１×６６　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:115",
+  "jp": "ヘキサファイアMk︀ｰⅡ：手武器／遠[n]攻　１×６６　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:114"
+ },
+ {
+  "id": "parts_help_grip:116",
+  "jp": "サンダーボルトバズーカ：手武器／近／遠[n]攻　１×７４　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:117",
+  "jp": "サンダーボルトバズーカ：手武器／近／遠[n]攻　１×７４　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:116"
+ },
+ {
+  "id": "parts_help_grip:118",
+  "jp": "スノーマン：手武器／近[n]攻　１×６６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:119",
+  "jp": "スノーマン：手武器／近[n]攻　１×６６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:118"
+ },
+ {
+  "id": "parts_help_grip:120",
+  "jp": "ホットドッグ：手武器／近[n]攻　１×６１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:121",
+  "jp": "ホットドッグ：手武器／近[n]攻　１×６１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:120"
+ },
+ {
+  "id": "parts_help_grip:122",
+  "jp": "バニッシュⅡバズーカ：手武器／近／遠[n]攻　１×８６　　　的　６６　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:123",
+  "jp": "バニッシュⅡバズーカ：手武器／近／遠[n]攻　１×８６　　　的　６６　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:122"
+ },
+ {
+  "id": "parts_help_grip:124",
+  "jp": "B︀Eｰ11　︀バズーカ：手武器／近／遠[n]攻　１×５９　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:125",
+  "jp": "B︀Eｰ11　︀バズーカ：手武器／近／遠[n]攻　１×５９　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:124"
+ },
+ {
+  "id": "parts_help_grip:126",
+  "jp": "キャッツレイｰX︀X︀　︀SG：手武器／近[n]攻　６×５　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:127",
+  "jp": "キャッツレイｰX︀X︀　︀SG：手武器／近[n]攻　６×５　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:126"
+ },
+ {
+  "id": "parts_help_grip:128",
+  "jp": "グロウタスクSEライフル：手武器／遠[n]攻　１×４７　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:129",
+  "jp": "グロウタスクSEライフル：手武器／遠[n]攻　１×４７　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:128"
+ },
+ {
+  "id": "parts_help_grip:130",
+  "jp": "ファイアーバードライフル：手武器／遠[n]攻　１×８７　　　的　９０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:131",
+  "jp": "ファイアーバードライフル：手武器／遠[n]攻　１×８７　　　的　９０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:130"
+ },
+ {
+  "id": "parts_help_grip:132",
+  "jp": "アイビスⅢ　︀ライフル：手武器／遠[n]攻　１×８１　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:133",
+  "jp": "アイビスⅢ　︀ライフル：手武器／遠[n]攻　１×８１　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:132"
+ },
+ {
+  "id": "parts_help_grip:134",
+  "jp": "ウィニーRR　︀ライフル：手武器／遠[n]攻　１×７５　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:135",
+  "jp": "ウィニーRR　︀ライフル：手武器／遠[n]攻　１×７５　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:134"
+ },
+ {
+  "id": "parts_help_grip:136",
+  "jp": "モストロⅢｰSZ︀　︀MG：手武器／近[n]攻　４×２４　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:137",
+  "jp": "モストロⅢｰSZ︀　︀MG：手武器／近[n]攻　４×２４　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:136"
+ },
+ {
+  "id": "parts_help_grip:138",
+  "jp": "アールドゥ　︀MG：手武器／近[n]攻　４×２３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:139",
+  "jp": "アールドゥ　︀MG：手武器／近[n]攻　４×２３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:138"
+ },
+ {
+  "id": "parts_help_grip:140",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:141",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:142",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:143",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:144",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:145",
+  "jp": "ロング　︀フォース：手武器／遠[n]攻　１×８８　　　的　７４　　　射程　６-９　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:146",
+  "jp": "モストロ10　︀MG：手武器／近[n]攻　８×５　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:147",
+  "jp": "モストロ10　︀MG：手武器／近[n]攻　８×５　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:146"
+ },
+ {
+  "id": "parts_help_grip:148",
+  "jp": "ツィーゲ　︀ライフルP：手武器／遠[n]攻　１×９０　　　的　９９　　　射程　２　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:149",
+  "jp": "ツィーゲ　︀ライフルP：手武器／遠[n]攻　１×９０　　　的　９９　　　射程　２　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:148"
+ },
+ {
+  "id": "parts_help_grip:150",
+  "jp": "PSGｰ5　︀ライフル：手武器／遠[n]攻　１×３６　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:151",
+  "jp": "PSGｰ5　︀ライフル：手武器／遠[n]攻　１×３６　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:150"
+ },
+ {
+  "id": "parts_help_grip:152",
+  "jp": "ジョーカー：手武器／近[n]攻　１×７５　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:153",
+  "jp": "ジョーカー：手武器／近[n]攻　１×７５　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:152"
+ },
+ {
+  "id": "parts_help_grip:154",
+  "jp": "ヘキサ　︀G3：手武器／遠[n]攻　１×８０　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:155",
+  "jp": "ヘキサ　︀G3：手武器／遠[n]攻　１×８０　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:154"
+ },
+ {
+  "id": "parts_help_grip:156",
+  "jp": "アールアッソーＧ　︀MG：手武器／近[n]攻　３×２５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:157",
+  "jp": "アールアッソーＧ　︀MG：手武器／近[n]攻　３×２５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:156"
+ },
+ {
+  "id": "parts_help_grip:158",
+  "jp": "ウィニープラス　︀RF︀：手武器／遠[n]攻　２×１８　　　的　８０　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:159",
+  "jp": "ウィニープラス　︀RF︀：手武器／遠[n]攻　２×１８　　　的　８０　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:158"
+ },
+ {
+  "id": "parts_help_grip:160",
+  "jp": "ロックジャック　︀B︀Z︀：手武器／近／遠[n]攻　１×９５　　　的　６５　　　射程　１-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:161",
+  "jp": "ロックジャック　︀B︀Z︀：手武器／近／遠[n]攻　１×９５　　　的　６５　　　射程　１-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:160"
+ },
+ {
+  "id": "parts_help_grip:162",
+  "jp": "コベットV︀300　︀SG：手武器／近[n]攻　６×１２　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:163",
+  "jp": "コベットV︀300　︀SG：手武器／近[n]攻　６×１２　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:162"
+ },
+ {
+  "id": "parts_help_grip:164",
+  "jp": "クルセイダーロッド：手武器／格[n]攻　１×９０　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:165",
+  "jp": "クルセイダーロッド：手武器／格[n]攻　１×９０　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:164"
+ },
+ {
+  "id": "parts_help_grip:166",
+  "jp": "クリントン型　︀ＭＧ：手武器／近[n]攻　５×２３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:167",
+  "jp": "バンヤン　︀ＭＧ：手武器／近[n]攻　５×２３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:168",
+  "jp": "イノーヴァ　︀ＭＧ：手武器／近[n]攻　５×２３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:169",
+  "jp": "シーキング　︀ＭＧ：手武器／近[n]攻　５×２３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:170",
+  "jp": "ガベル　︀ＭＧ：手武器／近[n]攻　５×２３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:171",
+  "jp": "ギガス　︀ＭＧ：手武器／近[n]攻　５×２３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:172",
+  "jp": "クリントン試作型　︀ＭＧ：手武器／近[n]攻　５×６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:173",
+  "jp": "ビューレン　︀FＴ：手武器／近[n]攻　１×６６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:174",
+  "jp": "Ｔ.Ｃ.K.強襲型　︀ＣＮ：手武器／近[n]攻　１×３２　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:175",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:176",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:177",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:178",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:179",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:180",
+  "jp": "ダブル　ネイル：手武器／格[n]攻　１×２０　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:181",
+  "jp": "ダブル　ネイル：手武器／格[n]攻　１×２０　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:180"
+ },
+ {
+  "id": "parts_help_grip:182",
+  "jp": "アイアン　ランプ：手武器／格[n]攻　１×４０　　　的　９０　　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:183",
+  "jp": "アイアン　ランプ：手武器／格[n]攻　１×４０　　　的　９０　　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:182"
+ },
+ {
+  "id": "parts_help_grip:184",
+  "jp": "ヘヴィ　パイル：手武器／格[n]攻　１×３０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:185",
+  "jp": "ヘヴィ　パイル：手武器／格[n]攻　１×３０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:184"
+ },
+ {
+  "id": "parts_help_grip:186",
+  "jp": "バトル　タスク：手武器／格[n]攻　１×５０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:187",
+  "jp": "バトル　タスク：手武器／格[n]攻　１×５０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:186"
+ },
+ {
+  "id": "parts_help_grip:188",
+  "jp": "キーン　セイバー：手武器／格[n]攻　１×４０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:189",
+  "jp": "キーン　セイバー：手武器／格[n]攻　１×４０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:188"
+ },
+ {
+  "id": "parts_help_grip:190",
+  "jp": "火光：手武器／格[n]攻　１×５０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:191",
+  "jp": "火光：手武器／格[n]攻　１×５０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:190"
+ },
+ {
+  "id": "parts_help_grip:192",
+  "jp": "デストロイヤー：手武器／格[n]攻　１×７０　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:193",
+  "jp": "デストロイヤー：手武器／格[n]攻　１×７０　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:192"
+ },
+ {
+  "id": "parts_help_grip:194",
+  "jp": "F︀ｰX︀　︀インペリアル：手武器／格[n]攻　１×９０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:195",
+  "jp": "F︀ｰX︀　︀インペリアル：手武器／格[n]攻　１×９０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:194"
+ },
+ {
+  "id": "parts_help_grip:196",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵キャノン：近／遠[n]攻　１×２０　　　的　６５　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:197",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵ショットガン：近[n]攻　１×１５　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:198",
+  "jp": "３０１ＴYＰＥ-ＲＳ内蔵ＭＧ：近[n]攻　５×８　　　的　７５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:199",
+  "jp": "３０１ＴYＰＥ-XＮ内蔵キャノン：近／遠[n]攻　１×３０　　　的　７０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:200",
+  "jp": "F︀ｰ1ロングトンファ＋１：手武器／格[n]攻　１×１４　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:201",
+  "jp": "F︀ｰ1ロングトンファ＋１：手武器／格[n]攻　１×１４　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:200"
+ },
+ {
+  "id": "parts_help_grip:202",
+  "jp": "F︀ｰ3ハンドロッド＋１：手武器／格[n]攻　１×３５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:203",
+  "jp": "F︀ｰ3ハンドロッド＋１：手武器／格[n]攻　１×３５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:202"
+ },
+ {
+  "id": "parts_help_grip:204",
+  "jp": "シージュ　︀MG＋１：手武器／近[n]攻　５×３　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:205",
+  "jp": "シージュ　︀MG＋１：手武器／近[n]攻　５×３　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:204"
+ },
+ {
+  "id": "parts_help_grip:206",
+  "jp": "エンパイヤ　︀ライフル＋１：手武器／遠[n]攻　１×２５　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:207",
+  "jp": "エンパイヤ　︀ライフル＋１：手武器／遠[n]攻　１×２５　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:206"
+ },
+ {
+  "id": "parts_help_grip:208",
+  "jp": "22SN　︀レオソシアル＋１：手武器／近[n]攻　４×８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:209",
+  "jp": "22SN　︀レオソシアル＋１：手武器／近[n]攻　４×８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:208"
+ },
+ {
+  "id": "parts_help_grip:210",
+  "jp": "アイビス　︀ライフル＋１：手武器／遠[n]攻　１×２４　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:211",
+  "jp": "アイビス　︀ライフル＋１：手武器／遠[n]攻　１×２４　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:210"
+ },
+ {
+  "id": "parts_help_grip:212",
+  "jp": "ダークホッグ　︀MG＋１：手武器／近[n]攻　４×８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:213",
+  "jp": "ダークホッグ　︀MG＋１：手武器／近[n]攻　４×８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:212"
+ },
+ {
+  "id": "parts_help_grip:214",
+  "jp": "レオスタン　︀MG＋１：手武器／近[n]攻　４×１０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:215",
+  "jp": "レオスタン　︀MG＋１：手武器／近[n]攻　４×１０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:214"
+ },
+ {
+  "id": "parts_help_grip:216",
+  "jp": "ウィニー　︀ライフル＋１：手武器／遠[n]攻　１×１４　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:217",
+  "jp": "ウィニー　︀ライフル＋１：手武器／遠[n]攻　１×１４　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:216"
+ },
+ {
+  "id": "parts_help_grip:218",
+  "jp": "ボア36　︀バズーカ＋１：手武器／近／遠[n]攻　１×３３　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:219",
+  "jp": "ボア36　︀バズーカ＋１：手武器／近／遠[n]攻　１×３３　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:218"
+ },
+ {
+  "id": "parts_help_grip:220",
+  "jp": "RⅠMｰ3　︀グレネード＋１：手武器／近／遠[n]攻　１×１４　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:221",
+  "jp": "RⅠMｰ3　︀グレネード＋１：手武器／近／遠[n]攻　１×１４　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:220"
+ },
+ {
+  "id": "parts_help_grip:222",
+  "jp": "モストロ24　︀MG＋１：手武器／近[n]攻　５×６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:223",
+  "jp": "モストロ24　︀MG＋１：手武器／近[n]攻　５×６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:222"
+ },
+ {
+  "id": "parts_help_grip:224",
+  "jp": "F︀V︀ｰ24　︀バルカン＋１：手武器／近[n]攻　５×１２　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:225",
+  "jp": "F︀V︀ｰ24　︀バルカン＋１：手武器／近[n]攻　５×１２　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:224"
+ },
+ {
+  "id": "parts_help_grip:226",
+  "jp": "イグチ5式　︀ライフル＋１：手武器／遠[n]攻　１×１３　　　的　７５　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:227",
+  "jp": "イグチ5式　︀ライフル＋１：手武器／遠[n]攻　１×１３　　　的　７５　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:226"
+ },
+ {
+  "id": "parts_help_grip:228",
+  "jp": "ツィーゲ　︀ライフル＋１：手武器／遠[n]攻　１×１００　　的　９９　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:229",
+  "jp": "ツィーゲ　︀ライフル＋１：手武器／遠[n]攻　１×１００　　的　９９　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:228"
+ },
+ {
+  "id": "parts_help_grip:230",
+  "jp": "セメテリー　︀MG＋１：手武器／近[n]攻　４×６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:231",
+  "jp": "セメテリー　︀MG＋１：手武器／近[n]攻　４×６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:230"
+ },
+ {
+  "id": "parts_help_grip:232",
+  "jp": "アールアッソー　︀MG＋１：手武器／近[n]攻　３×１４　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:233",
+  "jp": "アールアッソー　︀MG＋１：手武器／近[n]攻　３×１４　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:232"
+ },
+ {
+  "id": "parts_help_grip:234",
+  "jp": "PAP55　︀MG＋１：手武器／近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:235",
+  "jp": "PAP55　︀MG＋１：手武器／近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:234"
+ },
+ {
+  "id": "parts_help_grip:236",
+  "jp": "ズィーガー　︀ライフル＋１：手武器／遠[n]攻　１×１１　　　的　７８　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:237",
+  "jp": "ズィーガー　︀ライフル＋１：手武器／遠[n]攻　１×１１　　　的　７８　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:236"
+ },
+ {
+  "id": "parts_help_grip:238",
+  "jp": "ゲイル　︀SG＋１：手武器／近[n]攻　６×６　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:239",
+  "jp": "ゲイル　︀SG＋１：手武器／近[n]攻　６×６　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:238"
+ },
+ {
+  "id": "parts_help_grip:240",
+  "jp": "グレイブ　︀MG＋１：手武器／近[n]攻　４×４　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:241",
+  "jp": "グレイブ　︀MG＋１：手武器／近[n]攻　４×４　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:240"
+ },
+ {
+  "id": "parts_help_grip:242",
+  "jp": "グレイブｰS　︀MG＋１：手武器／近[n]攻　４×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:243",
+  "jp": "グレイブｰS　︀MG＋１：手武器／近[n]攻　４×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:242"
+ },
+ {
+  "id": "parts_help_grip:244",
+  "jp": "イグチ7式　︀グレネード＋１：手武器／近／遠[n]攻　１×２５　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:245",
+  "jp": "イグチ7式　︀グレネード＋１：手武器／近／遠[n]攻　１×２５　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:244"
+ },
+ {
+  "id": "parts_help_grip:246",
+  "jp": "ラプター　︀MG＋１：手武器／近[n]攻　４×４　　　的　６２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:247",
+  "jp": "ラプター　︀MG＋１：手武器／近[n]攻　４×４　　　的　６２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:246"
+ },
+ {
+  "id": "parts_help_grip:248",
+  "jp": "コングル　︀ライフル＋１：手武器／遠[n]攻　１×２１　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:249",
+  "jp": "コングル　︀ライフル＋１：手武器／遠[n]攻　１×２１　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:248"
+ },
+ {
+  "id": "parts_help_grip:250",
+  "jp": "ヘキサファイア　︀ライフル＋１：手武器／遠[n]攻　１×３５　　　的　８４　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:251",
+  "jp": "ヘキサファイア　︀ライフル＋１：手武器／遠[n]攻　１×３５　　　的　８４　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:250"
+ },
+ {
+  "id": "parts_help_grip:252",
+  "jp": "スマッシャー　︀バズーカ＋１：手武器／近／遠[n]攻　１×２５　　　的　５９　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:253",
+  "jp": "スマッシャー　︀バズーカ＋１：手武器／近／遠[n]攻　１×２５　　　的　５９　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:252"
+ },
+ {
+  "id": "parts_help_grip:254",
+  "jp": "フレイム　︀フォックス＋１：手武器／近[n]攻　１×４４　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:255",
+  "jp": "フレイム　︀フォックス＋１：手武器／近[n]攻　１×４４　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:254"
+ },
+ {
+  "id": "parts_help_grip:256",
+  "jp": "ネイルファイア＋１：手武器／近[n]攻　１×２１　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:257",
+  "jp": "ネイルファイア＋１：手武器／近[n]攻　１×２１　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:256"
+ },
+ {
+  "id": "parts_help_grip:258",
+  "jp": "バニッシュ　︀バズーカ＋１：手武器／近／遠[n]攻　１×６２　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:259",
+  "jp": "バニッシュ　︀バズーカ＋１：手武器／近／遠[n]攻　１×６２　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:258"
+ },
+ {
+  "id": "parts_help_grip:260",
+  "jp": "グノーツバズーカ＋１：手武器／近／遠[n]攻　１×２８　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:261",
+  "jp": "グノーツバズーカ＋１：手武器／近／遠[n]攻　１×２８　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:260"
+ },
+ {
+  "id": "parts_help_grip:262",
+  "jp": "キャッツレイ　︀SG＋１：手武器／近[n]攻　６×５　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:263",
+  "jp": "キャッツレイ　︀SG＋１：手武器／近[n]攻　６×５　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:262"
+ },
+ {
+  "id": "parts_help_grip:264",
+  "jp": "グロウタスク　︀ライフル＋１：手武器／遠[n]攻　１×２２　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:265",
+  "jp": "グロウタスク　︀ライフル＋１：手武器／遠[n]攻　１×２２　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:264"
+ },
+ {
+  "id": "parts_help_grip:266",
+  "jp": "F︀ｰ2ロングトンファ＋１：手武器／格[n]攻　１×２７　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:267",
+  "jp": "F︀ｰ2ロングトンファ＋１：手武器／格[n]攻　１×２７　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:266"
+ },
+ {
+  "id": "parts_help_grip:268",
+  "jp": "F︀ｰ4ハンドロッド＋１：手武器／格[n]攻　１×３８　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:269",
+  "jp": "F︀ｰ4ハンドロッド＋１：手武器／格[n]攻　１×３８　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:268"
+ },
+ {
+  "id": "parts_help_grip:270",
+  "jp": "ウラニオ　︀MG＋１：手武器／近[n]攻　３×２０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:271",
+  "jp": "ウラニオ　︀MG＋１：手武器／近[n]攻　３×２０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:270"
+ },
+ {
+  "id": "parts_help_grip:272",
+  "jp": "コブラ　︀ライフル＋１：手武器／遠[n]攻　１×５７　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:273",
+  "jp": "コブラ　︀ライフル＋１：手武器／遠[n]攻　１×５７　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:272"
+ },
+ {
+  "id": "parts_help_grip:274",
+  "jp": "24SRグレイアイ　︀MG＋１：手武器／近[n]攻　３×２３　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:275",
+  "jp": "24SRグレイアイ　︀MG＋１：手武器／近[n]攻　３×２３　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:274"
+ },
+ {
+  "id": "parts_help_grip:276",
+  "jp": "アイビスⅡ　︀ライフル＋１：手武器／遠[n]攻　１×５９　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:277",
+  "jp": "アイビスⅡ　︀ライフル＋１：手武器／遠[n]攻　１×５９　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:276"
+ },
+ {
+  "id": "parts_help_grip:278",
+  "jp": "ブラックスター　︀MG＋１：手武器／近[n]攻　４×２０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:279",
+  "jp": "ブラックスター　︀MG＋１：手武器／近[n]攻　４×２０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:278"
+ },
+ {
+  "id": "parts_help_grip:280",
+  "jp": "レオスタンB︀　︀MG＋１：手武器／近[n]攻　４×２２　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:281",
+  "jp": "レオスタンB︀　︀MG＋１：手武器／近[n]攻　４×２２　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:280"
+ },
+ {
+  "id": "parts_help_grip:282",
+  "jp": "スラブ　︀ライフル＋１：手武器／遠[n]攻　１×３７　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:283",
+  "jp": "スラブ　︀ライフル＋１：手武器／遠[n]攻　１×３７　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:282"
+ },
+ {
+  "id": "parts_help_grip:284",
+  "jp": "ボア40　︀バズーカ＋１：手武器／近／遠[n]攻　１×８３　　　的　６２　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:285",
+  "jp": "ボア40　︀バズーカ＋１：手武器／近／遠[n]攻　１×８３　　　的　６２　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:284"
+ },
+ {
+  "id": "parts_help_grip:286",
+  "jp": "RⅠMｰ4　︀グレネード＋１：手武器／近／遠[n]攻　１×６１　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:287",
+  "jp": "RⅠMｰ4　︀グレネード＋１：手武器／近／遠[n]攻　１×６１　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:286"
+ },
+ {
+  "id": "parts_help_grip:288",
+  "jp": "モストロⅢ　︀MG＋１：手武器／近[n]攻　４×１９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:289",
+  "jp": "モストロⅢ　︀MG＋１：手武器／近[n]攻　４×１９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:288"
+ },
+ {
+  "id": "parts_help_grip:290",
+  "jp": "F︀V︀ｰ24B︀　︀バルカン＋１：手武器／近[n]攻　５×２１　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:291",
+  "jp": "F︀V︀ｰ24B︀　︀バルカン＋１：手武器／近[n]攻　５×２１　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:290"
+ },
+ {
+  "id": "parts_help_grip:292",
+  "jp": "イグチ502式　︀ライフル＋１：手武器／遠[n]攻　１×２９　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:293",
+  "jp": "イグチ502式　︀ライフル＋１：手武器／遠[n]攻　１×２９　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:292"
+ },
+ {
+  "id": "parts_help_grip:294",
+  "jp": "セメテリー10　︀MG＋１：手武器／近[n]攻　４×１６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:295",
+  "jp": "セメテリー10　︀MG＋１：手武器／近[n]攻　４×１６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:294"
+ },
+ {
+  "id": "parts_help_grip:296",
+  "jp": "アールアッソーSP　︀MG＋１：手武器／近[n]攻　３×３０　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:297",
+  "jp": "アールアッソーSP　︀MG＋１：手武器／近[n]攻　３×３０　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:296"
+ },
+ {
+  "id": "parts_help_grip:298",
+  "jp": "PAP66　︀MG＋１：手武器／近[n]攻　３×２３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:299",
+  "jp": "PAP66　︀MG＋１：手武器／近[n]攻　３×２３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:298"
+ },
+ {
+  "id": "parts_help_grip:300",
+  "jp": "サーキュラー　︀SG＋１：手武器／近[n]攻　６×１４　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:301",
+  "jp": "サーキュラー　︀SG＋１：手武器／近[n]攻　６×１４　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:300"
+ },
+ {
+  "id": "parts_help_grip:302",
+  "jp": "グレイブⅡ　︀MG＋１：手武器／近[n]攻　４×１５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:303",
+  "jp": "グレイブⅡ　︀MG＋１：手武器／近[n]攻　４×１５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:302"
+ },
+ {
+  "id": "parts_help_grip:304",
+  "jp": "グレイブｰSⅡ　︀MG＋１：手武器／近[n]攻　４×２１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:305",
+  "jp": "グレイブｰSⅡ　︀MG＋１：手武器／近[n]攻　４×２１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:304"
+ },
+ {
+  "id": "parts_help_grip:306",
+  "jp": "イグチ702式　︀グレネード＋１：手武器／近／遠[n]攻　１×６５　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:307",
+  "jp": "イグチ702式　︀グレネード＋１：手武器／近／遠[n]攻　１×６５　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:306"
+ },
+ {
+  "id": "parts_help_grip:308",
+  "jp": "ラプターF︀X︀　︀MG＋１：手武器／近[n]攻　５×１０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:309",
+  "jp": "ラプターF︀X︀　︀MG＋１：手武器／近[n]攻　５×１０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:308"
+ },
+ {
+  "id": "parts_help_grip:310",
+  "jp": "アナコンダ　︀ライフル＋１：手武器／遠[n]攻　１×４４　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:311",
+  "jp": "アナコンダ　︀ライフル＋１：手武器／遠[n]攻　１×４４　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:310"
+ },
+ {
+  "id": "parts_help_grip:312",
+  "jp": "ヘキサファイアMk︀ｰⅡ＋１：手武器／遠[n]攻　１×６７　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:313",
+  "jp": "ヘキサファイアMk︀ｰⅡ＋１：手武器／遠[n]攻　１×６７　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:312"
+ },
+ {
+  "id": "parts_help_grip:314",
+  "jp": "サンダーボルトバズーカ＋１：手武器／近／遠[n]攻　１×７５　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:315",
+  "jp": "サンダーボルトバズーカ＋１：手武器／近／遠[n]攻　１×７５　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:314"
+ },
+ {
+  "id": "parts_help_grip:316",
+  "jp": "スノーマン＋１：手武器／近[n]攻　１×６７　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:317",
+  "jp": "スノーマン＋１：手武器／近[n]攻　１×６７　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:316"
+ },
+ {
+  "id": "parts_help_grip:318",
+  "jp": "ホットドッグ＋１：手武器／近[n]攻　１×６２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:319",
+  "jp": "ホットドッグ＋１：手武器／近[n]攻　１×６２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:318"
+ },
+ {
+  "id": "parts_help_grip:320",
+  "jp": "バニッシュⅡバズーカ＋１：手武器／近／遠[n]攻　１×８７　　　的　６６　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:321",
+  "jp": "バニッシュⅡバズーカ＋１：手武器／近／遠[n]攻　１×８７　　　的　６６　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:320"
+ },
+ {
+  "id": "parts_help_grip:322",
+  "jp": "B︀Eｰ11　︀バズーカ＋１：手武器／近／遠[n]攻　１×６０　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:323",
+  "jp": "B︀Eｰ11　︀バズーカ＋１：手武器／近／遠[n]攻　１×６０　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:322"
+ },
+ {
+  "id": "parts_help_grip:324",
+  "jp": "キャッツレイｰX︀X︀　︀SG＋１：手武器／近[n]攻　６×６　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:325",
+  "jp": "キャッツレイｰX︀X︀　︀SG＋１：手武器／近[n]攻　６×６　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:324"
+ },
+ {
+  "id": "parts_help_grip:326",
+  "jp": "グロウタスクSEライフル＋１：手武器／遠[n]攻　１×４８　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:327",
+  "jp": "グロウタスクSEライフル＋１：手武器／遠[n]攻　１×４８　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:326"
+ },
+ {
+  "id": "parts_help_grip:328",
+  "jp": "ファイアーバードライフル＋１：手武器／遠[n]攻　１×８８　　　的　９０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:329",
+  "jp": "ファイアーバードライフル＋１：手武器／遠[n]攻　１×８８　　　的　９０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:328"
+ },
+ {
+  "id": "parts_help_grip:330",
+  "jp": "アイビスⅢ　︀ライフル＋１：手武器／遠[n]攻　１×８２　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:331",
+  "jp": "アイビスⅢ　︀ライフル＋１：手武器／遠[n]攻　１×８２　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:330"
+ },
+ {
+  "id": "parts_help_grip:332",
+  "jp": "ウィニーRR　︀ライフル＋１：手武器／遠[n]攻　１×７６　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:333",
+  "jp": "ウィニーRR　︀ライフル＋１：手武器／遠[n]攻　１×７６　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:332"
+ },
+ {
+  "id": "parts_help_grip:334",
+  "jp": "モストロⅢｰSZ︀　︀MG＋１：手武器／近[n]攻　４×２５　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:335",
+  "jp": "モストロⅢｰSZ︀　︀MG＋１：手武器／近[n]攻　４×２５　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:334"
+ },
+ {
+  "id": "parts_help_grip:336",
+  "jp": "アールドゥ　︀MG＋１：手武器／近[n]攻　４×２４　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:337",
+  "jp": "アールドゥ　︀MG＋１：手武器／近[n]攻　４×２４　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:336"
+ },
+ {
+  "id": "parts_help_grip:338",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:339",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:340",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:341",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:342",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:343",
+  "jp": "ロング　︀フォース＋１：手武器／遠[n]攻　１×８９　　　的　７４　　　射程　６-９　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:344",
+  "jp": "モストロ10　︀MG＋１：手武器／近[n]攻　８×６　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:345",
+  "jp": "モストロ10　︀MG＋１：手武器／近[n]攻　８×６　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:344"
+ },
+ {
+  "id": "parts_help_grip:346",
+  "jp": "ツィーゲ　︀ライフルP＋１：手武器／遠[n]攻　１×９１　　　的　９９　　　射程　２　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:347",
+  "jp": "ツィーゲ　︀ライフルP＋１：手武器／遠[n]攻　１×９１　　　的　９９　　　射程　２　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:346"
+ },
+ {
+  "id": "parts_help_grip:348",
+  "jp": "PSGｰ5　︀ライフル＋１：手武器／遠[n]攻　１×３７　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:349",
+  "jp": "PSGｰ5　︀ライフル＋１：手武器／遠[n]攻　１×３７　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:348"
+ },
+ {
+  "id": "parts_help_grip:350",
+  "jp": "ジョーカー＋１：手武器／近[n]攻　１×７６　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:351",
+  "jp": "ジョーカー＋１：手武器／近[n]攻　１×７６　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:350"
+ },
+ {
+  "id": "parts_help_grip:352",
+  "jp": "ヘキサ　︀G3＋１：手武器／遠[n]攻　１×８１　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:353",
+  "jp": "ヘキサ　︀G3＋１：手武器／遠[n]攻　１×８１　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:352"
+ },
+ {
+  "id": "parts_help_grip:354",
+  "jp": "アールアッソーＧ　︀MG＋１：手武器／近[n]攻　３×２６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:355",
+  "jp": "アールアッソーＧ　︀MG＋１：手武器／近[n]攻　３×２６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:354"
+ },
+ {
+  "id": "parts_help_grip:356",
+  "jp": "ウィニープラス　︀RF︀＋１：手武器／遠[n]攻　２×１９　　　的　８０　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:357",
+  "jp": "ウィニープラス　︀RF︀＋１：手武器／遠[n]攻　２×１９　　　的　８０　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:356"
+ },
+ {
+  "id": "parts_help_grip:358",
+  "jp": "ロックジャック　︀B︀Z︀＋１：手武器／近／遠[n]攻　１×９６　　　的　６５　　　射程　１-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:359",
+  "jp": "ロックジャック　︀B︀Z︀＋１：手武器／近／遠[n]攻　１×９６　　　的　６５　　　射程　１-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:358"
+ },
+ {
+  "id": "parts_help_grip:360",
+  "jp": "コベットV︀300　︀SG＋１：手武器／近[n]攻　６×１３　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:361",
+  "jp": "コベットV︀300　︀SG＋１：手武器／近[n]攻　６×１３　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:360"
+ },
+ {
+  "id": "parts_help_grip:362",
+  "jp": "クルセイダーロッド＋１：手武器／格[n]攻　１×９１　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:363",
+  "jp": "クルセイダーロッド＋１：手武器／格[n]攻　１×９１　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:362"
+ },
+ {
+  "id": "parts_help_grip:364",
+  "jp": "クリントン型　︀ＭＧ＋１：手武器／近[n]攻　５×２４　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:365",
+  "jp": "バンヤン　︀ＭＧ＋１：手武器／近[n]攻　５×２４　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:366",
+  "jp": "イノーヴァ　︀ＭＧ＋１：手武器／近[n]攻　５×２４　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:367",
+  "jp": "シーキング　︀ＭＧ＋１：手武器／近[n]攻　５×２４　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:368",
+  "jp": "ガベル　︀ＭＧ＋１：手武器／近[n]攻　５×２４　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:369",
+  "jp": "ギガス　︀ＭＧ＋１：手武器／近[n]攻　５×２４　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:370",
+  "jp": "クリントン試作型　︀ＭＧ＋１：手武器／近[n]攻　５×７　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:371",
+  "jp": "ビューレン　︀FＴ＋１：手武器／近[n]攻　１×６７　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:372",
+  "jp": "Ｔ.Ｃ.K.強襲型　︀ＣＮ＋１：手武器／近[n]攻　１×３３　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:373",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:374",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:375",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:376",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:377",
+  "jp": "ダブル　ネイル＋１：手武器／格[n]攻　１×２１　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:378",
+  "jp": "ダブル　ネイル＋１：手武器／格[n]攻　１×２１　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:377"
+ },
+ {
+  "id": "parts_help_grip:379",
+  "jp": "アイアン　ランプ＋１：手武器／格[n]攻　１×４１　　　的　９０　　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:380",
+  "jp": "アイアン　ランプ＋１：手武器／格[n]攻　１×４１　　　的　９０　　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:379"
+ },
+ {
+  "id": "parts_help_grip:381",
+  "jp": "ヘヴィ　パイル＋１：手武器／格[n]攻　１×３１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:382",
+  "jp": "ヘヴィ　パイル＋１：手武器／格[n]攻　１×３１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:381"
+ },
+ {
+  "id": "parts_help_grip:383",
+  "jp": "バトル　タスク＋１：手武器／格[n]攻　１×５１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:384",
+  "jp": "バトル　タスク＋１：手武器／格[n]攻　１×５１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:383"
+ },
+ {
+  "id": "parts_help_grip:385",
+  "jp": "キーン　セイバー＋１：手武器／格[n]攻　１×４１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:386",
+  "jp": "キーン　セイバー＋１：手武器／格[n]攻　１×４１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:385"
+ },
+ {
+  "id": "parts_help_grip:387",
+  "jp": "火光＋１：手武器／格[n]攻　１×５１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:388",
+  "jp": "火光＋１：手武器／格[n]攻　１×５１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:387"
+ },
+ {
+  "id": "parts_help_grip:389",
+  "jp": "デストロイヤー＋１：手武器／格[n]攻　１×７１　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:390",
+  "jp": "デストロイヤー＋１：手武器／格[n]攻　１×７１　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:389"
+ },
+ {
+  "id": "parts_help_grip:391",
+  "jp": "F︀ｰX︀　︀インペリアル＋１：手武器／格[n]攻　１×９１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:392",
+  "jp": "F︀ｰX︀　︀インペリアル＋１：手武器／格[n]攻　１×９１　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:391"
+ },
+ {
+  "id": "parts_help_grip:393",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵キャノン＋１：近／遠[n]攻　１×２１　　　的　６５　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:394",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵ショットガン＋１：近[n]攻　１×１６　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:395",
+  "jp": "３０１ＴYＰＥ-ＲＳ内蔵ＭＧ＋１：近[n]攻　５×９　　　的　７５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:396",
+  "jp": "３０１ＴYＰＥ-XＮ内蔵キャノン＋１：近／遠[n]攻　１×３１　　　的　７０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:397",
+  "jp": "F︀ｰ1ロングトンファ＋２：手武器／格[n]攻　１×１５　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:398",
+  "jp": "F︀ｰ1ロングトンファ＋２：手武器／格[n]攻　１×１５　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:397"
+ },
+ {
+  "id": "parts_help_grip:399",
+  "jp": "F︀ｰ3ハンドロッド＋２：手武器／格[n]攻　１×３６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:400",
+  "jp": "F︀ｰ3ハンドロッド＋２：手武器／格[n]攻　１×３６　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:399"
+ },
+ {
+  "id": "parts_help_grip:401",
+  "jp": "シージュ　︀MG＋２：手武器／近[n]攻　５×４　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:402",
+  "jp": "シージュ　︀MG＋２：手武器／近[n]攻　５×４　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:401"
+ },
+ {
+  "id": "parts_help_grip:403",
+  "jp": "エンパイヤ　︀ライフル＋２：手武器／遠[n]攻　１×２６　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:404",
+  "jp": "エンパイヤ　︀ライフル＋２：手武器／遠[n]攻　１×２６　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:403"
+ },
+ {
+  "id": "parts_help_grip:405",
+  "jp": "22SN　︀レオソシアル＋２：手武器／近[n]攻　４×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:406",
+  "jp": "22SN　︀レオソシアル＋２：手武器／近[n]攻　４×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:405"
+ },
+ {
+  "id": "parts_help_grip:407",
+  "jp": "アイビス　︀ライフル＋２：手武器／遠[n]攻　１×２５　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:408",
+  "jp": "アイビス　︀ライフル＋２：手武器／遠[n]攻　１×２５　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:407"
+ },
+ {
+  "id": "parts_help_grip:409",
+  "jp": "ダークホッグ　︀MG＋２：手武器／近[n]攻　４×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:410",
+  "jp": "ダークホッグ　︀MG＋２：手武器／近[n]攻　４×９　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:409"
+ },
+ {
+  "id": "parts_help_grip:411",
+  "jp": "レオスタン　︀MG＋２：手武器／近[n]攻　４×１１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:412",
+  "jp": "レオスタン　︀MG＋２：手武器／近[n]攻　４×１１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:411"
+ },
+ {
+  "id": "parts_help_grip:413",
+  "jp": "ウィニー　︀ライフル＋２：手武器／遠[n]攻　１×１５　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:414",
+  "jp": "ウィニー　︀ライフル＋２：手武器／遠[n]攻　１×１５　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:413"
+ },
+ {
+  "id": "parts_help_grip:415",
+  "jp": "ボア36　︀バズーカ＋２：手武器／近／遠[n]攻　１×３４　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:416",
+  "jp": "ボア36　︀バズーカ＋２：手武器／近／遠[n]攻　１×３４　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:415"
+ },
+ {
+  "id": "parts_help_grip:417",
+  "jp": "RⅠMｰ3　︀グレネード＋２：手武器／近／遠[n]攻　１×１５　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:418",
+  "jp": "RⅠMｰ3　︀グレネード＋２：手武器／近／遠[n]攻　１×１５　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:417"
+ },
+ {
+  "id": "parts_help_grip:419",
+  "jp": "モストロ24　︀MG＋２：手武器／近[n]攻　５×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:420",
+  "jp": "モストロ24　︀MG＋２：手武器／近[n]攻　５×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:419"
+ },
+ {
+  "id": "parts_help_grip:421",
+  "jp": "F︀V︀ｰ24　︀バルカン＋２：手武器／近[n]攻　５×１３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:422",
+  "jp": "F︀V︀ｰ24　︀バルカン＋２：手武器／近[n]攻　５×１３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:421"
+ },
+ {
+  "id": "parts_help_grip:423",
+  "jp": "イグチ5式　︀ライフル＋２：手武器／遠[n]攻　１×１４　　　的　７５　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:424",
+  "jp": "イグチ5式　︀ライフル＋２：手武器／遠[n]攻　１×１４　　　的　７５　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:423"
+ },
+ {
+  "id": "parts_help_grip:425",
+  "jp": "ツィーゲ　︀ライフル＋２：手武器／遠[n]攻　１×１０１　　的　９９　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:426",
+  "jp": "ツィーゲ　︀ライフル＋２：手武器／遠[n]攻　１×１０１　　的　９９　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:425"
+ },
+ {
+  "id": "parts_help_grip:427",
+  "jp": "セメテリー　︀MG＋２：手武器／近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:428",
+  "jp": "セメテリー　︀MG＋２：手武器／近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:427"
+ },
+ {
+  "id": "parts_help_grip:429",
+  "jp": "アールアッソー　︀MG＋２：手武器／近[n]攻　３×１５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:430",
+  "jp": "アールアッソー　︀MG＋２：手武器／近[n]攻　３×１５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:429"
+ },
+ {
+  "id": "parts_help_grip:431",
+  "jp": "PAP55　︀MG＋２：手武器／近[n]攻　４×８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:432",
+  "jp": "PAP55　︀MG＋２：手武器／近[n]攻　４×８　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:431"
+ },
+ {
+  "id": "parts_help_grip:433",
+  "jp": "ズィーガー　︀ライフル＋２：手武器／遠[n]攻　１×１２　　　的　７８　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:434",
+  "jp": "ズィーガー　︀ライフル＋２：手武器／遠[n]攻　１×１２　　　的　７８　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:433"
+ },
+ {
+  "id": "parts_help_grip:435",
+  "jp": "ゲイル　︀SG＋２：手武器／近[n]攻　６×７　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:436",
+  "jp": "ゲイル　︀SG＋２：手武器／近[n]攻　６×７　　　的　８４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:435"
+ },
+ {
+  "id": "parts_help_grip:437",
+  "jp": "グレイブ　︀MG＋２：手武器／近[n]攻　４×５　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:438",
+  "jp": "グレイブ　︀MG＋２：手武器／近[n]攻　４×５　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:437"
+ },
+ {
+  "id": "parts_help_grip:439",
+  "jp": "グレイブｰS　︀MG＋２：手武器／近[n]攻　４×１０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:440",
+  "jp": "グレイブｰS　︀MG＋２：手武器／近[n]攻　４×１０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:439"
+ },
+ {
+  "id": "parts_help_grip:441",
+  "jp": "イグチ7式　︀グレネード＋２：手武器／近／遠[n]攻　１×２６　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:442",
+  "jp": "イグチ7式　︀グレネード＋２：手武器／近／遠[n]攻　１×２６　　　的　５８　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:441"
+ },
+ {
+  "id": "parts_help_grip:443",
+  "jp": "ラプター　︀MG＋２：手武器／近[n]攻　４×５　　　的　６２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:444",
+  "jp": "ラプター　︀MG＋２：手武器／近[n]攻　４×５　　　的　６２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:443"
+ },
+ {
+  "id": "parts_help_grip:445",
+  "jp": "コングル　︀ライフル＋２：手武器／遠[n]攻　１×２２　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:446",
+  "jp": "コングル　︀ライフル＋２：手武器／遠[n]攻　１×２２　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:445"
+ },
+ {
+  "id": "parts_help_grip:447",
+  "jp": "ヘキサファイア　︀ライフル＋２：手武器／遠[n]攻　１×３６　　　的　８４　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:448",
+  "jp": "ヘキサファイア　︀ライフル＋２：手武器／遠[n]攻　１×３６　　　的　８４　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:447"
+ },
+ {
+  "id": "parts_help_grip:449",
+  "jp": "スマッシャー　︀バズーカ＋２：手武器／近／遠[n]攻　１×２６　　　的　５９　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:450",
+  "jp": "スマッシャー　︀バズーカ＋２：手武器／近／遠[n]攻　１×２６　　　的　５９　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:449"
+ },
+ {
+  "id": "parts_help_grip:451",
+  "jp": "フレイム　︀フォックス＋２：手武器／近[n]攻　１×４５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:452",
+  "jp": "フレイム　︀フォックス＋２：手武器／近[n]攻　１×４５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:451"
+ },
+ {
+  "id": "parts_help_grip:453",
+  "jp": "ネイルファイア＋２：手武器／近[n]攻　１×２２　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:454",
+  "jp": "ネイルファイア＋２：手武器／近[n]攻　１×２２　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:453"
+ },
+ {
+  "id": "parts_help_grip:455",
+  "jp": "バニッシュ　︀バズーカ＋２：手武器／近／遠[n]攻　１×６３　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:456",
+  "jp": "バニッシュ　︀バズーカ＋２：手武器／近／遠[n]攻　１×６３　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:455"
+ },
+ {
+  "id": "parts_help_grip:457",
+  "jp": "グノーツバズーカ＋２：手武器／近／遠[n]攻　１×２９　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:458",
+  "jp": "グノーツバズーカ＋２：手武器／近／遠[n]攻　１×２９　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:457"
+ },
+ {
+  "id": "parts_help_grip:459",
+  "jp": "キャッツレイ　︀SG＋２：手武器／近[n]攻　６×６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:460",
+  "jp": "キャッツレイ　︀SG＋２：手武器／近[n]攻　６×６　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:459"
+ },
+ {
+  "id": "parts_help_grip:461",
+  "jp": "グロウタスク　︀ライフル＋２：手武器／遠[n]攻　１×２３　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:462",
+  "jp": "グロウタスク　︀ライフル＋２：手武器／遠[n]攻　１×２３　　　的　７６　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:461"
+ },
+ {
+  "id": "parts_help_grip:463",
+  "jp": "F︀ｰ2ロングトンファ＋２：手武器／格[n]攻　１×２８　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:464",
+  "jp": "F︀ｰ2ロングトンファ＋２：手武器／格[n]攻　１×２８　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:463"
+ },
+ {
+  "id": "parts_help_grip:465",
+  "jp": "F︀ｰ4ハンドロッド＋２：手武器／格[n]攻　１×３９　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:466",
+  "jp": "F︀ｰ4ハンドロッド＋２：手武器／格[n]攻　１×３９　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:465"
+ },
+ {
+  "id": "parts_help_grip:467",
+  "jp": "ウラニオ　︀MG＋２：手武器／近[n]攻　３×２１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:468",
+  "jp": "ウラニオ　︀MG＋２：手武器／近[n]攻　３×２１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:467"
+ },
+ {
+  "id": "parts_help_grip:469",
+  "jp": "コブラ　︀ライフル＋２：手武器／遠[n]攻　１×５８　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:470",
+  "jp": "コブラ　︀ライフル＋２：手武器／遠[n]攻　１×５８　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:469"
+ },
+ {
+  "id": "parts_help_grip:471",
+  "jp": "24SRグレイアイ　︀MG＋２：手武器／近[n]攻　３×２４　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:472",
+  "jp": "24SRグレイアイ　︀MG＋２：手武器／近[n]攻　３×２４　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:471"
+ },
+ {
+  "id": "parts_help_grip:473",
+  "jp": "アイビスⅡ　︀ライフル＋２：手武器／遠[n]攻　１×６０　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:474",
+  "jp": "アイビスⅡ　︀ライフル＋２：手武器／遠[n]攻　１×６０　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:473"
+ },
+ {
+  "id": "parts_help_grip:475",
+  "jp": "ブラックスター　︀MG＋２：手武器／近[n]攻　４×２１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:476",
+  "jp": "ブラックスター　︀MG＋２：手武器／近[n]攻　４×２１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:475"
+ },
+ {
+  "id": "parts_help_grip:477",
+  "jp": "レオスタンB︀　︀MG＋２：手武器／近[n]攻　４×２３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:478",
+  "jp": "レオスタンB︀　︀MG＋２：手武器／近[n]攻　４×２３　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:477"
+ },
+ {
+  "id": "parts_help_grip:479",
+  "jp": "スラブ　︀ライフル＋２：手武器／遠[n]攻　１×３８　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:480",
+  "jp": "スラブ　︀ライフル＋２：手武器／遠[n]攻　１×３８　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:479"
+ },
+ {
+  "id": "parts_help_grip:481",
+  "jp": "ボア40　︀バズーカ＋２：手武器／近／遠[n]攻　１×８４　　　的　６２　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:482",
+  "jp": "ボア40　︀バズーカ＋２：手武器／近／遠[n]攻　１×８４　　　的　６２　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:481"
+ },
+ {
+  "id": "parts_help_grip:483",
+  "jp": "RⅠMｰ4　︀グレネード＋２：手武器／近／遠[n]攻　１×６２　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:484",
+  "jp": "RⅠMｰ4　︀グレネード＋２：手武器／近／遠[n]攻　１×６２　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:483"
+ },
+ {
+  "id": "parts_help_grip:485",
+  "jp": "モストロⅢ　︀MG＋２：手武器／近[n]攻　４×２０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:486",
+  "jp": "モストロⅢ　︀MG＋２：手武器／近[n]攻　４×２０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:485"
+ },
+ {
+  "id": "parts_help_grip:487",
+  "jp": "F︀V︀ｰ24B︀　︀バルカン＋２：手武器／近[n]攻　５×２２　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:488",
+  "jp": "F︀V︀ｰ24B︀　︀バルカン＋２：手武器／近[n]攻　５×２２　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:487"
+ },
+ {
+  "id": "parts_help_grip:489",
+  "jp": "イグチ502式　︀ライフル＋２：手武器／遠[n]攻　１×３０　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:490",
+  "jp": "イグチ502式　︀ライフル＋２：手武器／遠[n]攻　１×３０　　　的　８２　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:489"
+ },
+ {
+  "id": "parts_help_grip:491",
+  "jp": "セメテリー10　︀MG＋２：手武器／近[n]攻　４×１７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:492",
+  "jp": "セメテリー10　︀MG＋２：手武器／近[n]攻　４×１７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:491"
+ },
+ {
+  "id": "parts_help_grip:493",
+  "jp": "アールアッソーSP　︀MG＋２：手武器／近[n]攻　３×３１　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:494",
+  "jp": "アールアッソーSP　︀MG＋２：手武器／近[n]攻　３×３１　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:493"
+ },
+ {
+  "id": "parts_help_grip:495",
+  "jp": "PAP66　︀MG＋２：手武器／近[n]攻　３×２４　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:496",
+  "jp": "PAP66　︀MG＋２：手武器／近[n]攻　３×２４　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:495"
+ },
+ {
+  "id": "parts_help_grip:497",
+  "jp": "サーキュラー　︀SG＋２：手武器／近[n]攻　６×１５　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:498",
+  "jp": "サーキュラー　︀SG＋２：手武器／近[n]攻　６×１５　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:497"
+ },
+ {
+  "id": "parts_help_grip:499",
+  "jp": "グレイブⅡ　︀MG＋２：手武器／近[n]攻　４×１６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:500",
+  "jp": "グレイブⅡ　︀MG＋２：手武器／近[n]攻　４×１６　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:499"
+ },
+ {
+  "id": "parts_help_grip:501",
+  "jp": "グレイブｰSⅡ　︀MG＋２：手武器／近[n]攻　４×２２　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:502",
+  "jp": "グレイブｰSⅡ　︀MG＋２：手武器／近[n]攻　４×２２　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:501"
+ },
+ {
+  "id": "parts_help_grip:503",
+  "jp": "イグチ702式　︀グレネード＋２：手武器／近／遠[n]攻　１×６６　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:504",
+  "jp": "イグチ702式　︀グレネード＋２：手武器／近／遠[n]攻　１×６６　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:503"
+ },
+ {
+  "id": "parts_help_grip:505",
+  "jp": "ラプターF︀X︀　︀MG＋２：手武器／近[n]攻　５×１１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:506",
+  "jp": "ラプターF︀X︀　︀MG＋２：手武器／近[n]攻　５×１１　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:505"
+ },
+ {
+  "id": "parts_help_grip:507",
+  "jp": "アナコンダ　︀ライフル＋２：手武器／遠[n]攻　１×４５　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:508",
+  "jp": "アナコンダ　︀ライフル＋２：手武器／遠[n]攻　１×４５　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:507"
+ },
+ {
+  "id": "parts_help_grip:509",
+  "jp": "ヘキサファイアMk︀ｰⅡ＋２：手武器／遠[n]攻　１×６８　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:510",
+  "jp": "ヘキサファイアMk︀ｰⅡ＋２：手武器／遠[n]攻　１×６８　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:509"
+ },
+ {
+  "id": "parts_help_grip:511",
+  "jp": "サンダーボルトバズーカ＋２：手武器／近／遠[n]攻　１×７６　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:512",
+  "jp": "サンダーボルトバズーカ＋２：手武器／近／遠[n]攻　１×７６　　　的　６１　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:511"
+ },
+ {
+  "id": "parts_help_grip:513",
+  "jp": "スノーマン＋２：手武器／近[n]攻　１×６８　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:514",
+  "jp": "スノーマン＋２：手武器／近[n]攻　１×６８　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:513"
+ },
+ {
+  "id": "parts_help_grip:515",
+  "jp": "ホットドッグ＋２：手武器／近[n]攻　１×６３　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:516",
+  "jp": "ホットドッグ＋２：手武器／近[n]攻　１×６３　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:515"
+ },
+ {
+  "id": "parts_help_grip:517",
+  "jp": "バニッシュⅡバズーカ＋２：手武器／近／遠[n]攻　１×８８　　　的　６６　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:518",
+  "jp": "バニッシュⅡバズーカ＋２：手武器／近／遠[n]攻　１×８８　　　的　６６　　　射程　１-６　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:517"
+ },
+ {
+  "id": "parts_help_grip:519",
+  "jp": "B︀Eｰ11　︀バズーカ＋２：手武器／近／遠[n]攻　１×６１　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:520",
+  "jp": "B︀Eｰ11　︀バズーカ＋２：手武器／近／遠[n]攻　１×６１　　　的　６０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:519"
+ },
+ {
+  "id": "parts_help_grip:521",
+  "jp": "キャッツレイｰX︀X︀　︀SG＋２：手武器／近[n]攻　６×７　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:522",
+  "jp": "キャッツレイｰX︀X︀　︀SG＋２：手武器／近[n]攻　６×７　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:521"
+ },
+ {
+  "id": "parts_help_grip:523",
+  "jp": "グロウタスクSEライフル＋２：手武器／遠[n]攻　１×４９　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:524",
+  "jp": "グロウタスクSEライフル＋２：手武器／遠[n]攻　１×４９　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:523"
+ },
+ {
+  "id": "parts_help_grip:525",
+  "jp": "ファイアーバードライフル＋２：手武器／遠[n]攻　１×８９　　　的　９０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:526",
+  "jp": "ファイアーバードライフル＋２：手武器／遠[n]攻　１×８９　　　的　９０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:525"
+ },
+ {
+  "id": "parts_help_grip:527",
+  "jp": "アイビスⅢ　︀ライフル＋２：手武器／遠[n]攻　１×８３　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:528",
+  "jp": "アイビスⅢ　︀ライフル＋２：手武器／遠[n]攻　１×８３　　　的　８４　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:527"
+ },
+ {
+  "id": "parts_help_grip:529",
+  "jp": "ウィニーRR　︀ライフル＋２：手武器／遠[n]攻　１×７７　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:530",
+  "jp": "ウィニーRR　︀ライフル＋２：手武器／遠[n]攻　１×７７　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:529"
+ },
+ {
+  "id": "parts_help_grip:531",
+  "jp": "モストロⅢｰSZ︀　︀MG＋２：手武器／近[n]攻　４×２６　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:532",
+  "jp": "モストロⅢｰSZ︀　︀MG＋２：手武器／近[n]攻　４×２６　　　的　７６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:531"
+ },
+ {
+  "id": "parts_help_grip:533",
+  "jp": "アールドゥ　︀MG＋２：手武器／近[n]攻　４×２５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:534",
+  "jp": "アールドゥ　︀MG＋２：手武器／近[n]攻　４×２５　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:533"
+ },
+ {
+  "id": "parts_help_grip:535",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:536",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:537",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:538",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:539",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:540",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:541",
+  "jp": "モストロ10　︀MG＋２：手武器／近[n]攻　８×７　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:542",
+  "jp": "モストロ10　︀MG＋２：手武器／近[n]攻　８×７　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:541"
+ },
+ {
+  "id": "parts_help_grip:543",
+  "jp": "ツィーゲ　︀ライフルP＋２：手武器／遠[n]攻　１×９２　　　的　９９　　　射程　２　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:544",
+  "jp": "ツィーゲ　︀ライフルP＋２：手武器／遠[n]攻　１×９２　　　的　９９　　　射程　２　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:543"
+ },
+ {
+  "id": "parts_help_grip:545",
+  "jp": "PSGｰ5　︀ライフル＋２：手武器／遠[n]攻　１×３８　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:546",
+  "jp": "PSGｰ5　︀ライフル＋２：手武器／遠[n]攻　１×３８　　　的　８２　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:545"
+ },
+ {
+  "id": "parts_help_grip:547",
+  "jp": "ジョーカー＋２：手武器／近[n]攻　１×７７　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:548",
+  "jp": "ジョーカー＋２：手武器／近[n]攻　１×７７　　　的　８８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:547"
+ },
+ {
+  "id": "parts_help_grip:549",
+  "jp": "ヘキサ　︀G3＋２：手武器／遠[n]攻　１×８２　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:550",
+  "jp": "ヘキサ　︀G3＋２：手武器／遠[n]攻　１×８２　　　的　８０　　　射程　２-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:549"
+ },
+ {
+  "id": "parts_help_grip:551",
+  "jp": "アールアッソーＧ　︀MG＋２：手武器／近[n]攻　３×２７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:552",
+  "jp": "アールアッソーＧ　︀MG＋２：手武器／近[n]攻　３×２７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:551"
+ },
+ {
+  "id": "parts_help_grip:553",
+  "jp": "ウィニープラス　︀RF︀＋２：手武器／遠[n]攻　２×２０　　　的　８０　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:554",
+  "jp": "ウィニープラス　︀RF︀＋２：手武器／遠[n]攻　２×２０　　　的　８０　　　射程　２-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:553"
+ },
+ {
+  "id": "parts_help_grip:555",
+  "jp": "ロックジャック　︀B︀Z︀＋２：手武器／近／遠[n]攻　１×９７　　　的　６５　　　射程　１-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:556",
+  "jp": "ロックジャック　︀B︀Z︀＋２：手武器／近／遠[n]攻　１×９７　　　的　６５　　　射程　１-３　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:555"
+ },
+ {
+  "id": "parts_help_grip:557",
+  "jp": "コベットV︀300　︀SG＋２：手武器／近[n]攻　６×１４　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:558",
+  "jp": "コベットV︀300　︀SG＋２：手武器／近[n]攻　６×１４　　　的　９８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:557"
+ },
+ {
+  "id": "parts_help_grip:559",
+  "jp": "クルセイダーロッド＋２：手武器／格[n]攻　１×９２　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:560",
+  "jp": "クルセイダーロッド＋２：手武器／格[n]攻　１×９２　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:559"
+ },
+ {
+  "id": "parts_help_grip:561",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:562",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:563",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:564",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:565",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:566",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:567",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:568",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:569",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:570",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:571",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:572",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:573",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:100"
+ },
+ {
+  "id": "parts_help_grip:574",
+  "jp": "ダブル　ネイル＋２：手武器／格[n]攻　１×２２　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:575",
+  "jp": "ダブル　ネイル＋２：手武器／格[n]攻　１×２２　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:574"
+ },
+ {
+  "id": "parts_help_grip:576",
+  "jp": "アイアン　ランプ＋２：手武器／格[n]攻　１×４２　　　的　９０　　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:577",
+  "jp": "アイアン　ランプ＋２：手武器／格[n]攻　１×４２　　　的　９０　　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:576"
+ },
+ {
+  "id": "parts_help_grip:578",
+  "jp": "ヘヴィ　パイル＋２：手武器／格[n]攻　１×３２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:579",
+  "jp": "ヘヴィ　パイル＋２：手武器／格[n]攻　１×３２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:578"
+ },
+ {
+  "id": "parts_help_grip:580",
+  "jp": "バトル　タスク＋２：手武器／格[n]攻　１×５２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:581",
+  "jp": "バトル　タスク＋２：手武器／格[n]攻　１×５２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:580"
+ },
+ {
+  "id": "parts_help_grip:582",
+  "jp": "キーン　セイバー＋２：手武器／格[n]攻　１×４２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:583",
+  "jp": "キーン　セイバー＋２：手武器／格[n]攻　１×４２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:582"
+ },
+ {
+  "id": "parts_help_grip:584",
+  "jp": "火光＋２：手武器／格[n]攻　１×５２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:585",
+  "jp": "火光＋２：格[n]攻　１×５２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:586",
+  "jp": "デストロイヤー＋２：手武器／格[n]攻　１×７２　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:587",
+  "jp": "デストロイヤー＋２：手武器／格[n]攻　１×７２　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:586"
+ },
+ {
+  "id": "parts_help_grip:588",
+  "jp": "F︀ｰX︀　︀インペリアル＋２：手武器／格[n]攻　１×９２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:589",
+  "jp": "F︀ｰX︀　︀インペリアル＋２：手武器／格[n]攻　１×９２　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip",
+  "dup": "parts_help_grip:588"
+ },
+ {
+  "id": "parts_help_grip:590",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵キャノン＋２：近／遠[n]攻　１×２２　　　的　６５　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:591",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵ショットガン＋２：近[n]攻　１×１７　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:592",
+  "jp": "３０１ＴYＰＥ-ＲＳ内蔵ＭＧ＋２：近[n]攻　５×１０　　　的　７５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ },
+ {
+  "id": "parts_help_grip:593",
+  "jp": "３０１ＴYＰＥ-XＮ内蔵キャノン＋２：近／遠[n]攻　１×３２　　　的　７０　　　射程　１-４　　　弾　∞",
+  "en": "",
+  "box": "parts_help_grip"
+ }
+]

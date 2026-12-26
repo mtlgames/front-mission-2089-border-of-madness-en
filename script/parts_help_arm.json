@@ -1,0 +1,2680 @@
+[
+ {
+  "id": "parts_help_arm:002",
+  "jp": "ガルボ　︀アーム：腕／格[n]防　１６　　　ＨＰ　２５　　　的　６２　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:003",
+  "jp": "ゼニス　︀アーム：腕／格[n]防　１４　　　ＨＰ　２４　　　的　６０　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:004",
+  "jp": "ガスト　︀アーム：腕／近[n]防　８　　　ＨＰ　１６　　　的　６５　　　重　９",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:007",
+  "jp": "ガルボ　︀アーム：腕／格[n]防　１６　　　ＨＰ　２５　　　的　６２　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:002"
+ },
+ {
+  "id": "parts_help_arm:008",
+  "jp": "ゼニス　︀アーム：腕／格[n]防　１４　　　ＨＰ　２４　　　的　６０　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:003"
+ },
+ {
+  "id": "parts_help_arm:009",
+  "jp": "ガスト　︀アーム：腕／近[n]防　８　　　ＨＰ　１６　　　的　６５　　　重　９",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:004"
+ },
+ {
+  "id": "parts_help_arm:010",
+  "jp": "カーム　︀アーム：腕／格[n]防　９　　　ＨＰ　１９　　　的　４５　　　重　８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:011",
+  "jp": "カーム　︀アーム：腕／格[n]防　９　　　ＨＰ　１９　　　的　４５　　　重　８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:010"
+ },
+ {
+  "id": "parts_help_arm:012",
+  "jp": "ゾラ3A　︀アーム：腕／格[n]防　１５　　　ＨＰ　２２　　　的　６２　　　重　１６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:013",
+  "jp": "ゾラ3A　︀アーム：腕／格[n]防　１５　　　ＨＰ　２２　　　的　６２　　　重　１６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:012"
+ },
+ {
+  "id": "parts_help_arm:014",
+  "jp": "ビザント　︀アーム：腕／近[n]防　３０　　　ＨＰ　４８　　　的　７４　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:015",
+  "jp": "ビザント　︀アーム：腕／近[n]防　３０　　　ＨＰ　４８　　　的　７４　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:014"
+ },
+ {
+  "id": "parts_help_arm:016",
+  "jp": "ギザ　︀アーム：腕／格[n]防　１５　　　ＨＰ　２６　　　的　６１　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:017",
+  "jp": "ギザ　︀アーム：腕／格[n]防　１５　　　ＨＰ　２６　　　的　６１　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:016"
+ },
+ {
+  "id": "parts_help_arm:018",
+  "jp": "サカタ90X︀式　︀アーム：腕／格[n]防　３２　　　ＨＰ　８８　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:019",
+  "jp": "サカタ90X︀式　︀アーム：腕／格[n]防　３２　　　ＨＰ　８８　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:018"
+ },
+ {
+  "id": "parts_help_arm:020",
+  "jp": "ハスキーMk︀.︀Ⅲ　︀アーム：腕／格[n]防　１７　　　ＨＰ　２４　　　的　６３　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:021",
+  "jp": "ハスキーMk︀.︀Ⅲ　︀アーム：腕／格[n]防　１７　　　ＨＰ　２４　　　的　６３　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:020"
+ },
+ {
+  "id": "parts_help_arm:022",
+  "jp": "モスV︀R.︀5　︀アーム：腕／格[n]防　２８　　　ＨＰ　５４　　　的　７０　　　重　３１",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:023",
+  "jp": "モスV︀R.︀5　︀アーム：腕／格[n]防　２８　　　ＨＰ　５４　　　的　７０　　　重　３１",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:022"
+ },
+ {
+  "id": "parts_help_arm:024",
+  "jp": "グロップ　︀アーム：腕／格[n]防　２８　　　ＨＰ　４２　　　的　７２　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:025",
+  "jp": "グロップ　︀アーム：腕／格[n]防　２８　　　ＨＰ　４２　　　的　７２　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:024"
+ },
+ {
+  "id": "parts_help_arm:026",
+  "jp": "パボット　︀アーム：腕／格[n]防　１３　　　ＨＰ　２５　　　的　５８　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:027",
+  "jp": "パボット　︀アーム：腕／格[n]防　１３　　　ＨＰ　２５　　　的　５８　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:026"
+ },
+ {
+  "id": "parts_help_arm:028",
+  "jp": "パボットⅡ　︀アーム：腕／格[n]防　２３　　　ＨＰ　３３　　　的　６３　　　重　２５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:029",
+  "jp": "パボットⅡ　︀アーム：腕／格[n]防　２３　　　ＨＰ　３３　　　的　６３　　　重　２５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:028"
+ },
+ {
+  "id": "parts_help_arm:030",
+  "jp": "クラブサン　︀アーム：腕／格[n]防　２６　　　ＨＰ　４８　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:031",
+  "jp": "クラブサン　︀アーム：腕／格[n]防　２６　　　ＨＰ　４８　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:030"
+ },
+ {
+  "id": "parts_help_arm:032",
+  "jp": "クラブサンⅡ　︀アーム：腕／格[n]防　３０　　　ＨＰ　４２　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:033",
+  "jp": "クラブサンⅡ　︀アーム：腕／格[n]防　３０　　　ＨＰ　４２　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:032"
+ },
+ {
+  "id": "parts_help_arm:034",
+  "jp": "ゼアレイド　︀アーム：腕／格[n]防　３６　　　ＨＰ　４８　　　的　７４　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:035",
+  "jp": "ゼアレイド　︀アーム：腕／格[n]防　３６　　　ＨＰ　４８　　　的　７４　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:034"
+ },
+ {
+  "id": "parts_help_arm:036",
+  "jp": "プリソメア　︀アーム：腕／格[n]防　４０　　　ＨＰ　７８　　　的　８６　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:037",
+  "jp": "プリソメア　︀アーム：腕／格[n]防　４０　　　ＨＰ　７８　　　的　８６　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:036"
+ },
+ {
+  "id": "parts_help_arm:038",
+  "jp": "オルクス　︀アーム：腕／格[n]防　３４　　　ＨＰ　３６　　　的　７４　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:039",
+  "jp": "オルクス　︀アーム：腕／格[n]防　３４　　　ＨＰ　３６　　　的　７４　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:038"
+ },
+ {
+  "id": "parts_help_arm:040",
+  "jp": "テンダス　︀アーム：腕／格[n]防　１２　　　ＨＰ　２２　　　的　５７　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:041",
+  "jp": "テンダス　︀アーム：腕／格[n]防　１２　　　ＨＰ　２２　　　的　５７　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:040"
+ },
+ {
+  "id": "parts_help_arm:042",
+  "jp": "テラーン　︀アーム：腕／近[n]防　５０　　　ＨＰ　１０８　　　的　９０　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:043",
+  "jp": "テラーン　︀アーム：腕／近[n]防　５０　　　ＨＰ　１０８　　　的　９０　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:042"
+ },
+ {
+  "id": "parts_help_arm:044",
+  "jp": "ストーク　︀アーム：腕／格[n]防　３０　　　ＨＰ　４２　　　的　７２　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:045",
+  "jp": "ストーク　︀アーム：腕／格[n]防　３０　　　ＨＰ　４２　　　的　７２　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:044"
+ },
+ {
+  "id": "parts_help_arm:046",
+  "jp": "アルペジオ　︀アーム：腕／格[n]防　４０　　　ＨＰ　９６　　　的　６８　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:047",
+  "jp": "アルペジオ　︀アーム：腕／格[n]防　４０　　　ＨＰ　９６　　　的　６８　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:046"
+ },
+ {
+  "id": "parts_help_arm:048",
+  "jp": "ペガース　︀アーム：腕／格[n]防　５０　　　ＨＰ　１５６　　　的　８０　　　重　７２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:049",
+  "jp": "ペガース　︀アーム：腕／格[n]防　５０　　　ＨＰ　１５６　　　的　８０　　　重　７２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:048"
+ },
+ {
+  "id": "parts_help_arm:050",
+  "jp": "アブニール　︀アーム：腕／格[n]防　２８　　　ＨＰ　４８　　　的　７０　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:051",
+  "jp": "アブニール　︀アーム：腕／格[n]防　２８　　　ＨＰ　４８　　　的　７０　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:050"
+ },
+ {
+  "id": "parts_help_arm:052",
+  "jp": "ジンク　︀アーム：腕／格[n]防　４２　　　ＨＰ　１０２　　　的　７８　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:053",
+  "jp": "ジンク　︀アーム：腕／格[n]防　４２　　　ＨＰ　１０２　　　的　７８　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:052"
+ },
+ {
+  "id": "parts_help_arm:054",
+  "jp": "バルス　︀アーム：腕／格[n]防　５０　　　ＨＰ　１８０　　　的　８２　　　重　７４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:055",
+  "jp": "バルス　︀アーム：腕／格[n]防　５０　　　ＨＰ　１８０　　　的　８２　　　重　７４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:054"
+ },
+ {
+  "id": "parts_help_arm:056",
+  "jp": "フロスト　︀アーム：腕／格[n]防　３２　　　ＨＰ　６０　　　的　７２　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:057",
+  "jp": "フロスト　︀アーム：腕／格[n]防　３２　　　ＨＰ　６０　　　的　７２　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:056"
+ },
+ {
+  "id": "parts_help_arm:058",
+  "jp": "サカタ103式　︀アーム：腕／格[n]防　５２　　　ＨＰ　１０８　　　的　８２　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:059",
+  "jp": "サカタ103式　︀アーム：腕／格[n]防　５２　　　ＨＰ　１０８　　　的　８２　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:058"
+ },
+ {
+  "id": "parts_help_arm:060",
+  "jp": "サカタ65式　︀アーム：腕／近[n]防　４０　　　ＨＰ　８４　　　的　７０　　　重　４６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:061",
+  "jp": "サカタ65式　︀アーム：腕／近[n]防　４０　　　ＨＰ　８４　　　的　７０　　　重　４６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:060"
+ },
+ {
+  "id": "parts_help_arm:062",
+  "jp": "サカタ150式　︀アーム：腕／格[n]防　５２　　　ＨＰ　１２０　　　的　８４　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:063",
+  "jp": "サカタ150式　︀アーム：腕／格[n]防　５２　　　ＨＰ　１２０　　　的　８４　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:062"
+ },
+ {
+  "id": "parts_help_arm:064",
+  "jp": "ワイルドゴート　︀アーム：腕／近[n]防　４０　　　ＨＰ　１０８　　　的　６８　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:065",
+  "jp": "ワイルドゴート　︀アーム：腕／近[n]防　４０　　　ＨＰ　１０８　　　的　６８　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:064"
+ },
+ {
+  "id": "parts_help_arm:066",
+  "jp": "ダスラークロウ　︀アーム：腕／格[n]防　５８　　　ＨＰ　２１６　　　的　８６　　　重　７６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:067",
+  "jp": "ダスラークロウ　︀アーム：腕／格[n]防　５８　　　ＨＰ　２１６　　　的　８６　　　重　７６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:066"
+ },
+ {
+  "id": "parts_help_arm:068",
+  "jp": "ヴェイパー　︀アーム：腕／近[n]防　１６　　　ＨＰ　３０　　　的　７０　　　重　２３",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:069",
+  "jp": "ヴェイパー　︀アーム：腕／近[n]防　１６　　　ＨＰ　３０　　　的　７０　　　重　２３",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:068"
+ },
+ {
+  "id": "parts_help_arm:070",
+  "jp": "テンペスト　︀アーム：腕／格[n]防　２２　　　ＨＰ　２４　　　的　６０　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:071",
+  "jp": "テンペスト　︀アーム：腕／格[n]防　２２　　　ＨＰ　２４　　　的　６０　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:070"
+ },
+ {
+  "id": "parts_help_arm:072",
+  "jp": "ジグル6B︀　︀アーム：腕／格[n]防　２４　　　ＨＰ　３０　　　的　６６　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:073",
+  "jp": "ジグル6B︀　︀アーム：腕／格[n]防　２４　　　ＨＰ　３０　　　的　６６　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:072"
+ },
+ {
+  "id": "parts_help_arm:074",
+  "jp": "ジグル11A　︀アーム：腕／格[n]防　２６　　　ＨＰ　３６　　　的　７０　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:075",
+  "jp": "ジグル11A　︀アーム：腕／格[n]防　２６　　　ＨＰ　３６　　　的　７０　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:074"
+ },
+ {
+  "id": "parts_help_arm:076",
+  "jp": "ゼリア　︀アーム：腕／格[n]防　５２　　　ＨＰ　１３２　　　的　８２　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:077",
+  "jp": "ゼリア　︀アーム：腕／格[n]防　５２　　　ＨＰ　１３２　　　的　８２　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:076"
+ },
+ {
+  "id": "parts_help_arm:078",
+  "jp": "ゼニスV︀　︀アーム：腕／格[n]防　５６　　　ＨＰ　１８０　　　的　８６　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:079",
+  "jp": "ゼニスV︀　︀アーム：腕／格[n]防　５６　　　ＨＰ　１８０　　　的　８６　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:078"
+ },
+ {
+  "id": "parts_help_arm:080",
+  "jp": "ガルボSV︀　︀アーム：腕／格[n]防　２２　　　ＨＰ　３６　　　的　６４　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:081",
+  "jp": "ガルボSV︀　︀アーム：腕／格[n]防　２２　　　ＨＰ　３６　　　的　６４　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:080"
+ },
+ {
+  "id": "parts_help_arm:082",
+  "jp": "ガルボMRX︀　︀アーム：腕／格[n]防　２４　　　ＨＰ　４２　　　的　６８　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:083",
+  "jp": "ガルボMRX︀　︀アーム：腕／格[n]防　２４　　　ＨＰ　４２　　　的　６８　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:082"
+ },
+ {
+  "id": "parts_help_arm:084",
+  "jp": "ハスキーMk︀.︀Ⅳ　︀アーム：腕／格[n]防　２４　　　ＨＰ　３９　　　的　６５　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:085",
+  "jp": "ハスキーMk︀.︀Ⅳ　︀アーム：腕／格[n]防　２４　　　ＨＰ　３９　　　的　６５　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:084"
+ },
+ {
+  "id": "parts_help_arm:086",
+  "jp": "ゲイン　︀アーム：腕／格[n]防　２２　　　ＨＰ　４８　　　的　６６　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:087",
+  "jp": "ゲイン　︀アーム：腕／格[n]防　２２　　　ＨＰ　４８　　　的　６６　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:086"
+ },
+ {
+  "id": "parts_help_arm:088",
+  "jp": "ゲネム　︀アーム：腕／格[n]防　２４　　　ＨＰ　５４　　　的　６８　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:089",
+  "jp": "ゲネム　︀アーム：腕／格[n]防　２４　　　ＨＰ　５４　　　的　６８　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:088"
+ },
+ {
+  "id": "parts_help_arm:090",
+  "jp": "ペレグリン　︀アーム：腕／格[n]防　３４　　　ＨＰ　４８　　　的　７４　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:091",
+  "jp": "ペレグリン　︀アーム：腕／格[n]防　３４　　　ＨＰ　４８　　　的　７４　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:090"
+ },
+ {
+  "id": "parts_help_arm:092",
+  "jp": "グロップSPｰV︀　︀アーム：腕／格[n]防　３２　　　ＨＰ　８４　　　的　７４　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:093",
+  "jp": "グロップSPｰV︀　︀アーム：腕／格[n]防　３２　　　ＨＰ　８４　　　的　７４　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:092"
+ },
+ {
+  "id": "parts_help_arm:094",
+  "jp": "ツィカーデ　︀アーム：腕／格[n]防　３６　　　ＨＰ　６０　　　的　７６　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:095",
+  "jp": "ツィカーデ　︀アーム：腕／格[n]防　３６　　　ＨＰ　６０　　　的　７６　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:094"
+ },
+ {
+  "id": "parts_help_arm:096",
+  "jp": "シケイダⅡ　︀アーム：腕／格[n]防　３２　　　ＨＰ　９６　　　的　７４　　　重　４４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:097",
+  "jp": "シケイダⅡ　︀アーム：腕／格[n]防　３２　　　ＨＰ　９６　　　的　７４　　　重　４４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:096"
+ },
+ {
+  "id": "parts_help_arm:098",
+  "jp": "クロフ　︀アーム：腕／近[n]防　３０　　　ＨＰ　５４　　　的　７０　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:099",
+  "jp": "クロフ　︀アーム：腕／近[n]防　３０　　　ＨＰ　５４　　　的　７０　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:098"
+ },
+ {
+  "id": "parts_help_arm:100",
+  "jp": "インドス　︀アーム：腕／近[n]防　４０　　　ＨＰ　１０８　　　的　７６　　　重　４６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:101",
+  "jp": "インドス　︀アーム：腕／近[n]防　４０　　　ＨＰ　１０８　　　的　７６　　　重　４６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:100"
+ },
+ {
+  "id": "parts_help_arm:102",
+  "jp": "ボナート　︀アーム：腕／格[n]防　３０　　　ＨＰ　７２　　　的　７２　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:103",
+  "jp": "ボナート　︀アーム：腕／格[n]防　３０　　　ＨＰ　７２　　　的　７２　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:102"
+ },
+ {
+  "id": "parts_help_arm:104",
+  "jp": "ヴァーサ　︀アーム：腕／格[n]防　３２　　　ＨＰ　８４　　　的　７４　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:105",
+  "jp": "ヴァーサ　︀アーム：腕／格[n]防　３２　　　ＨＰ　８４　　　的　７４　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:104"
+ },
+ {
+  "id": "parts_help_arm:106",
+  "jp": "ストークMk︀.︀Ⅳ　︀アーム：腕／格[n]防　３４　　　ＨＰ　７２　　　的　７６　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:107",
+  "jp": "ストークMk︀.︀Ⅳ　︀アーム：腕／格[n]防　３４　　　ＨＰ　７２　　　的　７６　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:106"
+ },
+ {
+  "id": "parts_help_arm:108",
+  "jp": "メアレイド　︀アーム：腕／格[n]防　３６　　　ＨＰ　７２　　　的　８０　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:109",
+  "jp": "メアレイド　︀アーム：腕／格[n]防　３６　　　ＨＰ　７２　　　的　８０　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:108"
+ },
+ {
+  "id": "parts_help_arm:110",
+  "jp": "ノヴァレイド　︀アーム：腕／格[n]防　４０　　　ＨＰ　７８　　　的　８２　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:111",
+  "jp": "ノヴァレイド　︀アーム：腕／格[n]防　４０　　　ＨＰ　７８　　　的　８２　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:110"
+ },
+ {
+  "id": "parts_help_arm:112",
+  "jp": "オルクスⅡ　︀アーム：腕／格[n]防　３６　　　ＨＰ　６０　　　的　７８　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:113",
+  "jp": "オルクスⅡ　︀アーム：腕／格[n]防　３６　　　ＨＰ　６０　　　的　７８　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:112"
+ },
+ {
+  "id": "parts_help_arm:114",
+  "jp": "Sオルクス　︀アーム：腕／格[n]防　３８　　　ＨＰ　９０　　　的　７６　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:115",
+  "jp": "Sオルクス　︀アーム：腕／格[n]防　３８　　　ＨＰ　９０　　　的　７６　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:114"
+ },
+ {
+  "id": "parts_help_arm:116",
+  "jp": "ブリザイア　︀アーム：腕／格[n]防　５０　　　ＨＰ　１３２　　　的　７６　　　重　６４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:117",
+  "jp": "ブリザイア　︀アーム：腕／格[n]防　５０　　　ＨＰ　１３２　　　的　７６　　　重　６４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:116"
+ },
+ {
+  "id": "parts_help_arm:118",
+  "jp": "ブリザイアⅡ　︀アーム：腕／格[n]防　４８　　　ＨＰ　１４４　　　的　７８　　　重　７０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:119",
+  "jp": "ブリザイアⅡ　︀アーム：腕／格[n]防　４８　　　ＨＰ　１４４　　　的　７８　　　重　７０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:118"
+ },
+ {
+  "id": "parts_help_arm:120",
+  "jp": "プロジオン　︀アーム：腕／格[n]防　５０　　　ＨＰ　７２　　　的　８４　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:121",
+  "jp": "プロジオン　︀アーム：腕／格[n]防　５０　　　ＨＰ　７２　　　的　８４　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:120"
+ },
+ {
+  "id": "parts_help_arm:122",
+  "jp": "ペルゼア　︀アーム：腕／格[n]防　５０　　　ＨＰ　９６　　　的　８２　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:123",
+  "jp": "ペルゼア　︀アーム：腕／格[n]防　５０　　　ＨＰ　９６　　　的　８２　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:122"
+ },
+ {
+  "id": "parts_help_arm:124",
+  "jp": "サカタ67式　︀アーム：腕／近[n]防　４８　　　ＨＰ　９６　　　的　７０　　　重　５４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:125",
+  "jp": "サカタ67式　︀アーム：腕／近[n]防　４８　　　ＨＰ　９６　　　的　７０　　　重　５４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:124"
+ },
+ {
+  "id": "parts_help_arm:126",
+  "jp": "サカタ67式改　︀アーム：腕／近[n]防　４８　　　ＨＰ　１０８　　　的　７２　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:127",
+  "jp": "サカタ67式改　︀アーム：腕／近[n]防　４８　　　ＨＰ　１０８　　　的　７２　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:126"
+ },
+ {
+  "id": "parts_help_arm:128",
+  "jp": "ラットマウント　︀アーム：腕／近[n]防　４４　　　ＨＰ　１２０　　　的　７２　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:129",
+  "jp": "ラットマウント　︀アーム：腕／近[n]防　４４　　　ＨＰ　１２０　　　的　７２　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:128"
+ },
+ {
+  "id": "parts_help_arm:130",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:131",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:132",
+  "jp": "フリューゲル　︀アーム：腕／格[n]防　４６　　　ＨＰ　１３２　　　的　７０　　　重　６８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:133",
+  "jp": "フリューゲル　︀アーム：腕／格[n]防　４６　　　ＨＰ　１３２　　　的　７０　　　重　６８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:132"
+ },
+ {
+  "id": "parts_help_arm:134",
+  "jp": "ゼロア　︀アーム：腕／格[n]防　４８　　　ＨＰ　１０８　　　的　８０　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:135",
+  "jp": "ゼロア　︀アーム：腕／格[n]防　４８　　　ＨＰ　１０８　　　的　８０　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:134"
+ },
+ {
+  "id": "parts_help_arm:136",
+  "jp": "サカタ90式　︀アーム：腕／格[n]防　４０　　　ＨＰ　１２０　　　的　３０　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:137",
+  "jp": "サカタ90式　︀アーム：腕／格[n]防　４０　　　ＨＰ　１２０　　　的　３０　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:136"
+ },
+ {
+  "id": "parts_help_arm:138",
+  "jp": "サカタ105式　︀アーム：腕／格[n]防　５２　　　ＨＰ　１４４　　　的　８４　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:139",
+  "jp": "サカタ105式　︀アーム：腕／格[n]防　５２　　　ＨＰ　１４４　　　的　８４　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:138"
+ },
+ {
+  "id": "parts_help_arm:140",
+  "jp": "ヴァリアント　︀アーム：腕／格[n]防　５２　　　ＨＰ　１９２　　　的　８２　　　重　７８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:141",
+  "jp": "ヴァリアント　︀アーム：腕／格[n]防　５２　　　ＨＰ　１９２　　　的　８２　　　重　７８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:140"
+ },
+ {
+  "id": "parts_help_arm:142",
+  "jp": "エルドス　︀アーム：腕／格[n]防　５４　　　ＨＰ　１５６　　　的　８４　　　重　６４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:143",
+  "jp": "エルドス　︀アーム：腕／格[n]防　５４　　　ＨＰ　１５６　　　的　８４　　　重　６４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:142"
+ },
+ {
+  "id": "parts_help_arm:144",
+  "jp": "カローク　︀アーム：腕／近[n]防　５２　　　ＨＰ　１６８　　　的　８４　　　重　６８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:145",
+  "jp": "カローク　︀アーム：腕／近[n]防　５２　　　ＨＰ　１６８　　　的　８４　　　重　６８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:144"
+ },
+ {
+  "id": "parts_help_arm:146",
+  "jp": "オルゲル　︀アーム：腕／格[n]防　４６　　　ＨＰ　１０８　　　的　７０　　　重　５８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:147",
+  "jp": "オルゲル　︀アーム：腕／格[n]防　４６　　　ＨＰ　１０８　　　的　７０　　　重　５８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:146"
+ },
+ {
+  "id": "parts_help_arm:148",
+  "jp": "レイヴンＡ　︀アーム：腕／格[n]防　９９　　　ＨＰ　１１０　　　的　９９　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:149",
+  "jp": "レイヴンＡ　︀アーム：腕／格[n]防　９９　　　ＨＰ　１１０　　　的　９９　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:148"
+ },
+ {
+  "id": "parts_help_arm:150",
+  "jp": "レイヴンB　︀アーム：腕／格[n]防　９９　　　ＨＰ　２５０　　　的　９９　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:151",
+  "jp": "レイヴンB　︀アーム：腕／格[n]防　９９　　　ＨＰ　２５０　　　的　９９　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:150"
+ },
+ {
+  "id": "parts_help_arm:152",
+  "jp": "レイヴンＣ　︀アーム：腕／格[n]防　５２　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:153",
+  "jp": "レイヴンＣ　︀アーム：腕／格[n]防　５２　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:152"
+ },
+ {
+  "id": "parts_help_arm:154",
+  "jp": "レイヴンD　︀アーム：腕／格[n]防　６２　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:155",
+  "jp": "レイヴンD　︀アーム：腕／格[n]防　６２　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:154"
+ },
+ {
+  "id": "parts_help_arm:156",
+  "jp": "レイヴンＥ　︀アーム：腕／格[n]防　６５　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:157",
+  "jp": "レイヴンＥ　︀アーム：腕／格[n]防　６５　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:156"
+ },
+ {
+  "id": "parts_help_arm:158",
+  "jp": "グロスター　︀アーム：腕／近[n]防　３８　　　ＨＰ　７０　　　的　９９　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:159",
+  "jp": "グロスター　︀アーム：腕／近[n]防　３８　　　ＨＰ　７０　　　的　９９　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:158"
+ },
+ {
+  "id": "parts_help_arm:160",
+  "jp": "アルゲム　︀アーム：腕／近[n]防　５５　　　ＨＰ　１４０　　　的　９９　　　重　９３",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:161",
+  "jp": "アルゲム　︀アーム：腕／近[n]防　５５　　　ＨＰ　１４０　　　的　９９　　　重　９３",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:160"
+ },
+ {
+  "id": "parts_help_arm:162",
+  "jp": "グローウィング　︀アーム：腕／格[n]防　８５　　　ＨＰ　２００　　　的　９９　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:163",
+  "jp": "グローウィング　︀アーム：腕／格[n]防　８５　　　ＨＰ　２００　　　的　９９　　　重　５５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:164",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:165",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:166",
+  "jp": "ダスラークロウⅡ　︀アーム：腕／格[n]防　４２　　　ＨＰ　１５０　　　的　８０　　　重　６５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:167",
+  "jp": "ダスラークロウⅡ　︀アーム：腕／格[n]防　４２　　　ＨＰ　１５０　　　的　８０　　　重　６５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:166"
+ },
+ {
+  "id": "parts_help_arm:168",
+  "jp": "ダスラークロウⅢ　︀アーム：腕／格[n]防　８４　　　ＨＰ　２５０　　　的　６５　　　重　８５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:169",
+  "jp": "ダスラークロウⅢ　︀アーム：腕／格[n]防　８４　　　ＨＰ　２５０　　　的　６５　　　重　８５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:168"
+ },
+ {
+  "id": "parts_help_arm:170",
+  "jp": "ワイルドゴートⅡ　︀アーム：腕／近[n]防　６０　　　ＨＰ　２３０　　　的　８５　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:171",
+  "jp": "ワイルドゴートⅡ　︀アーム：腕／近[n]防　６０　　　ＨＰ　２３０　　　的　８５　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:170"
+ },
+ {
+  "id": "parts_help_arm:172",
+  "jp": "バルスⅡ　︀アーム：腕／格[n]防　４５　　　ＨＰ　７０　　　的　８０　　　重　３５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:173",
+  "jp": "バルスⅡ　︀アーム：腕／格[n]防　４５　　　ＨＰ　７０　　　的　８０　　　重　３５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:172"
+ },
+ {
+  "id": "parts_help_arm:174",
+  "jp": "カロークⅡ　︀アーム：腕／近[n]防　４９　　　ＨＰ　２００　　　的　９０　　　重　７０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:175",
+  "jp": "カロークⅡ　︀アーム：腕／近[n]防　４９　　　ＨＰ　２００　　　的　９０　　　重　７０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:174"
+ },
+ {
+  "id": "parts_help_arm:176",
+  "jp": "ゼニスV︀ｰSP　︀アーム：腕／格[n]防　９４　　　ＨＰ　２２５　　　的　８６　　　重　９５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:177",
+  "jp": "ゼニスV︀ｰSP　︀アーム：腕／格[n]防　９４　　　ＨＰ　２２５　　　的　８６　　　重　９５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:176"
+ },
+ {
+  "id": "parts_help_arm:178",
+  "jp": "ビザントⅡ　︀アーム：腕／近[n]防　３８　　　ＨＰ　１５０　　　的　５５　　　重　５５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:179",
+  "jp": "ビザントⅡ　︀アーム：腕／近[n]防　３８　　　ＨＰ　１５０　　　的　５５　　　重　５５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:178"
+ },
+ {
+  "id": "parts_help_arm:180",
+  "jp": "サカタ105式改　︀アーム：腕／格[n]防　４８　　　ＨＰ　２１５　　　的　６５　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:181",
+  "jp": "サカタ105式改　︀アーム：腕／格[n]防　４８　　　ＨＰ　２１５　　　的　６５　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:180"
+ },
+ {
+  "id": "parts_help_arm:182",
+  "jp": "イーゲルアインＨ　︀アーム：腕／格[n]防　６８　　　ＨＰ　１７５　　　的　７２　　　重　４２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:183",
+  "jp": "イーゲルアインＨ　︀アーム：腕／格[n]防　６８　　　ＨＰ　１７５　　　的　７２　　　重　４２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:182"
+ },
+ {
+  "id": "parts_help_arm:184",
+  "jp": "ヴァジェ　︀アーム：腕／格[n]防　１５　　　ＨＰ　２８　　　的　７０　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:185",
+  "jp": "ヴァジェ　︀アーム：腕／格[n]防　１５　　　ＨＰ　２８　　　的　７０　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:184"
+ },
+ {
+  "id": "parts_help_arm:186",
+  "jp": "ゼルト　︀アーム：腕／格[n]防　２９　　　ＨＰ　６３　　　的　７０　　　重　３１",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:187",
+  "jp": "ゼルト　︀アーム：腕／格[n]防　２９　　　ＨＰ　６３　　　的　７０　　　重　３１",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:186"
+ },
+ {
+  "id": "parts_help_arm:188",
+  "jp": "ナムスカル　︀アーム：腕／格[n]防　６８　　　ＨＰ　１５４　　　的　９０　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:189",
+  "jp": "ナムスカル　︀アーム：腕／格[n]防　６８　　　ＨＰ　１５４　　　的　９０　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:188"
+ },
+ {
+  "id": "parts_help_arm:190",
+  "jp": "ストレーガ　︀アーム：腕／格[n]防　４３　　　ＨＰ　１０５　　　的　７２　　　重　４２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:191",
+  "jp": "ストレーガ　︀アーム：腕／格[n]防　４３　　　ＨＰ　１０５　　　的　７２　　　重　４２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:190"
+ },
+ {
+  "id": "parts_help_arm:192",
+  "jp": "パイウス　︀アーム：腕／格[n]防　４５　　　ＨＰ　８４　　　的　７０　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:193",
+  "jp": "パイウス　︀アーム：腕／格[n]防　４５　　　ＨＰ　８４　　　的　７０　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:192"
+ },
+ {
+  "id": "parts_help_arm:194",
+  "jp": "ドラゴンハンド　︀アーム：腕／格[n]防　５２　　　ＨＰ　１２０　　　的　９８　　　重　８０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:195",
+  "jp": "ドラゴンハンド　︀アーム：腕／格[n]防　５２　　　ＨＰ　１２０　　　的　９８　　　重　８０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:194"
+ },
+ {
+  "id": "parts_help_arm:196",
+  "jp": "フロストＨW︀　︀アーム：腕／格[n]防　４８　　　ＨＰ　９０　　　的　７４　　　重　４５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:197",
+  "jp": "フロストＨW︀　︀アーム：腕／格[n]防　４８　　　ＨＰ　９０　　　的　７４　　　重　４５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:196"
+ },
+ {
+  "id": "parts_help_arm:198",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:199",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:200",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:201",
+  "jp": "フェザント　︀アーム：腕／格[n]防　２４　　　ＨＰ　３０　　　的　７６　　　重　２５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:202",
+  "jp": "フェザント　︀アーム：腕／格[n]防　２４　　　ＨＰ　３０　　　的　７６　　　重　２５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:201"
+ },
+ {
+  "id": "parts_help_arm:203",
+  "jp": "ファントム　︀アーム：腕／格[n]防　４６　　　ＨＰ　１６０　　　的　８８　　　重　５２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:204",
+  "jp": "ファントム　︀アーム：腕／格[n]防　４６　　　ＨＰ　１６０　　　的　８８　　　重　５２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:203"
+ },
+ {
+  "id": "parts_help_arm:205",
+  "jp": "ホーネット　︀アーム：腕／近[n]防　３０　　　ＨＰ　５０　　　的　７０　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:206",
+  "jp": "ホーネット　︀アーム：腕／近[n]防　３０　　　ＨＰ　５０　　　的　７０　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:205"
+ },
+ {
+  "id": "parts_help_arm:207",
+  "jp": "スフィンクス　︀アーム：腕／近[n]防　４４　　　ＨＰ　１００　　　的　７０　　　重　７０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:208",
+  "jp": "スフィンクス　︀アーム：腕／近[n]防　４４　　　ＨＰ　１００　　　的　７０　　　重　７０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:207"
+ },
+ {
+  "id": "parts_help_arm:209",
+  "jp": "ヴァンパイア　︀アーム：腕／近[n]防　４４　　　ＨＰ　１３０　　　的　７８　　　重　９０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:210",
+  "jp": "ヴァンパイア　︀アーム：腕／近[n]防　４４　　　ＨＰ　１３０　　　的　７８　　　重　９０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:209"
+ },
+ {
+  "id": "parts_help_arm:211",
+  "jp": "スプリガン　︀アーム：腕／近[n]防　３０　　　ＨＰ　６０　　　的　８５　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:212",
+  "jp": "スプリガン　︀アーム：腕／近[n]防　３０　　　ＨＰ　６０　　　的　８５　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:211"
+ },
+ {
+  "id": "parts_help_arm:213",
+  "jp": "ボガート　︀アーム：腕／近[n]防　５０　　　ＨＰ　１７０　　　的　９０　　　重　９０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:214",
+  "jp": "ボガート　︀アーム：腕／近[n]防　５０　　　ＨＰ　１７０　　　的　９０　　　重　９０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:213"
+ },
+ {
+  "id": "parts_help_arm:215",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:216",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:217",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:218",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:219",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:220",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:221",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:222",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:223",
+  "jp": "ＴYＰＥ-X　︀アーム：腕／格[n]防　３５　　　ＨＰ　９０　　　的　７５　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:224",
+  "jp": "ＴYＰＥ-X　︀アーム：腕／格[n]防　３５　　　ＨＰ　９０　　　的　７５　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:223"
+ },
+ {
+  "id": "parts_help_arm:225",
+  "jp": "X-００　︀v.a.m.p　　アーム：腕／格[n]防　６０　　　ＨＰ　１９０　　　的　８６　　　重　９０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:226",
+  "jp": "X-００　︀v.a.m.p　　アーム：腕／格[n]防　６０　　　ＨＰ　１９０　　　的　８６　　　重　９０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:225"
+ },
+ {
+  "id": "parts_help_arm:227",
+  "jp": "ガルボ　︀アーム＋１：腕／格[n]防　２１　　　ＨＰ　２５　　　的　６２　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:228",
+  "jp": "ガルボ　︀アーム＋１：腕／格[n]防　２１　　　ＨＰ　２５　　　的　６２　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:227"
+ },
+ {
+  "id": "parts_help_arm:229",
+  "jp": "ゼニス　︀アーム＋１：腕／格[n]防　１９　　　ＨＰ　２４　　　的　６０　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:230",
+  "jp": "ゼニス　︀アーム＋１：腕／格[n]防　１９　　　ＨＰ　２４　　　的　６０　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:229"
+ },
+ {
+  "id": "parts_help_arm:231",
+  "jp": "ガスト　︀アーム＋１：腕／近[n]防　１３　　　ＨＰ　１６　　　的　６５　　　重　９",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:232",
+  "jp": "ガスト　︀アーム＋１：腕／近[n]防　１３　　　ＨＰ　１６　　　的　６５　　　重　９",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:231"
+ },
+ {
+  "id": "parts_help_arm:233",
+  "jp": "カーム　︀アーム＋１：腕／格[n]防　１４　　　ＨＰ　１９　　　的　４５　　　重　８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:234",
+  "jp": "カーム　︀アーム＋１：腕／格[n]防　１４　　　ＨＰ　１９　　　的　４５　　　重　８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:233"
+ },
+ {
+  "id": "parts_help_arm:235",
+  "jp": "ゾラ3A　︀アーム＋１：腕／格[n]防　２０　　　ＨＰ　２２　　　的　６２　　　重　１６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:236",
+  "jp": "ゾラ3A　︀アーム＋１：腕／格[n]防　２０　　　ＨＰ　２２　　　的　６２　　　重　１６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:235"
+ },
+ {
+  "id": "parts_help_arm:237",
+  "jp": "ギザ　︀アーム＋１：腕／格[n]防　２０　　　ＨＰ　２６　　　的　６１　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:238",
+  "jp": "ギザ　︀アーム＋１：腕／格[n]防　２０　　　ＨＰ　２６　　　的　６１　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:237"
+ },
+ {
+  "id": "parts_help_arm:239",
+  "jp": "サカタ90X︀式　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　８８　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:240",
+  "jp": "サカタ90X︀式　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　８８　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:239"
+ },
+ {
+  "id": "parts_help_arm:241",
+  "jp": "ハスキーMk︀.︀Ⅲ　︀アーム＋１：腕／格[n]防　２２　　　ＨＰ　２４　　　的　６３　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:242",
+  "jp": "ハスキーMk︀.︀Ⅲ　︀アーム＋１：腕／格[n]防　２２　　　ＨＰ　２４　　　的　６３　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:241"
+ },
+ {
+  "id": "parts_help_arm:243",
+  "jp": "モスV︀R.︀5　︀アーム＋１：腕／格[n]防　３３　　　ＨＰ　５４　　　的　７０　　　重　３１",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:244",
+  "jp": "モスV︀R.︀5　︀アーム＋１：腕／格[n]防　３３　　　ＨＰ　５４　　　的　７０　　　重　３１",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:243"
+ },
+ {
+  "id": "parts_help_arm:245",
+  "jp": "グロップ　︀アーム＋１：腕／格[n]防　３３　　　ＨＰ　４２　　　的　７２　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:246",
+  "jp": "グロップ　︀アーム＋１：腕／格[n]防　３３　　　ＨＰ　４２　　　的　７２　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:245"
+ },
+ {
+  "id": "parts_help_arm:247",
+  "jp": "パボット　︀アーム＋１：腕／格[n]防　１８　　　ＨＰ　２５　　　的　５８　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:248",
+  "jp": "パボット　︀アーム＋１：腕／格[n]防　１８　　　ＨＰ　２５　　　的　５８　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:247"
+ },
+ {
+  "id": "parts_help_arm:249",
+  "jp": "パボットⅡ　︀アーム＋１：腕／格[n]防　２８　　　ＨＰ　３３　　　的　６３　　　重　２５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:250",
+  "jp": "パボットⅡ　︀アーム＋１：腕／格[n]防　２８　　　ＨＰ　３３　　　的　６３　　　重　２５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:249"
+ },
+ {
+  "id": "parts_help_arm:251",
+  "jp": "クラブサン　︀アーム＋１：腕／格[n]防　３１　　　ＨＰ　４８　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:252",
+  "jp": "クラブサン　︀アーム＋１：腕／格[n]防　３１　　　ＨＰ　４８　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:251"
+ },
+ {
+  "id": "parts_help_arm:253",
+  "jp": "クラブサンⅡ　︀アーム＋１：腕／格[n]防　３５　　　ＨＰ　４２　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:254",
+  "jp": "クラブサンⅡ　︀アーム＋１：腕／格[n]防　３５　　　ＨＰ　４２　　　的　７０　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:253"
+ },
+ {
+  "id": "parts_help_arm:255",
+  "jp": "ゼアレイド　︀アーム＋１：腕／格[n]防　４１　　　ＨＰ　４８　　　的　７４　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:256",
+  "jp": "ゼアレイド　︀アーム＋１：腕／格[n]防　４１　　　ＨＰ　４８　　　的　７４　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:255"
+ },
+ {
+  "id": "parts_help_arm:257",
+  "jp": "プリソメア　︀アーム＋１：腕／格[n]防　４５　　　ＨＰ　７８　　　的　８６　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:258",
+  "jp": "プリソメア　︀アーム＋１：腕／格[n]防　４５　　　ＨＰ　７８　　　的　８６　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:257"
+ },
+ {
+  "id": "parts_help_arm:259",
+  "jp": "オルクス　︀アーム＋１：腕／格[n]防　３９　　　ＨＰ　３６　　　的　７４　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:260",
+  "jp": "オルクス　︀アーム＋１：腕／格[n]防　３９　　　ＨＰ　３６　　　的　７４　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:259"
+ },
+ {
+  "id": "parts_help_arm:261",
+  "jp": "テンダス　︀アーム＋１：腕／格[n]防　１７　　　ＨＰ　２２　　　的　５７　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:262",
+  "jp": "テンダス　︀アーム＋１：腕／格[n]防　１７　　　ＨＰ　２２　　　的　５７　　　重　１８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:261"
+ },
+ {
+  "id": "parts_help_arm:263",
+  "jp": "ストーク　︀アーム＋１：腕／格[n]防　３５　　　ＨＰ　４２　　　的　７２　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:264",
+  "jp": "ストーク　︀アーム＋１：腕／格[n]防　３５　　　ＨＰ　４２　　　的　７２　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:263"
+ },
+ {
+  "id": "parts_help_arm:265",
+  "jp": "アルペジオ　︀アーム＋１：腕／格[n]防　４５　　　ＨＰ　９６　　　的　６８　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:266",
+  "jp": "アルペジオ　︀アーム＋１：腕／格[n]防　４５　　　ＨＰ　９６　　　的　６８　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:265"
+ },
+ {
+  "id": "parts_help_arm:267",
+  "jp": "ペガース　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　１５６　　　的　８０　　　重　７２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:268",
+  "jp": "ペガース　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　１５６　　　的　８０　　　重　７２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:267"
+ },
+ {
+  "id": "parts_help_arm:269",
+  "jp": "アブニール　︀アーム＋１：腕／格[n]防　３３　　　ＨＰ　４８　　　的　７０　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:270",
+  "jp": "アブニール　︀アーム＋１：腕／格[n]防　３３　　　ＨＰ　４８　　　的　７０　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:269"
+ },
+ {
+  "id": "parts_help_arm:271",
+  "jp": "ジンク　︀アーム＋１：腕／格[n]防　４７　　　ＨＰ　１０２　　　的　７８　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:272",
+  "jp": "ジンク　︀アーム＋１：腕／格[n]防　４７　　　ＨＰ　１０２　　　的　７８　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:271"
+ },
+ {
+  "id": "parts_help_arm:273",
+  "jp": "バルス　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　１８０　　　的　８２　　　重　７４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:274",
+  "jp": "バルス　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　１８０　　　的　８２　　　重　７４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:273"
+ },
+ {
+  "id": "parts_help_arm:275",
+  "jp": "フロスト　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　６０　　　的　７２　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:276",
+  "jp": "フロスト　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　６０　　　的　７２　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:275"
+ },
+ {
+  "id": "parts_help_arm:277",
+  "jp": "サカタ103式　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１０８　　　的　８２　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:278",
+  "jp": "サカタ103式　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１０８　　　的　８２　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:277"
+ },
+ {
+  "id": "parts_help_arm:279",
+  "jp": "サカタ150式　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１２０　　　的　８４　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:280",
+  "jp": "サカタ150式　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１２０　　　的　８４　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:279"
+ },
+ {
+  "id": "parts_help_arm:281",
+  "jp": "ダスラークロウ　︀アーム＋１：腕／格[n]防　６３　　　ＨＰ　２１６　　　的　８６　　　重　７６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:282",
+  "jp": "ダスラークロウ　︀アーム＋１：腕／格[n]防　６３　　　ＨＰ　２１６　　　的　８６　　　重　７６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:281"
+ },
+ {
+  "id": "parts_help_arm:283",
+  "jp": "テンペスト　︀アーム＋１：腕／格[n]防　２７　　　ＨＰ　２４　　　的　６０　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:284",
+  "jp": "テンペスト　︀アーム＋１：腕／格[n]防　２７　　　ＨＰ　２４　　　的　６０　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:283"
+ },
+ {
+  "id": "parts_help_arm:285",
+  "jp": "ジグル6B︀　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　３０　　　的　６６　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:286",
+  "jp": "ジグル6B︀　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　３０　　　的　６６　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:285"
+ },
+ {
+  "id": "parts_help_arm:287",
+  "jp": "ジグル11A　︀アーム＋１：腕／格[n]防　３１　　　ＨＰ　３６　　　的　７０　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:288",
+  "jp": "ジグル11A　︀アーム＋１：腕／格[n]防　３１　　　ＨＰ　３６　　　的　７０　　　重　２４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:287"
+ },
+ {
+  "id": "parts_help_arm:289",
+  "jp": "ゼリア　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１３２　　　的　８２　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:290",
+  "jp": "ゼリア　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１３２　　　的　８２　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:289"
+ },
+ {
+  "id": "parts_help_arm:291",
+  "jp": "ゼニスV︀　︀アーム＋１：腕／格[n]防　６１　　　ＨＰ　１８０　　　的　８６　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:292",
+  "jp": "ゼニスV︀　︀アーム＋１：腕／格[n]防　６１　　　ＨＰ　１８０　　　的　８６　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:291"
+ },
+ {
+  "id": "parts_help_arm:293",
+  "jp": "ガルボSV︀　︀アーム＋１：腕／格[n]防　２７　　　ＨＰ　３６　　　的　６４　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:294",
+  "jp": "ガルボSV︀　︀アーム＋１：腕／格[n]防　２７　　　ＨＰ　３６　　　的　６４　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:293"
+ },
+ {
+  "id": "parts_help_arm:295",
+  "jp": "ガルボMRX︀　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　４２　　　的　６８　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:296",
+  "jp": "ガルボMRX︀　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　４２　　　的　６８　　　重　２８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:295"
+ },
+ {
+  "id": "parts_help_arm:297",
+  "jp": "ハスキーMk︀.︀Ⅳ　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　３９　　　的　６５　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:298",
+  "jp": "ハスキーMk︀.︀Ⅳ　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　３９　　　的　６５　　　重　２６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:297"
+ },
+ {
+  "id": "parts_help_arm:299",
+  "jp": "ゲイン　︀アーム＋１：腕／格[n]防　２７　　　ＨＰ　４８　　　的　６６　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:300",
+  "jp": "ゲイン　︀アーム＋１：腕／格[n]防　２７　　　ＨＰ　４８　　　的　６６　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:299"
+ },
+ {
+  "id": "parts_help_arm:301",
+  "jp": "ゲネム　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　５４　　　的　６８　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:302",
+  "jp": "ゲネム　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　５４　　　的　６８　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:301"
+ },
+ {
+  "id": "parts_help_arm:303",
+  "jp": "ペレグリン　︀アーム＋１：腕／格[n]防　３９　　　ＨＰ　４８　　　的　７４　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:304",
+  "jp": "ペレグリン　︀アーム＋１：腕／格[n]防　３９　　　ＨＰ　４８　　　的　７４　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:303"
+ },
+ {
+  "id": "parts_help_arm:305",
+  "jp": "グロップSPｰV︀　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　８４　　　的　７４　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:306",
+  "jp": "グロップSPｰV︀　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　８４　　　的　７４　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:305"
+ },
+ {
+  "id": "parts_help_arm:307",
+  "jp": "ツィカーデ　︀アーム＋１：腕／格[n]防　４１　　　ＨＰ　６０　　　的　７６　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:308",
+  "jp": "ツィカーデ　︀アーム＋１：腕／格[n]防　４１　　　ＨＰ　６０　　　的　７６　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:307"
+ },
+ {
+  "id": "parts_help_arm:309",
+  "jp": "シケイダⅡ　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　９６　　　的　７４　　　重　４４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:310",
+  "jp": "シケイダⅡ　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　９６　　　的　７４　　　重　４４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:309"
+ },
+ {
+  "id": "parts_help_arm:311",
+  "jp": "ボナート　︀アーム＋１：腕／格[n]防　３５　　　ＨＰ　７２　　　的　７２　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:312",
+  "jp": "ボナート　︀アーム＋１：腕／格[n]防　３５　　　ＨＰ　７２　　　的　７２　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:311"
+ },
+ {
+  "id": "parts_help_arm:313",
+  "jp": "ヴァーサ　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　８４　　　的　７４　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:314",
+  "jp": "ヴァーサ　︀アーム＋１：腕／格[n]防　３７　　　ＨＰ　８４　　　的　７４　　　重　３８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:313"
+ },
+ {
+  "id": "parts_help_arm:315",
+  "jp": "ストークMk︀.︀Ⅳ　︀アーム＋１：腕／格[n]防　３９　　　ＨＰ　７２　　　的　７６　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:316",
+  "jp": "ストークMk︀.︀Ⅳ　︀アーム＋１：腕／格[n]防　３９　　　ＨＰ　７２　　　的　７６　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:315"
+ },
+ {
+  "id": "parts_help_arm:317",
+  "jp": "メアレイド　︀アーム＋１：腕／格[n]防　４１　　　ＨＰ　７２　　　的　８０　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:318",
+  "jp": "メアレイド　︀アーム＋１：腕／格[n]防　４１　　　ＨＰ　７２　　　的　８０　　　重　３２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:317"
+ },
+ {
+  "id": "parts_help_arm:319",
+  "jp": "ノヴァレイド　︀アーム＋１：腕／格[n]防　４５　　　ＨＰ　７８　　　的　８２　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:320",
+  "jp": "ノヴァレイド　︀アーム＋１：腕／格[n]防　４５　　　ＨＰ　７８　　　的　８２　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:319"
+ },
+ {
+  "id": "parts_help_arm:321",
+  "jp": "オルクスⅡ　︀アーム＋１：腕／格[n]防　４１　　　ＨＰ　６０　　　的　７８　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:322",
+  "jp": "オルクスⅡ　︀アーム＋１：腕／格[n]防　４１　　　ＨＰ　６０　　　的　７８　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:321"
+ },
+ {
+  "id": "parts_help_arm:323",
+  "jp": "Sオルクス　︀アーム＋１：腕／格[n]防　４３　　　ＨＰ　９０　　　的　７６　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:324",
+  "jp": "Sオルクス　︀アーム＋１：腕／格[n]防　４３　　　ＨＰ　９０　　　的　７６　　　重　３６",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:323"
+ },
+ {
+  "id": "parts_help_arm:325",
+  "jp": "ブリザイア　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　１３２　　　的　７６　　　重　６４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:326",
+  "jp": "ブリザイア　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　１３２　　　的　７６　　　重　６４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:325"
+ },
+ {
+  "id": "parts_help_arm:327",
+  "jp": "ブリザイアⅡ　︀アーム＋１：腕／格[n]防　５３　　　ＨＰ　１４４　　　的　７８　　　重　７０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:328",
+  "jp": "ブリザイアⅡ　︀アーム＋１：腕／格[n]防　５３　　　ＨＰ　１４４　　　的　７８　　　重　７０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:327"
+ },
+ {
+  "id": "parts_help_arm:329",
+  "jp": "プロジオン　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　７２　　　的　８４　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:330",
+  "jp": "プロジオン　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　７２　　　的　８４　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:329"
+ },
+ {
+  "id": "parts_help_arm:331",
+  "jp": "ペルゼア　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　９６　　　的　８２　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:332",
+  "jp": "ペルゼア　︀アーム＋１：腕／格[n]防　５５　　　ＨＰ　９６　　　的　８２　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:331"
+ },
+ {
+  "id": "parts_help_arm:333",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:334",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:335",
+  "jp": "フリューゲル　︀アーム＋１：腕／格[n]防　５１　　　ＨＰ　１３２　　　的　７０　　　重　６８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:336",
+  "jp": "フリューゲル　︀アーム＋１：腕／格[n]防　５１　　　ＨＰ　１３２　　　的　７０　　　重　６８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:335"
+ },
+ {
+  "id": "parts_help_arm:337",
+  "jp": "ゼロア　︀アーム＋１：腕／格[n]防　５３　　　ＨＰ　１０８　　　的　８０　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:338",
+  "jp": "ゼロア　︀アーム＋１：腕／格[n]防　５３　　　ＨＰ　１０８　　　的　８０　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:337"
+ },
+ {
+  "id": "parts_help_arm:339",
+  "jp": "サカタ90式　︀アーム＋１：腕／格[n]防　４５　　　ＨＰ　１２０　　　的　３０　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:340",
+  "jp": "サカタ90式　︀アーム＋１：腕／格[n]防　４５　　　ＨＰ　１２０　　　的　３０　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:339"
+ },
+ {
+  "id": "parts_help_arm:341",
+  "jp": "サカタ105式　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１４４　　　的　８４　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:342",
+  "jp": "サカタ105式　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１４４　　　的　８４　　　重　６２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:341"
+ },
+ {
+  "id": "parts_help_arm:343",
+  "jp": "ヴァリアント　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１９２　　　的　８２　　　重　７８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:344",
+  "jp": "ヴァリアント　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１９２　　　的　８２　　　重　７８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:343"
+ },
+ {
+  "id": "parts_help_arm:345",
+  "jp": "エルドス　︀アーム＋１：腕／格[n]防　５９　　　ＨＰ　１５６　　　的　８４　　　重　６４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:346",
+  "jp": "エルドス　︀アーム＋１：腕／格[n]防　５９　　　ＨＰ　１５６　　　的　８４　　　重　６４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:345"
+ },
+ {
+  "id": "parts_help_arm:347",
+  "jp": "オルゲル　︀アーム＋１：腕／格[n]防　５１　　　ＨＰ　１０８　　　的　７０　　　重　５８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:348",
+  "jp": "オルゲル　︀アーム＋１：腕／格[n]防　５１　　　ＨＰ　１０８　　　的　７０　　　重　５８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:347"
+ },
+ {
+  "id": "parts_help_arm:349",
+  "jp": "レイヴンＡ　︀アーム＋１：腕／格[n]防　１０４　　　ＨＰ　１１０　　　的　９９　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:350",
+  "jp": "レイヴンＡ　︀アーム＋１：腕／格[n]防　１０４　　　ＨＰ　１１０　　　的　９９　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:349"
+ },
+ {
+  "id": "parts_help_arm:351",
+  "jp": "レイヴンB　︀アーム＋１：腕／格[n]防　１０４　　　ＨＰ　２５０　　　的　９９　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:352",
+  "jp": "レイヴンB　︀アーム＋１：腕／格[n]防　１０４　　　ＨＰ　２５０　　　的　９９　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:351"
+ },
+ {
+  "id": "parts_help_arm:353",
+  "jp": "レイヴンＣ　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:354",
+  "jp": "レイヴンＣ　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:353"
+ },
+ {
+  "id": "parts_help_arm:355",
+  "jp": "レイヴンD　︀アーム＋１：腕／格[n]防　６７　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:356",
+  "jp": "レイヴンD　︀アーム＋１：腕／格[n]防　６７　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:355"
+ },
+ {
+  "id": "parts_help_arm:357",
+  "jp": "レイヴンＥ　︀アーム＋１：腕／格[n]防　７０　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:358",
+  "jp": "レイヴンＥ　︀アーム＋１：腕／格[n]防　７０　　　ＨＰ　１２０　　　的　０　　　重　１０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:357"
+ },
+ {
+  "id": "parts_help_arm:359",
+  "jp": "グロスター　︀アーム＋１：腕／格[n]防　４３　　　ＨＰ　７０　　　的　９９　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:360",
+  "jp": "グロスター　︀アーム＋１：腕／格[n]防　４３　　　ＨＰ　７０　　　的　９９　　　重　６０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:359"
+ },
+ {
+  "id": "parts_help_arm:361",
+  "jp": "アルゲム　︀アーム＋１：近[n]防　６０　　　ＨＰ　１４０　　　的　９９　　　重　９３",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:362",
+  "jp": "アルゲム　︀アーム＋１：近[n]防　６０　　　ＨＰ　１４０　　　的　９９　　　重　９３",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:361"
+ },
+ {
+  "id": "parts_help_arm:363",
+  "jp": "グローウィング　︀アーム＋１：腕／格[n]防　９０　　　ＨＰ　２００　　　的　９９　　　重　５０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:364",
+  "jp": "グローウィング　︀アーム＋１：腕／格[n]防　９０　　　ＨＰ　２００　　　的　９９　　　重　５５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:365",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:366",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:367",
+  "jp": "ダスラークロウⅡ　︀アーム＋１：腕／格[n]防　４７　　　ＨＰ　１５０　　　的　８０　　　重　６５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:368",
+  "jp": "ダスラークロウⅡ　︀アーム＋１：腕／格[n]防　４７　　　ＨＰ　１５０　　　的　８０　　　重　６５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:367"
+ },
+ {
+  "id": "parts_help_arm:369",
+  "jp": "ダスラークロウⅢ　︀アーム＋１：腕／格[n]防　８９　　　ＨＰ　２５０　　　的　６５　　　重　８５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:370",
+  "jp": "ダスラークロウⅢ　︀アーム＋１：腕／格[n]防　８９　　　ＨＰ　２５０　　　的　６５　　　重　８５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:369"
+ },
+ {
+  "id": "parts_help_arm:371",
+  "jp": "バルスⅡ　︀アーム＋１：腕／格[n]防　５０　　　ＨＰ　７０　　　的　８０　　　重　３５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:372",
+  "jp": "バルスⅡ　︀アーム＋１：腕／格[n]防　５０　　　ＨＰ　７０　　　的　８０　　　重　３５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:371"
+ },
+ {
+  "id": "parts_help_arm:373",
+  "jp": "ゼニスV︀ｰSP　︀アーム＋１：腕／格[n]防　９９　　　ＨＰ　２２５　　　的　８６　　　重　９５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:374",
+  "jp": "ゼニスV︀ｰSP　︀アーム＋１：腕／格[n]防　９９　　　ＨＰ　２２５　　　的　８６　　　重　９５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:373"
+ },
+ {
+  "id": "parts_help_arm:375",
+  "jp": "サカタ105式改　︀アーム＋１：腕／格[n]防　５３　　　ＨＰ　２１５　　　的　６５　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:376",
+  "jp": "サカタ105式改　︀アーム＋１：腕／格[n]防　５３　　　ＨＰ　２１５　　　的　６５　　　重　４０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:375"
+ },
+ {
+  "id": "parts_help_arm:377",
+  "jp": "イーゲルアインＨ　︀アーム＋１：腕／格[n]防　７３　　　ＨＰ　１７５　　　的　７２　　　重　４２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:378",
+  "jp": "イーゲルアインＨ　︀アーム＋１：腕／格[n]防　７３　　　ＨＰ　１７５　　　的　７２　　　重　４２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:377"
+ },
+ {
+  "id": "parts_help_arm:379",
+  "jp": "ヴァジェ　︀アーム＋１：腕／格[n]防　２０　　　ＨＰ　２８　　　的　７０　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:380",
+  "jp": "ヴァジェ　︀アーム＋１：腕／格[n]防　２０　　　ＨＰ　２８　　　的　７０　　　重　２０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:379"
+ },
+ {
+  "id": "parts_help_arm:381",
+  "jp": "ゼルト　︀アーム＋１：腕／格[n]防　３４　　　ＨＰ　６３　　　的　７０　　　重　３１",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:382",
+  "jp": "ゼルト　︀アーム＋１：腕／格[n]防　３４　　　ＨＰ　６３　　　的　７０　　　重　３１",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:381"
+ },
+ {
+  "id": "parts_help_arm:383",
+  "jp": "ナムスカル　︀アーム＋１：腕／格[n]防　７３　　　ＨＰ　１５４　　　的　９０　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:384",
+  "jp": "ナムスカル　︀アーム＋１：腕／格[n]防　７３　　　ＨＰ　１５４　　　的　９０　　　重　４８",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:383"
+ },
+ {
+  "id": "parts_help_arm:385",
+  "jp": "ストレーガ　︀アーム＋１：腕／格[n]防　４８　　　ＨＰ　１０５　　　的　７２　　　重　４２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:386",
+  "jp": "ストレーガ　︀アーム＋１：腕／格[n]防　４８　　　ＨＰ　１０５　　　的　７２　　　重　４２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:385"
+ },
+ {
+  "id": "parts_help_arm:387",
+  "jp": "パイウス　︀アーム＋１：腕／格[n]防　５０　　　ＨＰ　８４　　　的　７０　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:388",
+  "jp": "パイウス　︀アーム＋１：腕／格[n]防　５０　　　ＨＰ　８４　　　的　７０　　　重　３４",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:387"
+ },
+ {
+  "id": "parts_help_arm:389",
+  "jp": "ドラゴンハンド　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１２０　　　的　９８　　　重　８０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:390",
+  "jp": "ドラゴンハンド　︀アーム＋１：腕／格[n]防　５７　　　ＨＰ　１２０　　　的　９８　　　重　８０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:389"
+ },
+ {
+  "id": "parts_help_arm:391",
+  "jp": "フロストＨW︀　︀アーム＋１：腕／格[n]防　５３　　　ＨＰ　９０　　　的　７４　　　重　４５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:392",
+  "jp": "フロストＨW︀　︀アーム＋１：腕／格[n]防　５３　　　ＨＰ　９０　　　的　７４　　　重　４５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:391"
+ },
+ {
+  "id": "parts_help_arm:393",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:394",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:395",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:396",
+  "jp": "フェザント　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　３０　　　的　７６　　　重　２５",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:397",
+  "jp": "フェザント　︀アーム＋１：腕／格[n]防　２９　　　ＨＰ　３０　　　的　７６　　　重　２５",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:396"
+ },
+ {
+  "id": "parts_help_arm:398",
+  "jp": "ファントム　︀アーム＋１：腕／格[n]防　５１　　　ＨＰ　１６０　　　的　８８　　　重　５２",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:399",
+  "jp": "ファントム　︀アーム＋１：腕／格[n]防　５１　　　ＨＰ　１６０　　　的　８８　　　重　５２",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:398"
+ },
+ {
+  "id": "parts_help_arm:400",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:401",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:402",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:403",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:404",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:405",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:406",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:407",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:408",
+  "jp": "ＴYＰＥ-X　︀アーム＋１：腕／格[n]防　４０　　　ＨＰ　９０　　　的　７５　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:409",
+  "jp": "ＴYＰＥ-X　︀アーム＋１：腕／格[n]防　４０　　　ＨＰ　９０　　　的　７５　　　重　３０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:408"
+ },
+ {
+  "id": "parts_help_arm:410",
+  "jp": "X-００　︀v.a.m.p　　アーム＋１：腕／格[n]防　６５　　　ＨＰ　１９０　　　的　８６　　　重　９０",
+  "en": "",
+  "box": "parts_help_arm"
+ },
+ {
+  "id": "parts_help_arm:411",
+  "jp": "X-００　︀v.a.m.p　　アーム＋１：腕／格[n]防　６５　　　ＨＰ　１９０　　　的　８６　　　重　９０",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:410"
+ },
+ {
+  "id": "parts_help_arm:412",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ },
+ {
+  "id": "parts_help_arm:413",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_arm",
+  "dup": "parts_help_arm:130"
+ }
+]

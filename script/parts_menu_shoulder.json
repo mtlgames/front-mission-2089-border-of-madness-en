@@ -1,0 +1,1378 @@
+[
+ {
+  "id": "parts_menu_shoulder:000",
+  "jp": "ＳＵＮ　ＯW︀Ｌ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:000b",
+  "jp": "サンアウルMランチャー",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:001",
+  "jp": "ＳＵＮ　ＯW︀Ｌ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:000"
+ },
+ {
+  "id": "parts_menu_shoulder:002",
+  "jp": "W︀Ｓ-Ⅱ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:003",
+  "jp": "W︀Ｓ-Ⅱ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:002"
+ },
+ {
+  "id": "parts_menu_shoulder:004",
+  "jp": "W︀Ｓ-１４",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:005",
+  "jp": "W︀Ｓ-１４",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:004"
+ },
+ {
+  "id": "parts_menu_shoulder:006",
+  "jp": "BＯＮＥ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:007",
+  "jp": "BＯＮＥ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:006"
+ },
+ {
+  "id": "parts_menu_shoulder:008",
+  "jp": "ＥＧＲＥＴ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:009",
+  "jp": "ＥＧＲＥＴ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:008"
+ },
+ {
+  "id": "parts_menu_shoulder:010",
+  "jp": "W︀Ｓ-２０",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:011",
+  "jp": "W︀Ｓ-２０",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:010"
+ },
+ {
+  "id": "parts_menu_shoulder:012",
+  "jp": "ＰｌZ-３",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:013",
+  "jp": "ＰｌZ-３",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:012"
+ },
+ {
+  "id": "parts_menu_shoulder:014",
+  "jp": "ＧＯＬDｌＡＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:015",
+  "jp": "ＧＯＬDｌＡＳ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:014"
+ },
+ {
+  "id": "parts_menu_shoulder:016",
+  "jp": "ＭＧＲ-ｌB",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:017",
+  "jp": "ＭＧＲ-ｌB",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:016"
+ },
+ {
+  "id": "parts_menu_shoulder:018",
+  "jp": "ＰｌZ-８",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:019",
+  "jp": "ＰｌZ-８",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:018"
+ },
+ {
+  "id": "parts_menu_shoulder:020",
+  "jp": "ＨＡＲＰＯＯＮ　BＯＬＴ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:021",
+  "jp": "ＨＡＲＰＯＯＮ　BＯＬＴ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:020"
+ },
+ {
+  "id": "parts_menu_shoulder:022",
+  "jp": "ＧＡＬVＡDＯＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:023",
+  "jp": "ＧＡＬVＡDＯＳ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:022"
+ },
+ {
+  "id": "parts_menu_shoulder:024",
+  "jp": "ＳＬＡY",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:025",
+  "jp": "ＳＬＡY",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:024"
+ },
+ {
+  "id": "parts_menu_shoulder:026",
+  "jp": "W︀Ｓ-２B",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:027",
+  "jp": "W︀Ｓ-２B",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:026"
+ },
+ {
+  "id": "parts_menu_shoulder:028",
+  "jp": "W︀Ｓ-１４B",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:029",
+  "jp": "W︀Ｓ-１４B",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:028"
+ },
+ {
+  "id": "parts_menu_shoulder:030",
+  "jp": "ＳKＵＬＬ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:031",
+  "jp": "ＳKＵＬＬ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:030"
+ },
+ {
+  "id": "parts_menu_shoulder:032",
+  "jp": "W︀ｌＬD　ＧＯＯＳＥ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:033",
+  "jp": "W︀ｌＬD　ＧＯＯＳＥ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:032"
+ },
+ {
+  "id": "parts_menu_shoulder:034",
+  "jp": "FｌＲＥ　W︀ＡＬＬ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:035",
+  "jp": "FｌＲＥ　W︀ＡＬＬ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:034"
+ },
+ {
+  "id": "parts_menu_shoulder:036",
+  "jp": "DＯＮKＥY",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:037",
+  "jp": "DＯＮKＥY",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:036"
+ },
+ {
+  "id": "parts_menu_shoulder:038",
+  "jp": "ＣＥＲＥＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:039",
+  "jp": "ＣＥＲＥＳ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:038"
+ },
+ {
+  "id": "parts_menu_shoulder:040",
+  "jp": "ＭＡＧｌＣ　BＯX",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:041",
+  "jp": "ＭＡＧｌＣ　BＯX",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:040"
+ },
+ {
+  "id": "parts_menu_shoulder:042",
+  "jp": "DＯＮKＥY　DX",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:043",
+  "jp": "DＯＮKＥY　DX",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:042"
+ },
+ {
+  "id": "parts_menu_shoulder:044",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:045",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:044"
+ },
+ {
+  "id": "parts_menu_shoulder:046",
+  "jp": "ＲＡＧＯＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:047",
+  "jp": "ＲＡＧＯＳ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:046"
+ },
+ {
+  "id": "parts_menu_shoulder:048",
+  "jp": "BＬＡＣK　ＰＡＮＴＨＥＲ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:049",
+  "jp": "BＬＡＣK　ＰＡＮＴＨＥＲ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:048"
+ },
+ {
+  "id": "parts_menu_shoulder:050",
+  "jp": "ＣＲＡＮＥ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:051",
+  "jp": "ＣＲＡＮＥ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:050"
+ },
+ {
+  "id": "parts_menu_shoulder:052",
+  "jp": "ＡＬBＡＴＲＯＳＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:053",
+  "jp": "ＡＬBＡＴＲＯＳＳ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:052"
+ },
+ {
+  "id": "parts_menu_shoulder:054",
+  "jp": "ＰＡＲＡｌＮＡ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:055",
+  "jp": "ＰＡＲＡｌＮＡ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:054"
+ },
+ {
+  "id": "parts_menu_shoulder:056",
+  "jp": "DＯＮKＥY　DXⅡ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:057",
+  "jp": "DＯＮKＥY　DXⅡ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:056"
+ },
+ {
+  "id": "parts_menu_shoulder:058",
+  "jp": "ＰＲＯBＡＴＯＮ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:059",
+  "jp": "ＰＲＯBＡＴＯＮ",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:058"
+ },
+ {
+  "id": "parts_menu_shoulder:060",
+  "jp": "DＳ-２B",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:061",
+  "jp": "DＳ-２B",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:060"
+ },
+ {
+  "id": "parts_menu_shoulder:062",
+  "jp": "ＬＯＮＧ　FＯＲＣＥ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:063",
+  "jp": "K.Ｏ.Ｎ.Ｇ.　ＣＮ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:064",
+  "jp": "K.Ｏ.Ｎ.Ｇ.　ＭＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:065",
+  "jp": "BＵＲＥＮ　ＭＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:066",
+  "jp": "Ｔ.Ｃ.K.Ａ　ＭＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:067",
+  "jp": "ＳX-３０",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:068",
+  "jp": "ＳX-３０",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:067"
+ },
+ {
+  "id": "parts_menu_shoulder:069",
+  "jp": "ＴYＰＥ３０１XＮ　ＭＳ",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:070",
+  "jp": "ＳＵＮ　ＯW︀Ｌ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:070b",
+  "jp": "サンアウルMランチャー",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:000b"
+ },
+ {
+  "id": "parts_menu_shoulder:071",
+  "jp": "ＳＵＮ　ＯW︀Ｌ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:070"
+ },
+ {
+  "id": "parts_menu_shoulder:072",
+  "jp": "W︀Ｓ-Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:073",
+  "jp": "W︀Ｓ-Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:072"
+ },
+ {
+  "id": "parts_menu_shoulder:074",
+  "jp": "W︀Ｓ-１４＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:075",
+  "jp": "W︀Ｓ-１４＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:074"
+ },
+ {
+  "id": "parts_menu_shoulder:076",
+  "jp": "BＯＮＥ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:077",
+  "jp": "BＯＮＥ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:076"
+ },
+ {
+  "id": "parts_menu_shoulder:078",
+  "jp": "ＥＧＲＥＴ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:079",
+  "jp": "ＥＧＲＥＴ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:078"
+ },
+ {
+  "id": "parts_menu_shoulder:080",
+  "jp": "W︀Ｓ-２０＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:081",
+  "jp": "W︀Ｓ-２０＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:080"
+ },
+ {
+  "id": "parts_menu_shoulder:082",
+  "jp": "ＰｌZ-３＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:083",
+  "jp": "ＰｌZ-３＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:082"
+ },
+ {
+  "id": "parts_menu_shoulder:084",
+  "jp": "ＧＯＬDｌＡＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:085",
+  "jp": "ＧＯＬDｌＡＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:084"
+ },
+ {
+  "id": "parts_menu_shoulder:086",
+  "jp": "ＭＧＲ-ｌB＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:087",
+  "jp": "ＭＧＲ-ｌB＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:086"
+ },
+ {
+  "id": "parts_menu_shoulder:088",
+  "jp": "ＰｌZ-８＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:089",
+  "jp": "ＰｌZ-８＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:088"
+ },
+ {
+  "id": "parts_menu_shoulder:090",
+  "jp": "ＨＡＲＰＯＯＮ　BＯＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:091",
+  "jp": "ＨＡＲＰＯＯＮ　BＯＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:090"
+ },
+ {
+  "id": "parts_menu_shoulder:092",
+  "jp": "ＧＡＬVＡDＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:093",
+  "jp": "ＧＡＬVＡDＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:092"
+ },
+ {
+  "id": "parts_menu_shoulder:094",
+  "jp": "ＳＬＡY＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:095",
+  "jp": "ＳＬＡY＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:094"
+ },
+ {
+  "id": "parts_menu_shoulder:096",
+  "jp": "W︀Ｓ-２B＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:097",
+  "jp": "W︀Ｓ-２B＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:096"
+ },
+ {
+  "id": "parts_menu_shoulder:098",
+  "jp": "W︀Ｓ-１４B＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:099",
+  "jp": "W︀Ｓ-１４B＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:098"
+ },
+ {
+  "id": "parts_menu_shoulder:100",
+  "jp": "ＳKＵＬＬ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:101",
+  "jp": "ＳKＵＬＬ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:100"
+ },
+ {
+  "id": "parts_menu_shoulder:102",
+  "jp": "W︀ｌＬD　ＧＯＯＳＥ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:103",
+  "jp": "W︀ｌＬD　ＧＯＯＳＥ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:102"
+ },
+ {
+  "id": "parts_menu_shoulder:104",
+  "jp": "FｌＲＥ　W︀ＡＬＬ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:105",
+  "jp": "FｌＲＥ　W︀ＡＬＬ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:104"
+ },
+ {
+  "id": "parts_menu_shoulder:106",
+  "jp": "DＯＮKＥY＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:107",
+  "jp": "DＯＮKＥY＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:106"
+ },
+ {
+  "id": "parts_menu_shoulder:108",
+  "jp": "ＣＥＲＥＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:109",
+  "jp": "ＣＥＲＥＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:108"
+ },
+ {
+  "id": "parts_menu_shoulder:110",
+  "jp": "ＭＡＧｌＣ　BＯX＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:111",
+  "jp": "ＭＡＧｌＣ　BＯX＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:110"
+ },
+ {
+  "id": "parts_menu_shoulder:112",
+  "jp": "DＯＮKＥY　DX＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:113",
+  "jp": "DＯＮKＥY　DX＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:112"
+ },
+ {
+  "id": "parts_menu_shoulder:114",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:115",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:114"
+ },
+ {
+  "id": "parts_menu_shoulder:116",
+  "jp": "ＲＡＧＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:117",
+  "jp": "ＲＡＧＯＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:116"
+ },
+ {
+  "id": "parts_menu_shoulder:118",
+  "jp": "BＬＡＣK　ＰＡＮＴＨＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:119",
+  "jp": "BＬＡＣK　ＰＡＮＴＨＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:118"
+ },
+ {
+  "id": "parts_menu_shoulder:120",
+  "jp": "ＣＲＡＮＥ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:121",
+  "jp": "ＣＲＡＮＥ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:120"
+ },
+ {
+  "id": "parts_menu_shoulder:122",
+  "jp": "ＡＬBＡＴＲＯＳＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:123",
+  "jp": "ＡＬBＡＴＲＯＳＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:122"
+ },
+ {
+  "id": "parts_menu_shoulder:124",
+  "jp": "ＰＡＲＡｌＮＡ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:125",
+  "jp": "ＰＡＲＡｌＮＡ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:124"
+ },
+ {
+  "id": "parts_menu_shoulder:126",
+  "jp": "DＯＮKＥY　DXⅡ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:127",
+  "jp": "DＯＮKＥY　DXⅡ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:126"
+ },
+ {
+  "id": "parts_menu_shoulder:128",
+  "jp": "ＰＲＯBＡＴＯＮ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:129",
+  "jp": "ＰＲＯBＡＴＯＮ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:128"
+ },
+ {
+  "id": "parts_menu_shoulder:130",
+  "jp": "DＳ-２B＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:131",
+  "jp": "DＳ-２B＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:130"
+ },
+ {
+  "id": "parts_menu_shoulder:132",
+  "jp": "ＬＯＮＧ　FＯＲＣＥ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:133",
+  "jp": "K.Ｏ.Ｎ.Ｇ.　ＣＮ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:134",
+  "jp": "K.Ｏ.Ｎ.Ｇ.　ＭＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:135",
+  "jp": "BＵＲＥＮ　ＭＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:136",
+  "jp": "Ｔ.Ｃ.K.Ａ　ＭＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:137",
+  "jp": "ＳX-３０＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:138",
+  "jp": "ＳX-３０＋１",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:137"
+ },
+ {
+  "id": "parts_menu_shoulder:139",
+  "jp": "ＴYＰＥ３０１XＮ　ＭＳ＋１",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:140",
+  "jp": "ＳＵＮ　ＯW︀Ｌ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:140b",
+  "jp": "サンアウルMランチャー",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:000b"
+ },
+ {
+  "id": "parts_menu_shoulder:141",
+  "jp": "ＳＵＮ　ＯW︀Ｌ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:140"
+ },
+ {
+  "id": "parts_menu_shoulder:142",
+  "jp": "W︀Ｓ-Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:143",
+  "jp": "W︀Ｓ-Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:142"
+ },
+ {
+  "id": "parts_menu_shoulder:144",
+  "jp": "W︀Ｓ-１４＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:145",
+  "jp": "W︀Ｓ-１４＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:144"
+ },
+ {
+  "id": "parts_menu_shoulder:146",
+  "jp": "BＯＮＥ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:147",
+  "jp": "BＯＮＥ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:146"
+ },
+ {
+  "id": "parts_menu_shoulder:148",
+  "jp": "ＥＧＲＥＴ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:149",
+  "jp": "ＥＧＲＥＴ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:148"
+ },
+ {
+  "id": "parts_menu_shoulder:150",
+  "jp": "W︀Ｓ-２０＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:151",
+  "jp": "W︀Ｓ-２０＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:150"
+ },
+ {
+  "id": "parts_menu_shoulder:152",
+  "jp": "ＰｌZ-３＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:153",
+  "jp": "ＰｌZ-３＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:152"
+ },
+ {
+  "id": "parts_menu_shoulder:154",
+  "jp": "ＧＯＬDｌＡＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:155",
+  "jp": "ＧＯＬDｌＡＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:154"
+ },
+ {
+  "id": "parts_menu_shoulder:156",
+  "jp": "ＭＧＲ-ｌB＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:157",
+  "jp": "ＭＧＲ-ｌB＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:156"
+ },
+ {
+  "id": "parts_menu_shoulder:158",
+  "jp": "ＰｌZ-８＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:159",
+  "jp": "ＰｌZ-８＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:158"
+ },
+ {
+  "id": "parts_menu_shoulder:160",
+  "jp": "ＨＡＲＰＯＯＮ　BＯＬＴ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:161",
+  "jp": "ＨＡＲＰＯＯＮ　BＯＬＴ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:160"
+ },
+ {
+  "id": "parts_menu_shoulder:162",
+  "jp": "ＧＡＬVＡDＯＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:163",
+  "jp": "ＧＡＬVＡDＯＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:162"
+ },
+ {
+  "id": "parts_menu_shoulder:164",
+  "jp": "ＳＬＡY＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:165",
+  "jp": "ＳＬＡY＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:164"
+ },
+ {
+  "id": "parts_menu_shoulder:166",
+  "jp": "W︀Ｓ-２B＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:167",
+  "jp": "W︀Ｓ-２B＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:166"
+ },
+ {
+  "id": "parts_menu_shoulder:168",
+  "jp": "W︀Ｓ-１４B＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:169",
+  "jp": "W︀Ｓ-１４B＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:168"
+ },
+ {
+  "id": "parts_menu_shoulder:170",
+  "jp": "ＳKＵＬＬ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:171",
+  "jp": "ＳKＵＬＬ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:170"
+ },
+ {
+  "id": "parts_menu_shoulder:172",
+  "jp": "W︀ｌＬD　ＧＯＯＳＥ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:173",
+  "jp": "W︀ｌＬD　ＧＯＯＳＥ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:172"
+ },
+ {
+  "id": "parts_menu_shoulder:174",
+  "jp": "FｌＲＥ　W︀ＡＬＬ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:175",
+  "jp": "FｌＲＥ　W︀ＡＬＬ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:174"
+ },
+ {
+  "id": "parts_menu_shoulder:176",
+  "jp": "DＯＮKＥY＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:177",
+  "jp": "DＯＮKＥY＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:176"
+ },
+ {
+  "id": "parts_menu_shoulder:178",
+  "jp": "ＣＥＲＥＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:179",
+  "jp": "ＣＥＲＥＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:178"
+ },
+ {
+  "id": "parts_menu_shoulder:180",
+  "jp": "ＭＡＧｌＣ　BＯX＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:181",
+  "jp": "ＭＡＧｌＣ　BＯX＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:180"
+ },
+ {
+  "id": "parts_menu_shoulder:182",
+  "jp": "DＯＮKＥY　DX＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:183",
+  "jp": "DＯＮKＥY　DX＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:182"
+ },
+ {
+  "id": "parts_menu_shoulder:184",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:185",
+  "jp": "DＲＡＧＯＮ　ＨＡＮDＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:184"
+ },
+ {
+  "id": "parts_menu_shoulder:186",
+  "jp": "ＲＡＧＯＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:187",
+  "jp": "ＲＡＧＯＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:186"
+ },
+ {
+  "id": "parts_menu_shoulder:188",
+  "jp": "BＬＡＣK　ＰＡＮＴＨＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:189",
+  "jp": "BＬＡＣK　ＰＡＮＴＨＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:188"
+ },
+ {
+  "id": "parts_menu_shoulder:190",
+  "jp": "ＣＲＡＮＥ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:191",
+  "jp": "ＣＲＡＮＥ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:190"
+ },
+ {
+  "id": "parts_menu_shoulder:192",
+  "jp": "ＡＬBＡＴＲＯＳＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:193",
+  "jp": "ＡＬBＡＴＲＯＳＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:192"
+ },
+ {
+  "id": "parts_menu_shoulder:194",
+  "jp": "ＰＡＲＡｌＮＡ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:195",
+  "jp": "ＰＡＲＡｌＮＡ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:194"
+ },
+ {
+  "id": "parts_menu_shoulder:196",
+  "jp": "DＯＮKＥY　DXⅡ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:197",
+  "jp": "DＯＮKＥY　DXⅡ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:196"
+ },
+ {
+  "id": "parts_menu_shoulder:198",
+  "jp": "ＰＲＯBＡＴＯＮ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:199",
+  "jp": "ＰＲＯBＡＴＯＮ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:198"
+ },
+ {
+  "id": "parts_menu_shoulder:200",
+  "jp": "DＳ-２B＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:201",
+  "jp": "DＳ-２B＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:200"
+ },
+ {
+  "id": "parts_menu_shoulder:202",
+  "jp": "ＬＯＮＧ　FＯＲＣＥ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:203",
+  "jp": "K.Ｏ.Ｎ.Ｇ.　ＣＮ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:204",
+  "jp": "K.Ｏ.Ｎ.Ｇ.　ＭＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:205",
+  "jp": "BＵＲＥＮ　ＭＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:206",
+  "jp": "Ｔ.Ｃ.K.Ａ　ＭＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:207",
+  "jp": "ＳX-３０＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ },
+ {
+  "id": "parts_menu_shoulder:208",
+  "jp": "ＳX-３０＋２",
+  "en": "",
+  "box": "parts_menu_shoulder",
+  "dup": "parts_menu_shoulder:207"
+ },
+ {
+  "id": "parts_menu_shoulder:209",
+  "jp": "ＴYＰＥ３０１XＮ　ＭＳ＋２",
+  "en": "",
+  "box": "parts_menu_shoulder"
+ }
+]

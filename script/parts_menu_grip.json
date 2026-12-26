@@ -1,0 +1,3840 @@
+[
+ {
+  "id": "parts_menu_grip:000",
+  "jp": "F-１　ＴＯＮFＡ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:001",
+  "jp": "F-１　ＴＯＮFＡ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:000"
+ },
+ {
+  "id": "parts_menu_grip:002",
+  "jp": "F-３　ＨＡＮD　ＲＯD",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:003",
+  "jp": "F-３　ＨＡＮD　ＲＯD",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:002"
+ },
+ {
+  "id": "parts_menu_grip:004",
+  "jp": "ＳｌＥＧＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:005",
+  "jp": "ＳｌＥＧＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:004"
+ },
+ {
+  "id": "parts_menu_grip:006",
+  "jp": "ＥＭＰｌＲＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:007",
+  "jp": "ＥＭＰｌＲＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:006"
+ },
+ {
+  "id": "parts_menu_grip:008",
+  "jp": "ＬＥＯＳＯＣｌＡＬ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:009",
+  "jp": "ＬＥＯＳＯＣｌＡＬ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:008"
+ },
+ {
+  "id": "parts_menu_grip:010",
+  "jp": "ｌBｌＳ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:011",
+  "jp": "ｌBｌＳ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:010"
+ },
+ {
+  "id": "parts_menu_grip:012",
+  "jp": "DＡＲK　ＨＯＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:013",
+  "jp": "DＡＲK　ＨＯＧ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:012"
+ },
+ {
+  "id": "parts_menu_grip:014",
+  "jp": "ＬＥＯ　ＳＴＡＮ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:015",
+  "jp": "ＬＥＯ　ＳＴＡＮ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:014"
+ },
+ {
+  "id": "parts_menu_grip:016",
+  "jp": "W︀ｌＮＥＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:017",
+  "jp": "W︀ｌＮＥＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:016"
+ },
+ {
+  "id": "parts_menu_grip:018",
+  "jp": "BＯＡ-３６",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:019",
+  "jp": "BＯＡ-３６",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:018"
+ },
+ {
+  "id": "parts_menu_grip:020",
+  "jp": "ＲｌＭ-３",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:021",
+  "jp": "ＲｌＭ-３",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:020"
+ },
+ {
+  "id": "parts_menu_grip:022",
+  "jp": "ＭＯＳＴＲＯ-２４",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:023",
+  "jp": "ＭＯＳＴＲＯ-２４",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:022"
+ },
+ {
+  "id": "parts_menu_grip:024",
+  "jp": "FV-２４",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:025",
+  "jp": "FV-２４",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:024"
+ },
+ {
+  "id": "parts_menu_grip:026",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:027",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:026"
+ },
+ {
+  "id": "parts_menu_grip:028",
+  "jp": "ZｌＥＧＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:029",
+  "jp": "ZｌＥＧＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:028"
+ },
+ {
+  "id": "parts_menu_grip:030",
+  "jp": "ＣＥＭＥＴＥＲY",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:031",
+  "jp": "ＣＥＭＥＴＥＲY",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:030"
+ },
+ {
+  "id": "parts_menu_grip:032",
+  "jp": "ＡＲＴＡＳＳＡＵＴ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:033",
+  "jp": "ＡＲＴＡＳＳＡＵＴ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:032"
+ },
+ {
+  "id": "parts_menu_grip:034",
+  "jp": "ＰＡＰ-５５",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:035",
+  "jp": "ＰＡＰ-５５",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:034"
+ },
+ {
+  "id": "parts_menu_grip:036",
+  "jp": "ZｌＥＧＥＲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:037",
+  "jp": "ZｌＥＧＥＲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:036"
+ },
+ {
+  "id": "parts_menu_grip:038",
+  "jp": "ＧＡＬＥ　ＳＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:039",
+  "jp": "ＧＡＬＥ　ＳＧ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:038"
+ },
+ {
+  "id": "parts_menu_grip:040",
+  "jp": "ＧＲＡVＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:041",
+  "jp": "ＧＲＡVＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:040"
+ },
+ {
+  "id": "parts_menu_grip:042",
+  "jp": "ＧＲＡVＥ　Ｓ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:043",
+  "jp": "ＧＲＡVＥ　Ｓ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:042"
+ },
+ {
+  "id": "parts_menu_grip:044",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:045",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:044"
+ },
+ {
+  "id": "parts_menu_grip:046",
+  "jp": "ＲＡＰＴＯＲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:047",
+  "jp": "ＲＡＰＴＯＲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:046"
+ },
+ {
+  "id": "parts_menu_grip:048",
+  "jp": "ＣＯＮＧＲＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:049",
+  "jp": "ＣＯＮＧＲＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:048"
+ },
+ {
+  "id": "parts_menu_grip:050",
+  "jp": "ＨＥXＡFｌＲＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:051",
+  "jp": "ＨＥXＡFｌＲＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:050"
+ },
+ {
+  "id": "parts_menu_grip:052",
+  "jp": "ＳＭＡＳＨＥＲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:053",
+  "jp": "ＳＭＡＳＨＥＲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:052"
+ },
+ {
+  "id": "parts_menu_grip:054",
+  "jp": "FＬＡＭＥ　FＯX",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:055",
+  "jp": "FＬＡＭＥ　FＯX",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:054"
+ },
+ {
+  "id": "parts_menu_grip:056",
+  "jp": "ＮＡｌＬ　FｌＲＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:057",
+  "jp": "ＮＡｌＬ　FｌＲＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:056"
+ },
+ {
+  "id": "parts_menu_grip:058",
+  "jp": "BＡＮｌＳＨ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:059",
+  "jp": "BＡＮｌＳＨ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:058"
+ },
+ {
+  "id": "parts_menu_grip:060",
+  "jp": "ＧＮＡＵＴZ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:061",
+  "jp": "ＧＮＡＵＴZ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:060"
+ },
+ {
+  "id": "parts_menu_grip:062",
+  "jp": "ＣＡＴＳＲＡY　ＳＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:063",
+  "jp": "ＣＡＴＳＲＡY　ＳＧ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:062"
+ },
+ {
+  "id": "parts_menu_grip:064",
+  "jp": "ＧＬＯW︀ＴＵＳK",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:065",
+  "jp": "ＧＬＯW︀ＴＵＳK",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:064"
+ },
+ {
+  "id": "parts_menu_grip:066",
+  "jp": "F-２　ＴＯＮFＡ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:067",
+  "jp": "F-２　ＴＯＮFＡ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:066"
+ },
+ {
+  "id": "parts_menu_grip:068",
+  "jp": "F-４　ＨＡＮD　ＲＯD",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:069",
+  "jp": "F-４　ＨＡＮD　ＲＯD",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:068"
+ },
+ {
+  "id": "parts_menu_grip:070",
+  "jp": "ＵＲＡＮｌＯ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:071",
+  "jp": "ＵＲＡＮｌＯ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:070"
+ },
+ {
+  "id": "parts_menu_grip:072",
+  "jp": "ＣＯBＲＡ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:073",
+  "jp": "ＣＯBＲＡ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:072"
+ },
+ {
+  "id": "parts_menu_grip:074",
+  "jp": "ＧＲＥY　ＥYＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:075",
+  "jp": "ＧＲＥY　ＥYＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:074"
+ },
+ {
+  "id": "parts_menu_grip:076",
+  "jp": "ｌBｌＳ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:077",
+  "jp": "ｌBｌＳ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:076"
+ },
+ {
+  "id": "parts_menu_grip:078",
+  "jp": "BＬＡＣK　ＳＴＡＲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:079",
+  "jp": "BＬＡＣK　ＳＴＡＲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:078"
+ },
+ {
+  "id": "parts_menu_grip:080",
+  "jp": "ＬＥＯ　ＳＴＡＮ　B",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:081",
+  "jp": "ＬＥＯ　ＳＴＡＮ　B",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:080"
+ },
+ {
+  "id": "parts_menu_grip:082",
+  "jp": "ＳＬＡB",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:083",
+  "jp": "ＳＬＡB",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:082"
+ },
+ {
+  "id": "parts_menu_grip:084",
+  "jp": "BＯＡ-４０",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:085",
+  "jp": "BＯＡ-４０",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:084"
+ },
+ {
+  "id": "parts_menu_grip:086",
+  "jp": "ＲｌＭ-４",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:087",
+  "jp": "ＲｌＭ-４",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:086"
+ },
+ {
+  "id": "parts_menu_grip:088",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:089",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:088"
+ },
+ {
+  "id": "parts_menu_grip:090",
+  "jp": "FV-２４B",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:091",
+  "jp": "FV-２４B",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:090"
+ },
+ {
+  "id": "parts_menu_grip:092",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５０２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:093",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５０２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:092"
+ },
+ {
+  "id": "parts_menu_grip:094",
+  "jp": "ＣＥＭＥＴＥＲY-１０",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:095",
+  "jp": "ＣＥＭＥＴＥＲY-１０",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:094"
+ },
+ {
+  "id": "parts_menu_grip:096",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　ＳＰ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:097",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　ＳＰ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:096"
+ },
+ {
+  "id": "parts_menu_grip:098",
+  "jp": "ＰＡＰ-６６",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:099",
+  "jp": "ＰＡＰ-６６",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:098"
+ },
+ {
+  "id": "parts_menu_grip:100",
+  "jp": "ZｌＥＧＥＲ　ＥX",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:101",
+  "jp": "ZｌＥＧＥＲ　ＥX",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:100"
+ },
+ {
+  "id": "parts_menu_grip:102",
+  "jp": "ＣｌＲＣＵＬＡＲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:103",
+  "jp": "ＣｌＲＣＵＬＡＲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:102"
+ },
+ {
+  "id": "parts_menu_grip:104",
+  "jp": "ＧＲＡVＥ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:105",
+  "jp": "ＧＲＡVＥ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:104"
+ },
+ {
+  "id": "parts_menu_grip:106",
+  "jp": "ＧＲＡVＥ　Ｓ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:107",
+  "jp": "ＧＲＡVＥ　Ｓ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:106"
+ },
+ {
+  "id": "parts_menu_grip:108",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７０２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:109",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７０２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:108"
+ },
+ {
+  "id": "parts_menu_grip:110",
+  "jp": "ＲＡＰＴＯＲ　FX",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:111",
+  "jp": "ＲＡＰＴＯＲ　FX",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:110"
+ },
+ {
+  "id": "parts_menu_grip:112",
+  "jp": "ＡＮＡＣＯＮDＡ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:113",
+  "jp": "ＡＮＡＣＯＮDＡ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:112"
+ },
+ {
+  "id": "parts_menu_grip:114",
+  "jp": "ＨＥXＡFｌＲＥ-ＭkⅡ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:115",
+  "jp": "ＨＥXＡFｌＲＥ-ＭkⅡ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:114"
+ },
+ {
+  "id": "parts_menu_grip:116",
+  "jp": "ＴＨＵＮDＥＲ　BＯＬＴ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:117",
+  "jp": "ＴＨＵＮDＥＲ　BＯＬＴ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:116"
+ },
+ {
+  "id": "parts_menu_grip:118",
+  "jp": "ＳＮＯW︀　ＭＡＮ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:119",
+  "jp": "ＳＮＯW︀　ＭＡＮ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:118"
+ },
+ {
+  "id": "parts_menu_grip:120",
+  "jp": "ＨＯＴ　DＯＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:121",
+  "jp": "ＨＯＴ　DＯＧ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:120"
+ },
+ {
+  "id": "parts_menu_grip:122",
+  "jp": "BＡＮｌＳＨ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:123",
+  "jp": "BＡＮｌＳＨ　Ⅱ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:122"
+ },
+ {
+  "id": "parts_menu_grip:124",
+  "jp": "BＥ-１１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:125",
+  "jp": "BＥ-１１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:124"
+ },
+ {
+  "id": "parts_menu_grip:126",
+  "jp": "ＣＡＴＳＲＡY　XX",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:127",
+  "jp": "ＣＡＴＳＲＡY　XX",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:126"
+ },
+ {
+  "id": "parts_menu_grip:128",
+  "jp": "ＧＬＯW︀ＴＵＳK-ＳＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:129",
+  "jp": "ＧＬＯW︀ＴＵＳK-ＳＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:128"
+ },
+ {
+  "id": "parts_menu_grip:130",
+  "jp": "FｌＲＥ　BｌＲD",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:131",
+  "jp": "FｌＲＥ　BｌＲD",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:130"
+ },
+ {
+  "id": "parts_menu_grip:132",
+  "jp": "ｌBｌＳ　Ⅲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:133",
+  "jp": "ｌBｌＳ　Ⅲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:132"
+ },
+ {
+  "id": "parts_menu_grip:134",
+  "jp": "W︀ｌＮＥＥ-ＲＲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:135",
+  "jp": "W︀ｌＮＥＥ-ＲＲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:134"
+ },
+ {
+  "id": "parts_menu_grip:136",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ　ＳZ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:137",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ　ＳZ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:136"
+ },
+ {
+  "id": "parts_menu_grip:138",
+  "jp": "ＡＲＴＡＳＳＡＵＴDＯＵ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:139",
+  "jp": "ＡＲＴＡＳＳＡＵＴDＯＵ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:138"
+ },
+ {
+  "id": "parts_menu_grip:140",
+  "jp": "Ｓmoke",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:141",
+  "jp": "Ｃhaff",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:142",
+  "jp": "Fｌ︀ash",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:143",
+  "jp": "Ａcid　Bomb",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:144",
+  "jp": "DＥFＥＮＣＥ　ＣＡＮＮＯＮ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:145",
+  "jp": "ＬＯＮＧ　FＯＲＣＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:146",
+  "jp": "ＭＯＳＴＲＯ　１０",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:147",
+  "jp": "ＭＯＳＴＲＯ　１０",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:146"
+ },
+ {
+  "id": "parts_menu_grip:148",
+  "jp": "ZｌＥＧＥ　Ｐ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:149",
+  "jp": "ZｌＥＧＥ　Ｐ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:148"
+ },
+ {
+  "id": "parts_menu_grip:150",
+  "jp": "ＰＳＧ-５",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:151",
+  "jp": "ＰＳＧ-５",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:150"
+ },
+ {
+  "id": "parts_menu_grip:152",
+  "jp": "JＯKＥＲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:153",
+  "jp": "JＯKＥＲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:152"
+ },
+ {
+  "id": "parts_menu_grip:154",
+  "jp": "ＨＥXＡ　Ｇ３",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:155",
+  "jp": "ＨＥXＡ　Ｇ３",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:154"
+ },
+ {
+  "id": "parts_menu_grip:156",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　Ｇ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:157",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　Ｇ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:156"
+ },
+ {
+  "id": "parts_menu_grip:158",
+  "jp": "W︀ｌＮＥＥ　ＰＬＵＳ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:159",
+  "jp": "W︀ｌＮＥＥ　ＰＬＵＳ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:158"
+ },
+ {
+  "id": "parts_menu_grip:160",
+  "jp": "ＲＯＣK　JＡＣK",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:161",
+  "jp": "ＲＯＣK　JＡＣK",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:160"
+ },
+ {
+  "id": "parts_menu_grip:162",
+  "jp": "ＣＯVＥＴ　V３００",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:163",
+  "jp": "ＣＯVＥＴ　V３００",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:162"
+ },
+ {
+  "id": "parts_menu_grip:164",
+  "jp": "ＣＲＵＳＡDＥＲ　ＲＯD",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:165",
+  "jp": "ＣＲＵＳＡDＥＲ　ＲＯD",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:164"
+ },
+ {
+  "id": "parts_menu_grip:166",
+  "jp": "ＣＬｌＮＴＯＮ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:167",
+  "jp": "BＡＮYＡＮ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:168",
+  "jp": "ｌＮＮＯVＡ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:169",
+  "jp": "ＳＥＡKｌＮＧ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:170",
+  "jp": "ＧＡVＥＬ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:171",
+  "jp": "ＧｌＧＡＳ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:172",
+  "jp": "ＰＲＯＴＯＴYＰＥ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:173",
+  "jp": "BＵＲＥＮ　FＴ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:174",
+  "jp": "Ｔ.Ｃ.K.Ａ　ＣＮ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:175",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:176",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:177",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:178",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:179",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:180",
+  "jp": "D-ＮＡｌＬ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:181",
+  "jp": "D-ＮＡｌＬ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:180"
+ },
+ {
+  "id": "parts_menu_grip:182",
+  "jp": "ｌＲＯＮ　ＬＵＭＰ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:183",
+  "jp": "ｌＲＯＮ　ＬＵＭＰ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:182"
+ },
+ {
+  "id": "parts_menu_grip:184",
+  "jp": "ＨＥＡVY　ＰｌＬＥ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:185",
+  "jp": "ＨＥＡVY　ＰｌＬＥ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:184"
+ },
+ {
+  "id": "parts_menu_grip:186",
+  "jp": "B-ＴＵＳK",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:187",
+  "jp": "B-ＴＵＳK",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:186"
+ },
+ {
+  "id": "parts_menu_grip:188",
+  "jp": "K-ＳＡBＥＲ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:189",
+  "jp": "K-ＳＡBＥＲ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:188"
+ },
+ {
+  "id": "parts_menu_grip:190",
+  "jp": "KＡＧｌＲＯｌ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:191",
+  "jp": "KＡＧｌＲＯｌ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:190"
+ },
+ {
+  "id": "parts_menu_grip:192",
+  "jp": "DＥＳＴＲＯYＥＲＳ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:193",
+  "jp": "DＥＳＴＲＯYＥＲＳ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:192"
+ },
+ {
+  "id": "parts_menu_grip:194",
+  "jp": "F-X　︀ｌＭＰＥＲｌＡＬ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:195",
+  "jp": "F-X　︀ｌＭＰＥＲｌＡＬ",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:194"
+ },
+ {
+  "id": "parts_menu_grip:196",
+  "jp": "ＴYＰＥ３０１XＭ　ＣＮ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:197",
+  "jp": "ＴYＰＥ３０１XＭ　ＳＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:198",
+  "jp": "ＴYＰＥ３０１ＲＳ　ＭＧ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:199",
+  "jp": "ＴYＰＥ３０１XＮ　ＣＮ",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:200",
+  "jp": "F-１　ＴＯＮFＡ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:201",
+  "jp": "F-１　ＴＯＮFＡ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:200"
+ },
+ {
+  "id": "parts_menu_grip:202",
+  "jp": "F-３　ＨＡＮD　ＲＯD＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:203",
+  "jp": "F-３　ＨＡＮD　ＲＯD＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:202"
+ },
+ {
+  "id": "parts_menu_grip:204",
+  "jp": "ＳｌＥＧＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:205",
+  "jp": "ＳｌＥＧＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:204"
+ },
+ {
+  "id": "parts_menu_grip:206",
+  "jp": "ＥＭＰｌＲＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:207",
+  "jp": "ＥＭＰｌＲＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:206"
+ },
+ {
+  "id": "parts_menu_grip:208",
+  "jp": "ＬＥＯＳＯＣｌＡＬ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:209",
+  "jp": "ＬＥＯＳＯＣｌＡＬ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:208"
+ },
+ {
+  "id": "parts_menu_grip:210",
+  "jp": "ｌBｌＳ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:211",
+  "jp": "ｌBｌＳ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:210"
+ },
+ {
+  "id": "parts_menu_grip:212",
+  "jp": "DＡＲK　ＨＯＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:213",
+  "jp": "DＡＲK　ＨＯＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:212"
+ },
+ {
+  "id": "parts_menu_grip:214",
+  "jp": "ＬＥＯ　ＳＴＡＮ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:215",
+  "jp": "ＬＥＯ　ＳＴＡＮ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:214"
+ },
+ {
+  "id": "parts_menu_grip:216",
+  "jp": "W︀ｌＮＥＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:217",
+  "jp": "W︀ｌＮＥＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:216"
+ },
+ {
+  "id": "parts_menu_grip:218",
+  "jp": "BＯＡ-３６＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:219",
+  "jp": "BＯＡ-３６＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:218"
+ },
+ {
+  "id": "parts_menu_grip:220",
+  "jp": "ＲｌＭ-３＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:221",
+  "jp": "ＲｌＭ-３＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:220"
+ },
+ {
+  "id": "parts_menu_grip:222",
+  "jp": "ＭＯＳＴＲＯ-２４＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:223",
+  "jp": "ＭＯＳＴＲＯ-２４＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:222"
+ },
+ {
+  "id": "parts_menu_grip:224",
+  "jp": "FV-２４＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:225",
+  "jp": "FV-２４＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:224"
+ },
+ {
+  "id": "parts_menu_grip:226",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:227",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:226"
+ },
+ {
+  "id": "parts_menu_grip:228",
+  "jp": "ZｌＥＧＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:229",
+  "jp": "ZｌＥＧＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:228"
+ },
+ {
+  "id": "parts_menu_grip:230",
+  "jp": "ＣＥＭＥＴＥＲY＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:231",
+  "jp": "ＣＥＭＥＴＥＲY＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:230"
+ },
+ {
+  "id": "parts_menu_grip:232",
+  "jp": "ＡＲＴＡＳＳＡＵＴ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:233",
+  "jp": "ＡＲＴＡＳＳＡＵＴ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:232"
+ },
+ {
+  "id": "parts_menu_grip:234",
+  "jp": "ＰＡＰ-５５＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:235",
+  "jp": "ＰＡＰ-５５＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:234"
+ },
+ {
+  "id": "parts_menu_grip:236",
+  "jp": "ZｌＥＧＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:237",
+  "jp": "ZｌＥＧＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:236"
+ },
+ {
+  "id": "parts_menu_grip:238",
+  "jp": "ＧＡＬＥ　ＳＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:239",
+  "jp": "ＧＡＬＥ　ＳＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:238"
+ },
+ {
+  "id": "parts_menu_grip:240",
+  "jp": "ＧＲＡVＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:241",
+  "jp": "ＧＲＡVＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:240"
+ },
+ {
+  "id": "parts_menu_grip:242",
+  "jp": "ＧＲＡVＥ　Ｓ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:243",
+  "jp": "ＧＲＡVＥ　Ｓ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:242"
+ },
+ {
+  "id": "parts_menu_grip:244",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:245",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:244"
+ },
+ {
+  "id": "parts_menu_grip:246",
+  "jp": "ＲＡＰＴＯＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:247",
+  "jp": "ＲＡＰＴＯＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:246"
+ },
+ {
+  "id": "parts_menu_grip:248",
+  "jp": "ＣＯＮＧＲＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:249",
+  "jp": "ＣＯＮＧＲＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:248"
+ },
+ {
+  "id": "parts_menu_grip:250",
+  "jp": "ＨＥXＡFｌＲＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:251",
+  "jp": "ＨＥXＡFｌＲＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:250"
+ },
+ {
+  "id": "parts_menu_grip:252",
+  "jp": "ＳＭＡＳＨＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:253",
+  "jp": "ＳＭＡＳＨＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:252"
+ },
+ {
+  "id": "parts_menu_grip:254",
+  "jp": "FＬＡＭＥ　FＯX＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:255",
+  "jp": "FＬＡＭＥ　FＯX＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:254"
+ },
+ {
+  "id": "parts_menu_grip:256",
+  "jp": "ＮＡｌＬ　FｌＲＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:257",
+  "jp": "ＮＡｌＬ　FｌＲＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:256"
+ },
+ {
+  "id": "parts_menu_grip:258",
+  "jp": "BＡＮｌＳＨ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:259",
+  "jp": "BＡＮｌＳＨ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:258"
+ },
+ {
+  "id": "parts_menu_grip:260",
+  "jp": "ＧＮＡＵＴZ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:261",
+  "jp": "ＧＮＡＵＴZ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:260"
+ },
+ {
+  "id": "parts_menu_grip:262",
+  "jp": "ＣＡＴＳＲＡY　ＳＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:263",
+  "jp": "ＣＡＴＳＲＡY　ＳＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:262"
+ },
+ {
+  "id": "parts_menu_grip:264",
+  "jp": "ＧＬＯW︀ＴＵＳK＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:265",
+  "jp": "ＧＬＯW︀ＴＵＳK＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:264"
+ },
+ {
+  "id": "parts_menu_grip:266",
+  "jp": "F-２　ＴＯＮFＡ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:267",
+  "jp": "F-２　ＴＯＮFＡ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:266"
+ },
+ {
+  "id": "parts_menu_grip:268",
+  "jp": "F-４　ＨＡＮD　ＲＯD＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:269",
+  "jp": "F-４　ＨＡＮD　ＲＯD＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:268"
+ },
+ {
+  "id": "parts_menu_grip:270",
+  "jp": "ＵＲＡＮｌＯ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:271",
+  "jp": "ＵＲＡＮｌＯ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:270"
+ },
+ {
+  "id": "parts_menu_grip:272",
+  "jp": "ＣＯBＲＡ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:273",
+  "jp": "ＣＯBＲＡ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:272"
+ },
+ {
+  "id": "parts_menu_grip:274",
+  "jp": "ＧＲＥY　ＥYＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:275",
+  "jp": "ＧＲＥY　ＥYＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:274"
+ },
+ {
+  "id": "parts_menu_grip:276",
+  "jp": "ｌBｌＳ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:277",
+  "jp": "ｌBｌＳ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:276"
+ },
+ {
+  "id": "parts_menu_grip:278",
+  "jp": "BＬＡＣK　ＳＴＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:279",
+  "jp": "BＬＡＣK　ＳＴＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:278"
+ },
+ {
+  "id": "parts_menu_grip:280",
+  "jp": "ＬＥＯ　ＳＴＡＮ　B＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:281",
+  "jp": "ＬＥＯ　ＳＴＡＮ　B＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:280"
+ },
+ {
+  "id": "parts_menu_grip:282",
+  "jp": "ＳＬＡB＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:283",
+  "jp": "ＳＬＡB＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:282"
+ },
+ {
+  "id": "parts_menu_grip:284",
+  "jp": "BＯＡ-４０＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:285",
+  "jp": "BＯＡ-４０＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:284"
+ },
+ {
+  "id": "parts_menu_grip:286",
+  "jp": "ＲｌＭ-４＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:287",
+  "jp": "ＲｌＭ-４＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:286"
+ },
+ {
+  "id": "parts_menu_grip:288",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:289",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:288"
+ },
+ {
+  "id": "parts_menu_grip:290",
+  "jp": "FV-２４B＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:291",
+  "jp": "FV-２４B＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:290"
+ },
+ {
+  "id": "parts_menu_grip:292",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５０２＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:293",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５０２＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:292"
+ },
+ {
+  "id": "parts_menu_grip:294",
+  "jp": "ＣＥＭＥＴＥＲY-１０＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:295",
+  "jp": "ＣＥＭＥＴＥＲY-１０＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:294"
+ },
+ {
+  "id": "parts_menu_grip:296",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　ＳＰ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:297",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　ＳＰ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:296"
+ },
+ {
+  "id": "parts_menu_grip:298",
+  "jp": "ＰＡＰ-６６＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:299",
+  "jp": "ＰＡＰ-６６＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:298"
+ },
+ {
+  "id": "parts_menu_grip:300",
+  "jp": "ＣｌＲＣＵＬＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:301",
+  "jp": "ＣｌＲＣＵＬＡＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:300"
+ },
+ {
+  "id": "parts_menu_grip:302",
+  "jp": "ＧＲＡVＥ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:303",
+  "jp": "ＧＲＡVＥ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:302"
+ },
+ {
+  "id": "parts_menu_grip:304",
+  "jp": "ＧＲＡVＥ　Ｓ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:305",
+  "jp": "ＧＲＡVＥ　Ｓ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:304"
+ },
+ {
+  "id": "parts_menu_grip:306",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７０２＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:307",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７０２＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:306"
+ },
+ {
+  "id": "parts_menu_grip:308",
+  "jp": "ＲＡＰＴＯＲ　FX＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:309",
+  "jp": "ＲＡＰＴＯＲ　FX＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:308"
+ },
+ {
+  "id": "parts_menu_grip:310",
+  "jp": "ＡＮＡＣＯＮDＡ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:311",
+  "jp": "ＡＮＡＣＯＮDＡ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:310"
+ },
+ {
+  "id": "parts_menu_grip:312",
+  "jp": "ＨＥXＡFｌＲＥ-ＭkⅡ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:313",
+  "jp": "ＨＥXＡFｌＲＥ-ＭkⅡ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:312"
+ },
+ {
+  "id": "parts_menu_grip:314",
+  "jp": "ＴＨＵＮDＥＲ　BＯＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:315",
+  "jp": "ＴＨＵＮDＥＲ　BＯＬＴ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:314"
+ },
+ {
+  "id": "parts_menu_grip:316",
+  "jp": "ＳＮＯW︀　ＭＡＮ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:317",
+  "jp": "ＳＮＯW︀　ＭＡＮ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:316"
+ },
+ {
+  "id": "parts_menu_grip:318",
+  "jp": "ＨＯＴ　DＯＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:319",
+  "jp": "ＨＯＴ　DＯＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:318"
+ },
+ {
+  "id": "parts_menu_grip:320",
+  "jp": "BＡＮｌＳＨ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:321",
+  "jp": "BＡＮｌＳＨ　Ⅱ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:320"
+ },
+ {
+  "id": "parts_menu_grip:322",
+  "jp": "BＥ-１１＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:323",
+  "jp": "BＥ-１１＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:322"
+ },
+ {
+  "id": "parts_menu_grip:324",
+  "jp": "ＣＡＴＳＲＡY　XX＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:325",
+  "jp": "ＣＡＴＳＲＡY　XX＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:324"
+ },
+ {
+  "id": "parts_menu_grip:326",
+  "jp": "ＧＬＯW︀ＴＵＳK-ＳＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:327",
+  "jp": "ＧＬＯW︀ＴＵＳK-ＳＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:326"
+ },
+ {
+  "id": "parts_menu_grip:328",
+  "jp": "FｌＲＥ　BｌＲD＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:329",
+  "jp": "FｌＲＥ　BｌＲD＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:328"
+ },
+ {
+  "id": "parts_menu_grip:330",
+  "jp": "ｌBｌＳ　Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:331",
+  "jp": "ｌBｌＳ　Ⅲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:330"
+ },
+ {
+  "id": "parts_menu_grip:332",
+  "jp": "W︀ｌＮＥＥ-ＲＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:333",
+  "jp": "W︀ｌＮＥＥ-ＲＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:332"
+ },
+ {
+  "id": "parts_menu_grip:334",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ　ＳZ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:335",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ　ＳZ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:334"
+ },
+ {
+  "id": "parts_menu_grip:336",
+  "jp": "ＡＲＴＡＳＳＡＵＴDＯＵ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:337",
+  "jp": "ＡＲＴＡＳＳＡＵＴDＯＵ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:336"
+ },
+ {
+  "id": "parts_menu_grip:338",
+  "jp": "Ｓmoke＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:339",
+  "jp": "Ｃhaff＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:340",
+  "jp": "Fｌ︀ash＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:341",
+  "jp": "Ａcid　Bomb＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:342",
+  "jp": "DＥFＥＮＣＥ　ＣＡＮＮＯＮ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:343",
+  "jp": "ＬＯＮＧ　FＯＲＣＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:344",
+  "jp": "ＭＯＳＴＲＯ　１０＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:345",
+  "jp": "ＭＯＳＴＲＯ　１０＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:344"
+ },
+ {
+  "id": "parts_menu_grip:346",
+  "jp": "ZｌＥＧＥ　Ｐ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:347",
+  "jp": "ZｌＥＧＥ　Ｐ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:346"
+ },
+ {
+  "id": "parts_menu_grip:348",
+  "jp": "ＰＳＧ-５＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:349",
+  "jp": "ＰＳＧ-５＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:348"
+ },
+ {
+  "id": "parts_menu_grip:350",
+  "jp": "JＯKＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:351",
+  "jp": "JＯKＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:350"
+ },
+ {
+  "id": "parts_menu_grip:352",
+  "jp": "ＨＥXＡ　Ｇ３＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:353",
+  "jp": "ＨＥXＡ　Ｇ３＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:352"
+ },
+ {
+  "id": "parts_menu_grip:354",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　Ｇ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:355",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　Ｇ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:354"
+ },
+ {
+  "id": "parts_menu_grip:356",
+  "jp": "W︀ｌＮＥＥ　ＰＬＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:357",
+  "jp": "W︀ｌＮＥＥ　ＰＬＵＳ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:356"
+ },
+ {
+  "id": "parts_menu_grip:358",
+  "jp": "ＲＯＣK　JＡＣK＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:359",
+  "jp": "ＲＯＣK　JＡＣK＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:358"
+ },
+ {
+  "id": "parts_menu_grip:360",
+  "jp": "ＣＯVＥＴ　V３００＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:361",
+  "jp": "ＣＯVＥＴ　V３００＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:360"
+ },
+ {
+  "id": "parts_menu_grip:362",
+  "jp": "ＣＲＵＳＡDＥＲ　ＲＯD＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:363",
+  "jp": "ＣＲＵＳＡDＥＲ　ＲＯD＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:362"
+ },
+ {
+  "id": "parts_menu_grip:364",
+  "jp": "ＣＬｌＮＴＯＮ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:365",
+  "jp": "BＡＮYＡＮ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:366",
+  "jp": "ｌＮＮＯVＡ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:367",
+  "jp": "ＳＥＡKｌＮＧ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:368",
+  "jp": "ＧＡVＥＬ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:369",
+  "jp": "ＧｌＧＡＳ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:370",
+  "jp": "ＰＲＯＴＯＴYＰＥ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:371",
+  "jp": "BＵＲＥＮ　FＴ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:372",
+  "jp": "Ｔ.Ｃ.K.Ａ　ＣＮ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:373",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:374",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:375",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:376",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:377",
+  "jp": "D-ＮＡｌＬ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:378",
+  "jp": "D-ＮＡｌＬ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:377"
+ },
+ {
+  "id": "parts_menu_grip:379",
+  "jp": "ｌＲＯＮ　ＬＵＭＰ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:380",
+  "jp": "ｌＲＯＮ　ＬＵＭＰ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:379"
+ },
+ {
+  "id": "parts_menu_grip:381",
+  "jp": "ＨＥＡVY　ＰｌＬＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:382",
+  "jp": "ＨＥＡVY　ＰｌＬＥ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:381"
+ },
+ {
+  "id": "parts_menu_grip:383",
+  "jp": "B-ＴＵＳK＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:384",
+  "jp": "B-ＴＵＳK＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:383"
+ },
+ {
+  "id": "parts_menu_grip:385",
+  "jp": "K-ＳＡBＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:386",
+  "jp": "K-ＳＡBＥＲ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:385"
+ },
+ {
+  "id": "parts_menu_grip:387",
+  "jp": "KＡＧｌＲＯｌ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:388",
+  "jp": "KＡＧｌＲＯｌ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:387"
+ },
+ {
+  "id": "parts_menu_grip:389",
+  "jp": "DＥＳＴＲＯYＥＲＳ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:390",
+  "jp": "DＥＳＴＲＯYＥＲＳ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:389"
+ },
+ {
+  "id": "parts_menu_grip:391",
+  "jp": "F-X　︀ｌＭＰＥＲｌＡＬ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:392",
+  "jp": "F-X　︀ｌＭＰＥＲｌＡＬ＋１",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:391"
+ },
+ {
+  "id": "parts_menu_grip:393",
+  "jp": "ＴYＰＥ３０１XＭ　ＣＮ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:394",
+  "jp": "ＴYＰＥ３０１XＭ　ＳＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:395",
+  "jp": "ＴYＰＥ３０１ＲＳ　ＭＧ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:396",
+  "jp": "ＴYＰＥ３０１XＮ　ＣＮ＋１",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:397",
+  "jp": "F-１　ＴＯＮFＡ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:398",
+  "jp": "F-１　ＴＯＮFＡ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:397"
+ },
+ {
+  "id": "parts_menu_grip:399",
+  "jp": "F-３　ＨＡＮD　ＲＯD＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:400",
+  "jp": "F-３　ＨＡＮD　ＲＯD＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:399"
+ },
+ {
+  "id": "parts_menu_grip:401",
+  "jp": "ＳｌＥＧＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:402",
+  "jp": "ＳｌＥＧＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:401"
+ },
+ {
+  "id": "parts_menu_grip:403",
+  "jp": "ＥＭＰｌＲＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:404",
+  "jp": "ＥＭＰｌＲＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:403"
+ },
+ {
+  "id": "parts_menu_grip:405",
+  "jp": "ＬＥＯＳＯＣｌＡＬ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:406",
+  "jp": "ＬＥＯＳＯＣｌＡＬ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:405"
+ },
+ {
+  "id": "parts_menu_grip:407",
+  "jp": "ｌBｌＳ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:408",
+  "jp": "ｌBｌＳ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:407"
+ },
+ {
+  "id": "parts_menu_grip:409",
+  "jp": "DＡＲK　ＨＯＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:410",
+  "jp": "DＡＲK　ＨＯＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:409"
+ },
+ {
+  "id": "parts_menu_grip:411",
+  "jp": "ＬＥＯ　ＳＴＡＮ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:412",
+  "jp": "ＬＥＯ　ＳＴＡＮ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:411"
+ },
+ {
+  "id": "parts_menu_grip:413",
+  "jp": "W︀ｌＮＥＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:414",
+  "jp": "W︀ｌＮＥＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:413"
+ },
+ {
+  "id": "parts_menu_grip:415",
+  "jp": "BＯＡ-３６＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:416",
+  "jp": "BＯＡ-３６＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:415"
+ },
+ {
+  "id": "parts_menu_grip:417",
+  "jp": "ＲｌＭ-３＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:418",
+  "jp": "ＲｌＭ-３＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:417"
+ },
+ {
+  "id": "parts_menu_grip:419",
+  "jp": "ＭＯＳＴＲＯ-２４＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:420",
+  "jp": "ＭＯＳＴＲＯ-２４＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:419"
+ },
+ {
+  "id": "parts_menu_grip:421",
+  "jp": "FV-２４＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:422",
+  "jp": "FV-２４＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:421"
+ },
+ {
+  "id": "parts_menu_grip:423",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:424",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:423"
+ },
+ {
+  "id": "parts_menu_grip:425",
+  "jp": "ZｌＥＧＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:426",
+  "jp": "ZｌＥＧＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:425"
+ },
+ {
+  "id": "parts_menu_grip:427",
+  "jp": "ＣＥＭＥＴＥＲY＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:428",
+  "jp": "ＣＥＭＥＴＥＲY＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:427"
+ },
+ {
+  "id": "parts_menu_grip:429",
+  "jp": "ＡＲＴＡＳＳＡＵＴ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:430",
+  "jp": "ＡＲＴＡＳＳＡＵＴ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:429"
+ },
+ {
+  "id": "parts_menu_grip:431",
+  "jp": "ＰＡＰ-５５＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:432",
+  "jp": "ＰＡＰ-５５＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:431"
+ },
+ {
+  "id": "parts_menu_grip:433",
+  "jp": "ZｌＥＧＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:434",
+  "jp": "ZｌＥＧＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:433"
+ },
+ {
+  "id": "parts_menu_grip:435",
+  "jp": "ＧＡＬＥ　ＳＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:436",
+  "jp": "ＧＡＬＥ　ＳＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:435"
+ },
+ {
+  "id": "parts_menu_grip:437",
+  "jp": "ＧＲＡVＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:438",
+  "jp": "ＧＲＡVＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:437"
+ },
+ {
+  "id": "parts_menu_grip:439",
+  "jp": "ＧＲＡVＥ　Ｓ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:440",
+  "jp": "ＧＲＡVＥ　Ｓ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:439"
+ },
+ {
+  "id": "parts_menu_grip:441",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:442",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:441"
+ },
+ {
+  "id": "parts_menu_grip:443",
+  "jp": "ＲＡＰＴＯＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:444",
+  "jp": "ＲＡＰＴＯＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:443"
+ },
+ {
+  "id": "parts_menu_grip:445",
+  "jp": "ＣＯＮＧＲＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:446",
+  "jp": "ＣＯＮＧＲＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:445"
+ },
+ {
+  "id": "parts_menu_grip:447",
+  "jp": "ＨＥXＡFｌＲＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:448",
+  "jp": "ＨＥXＡFｌＲＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:447"
+ },
+ {
+  "id": "parts_menu_grip:449",
+  "jp": "ＳＭＡＳＨＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:450",
+  "jp": "ＳＭＡＳＨＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:449"
+ },
+ {
+  "id": "parts_menu_grip:451",
+  "jp": "FＬＡＭＥ　FＯX＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:452",
+  "jp": "FＬＡＭＥ　FＯX＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:451"
+ },
+ {
+  "id": "parts_menu_grip:453",
+  "jp": "ＮＡｌＬ　FｌＲＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:454",
+  "jp": "ＮＡｌＬ　FｌＲＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:453"
+ },
+ {
+  "id": "parts_menu_grip:455",
+  "jp": "BＡＮｌＳＨ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:456",
+  "jp": "BＡＮｌＳＨ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:455"
+ },
+ {
+  "id": "parts_menu_grip:457",
+  "jp": "ＧＮＡＵＴZ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:458",
+  "jp": "ＧＮＡＵＴZ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:457"
+ },
+ {
+  "id": "parts_menu_grip:459",
+  "jp": "ＣＡＴＳＲＡY　ＳＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:460",
+  "jp": "ＣＡＴＳＲＡY　ＳＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:459"
+ },
+ {
+  "id": "parts_menu_grip:461",
+  "jp": "ＧＬＯW︀ＴＵＳK＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:462",
+  "jp": "ＧＬＯW︀ＴＵＳK＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:461"
+ },
+ {
+  "id": "parts_menu_grip:463",
+  "jp": "F-２　ＴＯＮFＡ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:464",
+  "jp": "F-２　ＴＯＮFＡ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:463"
+ },
+ {
+  "id": "parts_menu_grip:465",
+  "jp": "F-４　ＨＡＮD　ＲＯD＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:466",
+  "jp": "F-４　ＨＡＮD　ＲＯD＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:465"
+ },
+ {
+  "id": "parts_menu_grip:467",
+  "jp": "ＵＲＡＮｌＯ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:468",
+  "jp": "ＵＲＡＮｌＯ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:467"
+ },
+ {
+  "id": "parts_menu_grip:469",
+  "jp": "ＣＯBＲＡ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:470",
+  "jp": "ＣＯBＲＡ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:469"
+ },
+ {
+  "id": "parts_menu_grip:471",
+  "jp": "ＧＲＥY　ＥYＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:472",
+  "jp": "ＧＲＥY　ＥYＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:471"
+ },
+ {
+  "id": "parts_menu_grip:473",
+  "jp": "ｌBｌＳ　Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:474",
+  "jp": "ｌBｌＳ　Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:473"
+ },
+ {
+  "id": "parts_menu_grip:475",
+  "jp": "BＬＡＣK　ＳＴＡＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:476",
+  "jp": "BＬＡＣK　ＳＴＡＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:475"
+ },
+ {
+  "id": "parts_menu_grip:477",
+  "jp": "ＬＥＯ　ＳＴＡＮ　B＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:478",
+  "jp": "ＬＥＯ　ＳＴＡＮ　B＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:477"
+ },
+ {
+  "id": "parts_menu_grip:479",
+  "jp": "ＳＬＡB＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:480",
+  "jp": "ＳＬＡB＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:479"
+ },
+ {
+  "id": "parts_menu_grip:481",
+  "jp": "BＯＡ-４０＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:482",
+  "jp": "BＯＡ-４０＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:481"
+ },
+ {
+  "id": "parts_menu_grip:483",
+  "jp": "ＲｌＭ-４＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:484",
+  "jp": "ＲｌＭ-４＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:483"
+ },
+ {
+  "id": "parts_menu_grip:485",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:486",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:485"
+ },
+ {
+  "id": "parts_menu_grip:487",
+  "jp": "FV-２４B＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:488",
+  "jp": "FV-２４B＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:487"
+ },
+ {
+  "id": "parts_menu_grip:489",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５０２＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:490",
+  "jp": "ｌＧＵＣＨｌ　Ｔ５０２＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:489"
+ },
+ {
+  "id": "parts_menu_grip:491",
+  "jp": "ＣＥＭＥＴＥＲY-１０＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:492",
+  "jp": "ＣＥＭＥＴＥＲY-１０＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:491"
+ },
+ {
+  "id": "parts_menu_grip:493",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　ＳＰ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:494",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　ＳＰ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:493"
+ },
+ {
+  "id": "parts_menu_grip:495",
+  "jp": "ＰＡＰ-６６＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:496",
+  "jp": "ＰＡＰ-６６＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:495"
+ },
+ {
+  "id": "parts_menu_grip:497",
+  "jp": "ＣｌＲＣＵＬＡＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:498",
+  "jp": "ＣｌＲＣＵＬＡＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:497"
+ },
+ {
+  "id": "parts_menu_grip:499",
+  "jp": "ＧＲＡVＥ　Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:500",
+  "jp": "ＧＲＡVＥ　Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:499"
+ },
+ {
+  "id": "parts_menu_grip:501",
+  "jp": "ＧＲＡVＥ　Ｓ　Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:502",
+  "jp": "ＧＲＡVＥ　Ｓ　Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:501"
+ },
+ {
+  "id": "parts_menu_grip:503",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７０２＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:504",
+  "jp": "ｌＧＵＣＨｌ　Ｔ７０２＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:503"
+ },
+ {
+  "id": "parts_menu_grip:505",
+  "jp": "ＲＡＰＴＯＲ　FX＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:506",
+  "jp": "ＲＡＰＴＯＲ　FX＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:505"
+ },
+ {
+  "id": "parts_menu_grip:507",
+  "jp": "ＡＮＡＣＯＮDＡ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:508",
+  "jp": "ＡＮＡＣＯＮDＡ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:507"
+ },
+ {
+  "id": "parts_menu_grip:509",
+  "jp": "ＨＥXＡFｌＲＥ-ＭkⅡ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:510",
+  "jp": "ＨＥXＡFｌＲＥ-ＭkⅡ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:509"
+ },
+ {
+  "id": "parts_menu_grip:511",
+  "jp": "ＴＨＵＮDＥＲ　BＯＬＴ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:512",
+  "jp": "ＴＨＵＮDＥＲ　BＯＬＴ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:511"
+ },
+ {
+  "id": "parts_menu_grip:513",
+  "jp": "ＳＮＯW︀　ＭＡＮ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:514",
+  "jp": "ＳＮＯW︀　ＭＡＮ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:513"
+ },
+ {
+  "id": "parts_menu_grip:515",
+  "jp": "ＨＯＴ　DＯＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:516",
+  "jp": "ＨＯＴ　DＯＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:515"
+ },
+ {
+  "id": "parts_menu_grip:517",
+  "jp": "BＡＮｌＳＨ　Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:518",
+  "jp": "BＡＮｌＳＨ　Ⅱ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:517"
+ },
+ {
+  "id": "parts_menu_grip:519",
+  "jp": "BＥ-１１＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:520",
+  "jp": "BＥ-１１＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:519"
+ },
+ {
+  "id": "parts_menu_grip:521",
+  "jp": "ＣＡＴＳＲＡY　XX＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:522",
+  "jp": "ＣＡＴＳＲＡY　XX＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:521"
+ },
+ {
+  "id": "parts_menu_grip:523",
+  "jp": "ＧＬＯW︀ＴＵＳK-ＳＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:524",
+  "jp": "ＧＬＯW︀ＴＵＳK-ＳＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:523"
+ },
+ {
+  "id": "parts_menu_grip:525",
+  "jp": "FｌＲＥ　BｌＲD＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:526",
+  "jp": "FｌＲＥ　BｌＲD＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:525"
+ },
+ {
+  "id": "parts_menu_grip:527",
+  "jp": "ｌBｌＳ　Ⅲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:528",
+  "jp": "ｌBｌＳ　Ⅲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:527"
+ },
+ {
+  "id": "parts_menu_grip:529",
+  "jp": "W︀ｌＮＥＥ-ＲＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:530",
+  "jp": "W︀ｌＮＥＥ-ＲＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:529"
+ },
+ {
+  "id": "parts_menu_grip:531",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ　ＳZ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:532",
+  "jp": "ＭＯＳＴＲＯ　Ⅲ　ＳZ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:531"
+ },
+ {
+  "id": "parts_menu_grip:533",
+  "jp": "ＡＲＴＡＳＳＡＵＴDＯＵ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:534",
+  "jp": "ＡＲＴＡＳＳＡＵＴDＯＵ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:533"
+ },
+ {
+  "id": "parts_menu_grip:535",
+  "jp": "Ｓmoke＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:536",
+  "jp": "Ｃhaff＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:537",
+  "jp": "Fｌ︀ash＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:538",
+  "jp": "Ａcid　Bomb＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:539",
+  "jp": "DＥFＥＮＣＥ　ＣＡＮＮＯＮ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:540",
+  "jp": "ＬＯＮＧ　FＯＲＣＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:541",
+  "jp": "ＭＯＳＴＲＯ　１０＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:542",
+  "jp": "ＭＯＳＴＲＯ　１０＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:541"
+ },
+ {
+  "id": "parts_menu_grip:543",
+  "jp": "ZｌＥＧＥ　Ｐ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:544",
+  "jp": "ZｌＥＧＥ　Ｐ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:543"
+ },
+ {
+  "id": "parts_menu_grip:545",
+  "jp": "ＰＳＧ-５＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:546",
+  "jp": "ＰＳＧ-５＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:545"
+ },
+ {
+  "id": "parts_menu_grip:547",
+  "jp": "JＯKＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:548",
+  "jp": "JＯKＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:547"
+ },
+ {
+  "id": "parts_menu_grip:549",
+  "jp": "ＨＥXＡ　Ｇ３＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:550",
+  "jp": "ＨＥXＡ　Ｇ３＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:549"
+ },
+ {
+  "id": "parts_menu_grip:551",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　Ｇ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:552",
+  "jp": "ＡＲＴＡＳＳＡＵＴ　Ｇ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:551"
+ },
+ {
+  "id": "parts_menu_grip:553",
+  "jp": "W︀ｌＮＥＥ　ＰＬＵＳ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:554",
+  "jp": "W︀ｌＮＥＥ　ＰＬＵＳ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:553"
+ },
+ {
+  "id": "parts_menu_grip:555",
+  "jp": "ＲＯＣK　JＡＣK＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:556",
+  "jp": "ＲＯＣK　JＡＣK＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:555"
+ },
+ {
+  "id": "parts_menu_grip:557",
+  "jp": "ＣＯVＥＴ　V３００＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:558",
+  "jp": "ＣＯVＥＴ　V３００＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:557"
+ },
+ {
+  "id": "parts_menu_grip:559",
+  "jp": "ＣＲＵＳＡDＥＲ　ＲＯD＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:560",
+  "jp": "ＣＲＵＳＡDＥＲ　ＲＯD＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:559"
+ },
+ {
+  "id": "parts_menu_grip:561",
+  "jp": "ＣＬｌＮＴＯＮ　ＭＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:562",
+  "jp": "BＡＮYＡＮ　ＭＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:563",
+  "jp": "ｌＮＮＯVＡ　ＭＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:564",
+  "jp": "ＳＥＡKｌＮＧ　ＭＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:565",
+  "jp": "ＧＡVＥＬ　ＭＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:566",
+  "jp": "ＧｌＧＡＳ　ＭＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:567",
+  "jp": "ＰＲＯＴＯＴYＰＥ　ＭＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:568",
+  "jp": "BＵＲＥＮ　FＴ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:569",
+  "jp": "Ｔ.Ｃ.K.Ａ　ＣＮ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:570",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:571",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:572",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:573",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:175"
+ },
+ {
+  "id": "parts_menu_grip:574",
+  "jp": "D-ＮＡｌＬ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:575",
+  "jp": "D-ＮＡｌＬ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:574"
+ },
+ {
+  "id": "parts_menu_grip:576",
+  "jp": "ｌＲＯＮ　ＬＵＭＰ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:577",
+  "jp": "ｌＲＯＮ　ＬＵＭＰ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:576"
+ },
+ {
+  "id": "parts_menu_grip:578",
+  "jp": "ＨＥＡVY　ＰｌＬＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:579",
+  "jp": "ＨＥＡVY　ＰｌＬＥ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:578"
+ },
+ {
+  "id": "parts_menu_grip:580",
+  "jp": "B-ＴＵＳK＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:581",
+  "jp": "B-ＴＵＳK＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:580"
+ },
+ {
+  "id": "parts_menu_grip:582",
+  "jp": "K-ＳＡBＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:583",
+  "jp": "K-ＳＡBＥＲ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:582"
+ },
+ {
+  "id": "parts_menu_grip:584",
+  "jp": "KＡＧｌＲＯｌ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:585",
+  "jp": "KＡＧｌＲＯｌ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:584"
+ },
+ {
+  "id": "parts_menu_grip:586",
+  "jp": "DＥＳＴＲＯYＥＲＳ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:587",
+  "jp": "DＥＳＴＲＯYＥＲＳ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:586"
+ },
+ {
+  "id": "parts_menu_grip:588",
+  "jp": "F-X　︀ｌＭＰＥＲｌＡＬ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:589",
+  "jp": "F-X　︀ｌＭＰＥＲｌＡＬ＋２",
+  "en": "",
+  "box": "parts_menu_grip",
+  "dup": "parts_menu_grip:588"
+ },
+ {
+  "id": "parts_menu_grip:590",
+  "jp": "ＴYＰＥ３０１XＭ　ＣＮ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:591",
+  "jp": "ＴYＰＥ３０１XＭ　ＳＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:592",
+  "jp": "ＴYＰＥ３０１ＲＳ　ＭＧ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ },
+ {
+  "id": "parts_menu_grip:593",
+  "jp": "ＴYＰＥ３０１XＮ　ＣＮ＋２",
+  "en": "",
+  "box": "parts_menu_grip"
+ }
+]

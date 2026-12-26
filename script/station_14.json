@@ -1,0 +1,843 @@
+[
+ {
+  "id": "station_14:000",
+  "jp": "マシンガン派",
+  "en": "",
+  "box": "station",
+  "dup": "station_12:000"
+ },
+ {
+  "id": "station_14:001",
+  "jp": "ショットガン派",
+  "en": "",
+  "box": "station",
+  "dup": "station_12:001"
+ },
+ {
+  "id": "station_14:002",
+  "jp": "特に無い",
+  "en": "",
+  "box": "station",
+  "dup": "station_12:002"
+ },
+ {
+  "id": "station_14:003",
+  "jp": "レイン：[n]隊長。[n]どうかしました？",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_12:003"
+ },
+ {
+  "id": "station_14:004",
+  "jp": "[name]：[n]レイン、[n]我が隊のWAPの構成をどう思う？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:004"
+ },
+ {
+  "id": "station_14:005",
+  "jp": "レイン：[n]隊長と私のアサルトが2機、[n]チャンプのストライカーが1機、[n]オッドアイのランチャーが1機ですね。[n]さらにガンナーのグレイが加わり、[n]部隊として死角がなくなりましたね。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン"
+ },
+ {
+  "id": "station_14:006",
+  "jp": "チャンプ：[n]ちょっと待ってくれ！[n]ストライカーも追加してくれ！[n]どう考えても俺1機じゃ足りないだろ！",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:006"
+ },
+ {
+  "id": "station_14:007",
+  "jp": "レイン：[n]ストライカーの戦力は認めるわ。[n]でも、今の構成がベストだと思うけど。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_12:007"
+ },
+ {
+  "id": "station_14:008",
+  "jp": "チャンプ：[n]ストライカーをいっぱい集めて、[n]集団でぶん殴っちまえばそれこそ最強だぜ！",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:008"
+ },
+ {
+  "id": "station_14:009",
+  "jp": "オッドアイ：[n]…チャンプって脳も筋肉…？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:009"
+ },
+ {
+  "id": "station_14:010",
+  "jp": "レイン：[n]…ストライカーの集団とか、[n]そんな尖った構成だと臨機応変に[n]対応できないわ。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_12:010"
+ },
+ {
+  "id": "station_14:011",
+  "jp": "オッドアイ：[n]レインさん、あんまり脳筋男と[n]正面からぶつかると疲れますよ？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:011"
+ },
+ {
+  "id": "station_14:012",
+  "jp": "チャンプ：[n]脳筋男…！",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:012"
+ },
+ {
+  "id": "station_14:013",
+  "jp": "[name]：[n]レインの言うように、[n]ストライカーは1機で十分だ。[n]それよりグレイの遠距離攻撃に[n]期待したいところだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:013"
+ },
+ {
+  "id": "station_14:014",
+  "jp": "チャンプ：[n]なっ！隊長まで！！",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "station_14:015",
+  "jp": "レイン：[n]グレイに期待したいですね。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_12:015"
+ },
+ {
+  "id": "station_14:016",
+  "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_05:008"
+ },
+ {
+  "id": "station_14:017",
+  "jp": "オッドアイ：[n]あ、隊長。[n]新しいWAPパーツ入荷してましたよ？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:017"
+ },
+ {
+  "id": "station_14:018",
+  "jp": "[name]：[n]そうか。[n]後で格納庫を確認する。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:018"
+ },
+ {
+  "id": "station_14:019",
+  "jp": "オッドアイ：[n]そう言えば隊長、[n]ショットガン派ですか？[n]マシンガン派ですか？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:019"
+ },
+ {
+  "id": "station_14:020",
+  "jp": "[name]：[n]武器に派閥があるのか…。[n]そうだな、どちらかと言うと…。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:020"
+ },
+ {
+  "id": "station_14:021",
+  "jp": "オッドアイ：[n]おぉ、やっぱりマシンガンですよね！[n]私もマシンガン好きです。[n]リズミカルに薬莢の飛ぶ姿とか[n]カッコイイです！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:021"
+ },
+ {
+  "id": "station_14:022",
+  "jp": "[name]：[n]カッコは別としても、[n]やはり実戦では信頼感がある。[n]慣れれば指きりで狙撃も可能だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:022"
+ },
+ {
+  "id": "station_14:023",
+  "jp": "オッドアイ：[n]良いですよねぇ、マシンガン。[n]射撃が下手でも連射しまくれば[n]当てちゃえます！[n]あ、そういえば新しいマシンガンも[n]入荷してましたね、私も買っておきます！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:023"
+ },
+ {
+  "id": "station_14:024",
+  "jp": "オッドアイ：[n]良いですよねぇ、マシンガン。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:024"
+ },
+ {
+  "id": "station_14:025",
+  "jp": "オッドアイ：[n]へぇ、ショットガンですか…[n]渋いですねぇ。[n]んー。[n]確かに爽快ですよね。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:025"
+ },
+ {
+  "id": "station_14:026",
+  "jp": "[name]：[n]散弾というのは、敵と出会い頭に[n]サイティングの時間を短縮でき、[n]近接ではストッピングパワーの方が[n]重要視される。[n]特にWAPパーツを削るのに最適だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:026"
+ },
+ {
+  "id": "station_14:027",
+  "jp": "オッドアイ：[n]へぇ、そんな使い方するんですね。[n]あ、そういえば、ショットガンも[n]入荷してましたね。[n]私も買ってみます！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:027"
+ },
+ {
+  "id": "station_14:028",
+  "jp": "オッドアイ：[n]ショットガンかぁ。[n]私も買ってみます！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:028"
+ },
+ {
+  "id": "station_14:029",
+  "jp": "[name]：[n]これと言って、特には無いな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:029"
+ },
+ {
+  "id": "station_14:030",
+  "jp": "オッドアイ：[n]えぇ…無いんですか？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:030"
+ },
+ {
+  "id": "station_14:031",
+  "jp": "[name]：[n]と言うより、どのような状況でも、[n]使うツールには対応していきたいと[n]心がけている。[n]全ての火器の扱いに慣れるよう[n]トレーニングをした方が良いだろう。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:031"
+ },
+ {
+  "id": "station_14:032",
+  "jp": "オッドアイ：[n]ツール！[n]武器をツールって言うんですか！？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:032"
+ },
+ {
+  "id": "station_14:033",
+  "jp": "[name]：[n]ああ。[n]ツールだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:033"
+ },
+ {
+  "id": "station_14:034",
+  "jp": "オッドアイ：[n]ツールかぁ。[n]…最近触ってないなぁ。[n]あ、PC調子悪かったんだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:034"
+ },
+ {
+  "id": "station_14:035",
+  "jp": "[name]：[n]何の話だ…？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:035"
+ },
+ {
+  "id": "station_14:036",
+  "jp": "オッドアイ：[n]あ、いえ。[n]なんでもないです。[n]あ、そんな事より、ふれいむすろうわー？[n]火炎放射器？[n]なんか物騒な武器が入荷してましたね。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:036"
+ },
+ {
+  "id": "station_14:037",
+  "jp": "オッドアイ：[n]火炎放射器かぁ。[n]買ってみようかな…。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:037"
+ },
+ {
+  "id": "station_14:038",
+  "jp": "オッドアイ：[n]あ、隊長。[n]新しいWAPパーツ買いました？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:038"
+ },
+ {
+  "id": "station_14:039",
+  "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_05:047"
+ },
+ {
+  "id": "station_14:040",
+  "jp": "チャンプ：[n]たまには隊長も[n]筋力トレーニングをした方が良いぜ？",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:040"
+ },
+ {
+  "id": "station_14:041",
+  "jp": "[name]：[n]確かに最近トレーニングをしてないな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:041"
+ },
+ {
+  "id": "station_14:042",
+  "jp": "チャンプ：[n]それは丁度良い。[n]たまには―緒にどうだ？[n]体がなまると、ろくな事無ぇしな。[n]俺なんか現役を引退しても、[n]トレーニングをサボると[n]翌朝だるくてだるくて。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:042"
+ },
+ {
+  "id": "station_14:043",
+  "jp": "[name]：[n]チャンプは、[n]何かスポーツをやっていたようだな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_14:044",
+  "jp": "チャンプ：[n]え？た、隊長…[n]本気で俺を知らないのか…。[n]チャンプっていう俺の[n]コードネームの意味も？",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:044"
+ },
+ {
+  "id": "station_14:045",
+  "jp": "[name]：[n]何かのチャンピオンなんだろうとは[n]薄々思っていたが。[n]すまんな、世俗には疎いもので…。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:045"
+ },
+ {
+  "id": "station_14:046",
+  "jp": "チャンプ：[n]あ、いや、気にしないでくれ！[n]ははは！[n]傭兵の過去なんかどうでも良いんだ！[n]…んじゃ、ロードワークに行って来るぜ！！",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:046"
+ },
+ {
+  "id": "station_14:047",
+  "jp": "オッドアイ：[n]隊長。チャンプに何か言いました？[n]なんかどんよりしてましたけど。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:047"
+ },
+ {
+  "id": "station_14:048",
+  "jp": "[name]：[n]いや、特には…。[n]オッドアイ、チャンプが[n]何のチャンピオンなのか知っているか？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:048"
+ },
+ {
+  "id": "station_14:049",
+  "jp": "オッドアイ：[n]あ、その話ですか。[n]私も知らなかったんですが、[n]ネットで調べたら、プロレスかなんかの[n]有名人だったみたいですよ？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:049"
+ },
+ {
+  "id": "station_14:050",
+  "jp": "レイン：[n]あら、チャンプの話し？[n]オッドアイ…[n]それプロレスじゃ無いわよ…。[n]チャンプは立ち技総合格闘技の[n]3年連続の覇者で、かなり人気があった[n]選手ね。[n]私も知ってたくらいだし。[n]基地では彼のプロフィールを見て[n]みんな騒いでいたわよ。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン"
+ },
+ {
+  "id": "station_14:051",
+  "jp": "[name]：[n]なるほど…。[n]私はここ数年、TV︀も雑誌も、[n]ましてネットも見る習慣が無い。[n]それほどの有名な人物なら、[n]プライドを傷つけた可能性があるな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:051"
+ },
+ {
+  "id": "station_14:052",
+  "jp": "オッドアイ：[n]気にしなくて良いですよ、[n]どうせ3日も経てば忘れちゃいます。[n]あ、そう言えば、私もチャンプですよ？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:052"
+ },
+ {
+  "id": "station_14:053",
+  "jp": "レイン：[n]あら？[n]初耳ね。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_12:053"
+ },
+ {
+  "id": "station_14:054",
+  "jp": "オッドアイ：[n]こう見えて私は、[n]超有名F︀PSの世界ランカーなのです！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:054"
+ },
+ {
+  "id": "station_14:055",
+  "jp": "[name]：[n]有名人の多い部隊のようだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:055"
+ },
+ {
+  "id": "station_14:056",
+  "jp": "レイン：[n]…いえ隊長。[n]私も知りませんでした。[n]恐らくそれはネットでのゲームの話です。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_12:056"
+ },
+ {
+  "id": "station_14:057",
+  "jp": "オッドアイ：[n]えぇ？300万人中のT〇Pですよ…？[n]知らないんですか！[n]ゲームの世界では300万人が[n]私を知ってるんですよ？[n]あ、これですね…[n]チャンプの気持ちが少しわかったかも…。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_12:057"
+ },
+ {
+  "id": "station_14:058",
+  "jp": "[name]：[n]…要するに、[n]分野ごとに価値観はさまざま…と言う事か。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:058"
+ },
+ {
+  "id": "station_14:059",
+  "jp": "レイン：[n]そう言うことみたいですね。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_12:059"
+ },
+ {
+  "id": "station_14:060",
+  "jp": "チャンプ：[n]…んじゃ、[n]ロードワークに行って来るぜ！！",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:060"
+ },
+ {
+  "id": "station_14:061",
+  "jp": "チャンプ：[n]たまには隊長も[n]筋力トレーニングをした方が良いぜ？",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:040"
+ },
+ {
+  "id": "station_14:062",
+  "jp": "チャンプ：[n]出撃か。[n]よし、今日はとことん暴れるぞ！",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_12:062"
+ },
+ {
+  "id": "station_14:063",
+  "jp": "グレイ：[n]傭兵の詰所か。[n]みんなここに居たんですね。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ",
+  "dup": "station_12:063"
+ },
+ {
+  "id": "station_14:064",
+  "jp": "[name]：[n]ああ。[n]任務の合間は、みんなここで[n]息抜きをしている。[n]グレイも利用すると良い。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:064"
+ },
+ {
+  "id": "station_14:065",
+  "jp": "グレイ：[n]そうさせてもらいます。[n]そういえば、チャンプって…[n]あの格闘技の英雄ですよね？",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ",
+  "dup": "station_12:065"
+ },
+ {
+  "id": "station_14:066",
+  "jp": "[name]：[n]グレイはチャンプを知っているのか。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:066"
+ },
+ {
+  "id": "station_14:067",
+  "jp": "グレイ：[n]もちろんです。[n]すごいなぁこんな所で会えるなんて…。[n]それにしても、色んな傭兵が居るんですね。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ",
+  "dup": "station_12:067"
+ },
+ {
+  "id": "station_14:068",
+  "jp": "[name]：[n]軍の施設と言えど、[n]殆どが軍事訓練を受けていない者ばかりだ。[n]軍属では考えられないほど[n]自由な言動も許されているが、[n]実戦を生き抜いている彼らの腕は確かだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:068"
+ },
+ {
+  "id": "station_14:069",
+  "jp": "グレイ：[n]そこが傭兵のすごさですよ。[n]軍の出来ない任務を平然とこなす実力…[n]並じゃないですね。[n]僕も早く馴染まないと。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ",
+  "dup": "station_12:069"
+ },
+ {
+  "id": "station_14:070",
+  "jp": "[name]：[n]そう言うグレイもその―員だ。[n]早くこの空気に慣れた方がいい。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:070"
+ },
+ {
+  "id": "station_14:071",
+  "jp": "グレイ：[n]ですね。[n]了解です。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ",
+  "dup": "station_12:071"
+ },
+ {
+  "id": "station_14:072",
+  "jp": "グレイ：[n]僕も早く馴染まないと。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ",
+  "dup": "station_12:072"
+ },
+ {
+  "id": "station_14:073",
+  "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ",
+  "dup": "station_12:073"
+ },
+ {
+  "id": "station_14:074",
+  "jp": "きさくなピーター：[n]よぉ、[name]。[n]前回のミッションは[n]かなり派手にやらかしたな。[n]まあ、いくらぶっ壊しても整備班総出で[n]直してやるから安心してくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "きさくなピーター"
+ },
+ {
+  "id": "station_14:075",
+  "jp": "太り気味のマット：[n]デルタと共同で[n]ミッションやったんだって？[n]正規軍との作戦だって、[n]普通の傭兵にはなかなかできないってのに、[n]特殊部隊とは…お前らスゴイな。",
+  "en": "",
+  "box": "station",
+  "speaker": "太り気味のマット",
+  "dup": "station_12:075"
+ },
+ {
+  "id": "station_14:076",
+  "jp": "陰気なガブリエル：[n]…昨日も…オッドアイのクランに…[n]…負けた…",
+  "en": "",
+  "box": "station",
+  "speaker": "陰気なガブリエル",
+  "dup": "station_12:076"
+ },
+ {
+  "id": "station_14:077",
+  "jp": "橋の防衛",
+  "en": "",
+  "box": "station",
+  "dup": "station_12:077"
+ },
+ {
+  "id": "station_14:078",
+  "jp": "戦車部隊の排除",
+  "en": "",
+  "box": "station",
+  "dup": "station_12:078"
+ },
+ {
+  "id": "station_14:079",
+  "jp": "橋の防衛を請ける",
+  "en": "",
+  "box": "station"
+ },
+ {
+  "id": "station_14:080",
+  "jp": "別の作戦を聞く",
+  "en": "",
+  "box": "station",
+  "dup": "station_04:049"
+ },
+ {
+  "id": "station_14:081",
+  "jp": "戦車部隊の排除を請ける",
+  "en": "",
+  "box": "station"
+ },
+ {
+  "id": "station_14:082",
+  "jp": "別の作戦を聞く",
+  "en": "",
+  "box": "station",
+  "dup": "station_04:049"
+ },
+ {
+  "id": "station_14:083",
+  "jp": "橋の防衛",
+  "en": "",
+  "box": "station",
+  "dup": "station_12:077"
+ },
+ {
+  "id": "station_14:084",
+  "jp": "戦車部隊の排除",
+  "en": "",
+  "box": "station",
+  "dup": "station_12:078"
+ },
+ {
+  "id": "station_14:085",
+  "jp": "ファルコン：[n]作戦の提示が2件。[n]本部からの依頼だ。[n]橋の修復工事の防衛と、[n]戦車部隊の排除だ。[n]どちらの作戦に参加するか決めてくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_12:085"
+ },
+ {
+  "id": "station_14:086",
+  "jp": "[name]：[n]詳細を聞こう。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:086"
+ },
+ {
+  "id": "station_14:087",
+  "jp": "ファルコン：[n]ふむ。[n]橋の防衛だな。[n]ニューミルガン港と友軍エリアを繋ぐ[n]重要な戦略拠点、リバーズゲートブリッジの[n]補修工事が大幅に遅れている。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "station_14:088",
+  "jp": "[name]：[n]幾度となく敵の襲撃を受けている橋だな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:088"
+ },
+ {
+  "id": "station_14:089",
+  "jp": "ファルコン：[n]その橋の防衛任務だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_12:089"
+ },
+ {
+  "id": "station_14:090",
+  "jp": "[name]：[n]あの橋は構造的に川からの攻撃に弱い。[n]空からの攻撃に対しても警戒が必要だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:090"
+ },
+ {
+  "id": "station_14:091",
+  "jp": "ファルコン：[n]その通りだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_12:091"
+ },
+ {
+  "id": "station_14:092",
+  "jp": "[name]：[n]水上を含む機動性が重視されるな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:092"
+ },
+ {
+  "id": "station_14:093",
+  "jp": "ファルコン：[n]補修資材を積載した友軍の輸送部隊が[n]すでに現地に進行している。[n]その輸送部隊を護衛して欲しい。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_12:093"
+ },
+ {
+  "id": "station_14:094",
+  "jp": "[name]：[n]作戦内容は把握した。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:094"
+ },
+ {
+  "id": "station_14:095",
+  "jp": "[name]：[n]端の防衛任務を請けよう。[n]早速、出撃準備をする。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_14:096",
+  "jp": "ファルコン：[n]ふむ。[n]戦車部隊の排除だな。[n]東ペセタエリアに敵戦車部隊が[n]集結中だ。[n]郊外の平原で、配備が整う前に[n]叩いてもらいたい。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "station_14:097",
+  "jp": "[name]：[n]なるほど、WAPの機動性が[n]十分活かせそうな場所だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:097"
+ },
+ {
+  "id": "station_14:098",
+  "jp": "ファルコン：[n]敵は装甲車輌中心の旧態依然とした[n]部隊だ。[n]ただし、対WAP砲を装備した戦車が[n]複数確認されている。[n]油断はするな。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_12:098"
+ },
+ {
+  "id": "station_14:099",
+  "jp": "[name]：[n]任務は敵の掃討か？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:099"
+ },
+ {
+  "id": "station_14:100",
+  "jp": "ファルコン：[n]そうだ。[n]ただし、目標の後方には[n]予備戦力が控えている。こちらの撤退も考えるならば[n]12ターン程度で仕事を終えなくては[n]ならんだろう。[n]少なくとも、指揮車と厄介な戦車は[n]撃破してもらいたい。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "station_14:101",
+  "jp": "[name]：[n]作戦内容は把握した。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:094"
+ },
+ {
+  "id": "station_14:102",
+  "jp": "[name]：[n]戦車部隊の排除を請けよう。[n]早速、出撃準備をする。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:102"
+ },
+ {
+  "id": "station_14:103",
+  "jp": "ファルコン：[n]決まらないのか？[n]橋の修復工事の防衛と、[n]戦車部隊の排除だ。[n]どちらの作戦に参加するか決めてくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_12:103"
+ },
+ {
+  "id": "station_14:104",
+  "jp": "[name]：[n]端の防衛任務を請けよう。[n]早速、出撃準備をする。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_14:095"
+ },
+ {
+  "id": "station_14:105",
+  "jp": "[name]：[n]戦車部隊の排除を請けよう。[n]早速、出撃準備をする。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_12:102"
+ },
+ {
+  "id": "station_14:106",
+  "jp": "ファルコン：[n]補修資材を積載した友軍の輸送部隊が[n]すでに現地に進行している。[n]その輸送部隊を護衛して欲しい。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_12:093"
+ },
+ {
+  "id": "station_14:107",
+  "jp": "ファルコン：[n]目標の後方には予備戦力が控えている。[n]こちらの撤退も考えるならば[n]12ターン程度で仕事を終えなくては[n]ならんだろう。[n]少なくとも、指揮車と厄介な戦車は[n]撃破してもらいたい。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ }
+]

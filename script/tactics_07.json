@@ -1,0 +1,194 @@
+[
+ {
+  "id": "tactics_07:000",
+  "jp": "[name]：[n]セオリー通り、指揮車を[n]優先して撃破する。[n]続いて輸送車輌を叩く。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_07:001",
+  "jp": "レイン：[n]了解。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン",
+  "dup": "tactics_01:022"
+ },
+ {
+  "id": "tactics_07:002",
+  "jp": "オッドアイ：[n]WAP反応3機！[n]しかし、範囲が狭すぎて個別認識は[n]無理です。[n]どの輸送車輌のコンテナに[n]WAPが格納されているのでしょうか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_07:003",
+  "jp": "チャンプ：[n]めんどくせえ！[n]こうなりゃ、全部叩き潰すだけだ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_07:004",
+  "jp": "[name]：[n]その通りだ。[n]作戦を開始する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_07:005",
+  "jp": "レイン：[n]了解。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン",
+  "dup": "tactics_01:022"
+ },
+ {
+  "id": "tactics_07:006",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_07:007",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_07:008",
+  "jp": "敵士官：[n]敵襲！[n]輸送車輌をやらせるな！[n]WAP隊、出撃準備を急げ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "敵士官"
+ },
+ {
+  "id": "tactics_07:009",
+  "jp": "敵兵：[n]こちらWAP隊、出撃準備完了。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "敵兵"
+ },
+ {
+  "id": "tactics_07:010",
+  "jp": "敵士官：[n]WAP隊出撃！[n]輸送車輌が離脱するまで時間をかせげ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "敵士官"
+ },
+ {
+  "id": "tactics_07:011",
+  "jp": "敵兵：[n]了解、出撃する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "敵兵"
+ },
+ {
+  "id": "tactics_07:012",
+  "jp": "レイン：[n]敵WAP起動しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_07:013",
+  "jp": "[name]：[n]コンテナが残っていたのか。[n]各機、敵WAPの殲滅だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_07:014",
+  "jp": "オッドアイ：[n]了解です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ",
+  "dup": "tactics_04:009"
+ },
+ {
+  "id": "tactics_07:015",
+  "jp": "レイン：[n]WAP反応が消えました！[n]WAPを格納した全ての[n]輸送車輌撃破を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_07:016",
+  "jp": "[name]：[n]続いて残機の掃討に移る。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_07:017",
+  "jp": "レイン：[n]敵部隊完全に沈黙しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_07:018",
+  "jp": "チャンプ：[n]敵WAPはコンテナに[n]入ったままだったから良かったが、[n]今の車輌部隊の動きは良かったな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_07:019",
+  "jp": "オッドアイ：[n]敵も腕を上げてきていますね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_07:020",
+  "jp": "[name]：[n]車輌部隊といえど油断は禁物ということだ。[n]しかし大抵の部隊は、指揮系統を[n]叩いてしまえば烏合の衆と化す。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_07:021",
+  "jp": "オッドアイ：[n]なるほど。[n]戦闘って、パズルみたいですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_07:022",
+  "jp": "[name]：[n]そうかもしれないな。[n]任務完了。[n]これより帰投する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_07:023",
+  "jp": "レイン：[n]隊長、レーダーに機影多数。[n]敵の増援部隊が近づいてきています。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_07:024",
+  "jp": "チャンプ：[n]かなり大規模だな…。[n]俺たちだけじゃ無理だぜ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_07:025",
+  "jp": "[name]：[n]仕方ない、各機撤収だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_07:026",
+  "jp": "オッドアイ：[n]はい。[n]了解です…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ }
+]

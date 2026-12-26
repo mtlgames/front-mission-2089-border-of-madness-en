@@ -1,0 +1,140 @@
+[
+ {
+  "id": "WindowMessageForTest:000",
+  "jp": "項目1",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:001",
+  "jp": "項目2",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:002",
+  "jp": "項目3",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:003",
+  "jp": "項目4",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:004",
+  "jp": "項目5",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:005",
+  "jp": "項目6",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:006",
+  "jp": "項目7",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:007",
+  "jp": "項目8",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:008",
+  "jp": "項目9",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:009",
+  "jp": "項目10",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:010",
+  "jp": "些細なことにこだわるな",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:011",
+  "jp": "正確、簡潔、明快が最優先",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:012",
+  "jp": "実行時エラーよりも、コンパイル時エラーとリンク時エラーを歓迎しよう",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:013",
+  "jp": "オーバーロード[c9]された<ＣＯ００>演算子の[n]本来の意味を維持しよう",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:014",
+  "jp": "モノリシックなクラスではなく、最小のクラスにしよう",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:015",
+  "jp": "デストラクタ、リソース開放、及びswapは決して失敗させない",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:016",
+  "jp": "特に共同の作業が意図されていない限り、型と関数は別の名前空間で保持しよう",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:017",
+  "jp": "静的ポリモルフィズムと動的ポリモルフィズムを賢く組み合わせよう",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:018",
+  "jp": "Ａssertを気前よく使おう",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:019",
+  "jp": "デフォルトでvectorを使おう",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:020",
+  "jp": "自家製のループよりもアルゴリズムを使おう",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:021",
+  "jp": "表現方法ではなく、型を信頼しよう",
+  "en": "",
+  "box": "WindowMessageForTest"
+ },
+ {
+  "id": "WindowMessageForTest:022",
+  "jp": "ＡBＣDＥFＧＨｌJKＬＭＮＯＰQＲＳＴＵVW︀XYZabcdefghijkｌ︀mnopqrstuvwxyz",
+  "en": "",
+  "box": "WindowMessageForTest"
+ }
+]

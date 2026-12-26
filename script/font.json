@@ -1,0 +1,1316 @@
+[
+ {
+  "id": "font:000",
+  "jp": "あ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:001",
+  "jp": "い",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:002",
+  "jp": "う",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:003",
+  "jp": "え",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:004",
+  "jp": "お",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:005",
+  "jp": "か",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:006",
+  "jp": "き",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:007",
+  "jp": "く",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:008",
+  "jp": "け",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:009",
+  "jp": "こ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:010",
+  "jp": "さ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:011",
+  "jp": "し",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:012",
+  "jp": "す",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:013",
+  "jp": "せ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:014",
+  "jp": "そ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:015",
+  "jp": "た",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:016",
+  "jp": "ち",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:017",
+  "jp": "つ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:018",
+  "jp": "て",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:019",
+  "jp": "と",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:020",
+  "jp": "な",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:021",
+  "jp": "に",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:022",
+  "jp": "ぬ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:023",
+  "jp": "ね",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:024",
+  "jp": "の",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:025",
+  "jp": "は",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:026",
+  "jp": "ひ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:027",
+  "jp": "ふ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:028",
+  "jp": "へ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:029",
+  "jp": "ほ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:030",
+  "jp": "ま",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:031",
+  "jp": "み",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:032",
+  "jp": "む",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:033",
+  "jp": "め",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:034",
+  "jp": "も",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:035",
+  "jp": "や",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:036",
+  "jp": "ゆ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:037",
+  "jp": "よ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:038",
+  "jp": "ら",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:039",
+  "jp": "り",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:040",
+  "jp": "る",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:041",
+  "jp": "れ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:042",
+  "jp": "ろ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:043",
+  "jp": "が",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:044",
+  "jp": "ぎ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:045",
+  "jp": "ぐ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:046",
+  "jp": "げ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:047",
+  "jp": "ご",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:048",
+  "jp": "ざ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:049",
+  "jp": "じ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:050",
+  "jp": "ず",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:051",
+  "jp": "ぜ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:052",
+  "jp": "ぞ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:053",
+  "jp": "だ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:054",
+  "jp": "ぢ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:055",
+  "jp": "づ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:056",
+  "jp": "で",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:057",
+  "jp": "ど",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:058",
+  "jp": "ば",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:059",
+  "jp": "び",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:060",
+  "jp": "ぶ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:061",
+  "jp": "べ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:062",
+  "jp": "ぼ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:063",
+  "jp": "ぱ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:064",
+  "jp": "ぴ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:065",
+  "jp": "ぷ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:066",
+  "jp": "ぺ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:067",
+  "jp": "ぽ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:068",
+  "jp": "ゃ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:069",
+  "jp": "ゅ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:070",
+  "jp": "ょ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:071",
+  "jp": "っ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:072",
+  "jp": "ぁ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:073",
+  "jp": "ぃ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:074",
+  "jp": "ぅ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:075",
+  "jp": "ぇ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:076",
+  "jp": "ぉ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:077",
+  "jp": "わ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:078",
+  "jp": "を",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:079",
+  "jp": "ん",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:080",
+  "jp": "ア",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:081",
+  "jp": "イ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:082",
+  "jp": "ウ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:083",
+  "jp": "エ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:084",
+  "jp": "オ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:085",
+  "jp": "カ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:086",
+  "jp": "キ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:087",
+  "jp": "ク",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:088",
+  "jp": "ケ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:089",
+  "jp": "コ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:090",
+  "jp": "サ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:091",
+  "jp": "シ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:092",
+  "jp": "ス",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:093",
+  "jp": "セ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:094",
+  "jp": "ソ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:095",
+  "jp": "タ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:096",
+  "jp": "チ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:097",
+  "jp": "ツ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:098",
+  "jp": "テ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:099",
+  "jp": "ト",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:100",
+  "jp": "ナ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:101",
+  "jp": "ニ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:102",
+  "jp": "又",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:103",
+  "jp": "ネ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:104",
+  "jp": "ノ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:105",
+  "jp": "ハ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:106",
+  "jp": "ヒ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:107",
+  "jp": "フ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:108",
+  "jp": "ヘ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:109",
+  "jp": "ホ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:110",
+  "jp": "マ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:111",
+  "jp": "ミ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:112",
+  "jp": "ム",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:113",
+  "jp": "メ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:114",
+  "jp": "モ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:115",
+  "jp": "ヤ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:116",
+  "jp": "ユ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:117",
+  "jp": "ヨ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:118",
+  "jp": "ラ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:119",
+  "jp": "リ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:120",
+  "jp": "ル",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:121",
+  "jp": "レ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:122",
+  "jp": "ロ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:123",
+  "jp": "ガ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:124",
+  "jp": "ギ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:125",
+  "jp": "グ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:126",
+  "jp": "ゲ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:127",
+  "jp": "ゴ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:128",
+  "jp": "ザ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:129",
+  "jp": "ジ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:130",
+  "jp": "ズ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:131",
+  "jp": "ゼ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:132",
+  "jp": "ゾ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:133",
+  "jp": "ダ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:134",
+  "jp": "ヂ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:135",
+  "jp": "ヅ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:136",
+  "jp": "デ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:137",
+  "jp": "ド",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:138",
+  "jp": "バ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:139",
+  "jp": "ビ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:140",
+  "jp": "ブ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:141",
+  "jp": "ベ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:142",
+  "jp": "ボ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:143",
+  "jp": "パ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:144",
+  "jp": "ピ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:145",
+  "jp": "プ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:146",
+  "jp": "ペ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:147",
+  "jp": "ポ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:148",
+  "jp": "ャ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:149",
+  "jp": "ュ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:150",
+  "jp": "ョ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:151",
+  "jp": "ッ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:152",
+  "jp": "ァ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:153",
+  "jp": "ィ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:154",
+  "jp": "ゥ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:155",
+  "jp": "ェ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:156",
+  "jp": "ォ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:157",
+  "jp": "ワ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:158",
+  "jp": "ヲ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:159",
+  "jp": "ン",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:160",
+  "jp": "ヴ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:161",
+  "jp": "A",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:162",
+  "jp": "B︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:163",
+  "jp": "C",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:164",
+  "jp": "D︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:165",
+  "jp": "E",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:166",
+  "jp": "F︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:167",
+  "jp": "G",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:168",
+  "jp": "H",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:169",
+  "jp": "Ⅰ",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:170",
+  "jp": "J︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:171",
+  "jp": "K︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:172",
+  "jp": "L",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:173",
+  "jp": "M",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:174",
+  "jp": "N",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:175",
+  "jp": "〇",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:176",
+  "jp": "P",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:177",
+  "jp": "Q︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:178",
+  "jp": "R",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:179",
+  "jp": "S",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:180",
+  "jp": "T",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:181",
+  "jp": "U",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:182",
+  "jp": "V︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:183",
+  "jp": "W",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:184",
+  "jp": "X︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:185",
+  "jp": "Y︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:186",
+  "jp": "Z︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:187",
+  "jp": "a︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:188",
+  "jp": "b︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:189",
+  "jp": "c︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:190",
+  "jp": "d︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:191",
+  "jp": "e︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:192",
+  "jp": "f︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:193",
+  "jp": "g︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:194",
+  "jp": "h︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:195",
+  "jp": "i︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:196",
+  "jp": "j︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:197",
+  "jp": "k︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:198",
+  "jp": "ｌ︁",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:199",
+  "jp": "m︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:200",
+  "jp": "n︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:201",
+  "jp": "o︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:202",
+  "jp": "p︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:203",
+  "jp": "q︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:204",
+  "jp": "r︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:205",
+  "jp": "s︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:206",
+  "jp": "t︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:207",
+  "jp": "u︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:208",
+  "jp": "v︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:209",
+  "jp": "w︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:210",
+  "jp": "x︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:211",
+  "jp": "y︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:212",
+  "jp": "z︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:213",
+  "jp": "　︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:214",
+  "jp": "ー",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:215",
+  "jp": "！",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:216",
+  "jp": "？",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:217",
+  "jp": ".︀",
+  "en": "",
+  "box": "font"
+ },
+ {
+  "id": "font:218",
+  "jp": "=︀",
+  "en": "",
+  "box": "font"
+ }
+]

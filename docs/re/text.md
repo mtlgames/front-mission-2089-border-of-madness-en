@@ -4,13 +4,22 @@
 
 - Header: `u32 0`, `"TEXT"`, `u8 2`, `u16 n`, `u8 0`, `u32 file size`, then `2n` `u32` absolute offsets
   (little-endian), a pair per message. Strings are NUL-terminated and contiguous from `16 + 8n` to the end.
-- A message is **every string from its first offset up to the next message** (two or more parts); its second offset
-  points at the last part, which is usually empty. Offsets alone miss the middle parts. Parser: `tools/msg.py`
-  (test: `tests/test_msg.py`). 11,500 messages, about 7,100 unique texts (guess: the figures were taken from the
-  offset-referenced strings only).
-- A part that is only U+E801 precedes some texts (meaning: guess, a speaker or name variable).
-- Encoding: **UTF-8 whose code point is the glyph index** in `msgcmn.fnt`; table `tbl/jp.tbl` (read by eye; a few
-  kanji may be wrong: check odd words against `work/re/font_*.png`).
+- A message is **two strings**, one per offset: the main one and a second, usually empty (filled in 455 messages:
+  `parts_*`, one in `tactics_command`). The main string holds a NUL after most U+E801 (1833 of 1902), so offsets alone
+  miss text; every NUL inside it follows U+E801. Parser and writer: `tools/msg.py`.
+- 11,500 messages, 11,670 non-empty strings (9,110 unique per group), about 181k Japanese characters unique.
+- Encoding: **UTF-8 whose code point is the glyph index** in `msgcmn.fnt`; table `tbl/jp.tbl` - verified: all 1830
+  glyphs compared by eye with MS Gothic renders. Some characters have two glyphs (mostly Latin letters and the space).
+
+## Script (`script/<name>.json`, from `tools/extract.py`)
+
+- Entries `id` (`name:message`, `b` = second string), `jp`, `en`, `box` (file group), `speaker`, `dup` (same jp).
+- Tokens: `[n]` E8FF, `[name]` E801+NUL, `[e801]`, `[e804]`-`[e807]`, `[ffff]`, `[c5]`-`[c9]` E8F5-E8F9, `[gN]` a
+  blank or button glyph. An invisible U+FE0x after a character marks its second glyph (keeps the roundtrip exact).
+- Roundtrip and coverage: `tests/test_extract.py` (every file rebuilds byte-identical from the script form).
+- Test data, not yet proved unused (phase 5): `dummy`, `WindowMessageForTest`. `font` is a list of single kana
+  (name entry, guess).
+- No other file holds a `.msg` (`TEXT` magic), LZ10 files included.
 - Groups: `station_*` and `tactics_*` = story dialogue, `tactics_command` battle messages, `parts_help_*` /
   `parts_menu_*` parts text, `name`, `mission_name`, `game`, `common`, `city_common`, `hanger`, `GeInfo`, `dead`,
   `Result`, `00system`. `dummy`, `WindowMessageForTest`, `font` look like test data (guess).

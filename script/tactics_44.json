@@ -1,0 +1,653 @@
+[
+ {
+  "id": "tactics_44:000",
+  "jp": "ネクロマンサー：[n]スリングヘリの到着はまだか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:001",
+  "jp": "ドルイド：[n]あと2分だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ドルイド"
+ },
+ {
+  "id": "tactics_44:002",
+  "jp": "ネクロマンサー：[n]まだX︀ｰ00の意識は回復して[n]いないのか。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:003",
+  "jp": "ウィッチ：[n]うん。[n]いきなりの実戦だったしね。[n]まったく、リッチが投入を急がなければ、[n]こんな事にはならなかったのに。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:004",
+  "jp": "ネクロマンサー：[n]ぼやくな。[n]敵はウィザードや他のナンバーズを[n]撃墜している隊だ。[n]やむを得なかったのだろう。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:005",
+  "jp": "シャーマン：[n]全て奴らに予定を狂わされたと言う事か。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "シャーマン"
+ },
+ {
+  "id": "tactics_44:006",
+  "jp": "ドルイド：[n]その部隊はX︀ｰ00…。[n]こいつの素体にも関係しているらしいな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ドルイド"
+ },
+ {
+  "id": "tactics_44:007",
+  "jp": "ウィッチ：[n]敵機影の反応。[n]来るよ！！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:008",
+  "jp": "シャーマン：[n]機影に混ざって、X︀シリーズの[n]反応もあるな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "シャーマン"
+ },
+ {
+  "id": "tactics_44:009",
+  "jp": "ネクロマンサー：[n]ダークナイト…裏切り者の機体だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:010",
+  "jp": "ウィッチ：[n]ダークナイト、ホントに[n]裏切っちゃったんだね。[n]結構好きだったんだけどなぁ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:011",
+  "jp": "ネクロマンサー：[n]残念だったなウィッチ。[n]しかし、最後に奴の苦悶の表情を[n]拝んでおくと良い。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:012",
+  "jp": "ウィッチ：[n]りょーかい♪",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:013",
+  "jp": "レイン：[n]情報通り、砲台があります。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_44:014",
+  "jp": "[name]：[n]ロイ、砲台の数が多くないか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:015",
+  "jp": "ロイ：[n]妙だな。[n]これほど増強していたとは…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "tactics_44:016",
+  "jp": "オッドアイ：[n]特殊機4機発見！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_44:017",
+  "jp": "ロイ：[n]あいつらは魔道士隊と呼ばれていた…。[n]ウィザード同様、パーツが自動回復する[n]機能を持っている。[n]厄介な部隊だ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "tactics_44:018",
+  "jp": "グレイ：[n]白い奴も居るな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_44:019",
+  "jp": "オッドアイ：[n]静止してますね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_44:020",
+  "jp": "ロイ：[n]各機、魔道士隊は高等な戦術を[n]使ってくる。[n]注意してくれ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "tactics_44:021",
+  "jp": "[name]：[n]了解だ。[n]魔道士隊をけん制しつつ、[n]白い機体の撃破を優先する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:022",
+  "jp": "オッドアイ：[n]了解です！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ",
+  "dup": "tactics_05:021"
+ },
+ {
+  "id": "tactics_44:023",
+  "jp": "勝利条件：魔道士隊か[n]X︀ｰ00の撃墜。[n]敗北条件：[name]機の撃墜か[n]レイン機の撃墜。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_44:024",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_44:025",
+  "jp": "ドルイド：[n]スリングヘリ到着。[n]ジャスト2分だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ドルイド"
+ },
+ {
+  "id": "tactics_44:026",
+  "jp": "ネクロマンサー：[n]了解。X︀ｰ00を回収させ、[n]速やかに撤退させろ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:027",
+  "jp": "ウィッチ：[n]回収の邪魔はさせないよ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:028",
+  "jp": "ドルイド：[n]回収完了。[n]スリングヘリを撤退させる。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ドルイド"
+ },
+ {
+  "id": "tactics_44:029",
+  "jp": "ウィッチ：[n]さぁて、後はあいつらね♪",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:030",
+  "jp": "ネクロマンサー：[n]出来るだけ消耗させる。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:031",
+  "jp": "ドルイド：[n]了解だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ドルイド"
+ },
+ {
+  "id": "tactics_44:032",
+  "jp": "レイン：[n]隊長、試作機を積んだスリングヘリが、[n]撤退しました！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_44:033",
+  "jp": "[name]：[n]間に合わなかったか…。[n]ロイ、単独行動は得意だったな？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:034",
+  "jp": "ロイ：[n][name]、どうするつもりだ？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "tactics_44:035",
+  "jp": "[name]：[n]魔道士隊は我々で抑える。[n]ロイはターゲットを追跡してくれ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:036",
+  "jp": "ロイ：[n]しかし…。[n]魔道士隊のこのフォーメーション、[n]奴ら確実に何かを企んでいる。[n]不本意だが―時退避したほうが良い。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "tactics_44:037",
+  "jp": "オッドアイ：[n]ロイさん、行ってください。[n]急がないと、取り返しが付かない状態に[n]なるんですよね？[n]わたし達なら大丈夫。[n]こういうの慣れてますよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_44:038",
+  "jp": "[name]：[n]ロイ、追跡を頼む。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:039",
+  "jp": "ロイ：[n]了解…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "tactics_44:040",
+  "jp": "ウィッチ：[n]えぇ～、ダークナイト逃げちゃうの？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:041",
+  "jp": "ネクロマンサー：[n]ちっ。[n]どこまでも卑怯な奴め！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:042",
+  "jp": "ロイ：[n]…後は頼むぞ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "tactics_44:043",
+  "jp": "[name]：[n]了解。[n]任せておけ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:044",
+  "jp": "ネクロマンサー：[n]そろそろだな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:045",
+  "jp": "ウィッチ：[n]そうだね。[n]いいタイミング♪",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:046",
+  "jp": "ネクロマンサー：[n]全機、起動せよ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:047",
+  "jp": "オッドアイ：[n]えっ…？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_44:048",
+  "jp": "チャンプ：[n]まじかよ！！[n]こんな数が足元にいたのか！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_44:049",
+  "jp": "グレイ：[n]囲まれたのか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_44:050",
+  "jp": "[name]：[n]これが策か。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:051",
+  "jp": "シャーマン：[n]ふぅ。[n]遠隔操作も疲れたぜ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "シャーマン"
+ },
+ {
+  "id": "tactics_44:052",
+  "jp": "ドルイド：[n]ダークナイトは取り逃がしたが、[n]この部隊を手土産にできそうだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ドルイド"
+ },
+ {
+  "id": "tactics_44:053",
+  "jp": "ネクロマンサー：[n]さて、傭兵部隊の諸君。[n]投降してもらおうか。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:054",
+  "jp": "レイン：[n]完全に包囲されました。[n]隊長…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_44:055",
+  "jp": "[name]：[n]しかし、投降するわけにはいかない。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:056",
+  "jp": "オッドアイ：[n]そうですね。[n]やれるだけがんばりましょう。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_44:057",
+  "jp": "ヘパイスト：[n]ふむ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘパイスト"
+ },
+ {
+  "id": "tactics_44:058",
+  "jp": "グレイ：[n]もちろん、とことん付き合いますよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_44:059",
+  "jp": "チャンプ：[n]よし、暴れてやるぜ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_44:060",
+  "jp": "ネクロマンサー：[n]各員に告ぐ。[n]耐ジャマーギアを装備せよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:061",
+  "jp": "ドルイド：[n]了解、いつでも良いぞ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ドルイド"
+ },
+ {
+  "id": "tactics_44:062",
+  "jp": "ウィッチ：[n]おーこわいこわい。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:063",
+  "jp": "ネクロマンサー：[n]バイオジャマー発動、最大出力！！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:064",
+  "jp": "レイン：[n]！！！[n]センサーに異常！！！[n]なに？この頭痛？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_44:065",
+  "jp": "チャンプ：[n]ぬわぁぁぁぁぁ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_44:066",
+  "jp": "グレイ：[n]ぐっ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_44:067",
+  "jp": "[name]：[n]どうしたみんな？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:068",
+  "jp": "オッドアイ：[n]た、隊長は…[n]平気なんですか？[n]うわっ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_44:069",
+  "jp": "[name]：[n]…かすかにめまいがする程度だ。[n]しかしこの感じ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:070",
+  "jp": "？？？：[n]隊長っ！！！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "？？？"
+ },
+ {
+  "id": "tactics_44:071",
+  "jp": "[name]：[n]機体を捨てて脱出をしろ曹長！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:072",
+  "jp": "？？？：[n]隊長、罠です！[n]助けてくださいっ！！[n]ぐわぁぁぁ！！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "？？？"
+ },
+ {
+  "id": "tactics_44:073",
+  "jp": "[name]：[n]…私の判断ミス…なのか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:074",
+  "jp": "？？？：[n]そうだ。[n]あんたが冷酷すぎるんだよ。[n]パイロットはマシーンじゃないぜ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "？？？"
+ },
+ {
+  "id": "tactics_44:075",
+  "jp": "ネクロマンサー：[n]ほう、4機か…[n]補給車輌までかかったようだな。[n]この部隊、随分成績が良い。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:076",
+  "jp": "ウィッチ：[n]あれ？[n]はずれ品が隊長機？[n]それじゃ、いつも通り始末しないとね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:077",
+  "jp": "ネクロマンサー：[n]まてウィッチ、奴も既に術に[n]落ちているはずだ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:078",
+  "jp": "[name]：[n]このままでは…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:079",
+  "jp": "ウィッチ：[n]ありゃ。[n]コクピット外しちゃった。[n]次は外さないよ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:080",
+  "jp": "ネクロマンサー：[n]捕虜にする。[n]傷をつけるな！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:081",
+  "jp": "レイン：[n]隊長…！[n]逃げてください…！[n]きゃぁぁぁぁぁ！！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_44:082",
+  "jp": "[name]：[n]レインっ！[n]…また繰り返すと言うのか[n]…私は。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:083",
+  "jp": "ウィッチ：[n]あーもう！[n]邪魔しないでよね！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:084",
+  "jp": "ネクロマンサー：[n]ウィッチ！[n]いい加減にしろ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ネクロマンサー"
+ },
+ {
+  "id": "tactics_44:085",
+  "jp": "ウィッチ：[n]あーあ。[n]怒られちゃった…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ウィッチ"
+ },
+ {
+  "id": "tactics_44:086",
+  "jp": "ヘパイスト：[n]まずい、隊長…レインと撤退しろ！[n]レイン機は直撃を受けておる…。[n]そのままでは機体が爆発するぞ…！[n]お前さん達だけでも…。[n]ぐはっ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘパイスト"
+ },
+ {
+  "id": "tactics_44:087",
+  "jp": "[name]：[n]し、しかし…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_44:088",
+  "jp": "オッドアイ：[n]ごちゃごちゃいわない！[n]隊長！[n]後でいつものように助けてください！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_44:089",
+  "jp": "チャンプ：[n]ああ、信じてるさ…、[n]ぬわぁぁぁぁ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_44:090",
+  "jp": "グレイ：[n]行ってくださいっ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_44:091",
+  "jp": "ヘパイスト：[n]さぁ行け！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘパイスト"
+ },
+ {
+  "id": "tactics_44:092",
+  "jp": "[name]：[n]…レイン、意識はあるか？[n]行くぞ。[n]…必ず助ける。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ }
+]

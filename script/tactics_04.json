@@ -1,0 +1,142 @@
+[
+ {
+  "id": "tactics_04:000",
+  "jp": "レイン：[n]敵偵察部隊を捕捉しました。[n]やはり敵部隊はポイントB︀に[n]向かっています。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_04:001",
+  "jp": "[name]：[n]了解だ。[n]到達する前に撃破する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_04:002",
+  "jp": "チャンプ：[n]輸送車輌とジープだけか。[n]これは良いカモって奴だな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_04:003",
+  "jp": "[name]：[n]車輌とはいえ油断はするな。[n]ジープの足は結構速い。[n]相手の移動力を見極め、[n]ポイントB︀との間に入るぞ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_04:004",
+  "jp": "チャンプ：[n]こちらチャンプ、了解！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_04:005",
+  "jp": "[name]：[n]作戦開始！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_04:006",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_04:007",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_04:008",
+  "jp": "[name]：[n]各機、ミサイルを装備した[n]ジープに注意しろ。[n]耐久力が落ちているところを狙われると、[n]WAPといえど無傷ではすまない。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_04:009",
+  "jp": "オッドアイ：[n]了解です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_04:010",
+  "jp": "レイン：[n]ターゲット全てを撃破。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_04:011",
+  "jp": "チャンプ：[n]ふう、これで終わりか。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_04:012",
+  "jp": "オッドアイ：[n]所詮、旧世代の兵器じゃ、[n]WAPの敵では無いですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_04:013",
+  "jp": "[name]：[n]そうかもしれないな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_04:014",
+  "jp": "レイン：[n]しかし、こんな近くまで敵が[n]来ているということは、[n]なにか大きな作戦の前触れかも[n]しれませんね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_04:015",
+  "jp": "[name]：[n]そうだな。[n]帰投して次の作戦に備えた方がいいだろう。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_04:016",
+  "jp": "レイン：[n]…敵、戦闘エリアから離脱。[n]間に合いません！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_04:017",
+  "jp": "チャンプ：[n]くっ！…追いつけないとは。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_04:018",
+  "jp": "オッドアイ：[n]すみません。[n]私もこの機体にまだ慣れていないようです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_04:019",
+  "jp": "[name]：[n]やむをえまい。[n]ミッション失敗だ。[n]全機帰投する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ }
+]

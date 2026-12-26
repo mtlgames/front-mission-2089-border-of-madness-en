@@ -1,0 +1,1388 @@
+[
+ {
+  "id": "parts_help_shoulder:000",
+  "jp": "サンアウルMランチャー：肩武器／遠[n]攻　３×１４　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:000b",
+  "jp": "サンアウルMランチャー",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:001",
+  "jp": "サンアウルMランチャー：肩武器／遠[n]攻　３×１４　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:000"
+ },
+ {
+  "id": "parts_help_shoulder:002",
+  "jp": "WSｰⅡ　︀シールド：肩武器／盾[n]防　４",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:003",
+  "jp": "WSｰⅡ　︀シールド：肩武器／盾[n]防　４",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:002"
+ },
+ {
+  "id": "parts_help_shoulder:004",
+  "jp": "WSｰ14　︀シールド：肩武器／盾[n]防　１２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:005",
+  "jp": "WSｰ14　︀シールド：肩武器／盾[n]防　１２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:004"
+ },
+ {
+  "id": "parts_help_shoulder:006",
+  "jp": "ボーン　︀Mランチャー：肩武器／遠[n]攻　２×１４　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:007",
+  "jp": "ボーン　︀Mランチャー：肩武器／遠[n]攻　２×１４　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:006"
+ },
+ {
+  "id": "parts_help_shoulder:008",
+  "jp": "イーグレットＭランチャー：肩武器／遠[n]攻　２×２１　　　的　７６　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:009",
+  "jp": "イーグレットＭランチャー：肩武器／遠[n]攻　２×２１　　　的　７６　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:008"
+ },
+ {
+  "id": "parts_help_shoulder:010",
+  "jp": "WSｰ20　︀シールド：肩武器／盾[n]防　９",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:011",
+  "jp": "WSｰ20　︀シールド：肩武器／盾[n]防　９",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:010"
+ },
+ {
+  "id": "parts_help_shoulder:012",
+  "jp": "ピズ3　︀Mランチャー：肩武器／遠[n]攻　１×１０　　　的　６８　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:013",
+  "jp": "ピズ3　︀Mランチャー：肩武器／遠[n]攻　１×１０　　　的　６８　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:012"
+ },
+ {
+  "id": "parts_help_shoulder:014",
+  "jp": "ゴルディアスMランチャー：肩武器／遠[n]攻　２×２８　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:015",
+  "jp": "ゴルディアスMランチャー：肩武器／遠[n]攻　２×２８　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:014"
+ },
+ {
+  "id": "parts_help_shoulder:016",
+  "jp": "MGRｰⅠB︀：肩武器／遠[n]攻　２×１２　　　的　７４　　　射程　３-５　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:017",
+  "jp": "MGRｰⅠB︀：肩武器／遠[n]攻　２×１２　　　的　７４　　　射程　３-５　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:016"
+ },
+ {
+  "id": "parts_help_shoulder:018",
+  "jp": "ピズ8：肩武器／遠[n]攻　３×２２　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:019",
+  "jp": "ピズ8：肩武器／遠[n]攻　３×２２　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:018"
+ },
+ {
+  "id": "parts_help_shoulder:020",
+  "jp": "ハープーンボルト：肩武器／遠[n]攻　１×９９　　　的　９７　　　射程　０　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:021",
+  "jp": "ハープーンボルト：肩武器／遠[n]攻　１×９９　　　的　９７　　　射程　０　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:020"
+ },
+ {
+  "id": "parts_help_shoulder:022",
+  "jp": "ガルヴァドスRランチャー：肩武器／遠[n]攻　３×１１　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:023",
+  "jp": "ガルヴァドスRランチャー：肩武器／遠[n]攻　３×１１　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:022"
+ },
+ {
+  "id": "parts_help_shoulder:024",
+  "jp": "スレイ　︀Mランチャー：肩武器／遠[n]攻　２×３７　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:025",
+  "jp": "スレイ　︀Mランチャー：肩武器／遠[n]攻　２×３７　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:024"
+ },
+ {
+  "id": "parts_help_shoulder:026",
+  "jp": "WSｰ2B︀　︀シールド：肩武器／盾[n]防　１７",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:027",
+  "jp": "WSｰ2B︀　︀シールド：肩武器／盾[n]防　１７",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:026"
+ },
+ {
+  "id": "parts_help_shoulder:028",
+  "jp": "WSｰ14B︀　︀シールド：肩武器／盾[n]防　２７",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:029",
+  "jp": "WSｰ14B︀　︀シールド：肩武器／盾[n]防　２７",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:028"
+ },
+ {
+  "id": "parts_help_shoulder:030",
+  "jp": "スカル　︀Mランチャー：肩武器／遠[n]攻　３×２４　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:031",
+  "jp": "スカル　︀Mランチャー：肩武器／遠[n]攻　３×２４　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:030"
+ },
+ {
+  "id": "parts_help_shoulder:032",
+  "jp": "ワイルドグースRランチャー：肩武器／遠[n]攻　３×３０　　　的　８０　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:033",
+  "jp": "ワイルドグースRランチャー：肩武器／遠[n]攻　３×３０　　　的　８０　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:032"
+ },
+ {
+  "id": "parts_help_shoulder:034",
+  "jp": "ファイアーウォール　︀シールド：肩武器／盾[n]防　２２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:035",
+  "jp": "ファイアーウォール　︀シールド：肩武器／盾[n]防　２２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:034"
+ },
+ {
+  "id": "parts_help_shoulder:036",
+  "jp": "ドンキー　︀Mランチャー：肩武器／遠[n]攻　３×２０　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:037",
+  "jp": "ドンキー　︀Mランチャー：肩武器／遠[n]攻　３×２０　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:036"
+ },
+ {
+  "id": "parts_help_shoulder:038",
+  "jp": "ケレース　︀Mランチャー：肩武器／遠[n]攻　２×４７　　　的　８２　　　射程　６-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:039",
+  "jp": "ケレース　︀Mランチャー：肩武器／遠[n]攻　２×４７　　　的　８２　　　射程　６-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:038"
+ },
+ {
+  "id": "parts_help_shoulder:040",
+  "jp": "マジックボックスランチャー：肩武器／遠[n]攻　３×２２　　　的　７８　　　射程　４-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:041",
+  "jp": "マジックボックスランチャー：肩武器／遠[n]攻　３×２２　　　的　７８　　　射程　４-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:040"
+ },
+ {
+  "id": "parts_help_shoulder:042",
+  "jp": "ドンキーD︀X︀　︀Mランチャー：肩武器／遠[n]攻　３×２５　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:043",
+  "jp": "ドンキーD︀X︀　︀Mランチャー：肩武器／遠[n]攻　３×２５　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:042"
+ },
+ {
+  "id": "parts_help_shoulder:044",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:045",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:046",
+  "jp": "ラゴース　︀Rランチャー：肩武器／遠[n]攻　２×３７　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:047",
+  "jp": "ラゴース　︀Rランチャー：肩武器／遠[n]攻　２×３７　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:046"
+ },
+ {
+  "id": "parts_help_shoulder:048",
+  "jp": "ブラックパンサーランチャー：肩武器／遠[n]攻　３×３３　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:049",
+  "jp": "ブラックパンサーランチャー：肩武器／遠[n]攻　３×３３　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:048"
+ },
+ {
+  "id": "parts_help_shoulder:050",
+  "jp": "クレイン　︀Mランチャー：肩武器／遠[n]攻　３×３２　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:051",
+  "jp": "クレイン　︀Mランチャー：肩武器／遠[n]攻　３×３２　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:050"
+ },
+ {
+  "id": "parts_help_shoulder:052",
+  "jp": "アルバトロス　︀Rランチャー：肩武器／遠[n]攻　３×３４　　　的　８２　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:053",
+  "jp": "アルバトロス　︀Rランチャー：肩武器／遠[n]攻　３×３４　　　的　８２　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:052"
+ },
+ {
+  "id": "parts_help_shoulder:054",
+  "jp": "パライナ　︀Mランチャー：肩武器／遠[n]攻　１×９０　　　的　８４　　　射程　４-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:055",
+  "jp": "パライナ　︀Mランチャー：肩武器／遠[n]攻　１×９０　　　的　８４　　　射程　４-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:054"
+ },
+ {
+  "id": "parts_help_shoulder:056",
+  "jp": "ドンキーD︀X︀2Mランチャー：肩武器／遠[n]攻　１×９９　　　的　８６　　　射程　３-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:057",
+  "jp": "ドンキーD︀X︀2Mランチャー：肩武器／遠[n]攻　１×９９　　　的　８６　　　射程　３-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:056"
+ },
+ {
+  "id": "parts_help_shoulder:058",
+  "jp": "プロバトン　︀Rランチャー：肩武器／遠[n]攻　３×３０　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:059",
+  "jp": "プロバトン　︀Rランチャー：肩武器／遠[n]攻　３×３０　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:058"
+ },
+ {
+  "id": "parts_help_shoulder:060",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:061",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:062",
+  "jp": "ロング　︀フォース：肩武器／遠[n]攻　１×８８　　　的　７４　　　射程　６-９　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:063",
+  "jp": "コング　︀ＣＮ：肩武器／近[n]攻　１×３２　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:064",
+  "jp": "コング　︀ＭＳ：肩武器／遠[n]攻　２×１４　　　的　７６　　　射程　３-５　　　弾　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:065",
+  "jp": "ビューレン　︀ＭＳ：肩武器／遠[n]攻　４×２３　　　的　８２　　　射程　３-５　　　弾　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:066",
+  "jp": "Ｔ.Ｃ.K.強襲型　︀ＭＳ：肩武器／遠[n]攻　２×１４　　　的　７６　　　射程　３-５　　　弾　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:067",
+  "jp": "ＳX-３０　シールド：肩武器／盾[n]防　２０",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:068",
+  "jp": "ＳX-３０　シールド：肩武器／盾[n]防　２０",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:067"
+ },
+ {
+  "id": "parts_help_shoulder:069",
+  "jp": "３０１ＴYＰＥ-XＮ内蔵MS：遠[n]攻　３×２０　　　的　８５　　　射程　３-６　　　弾　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:070",
+  "jp": "サンアウルMランチャー＋１：肩武器／遠[n]攻　３×１５　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:070b",
+  "jp": "サンアウルMランチャー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:000b"
+ },
+ {
+  "id": "parts_help_shoulder:071",
+  "jp": "サンアウルMランチャー＋１：肩武器／遠[n]攻　３×１５　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:070"
+ },
+ {
+  "id": "parts_help_shoulder:072",
+  "jp": "WSｰⅡ　︀シールド＋１：肩武器／盾[n]防　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:073",
+  "jp": "WSｰⅡ　︀シールド＋１：肩武器／盾[n]防　５",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:072"
+ },
+ {
+  "id": "parts_help_shoulder:074",
+  "jp": "WSｰ14　︀シールド＋１：肩武器／盾[n]防　１３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:075",
+  "jp": "WSｰ14　︀シールド＋１：肩武器／盾[n]防　１３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:074"
+ },
+ {
+  "id": "parts_help_shoulder:076",
+  "jp": "ボーン　︀Mランチャー＋１：肩武器／遠[n]攻　２×１５　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:077",
+  "jp": "ボーン　︀Mランチャー＋１：肩武器／遠[n]攻　２×１５　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:076"
+ },
+ {
+  "id": "parts_help_shoulder:078",
+  "jp": "イーグレットＭランチャー＋１：肩武器／遠[n]攻　２×２２　　　的　７６　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:079",
+  "jp": "イーグレットＭランチャー＋１：肩武器／遠[n]攻　２×２２　　　的　７６　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:078"
+ },
+ {
+  "id": "parts_help_shoulder:080",
+  "jp": "WSｰ20　︀シールド＋１：肩武器／盾[n]防　１０",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:081",
+  "jp": "WSｰ20　︀シールド＋１：肩武器／盾[n]防　１０",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:080"
+ },
+ {
+  "id": "parts_help_shoulder:082",
+  "jp": "ピズ3　︀Mランチャー＋１：肩武器／遠[n]攻　１×１１　　　的　６８　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:083",
+  "jp": "ピズ3　︀Mランチャー＋１：肩武器／遠[n]攻　１×１１　　　的　６８　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:082"
+ },
+ {
+  "id": "parts_help_shoulder:084",
+  "jp": "ゴルディアスMランチャー＋１：肩武器／遠[n]攻　２×２９　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:085",
+  "jp": "ゴルディアスMランチャー＋１：肩武器／遠[n]攻　２×２９　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:084"
+ },
+ {
+  "id": "parts_help_shoulder:086",
+  "jp": "MGRｰⅠB︀＋１：肩武器／遠[n]攻　２×１３　　　的　７４　　　射程　３-５　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:087",
+  "jp": "MGRｰⅠB︀＋１：肩武器／遠[n]攻　２×１３　　　的　７４　　　射程　３-５　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:086"
+ },
+ {
+  "id": "parts_help_shoulder:088",
+  "jp": "ピズ8＋１：肩武器／遠[n]攻　３×２３　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:089",
+  "jp": "ピズ8＋１：肩武器／遠[n]攻　３×２３　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:088"
+ },
+ {
+  "id": "parts_help_shoulder:090",
+  "jp": "ハープーンボルト＋１：肩武器／遠[n]攻　１×１００　　　的　９７　　　射程　０　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:091",
+  "jp": "ハープーンボルト＋１：肩武器／遠[n]攻　１×１００　　　的　９７　　　射程　０　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:090"
+ },
+ {
+  "id": "parts_help_shoulder:092",
+  "jp": "ガルヴァドスRランチャー＋１：肩武器／遠[n]攻　３×１２　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:093",
+  "jp": "ガルヴァドスRランチャー＋１：肩武器／遠[n]攻　３×１２　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:092"
+ },
+ {
+  "id": "parts_help_shoulder:094",
+  "jp": "スレイ　︀Mランチャー＋１：肩武器／遠[n]攻　２×３８　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:095",
+  "jp": "スレイ　︀Mランチャー＋１：肩武器／遠[n]攻　２×３８　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:094"
+ },
+ {
+  "id": "parts_help_shoulder:096",
+  "jp": "WSｰ2B︀　︀シールド＋１：肩武器／盾[n]防　１８",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:097",
+  "jp": "WSｰ2B︀　︀シールド＋１：肩武器／盾[n]防　１８",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:096"
+ },
+ {
+  "id": "parts_help_shoulder:098",
+  "jp": "WSｰ14B︀　︀シールド＋１：肩武器／盾[n]防　２８",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:099",
+  "jp": "WSｰ14B︀　︀シールド＋１：肩武器／盾[n]防　２８",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:098"
+ },
+ {
+  "id": "parts_help_shoulder:100",
+  "jp": "スカル　︀Mランチャー＋１：肩武器／遠[n]攻　３×２５　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:101",
+  "jp": "スカル　︀Mランチャー＋１：肩武器／遠[n]攻　３×２５　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:100"
+ },
+ {
+  "id": "parts_help_shoulder:102",
+  "jp": "ワイルドグースRランチャー＋１：肩武器／遠[n]攻　３×３１　　　的　８０　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:103",
+  "jp": "ワイルドグースRランチャー＋１：肩武器／遠[n]攻　３×３１　　　的　８０　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:102"
+ },
+ {
+  "id": "parts_help_shoulder:104",
+  "jp": "ファイアーウォール　︀シールド＋１：肩武器／盾[n]防　２３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:105",
+  "jp": "ファイアーウォール　︀シールド＋１：肩武器／盾[n]防　２３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:104"
+ },
+ {
+  "id": "parts_help_shoulder:106",
+  "jp": "ドンキー　︀Mランチャー＋１：肩武器／遠[n]攻　３×２１　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:107",
+  "jp": "ドンキー　︀Mランチャー＋１：肩武器／遠[n]攻　３×２１　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:106"
+ },
+ {
+  "id": "parts_help_shoulder:108",
+  "jp": "ケレース　︀Mランチャー＋１：肩武器／遠[n]攻　２×４８　　　的　８２　　　射程　６-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:109",
+  "jp": "ケレース　︀Mランチャー＋１：肩武器／遠[n]攻　２×４８　　　的　８２　　　射程　６-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:108"
+ },
+ {
+  "id": "parts_help_shoulder:110",
+  "jp": "マジックボックスランチャー＋１：肩武器／遠[n]攻　３×２３　　　的　７８　　　射程　４-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:111",
+  "jp": "マジックボックスランチャー＋１：肩武器／遠[n]攻　３×２３　　　的　７８　　　射程　４-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:110"
+ },
+ {
+  "id": "parts_help_shoulder:112",
+  "jp": "ドンキーD︀X︀　︀Mランチャー＋１：肩武器／遠[n]攻　３×２６　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:113",
+  "jp": "ドンキーD︀X︀　︀Mランチャー＋１：肩武器／遠[n]攻　３×２６　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:112"
+ },
+ {
+  "id": "parts_help_shoulder:114",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:115",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:116",
+  "jp": "ラゴース　︀Rランチャー＋１：肩武器／遠[n]攻　２×３８　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:117",
+  "jp": "ラゴース　︀Rランチャー＋１：肩武器／遠[n]攻　２×３８　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:116"
+ },
+ {
+  "id": "parts_help_shoulder:118",
+  "jp": "ブラックパンサーランチャー＋１：肩武器／遠[n]攻　３×３４　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:119",
+  "jp": "ブラックパンサーランチャー＋１：肩武器／遠[n]攻　３×３４　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:118"
+ },
+ {
+  "id": "parts_help_shoulder:120",
+  "jp": "クレイン　︀Mランチャー＋１：肩武器／遠[n]攻　３×３３　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:121",
+  "jp": "クレイン　︀Mランチャー＋１：肩武器／遠[n]攻　３×３３　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:120"
+ },
+ {
+  "id": "parts_help_shoulder:122",
+  "jp": "アルバトロス　︀Rランチャー＋１：肩武器／遠[n]攻　３×３５　　　的　８２　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:123",
+  "jp": "アルバトロス　︀Rランチャー＋１：肩武器／遠[n]攻　３×３５　　　的　８２　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:122"
+ },
+ {
+  "id": "parts_help_shoulder:124",
+  "jp": "パライナ　︀Mランチャー＋１：肩武器／遠[n]攻　１×９１　　　的　８４　　　射程　４-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:125",
+  "jp": "パライナ　︀Mランチャー＋１：肩武器／遠[n]攻　１×９１　　　的　８４　　　射程　４-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:124"
+ },
+ {
+  "id": "parts_help_shoulder:126",
+  "jp": "ドンキーD︀X︀2Mランチャー＋１：肩武器／遠[n]攻　１×１００　　　的　８６　　　射程　３-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:127",
+  "jp": "ドンキーD︀X︀2Mランチャー＋１：肩武器／遠[n]攻　１×１００　　　的　８６　　　射程　３-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:126"
+ },
+ {
+  "id": "parts_help_shoulder:128",
+  "jp": "プロバトン　︀Rランチャー＋１：肩武器／遠[n]攻　３×３１　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:129",
+  "jp": "プロバトン　︀Rランチャー＋１：肩武器／遠[n]攻　３×３１　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:128"
+ },
+ {
+  "id": "parts_help_shoulder:130",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:131",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:132",
+  "jp": "ロング　︀フォース＋１：肩武器／遠[n]攻　１×８９　　　的　７４　　　射程　６-９　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:133",
+  "jp": "コング　︀ＣＮ＋１：肩武器／近[n]攻　１×３３　　　的　６０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:134",
+  "jp": "コング　︀ＭＳ＋１：肩武器／遠[n]攻　２×１５　　　的　７６　　　射程　３-５　　　弾　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:135",
+  "jp": "ビューレン　︀ＭＳ＋１：肩武器／遠[n]攻　４×２４　　　的　８２　　　射程　３-５　　　弾　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:136",
+  "jp": "Ｔ.Ｃ.K.強襲型　︀ＭＳ＋１：肩武器／遠[n]攻　２×１５　　　的　７６　　　射程　３-５　　　弾　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:137",
+  "jp": "ＳX-３０　シールド＋１：肩武器／盾[n]防　２１",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:138",
+  "jp": "ＳX-３０　シールド＋１：肩武器／盾[n]防　２１",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:137"
+ },
+ {
+  "id": "parts_help_shoulder:139",
+  "jp": "３０１ＴYＰＥ-XＮ内蔵MS＋１：遠[n]攻　３×２１　　　的　８５　　　射程　３-６　　　弾　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:140",
+  "jp": "サンアウルMランチャー＋２：肩武器／遠[n]攻　３×１６　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:140b",
+  "jp": "サンアウルMランチャー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:000b"
+ },
+ {
+  "id": "parts_help_shoulder:141",
+  "jp": "サンアウルMランチャー＋２：肩武器／遠[n]攻　３×１６　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:140"
+ },
+ {
+  "id": "parts_help_shoulder:142",
+  "jp": "WSｰⅡ　︀シールド＋２：肩武器／盾[n]防　６",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:143",
+  "jp": "WSｰⅡ　︀シールド＋２：肩武器／盾[n]防　６",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:142"
+ },
+ {
+  "id": "parts_help_shoulder:144",
+  "jp": "WSｰ14　︀シールド＋２：肩武器／盾[n]防　１４",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:145",
+  "jp": "WSｰ14　︀シールド＋２：肩武器／盾[n]防　１４",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:144"
+ },
+ {
+  "id": "parts_help_shoulder:146",
+  "jp": "ボーン　︀Mランチャー＋２：肩武器／遠[n]攻　２×１６　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:147",
+  "jp": "ボーン　︀Mランチャー＋２：肩武器／遠[n]攻　２×１６　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:146"
+ },
+ {
+  "id": "parts_help_shoulder:148",
+  "jp": "イーグレットＭランチャー＋２：肩武器／遠[n]攻　２×２３　　　的　７６　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:149",
+  "jp": "イーグレットＭランチャー＋２：肩武器／遠[n]攻　２×２３　　　的　７６　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:148"
+ },
+ {
+  "id": "parts_help_shoulder:150",
+  "jp": "WSｰ20　︀シールド＋２：肩武器／盾[n]防　１１",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:151",
+  "jp": "WSｰ20　︀シールド＋２：肩武器／盾[n]防　１１",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:150"
+ },
+ {
+  "id": "parts_help_shoulder:152",
+  "jp": "ピズ3　︀Mランチャー＋２：肩武器／遠[n]攻　１×１２　　　的　６８　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:153",
+  "jp": "ピズ3　︀Mランチャー＋２：肩武器／遠[n]攻　１×１２　　　的　６８　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:152"
+ },
+ {
+  "id": "parts_help_shoulder:154",
+  "jp": "ゴルディアスMランチャー＋２：肩武器／遠[n]攻　２×３０　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:155",
+  "jp": "ゴルディアスMランチャー＋２：肩武器／遠[n]攻　２×３０　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:154"
+ },
+ {
+  "id": "parts_help_shoulder:156",
+  "jp": "MGRｰⅠB︀＋２：肩武器／遠[n]攻　２×１４　　　的　７４　　　射程　３-５　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:157",
+  "jp": "MGRｰⅠB︀＋２：肩武器／遠[n]攻　２×１４　　　的　７４　　　射程　３-５　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:156"
+ },
+ {
+  "id": "parts_help_shoulder:158",
+  "jp": "ピズ8＋２：肩武器／遠[n]攻　３×２４　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:159",
+  "jp": "ピズ8＋２：肩武器／遠[n]攻　３×２４　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:158"
+ },
+ {
+  "id": "parts_help_shoulder:160",
+  "jp": "ハープーンボルト＋２：肩武器／遠[n]攻　１×１０１　　　的　９７　　　射程　０　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:161",
+  "jp": "ハープーンボルト＋２：肩武器／遠[n]攻　１×１０１　　　的　９７　　　射程　０　　　弾　∞",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:160"
+ },
+ {
+  "id": "parts_help_shoulder:162",
+  "jp": "ガルヴァドスRランチャー＋２：肩武器／遠[n]攻　３×１３　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:163",
+  "jp": "ガルヴァドスRランチャー＋２：肩武器／遠[n]攻　３×１３　　　的　７６　　　射程　３-５　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:162"
+ },
+ {
+  "id": "parts_help_shoulder:164",
+  "jp": "スレイ　︀Mランチャー＋２：肩武器／遠[n]攻　２×３９　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:165",
+  "jp": "スレイ　︀Mランチャー＋２：肩武器／遠[n]攻　２×３９　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:164"
+ },
+ {
+  "id": "parts_help_shoulder:166",
+  "jp": "WSｰ2B︀　︀シールド＋２：肩武器／盾[n]防　１９",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:167",
+  "jp": "WSｰ2B︀　︀シールド＋２：肩武器／盾[n]防　１９",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:166"
+ },
+ {
+  "id": "parts_help_shoulder:168",
+  "jp": "WSｰ14B︀　︀シールド＋２：肩武器／盾[n]防　２９",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:169",
+  "jp": "WSｰ14B︀　︀シールド＋２：肩武器／盾[n]防　２９",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:168"
+ },
+ {
+  "id": "parts_help_shoulder:170",
+  "jp": "スカル　︀Mランチャー＋２：肩武器／遠[n]攻　３×２６　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:171",
+  "jp": "スカル　︀Mランチャー＋２：肩武器／遠[n]攻　３×２６　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:170"
+ },
+ {
+  "id": "parts_help_shoulder:172",
+  "jp": "ワイルドグースRランチャー＋２：肩武器／遠[n]攻　３×３２　　　的　８０　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:173",
+  "jp": "ワイルドグースRランチャー＋２：肩武器／遠[n]攻　３×３２　　　的　８０　　　射程　３-４　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:172"
+ },
+ {
+  "id": "parts_help_shoulder:174",
+  "jp": "ファイアーウォール　︀シールド＋２：肩武器／盾[n]防　２４",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:175",
+  "jp": "ファイアーウォール　︀シールド＋２：肩武器／盾[n]防　２４",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:174"
+ },
+ {
+  "id": "parts_help_shoulder:176",
+  "jp": "ドンキー　︀Mランチャー＋２：肩武器／遠[n]攻　３×２２　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:177",
+  "jp": "ドンキー　︀Mランチャー＋２：肩武器／遠[n]攻　３×２２　　　的　７８　　　射程　３-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:176"
+ },
+ {
+  "id": "parts_help_shoulder:178",
+  "jp": "ケレース　︀Mランチャー＋２：肩武器／遠[n]攻　２×４９　　　的　８２　　　射程　６-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:179",
+  "jp": "ケレース　︀Mランチャー＋２：肩武器／遠[n]攻　２×４９　　　的　８２　　　射程　６-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:178"
+ },
+ {
+  "id": "parts_help_shoulder:180",
+  "jp": "マジックボックスランチャー＋２：肩武器／遠[n]攻　３×２４　　　的　７８　　　射程　４-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:181",
+  "jp": "マジックボックスランチャー＋２：肩武器／遠[n]攻　３×２４　　　的　７８　　　射程　４-６　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:180"
+ },
+ {
+  "id": "parts_help_shoulder:182",
+  "jp": "ドンキーD︀X︀　︀Mランチャー＋２：肩武器／遠[n]攻　３×２７　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:183",
+  "jp": "ドンキーD︀X︀　︀Mランチャー＋２：肩武器／遠[n]攻　３×２７　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:182"
+ },
+ {
+  "id": "parts_help_shoulder:184",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:185",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:186",
+  "jp": "ラゴース　︀Rランチャー＋２：肩武器／遠[n]攻　２×３９　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:187",
+  "jp": "ラゴース　︀Rランチャー＋２：肩武器／遠[n]攻　２×３９　　　的　８０　　　射程　４-８　　　弾　２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:186"
+ },
+ {
+  "id": "parts_help_shoulder:188",
+  "jp": "ブラックパンサーランチャー＋２：肩武器／遠[n]攻　３×３５　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:189",
+  "jp": "ブラックパンサーランチャー＋２：肩武器／遠[n]攻　３×３５　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:188"
+ },
+ {
+  "id": "parts_help_shoulder:190",
+  "jp": "クレイン　︀Mランチャー＋２：肩武器／遠[n]攻　３×３４　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:191",
+  "jp": "クレイン　︀Mランチャー＋２：肩武器／遠[n]攻　３×３４　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:190"
+ },
+ {
+  "id": "parts_help_shoulder:192",
+  "jp": "アルバトロス　︀Rランチャー＋２：肩武器／遠[n]攻　３×３６　　　的　８２　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:193",
+  "jp": "アルバトロス　︀Rランチャー＋２：肩武器／遠[n]攻　３×３６　　　的　８２　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:192"
+ },
+ {
+  "id": "parts_help_shoulder:194",
+  "jp": "パライナ　︀Mランチャー＋２：肩武器／遠[n]攻　１×９２　　　的　８４　　　射程　４-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:195",
+  "jp": "パライナ　︀Mランチャー＋２：肩武器／遠[n]攻　１×９２　　　的　８４　　　射程　４-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:194"
+ },
+ {
+  "id": "parts_help_shoulder:196",
+  "jp": "ドンキーD︀X︀2Mランチャー＋２：肩武器／遠[n]攻　１×１０１　　　的　８６　　　射程　３-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:197",
+  "jp": "ドンキーD︀X︀2Mランチャー＋２：肩武器／遠[n]攻　１×１０１　　　的　８６　　　射程　３-６　　　弾　４",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:196"
+ },
+ {
+  "id": "parts_help_shoulder:198",
+  "jp": "プロバトン　︀Rランチャー＋２：肩武器／遠[n]攻　３×３２　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:199",
+  "jp": "プロバトン　︀Rランチャー＋２：肩武器／遠[n]攻　３×３２　　　的　８０　　　射程　３-６　　　弾　３",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:198"
+ },
+ {
+  "id": "parts_help_shoulder:200",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:201",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:202",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:203",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:204",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:205",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:206",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:044"
+ },
+ {
+  "id": "parts_help_shoulder:207",
+  "jp": "ＳX-３０　シールド＋２：肩武器／盾[n]防　２２",
+  "en": "",
+  "box": "parts_help_shoulder"
+ },
+ {
+  "id": "parts_help_shoulder:208",
+  "jp": "ＳX-３０　シールド＋２：肩武器／盾[n]防　２２",
+  "en": "",
+  "box": "parts_help_shoulder",
+  "dup": "parts_help_shoulder:207"
+ },
+ {
+  "id": "parts_help_shoulder:209",
+  "jp": "３０１ＴYＰＥ-XＮ内蔵MS＋２：遠[n]攻　３×２２　　　的　８５　　　射程　３-６　　　弾　５",
+  "en": "",
+  "box": "parts_help_shoulder"
+ }
+]

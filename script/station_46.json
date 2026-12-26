@@ -1,0 +1,250 @@
+[
+ {
+  "id": "station_46:000",
+  "jp": "グレイ：[n]隊長のおかげで助かりました。[n]何と言ったらいいか。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "station_46:001",
+  "jp": "[name]：[n]いや、礼は司令に言って欲しい。[n]軍規に反して、私をみんなの[n]救出に向かわせたのだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:002",
+  "jp": "チャンプ：[n]司令が！？",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "station_46:003",
+  "jp": "[name]：[n]何事も無ければ良いのだが…。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:004",
+  "jp": "チャンプ：[n]わかった。[n]グレイ、後で俺達も礼を言っておこう。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "station_46:005",
+  "jp": "グレイ：[n]そうだな。[n]…ところで隊長、その後オッドアイと[n]ヘパイストの行方は掴めたんでしょうか？",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "station_46:006",
+  "jp": "[name]：[n]まだだ。[n]調査官が情報収集に出ているが、[n]連絡が無い。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:007",
+  "jp": "チャンプ：[n]時間が掛かるとまずいな…。[n]早いところ俺達も動いた方が[n]良さそうだが。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "station_46:008",
+  "jp": "グレイ：[n]…いや、それも傭兵の[n]任務外行動になってしまう。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "station_46:009",
+  "jp": "チャンプ：[n]くそぅ…。[n]レインもまだ昏睡状態か…。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "station_46:010",
+  "jp": "[name]：[n]いまは安静にさせたほうが良い。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:011",
+  "jp": "グレイ：[n]あの時の頭痛…。[n]僕やチャンプはすぐに治ったけどなぁ。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "station_46:012",
+  "jp": "チャンプ：[n]そういやオッドアイとヘパイストの[n]頭痛は長引いていたようだな。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "station_46:013",
+  "jp": "[name]：[n]レインはあの攻撃を受けたのは[n]2度目だったようだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:014",
+  "jp": "チャンプ：[n]前隊の壊滅時…か。[n]バイオジャマー…。[n]奴らなんて研究してやがるんだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "station_46:015",
+  "jp": "[name]：[n]司令部に行ってみる。[n]そろそろ情報が来るかも知れん。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:016",
+  "jp": "チャンプ：[n]バイオジャマー…。[n]奴らなんて研究してやがるんだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "station_46:017",
+  "jp": "チャンプ：[n]よし、急いで現地に行こうぜ。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "station_46:018",
+  "jp": "グレイ：[n]時間が掛かるとまずい事に[n]なるだろうな…。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "station_46:019",
+  "jp": "グレイ：[n]了解。[n]急行しましょう。",
+  "en": "",
+  "box": "station",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "station_46:020",
+  "jp": "[name]：[n](眠っているようだ。[n]今はそっとしておこう。）",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:021",
+  "jp": "レイン：[n]スーッ、スーッ…。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_45:028"
+ },
+ {
+  "id": "station_46:022",
+  "jp": "レイン：[n]スーッ、スーッ…。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_45:028"
+ },
+ {
+  "id": "station_46:023",
+  "jp": "[name]：[n](二人は何処に連れられたのだ…。）︀",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:024",
+  "jp": "[name]：[n]出撃だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:025",
+  "jp": "堅物のサム：[n]仲間を連れ戻すとはな。[n]正直、基地の誰もが無理だと思ってたよ。",
+  "en": "",
+  "box": "station",
+  "speaker": "堅物のサム"
+ },
+ {
+  "id": "station_46:026",
+  "jp": "賭け事好きのディーン：[n]君達が成功すると思ってたよ！[n]っていうか予想が外れたら、[n]サムにメシをおごることになってたんだ。[n]あいつ大食いだから助かったよ。",
+  "en": "",
+  "box": "station",
+  "speaker": "賭け事好きのディーン"
+ },
+ {
+  "id": "station_46:027",
+  "jp": "ファルコン：[n]はい、今ここに居ます。[n]了解。繋ぎます。[n][name]隊長、調査官から連絡だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ },
+ {
+  "id": "station_46:028",
+  "jp": "ロイ：[n][name]隊長、オッドアイと[n]ヘパイストの居場所がわかった。[n]港を経由して別の施設へと[n]移送されるようだ。[n]急いで出撃した方が良いだろう。",
+  "en": "",
+  "box": "station",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "station_46:029",
+  "jp": "[name]：[n]港だな。[n]了解だ。[n]急行する。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:030",
+  "jp": "ロイ：[n]それにしても組織が混沌としている…。[n]情報が錯綜している。[n]何か大変なことが起きたようだ。[n][name]隊長、港では魔道士隊が[n]控えている。",
+  "en": "",
+  "box": "station",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "station_46:031",
+  "jp": "[name]：[n]厄介な相手だな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_46:032",
+  "jp": "ロイ：[n]私も向かう。[n]現地で落ち合おう…。",
+  "en": "",
+  "box": "station",
+  "speaker": "ロイ"
+ },
+ {
+  "id": "station_46:033",
+  "jp": "[name]：[n]了解だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_01:036"
+ },
+ {
+  "id": "station_46:034",
+  "jp": "ファルコン：[n]船に移送されては[n]助けられなくなる恐れがある…。[n][name]隊長、幸運を祈る。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン"
+ }
+]

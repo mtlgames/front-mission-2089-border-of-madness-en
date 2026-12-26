@@ -1,0 +1,199 @@
+[
+ {
+  "id": "tactics_15:000",
+  "jp": "チャンプ：[n]深夜にこそこそ襲撃かよ。[n]スマートな作戦じゃねぇな…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_15:001",
+  "jp": "レイン：[n]隠密作戦はこういうものよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_15:002",
+  "jp": "チャンプ：[n]正面きって、ガツンと攻撃してぇぜ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_15:003",
+  "jp": "オッドアイ：[n]あ、また脳筋発言。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_15:004",
+  "jp": "レイン：[n]チャンプ？[n]これは隠密作戦よ。[n]派手な事して部隊の足を[n]ひっぱらないように。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_15:005",
+  "jp": "チャンプ：[n]軽い冗談だ！[n]俺だって、もう傭兵としては[n]結構作戦に参加してるぜ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_15:006",
+  "jp": "グレイ：[n]冗談に聞こえないところが[n]チャンプらしいな…。[n]さっさと任務を終わらせて[n]帰投した方がよさそうだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_15:007",
+  "jp": "レイン：[n]それに、時間をかけると[n]増援部隊が到着するかもしれないわね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_15:008",
+  "jp": "オッドアイ：[n]脳筋男も暴れだしそうです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_15:009",
+  "jp": "チャンプ：[n]なっ！[n]脳筋男！？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_15:010",
+  "jp": "レイン：[n]そろそろ時間よ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_15:011",
+  "jp": "[name]：[n]各機、警備隊の撃破よりも、[n]コンテナの破壊を優先しろ。[n]それでは任務を開始する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_15:012",
+  "jp": "グレイ：[n]了解！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ",
+  "dup": "tactics_11:034"
+ },
+ {
+  "id": "tactics_15:013",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_15:014",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_15:015",
+  "jp": "警備兵A：[n]所属不明機の侵入だと！？[n]増援を呼べ！[n]どこの企業の犬だ…[n]この大事な時期に…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_15:016",
+  "jp": "警備兵B︀：[n]増援部隊が到着するまで[n]時間がかかります。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵B︀"
+ },
+ {
+  "id": "tactics_15:017",
+  "jp": "警備兵A：[n]仕方がない、施設の戦力全てで[n]時間を稼ぐんだ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "警備兵A"
+ },
+ {
+  "id": "tactics_15:018",
+  "jp": "レイン：[n]敵増援部隊が現れました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_15:019",
+  "jp": "チャンプ：[n]まとめて墜とすまでだ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_15:020",
+  "jp": "[name]：[n]各機残弾数に注意しつつ、[n]任意に迎撃せよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_15:021",
+  "jp": "レイン：[n]全敵部隊の沈黙を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_15:022",
+  "jp": "オッドアイ：[n]なんだか脆かったですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_15:023",
+  "jp": "レイン：[n]民間の工場だし、戦闘経験の少ない[n]警備兵とあの装備では…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_15:024",
+  "jp": "[name]：[n]任務完了。[n]敵の増援が来る前に帰投する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_15:025",
+  "jp": "レイン：[n]エリア内の敵機、全て沈黙しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_15:026",
+  "jp": "チャンプ：[n]警備兵にしては手応えがあったな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_15:027",
+  "jp": "[name]：[n]任務完了。[n]これ以上留まるのは危険だ。[n]帰投する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ }
+]

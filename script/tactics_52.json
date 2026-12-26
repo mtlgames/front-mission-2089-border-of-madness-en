@@ -1,0 +1,222 @@
+[
+ {
+  "id": "tactics_52:000",
+  "jp": "オッドアイ：[n]隊長、シシさんの反応が消えました…。[n]んー、なにか変ですね…。[n]出力を上げすぎて、発信機の[n]充電がきれたのかなぁ…？[n]隊長、ごめんなさい…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_52:001",
+  "jp": "[name]：[n]最後に反応があった位置を特定してくれ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_52:002",
+  "jp": "オッドアイ：[n]X︀209　︀Y︀360。[n]ここから200メートルです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_52:003",
+  "jp": "レイン：[n]かなり近いわ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_52:004",
+  "jp": "グレイ：[n]…なら目視できてもおかしくないんだが。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_52:005",
+  "jp": "[name]：[n]各機、発信機の最終反応座標まで[n]臨戦態勢で移動する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_52:006",
+  "jp": "チャンプ：[n]了解だ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ",
+  "dup": "tactics_09:012"
+ },
+ {
+  "id": "tactics_52:007",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_52:008",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_52:009",
+  "jp": "オッドアイ：[n]ここが最終反応座標です…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_52:010",
+  "jp": "[name]：[n]各機、周囲をチェックしろ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_52:011",
+  "jp": "レイン：[n]敵対勢力の反応はありません。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_52:012",
+  "jp": "グレイ：[n]ヘリの機影、車輌の移動跡も[n]ないようだな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_52:013",
+  "jp": "[name]：[n]発信機は…デコイか。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_52:014",
+  "jp": "グレイ：[n]いつからですかね…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_52:015",
+  "jp": "レイン：[n]敵対勢力のWAP多数を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_52:016",
+  "jp": "[name]：[n]…各機ウェポンセイフティ解除、[n]臨戦態勢を取れ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_52:017",
+  "jp": "チャンプ：[n]了解だ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ",
+  "dup": "tactics_09:012"
+ },
+ {
+  "id": "tactics_52:018",
+  "jp": "謎の部隊：[n]この状況下で既に臨戦態勢か。[n]各機に告ぐ。[n]敵は並の部隊ではない。[n]格上と認識して排除せよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "謎の部隊"
+ },
+ {
+  "id": "tactics_52:019",
+  "jp": "レイン：[n]敵対勢力全機沈黙を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン",
+  "dup": "tactics_50:033"
+ },
+ {
+  "id": "tactics_52:020",
+  "jp": "グレイ：[n]また振り出しか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_52:021",
+  "jp": "[name]：[n]発信機を想定していたのだろう。[n]…敵はそういう部隊だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_52:022",
+  "jp": "レイン：[n]…そうとう練度が高い部隊のようですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_52:023",
+  "jp": "オッドアイ：[n]アイシャは研究員だし、無事だと[n]分かっていても、なんて言うか、[n]守ってあげないと壊れちゃいそうで…[n]心配です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_52:024",
+  "jp": "チャンプ：[n]だな。[n]オッドアイとは正反対だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_52:025",
+  "jp": "オッドアイ：[n]えぇ！！[n]わたしってそういうキャラですか！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_52:026",
+  "jp": "チャンプ：[n]おいおい、褒めてるんだぜ？[n]随分タフになったさ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_52:027",
+  "jp": "グレイ：[n]確かに。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_52:028",
+  "jp": "オッドアイ：[n]それはまぁ、プロの傭兵ですから…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_52:029",
+  "jp": "[name]：[n]…ハフマンに留まっている以上、[n]捜し出すことも出来るだろう。[n]帰投してデコイのプロセスを解く。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_52:030",
+  "jp": "オッドアイ：[n]あ、そういうの任せてください！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ }
+]

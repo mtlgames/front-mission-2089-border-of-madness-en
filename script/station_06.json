@@ -1,0 +1,635 @@
+[
+ {
+  "id": "station_06:000",
+  "jp": "レイン：[n][name]隊長。[n]隊長就任おめでとうございます。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:000"
+ },
+ {
+  "id": "station_06:001",
+  "jp": "[name]：[n]私は指揮をするより、戦闘に集中したい[n]タイプだ。[n]しかし、司令の判断だ。[n]今はそれに従うつもりだ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:001"
+ },
+ {
+  "id": "station_06:002",
+  "jp": "レイン：[n]私は[name]隊長をサポートして[n]いきます。[n]隊長は今まで通り、戦闘に集中して[n]ください。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:002"
+ },
+ {
+  "id": "station_06:003",
+  "jp": "[name]：[n]そうしてくれると助かる。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:003"
+ },
+ {
+  "id": "station_06:004",
+  "jp": "レイン：[n]私は[name]隊長をサポートして[n]いきます。[n]隊長は今まで通り、戦闘に集中して[n]ください。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:002"
+ },
+ {
+  "id": "station_06:005",
+  "jp": "レイン：[n]任務ですね。出撃準備します。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:005"
+ },
+ {
+  "id": "station_06:006",
+  "jp": "チャンプ：[n]ぐご～…。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_04:006"
+ },
+ {
+  "id": "station_06:007",
+  "jp": "[name]：[n]…寝ているのか。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:007"
+ },
+ {
+  "id": "station_06:008",
+  "jp": "レイン：[n]コードネーム：チャンプ…。[n]見ての通り、格闘技界で有名な[n]人物ですね。[n]こんなところでいびきをかいて[n]居眠りとは…。[n]さすが大物といったところでしょうか。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:008"
+ },
+ {
+  "id": "station_06:009",
+  "jp": "[name]：[n]…すまないレイン。[n]格闘技界に関しては情報が無い。[n]目覚めたら自室に行くよう指示をしてくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:009"
+ },
+ {
+  "id": "station_06:010",
+  "jp": "レイン：[n]は、はい…。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:010"
+ },
+ {
+  "id": "station_06:011",
+  "jp": "チャンプ：[n]ぐご～…。",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_04:006"
+ },
+ {
+  "id": "station_06:012",
+  "jp": "チャンプ：[n]…ん、出撃か？？",
+  "en": "",
+  "box": "station",
+  "speaker": "チャンプ",
+  "dup": "station_04:012"
+ },
+ {
+  "id": "station_06:013",
+  "jp": "オッドアイ：[n]あ、隊長ですね。[n]採用ありがとうございます！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:013"
+ },
+ {
+  "id": "station_06:014",
+  "jp": "[name]：[n]君はたしか…。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:014"
+ },
+ {
+  "id": "station_06:015",
+  "jp": "オッドアイ：[n]コードネーム：オッドアイです。[n]眼がオッドアイなんですよ。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:015"
+ },
+ {
+  "id": "station_06:016",
+  "jp": "[name]：眼？[n]ほう、シルバーとブルーだな。[n]今はそういうのが流行なのか？",
+  "en": "",
+  "box": "station"
+ },
+ {
+  "id": "station_06:017",
+  "jp": "オッドアイ：[n]どうなんでしょう？[n]流行かどうかはわかりません。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:017"
+ },
+ {
+  "id": "station_06:018",
+  "jp": "レイン：[n]た、隊長！",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:018"
+ },
+ {
+  "id": "station_06:019",
+  "jp": "レイン：[n]流行とかでは無く、オッドアイの眼は[n]本物です…。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:019"
+ },
+ {
+  "id": "station_06:020",
+  "jp": "オッドアイ：[n]あ、はい。[n]本物ですよ。[n]でも、たまに片方の色に合わせた[n]コンタクトもします。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:020"
+ },
+ {
+  "id": "station_06:021",
+  "jp": "[name]：[n]そうなのか。色々大変だな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:021"
+ },
+ {
+  "id": "station_06:022",
+  "jp": "レイン：[n]いえ、それほど大変でも無いかと…。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:022"
+ },
+ {
+  "id": "station_06:023",
+  "jp": "オッドアイ：[n]え、大変ですよ。[n]シルバーにしようか、ブルーにしようか、[n]迷いまくりで。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:023"
+ },
+ {
+  "id": "station_06:024",
+  "jp": "[name]：[n]そのままではいけないものなのか？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:024"
+ },
+ {
+  "id": "station_06:025",
+  "jp": "オッドアイ：[n]あ！そうですね。[n]眼の色をそろえたら、コードネームの[n]由来がなくなっちゃいますね。",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:025"
+ },
+ {
+  "id": "station_06:026",
+  "jp": "レイン：[n]…。",
+  "en": "",
+  "box": "station",
+  "speaker": "レイン",
+  "dup": "station_04:026"
+ },
+ {
+  "id": "station_06:027",
+  "jp": "オッドアイ：[n]もうコンタクトはやめます！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:027"
+ },
+ {
+  "id": "station_06:028",
+  "jp": "オッドアイ：[n]任務ですね、準備をしておきます！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:028"
+ },
+ {
+  "id": "station_06:029",
+  "jp": "[name]：[n](隊員も増え、任務に幅もでるな。）︀",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:029"
+ },
+ {
+  "id": "station_06:030",
+  "jp": "[name]：[n](私が隊長とは…。昔を思い出す…。）︀",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:030"
+ },
+ {
+  "id": "station_06:031",
+  "jp": "[name]：[n](よし。出撃だ。）︀",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_02:021"
+ },
+ {
+  "id": "station_06:032",
+  "jp": "トーネード：[n]手荷物はこんなものかな…。[n]あ、[name]さん…ですね。",
+  "en": "",
+  "box": "station",
+  "speaker": "トーネード",
+  "dup": "station_04:032"
+ },
+ {
+  "id": "station_06:033",
+  "jp": "[name]：[n]チャリオット隊に配属が決まったようだな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:033"
+ },
+ {
+  "id": "station_06:034",
+  "jp": "トーネード：[n]はい。[n]色々ありがとうございました。",
+  "en": "",
+  "box": "station",
+  "speaker": "トーネード",
+  "dup": "station_04:034"
+ },
+ {
+  "id": "station_06:035",
+  "jp": "オッドアイ：[n]あ、4号機さん。[n]もう出るんですか？",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:035"
+ },
+ {
+  "id": "station_06:036",
+  "jp": "トーネード：[n]オッドアイ…さん。[n]僕のコードネームはトーネードです…。",
+  "en": "",
+  "box": "station",
+  "speaker": "トーネード",
+  "dup": "station_04:036"
+ },
+ {
+  "id": "station_06:037",
+  "jp": "オッドアイ：[n]あ、ごめんなさい。[n]トーネードさんですね。[n]ハフマンに居るならまた会えるかも[n]知れないですね！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:037"
+ },
+ {
+  "id": "station_06:038",
+  "jp": "トーネード：[n]ですね。[n]隊は違いますが、お互いがんばりましょう。",
+  "en": "",
+  "box": "station",
+  "speaker": "トーネード",
+  "dup": "station_04:038"
+ },
+ {
+  "id": "station_06:039",
+  "jp": "オッドアイ：[n]はい、がんばります！",
+  "en": "",
+  "box": "station",
+  "speaker": "オッドアイ",
+  "dup": "station_04:039"
+ },
+ {
+  "id": "station_06:040",
+  "jp": "トーネード：　[n][name]さん、オッドアイさん。[n]それではそろそろ行きます。",
+  "en": "",
+  "box": "station",
+  "dup": "station_04:040"
+ },
+ {
+  "id": "station_06:041",
+  "jp": "[name]：[n]健闘を祈る。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:041"
+ },
+ {
+  "id": "station_06:042",
+  "jp": "トーネード：[n]よし、そろそろ行こう。",
+  "en": "",
+  "box": "station",
+  "speaker": "トーネード",
+  "dup": "station_04:042"
+ },
+ {
+  "id": "station_06:043",
+  "jp": "きさくなピーター：[n]よぉ、[name]。[n]来て早々隊長になったんだってな。[n]頑張れよ！",
+  "en": "",
+  "box": "station",
+  "speaker": "きさくなピーター",
+  "dup": "station_04:043"
+ },
+ {
+  "id": "station_06:044",
+  "jp": "太り気味のマット：[n]お前の腕なら隊長は当たり前だな。[n]ところで…。[n]あそこで寝てる奴のイビキを[n]何とかしてくれんか？",
+  "en": "",
+  "box": "station",
+  "speaker": "太り気味のマット",
+  "dup": "station_04:044"
+ },
+ {
+  "id": "station_06:045",
+  "jp": "陰気なガブリエル：[n]…オッドアイか……オッドアイね…",
+  "en": "",
+  "box": "station",
+  "speaker": "陰気なガブリエル"
+ },
+ {
+  "id": "station_06:046",
+  "jp": "偵察部隊襲撃",
+  "en": "",
+  "box": "station",
+  "dup": "station_04:046"
+ },
+ {
+  "id": "station_06:047",
+  "jp": "狙撃任務",
+  "en": "",
+  "box": "station",
+  "dup": "station_04:047"
+ },
+ {
+  "id": "station_06:048",
+  "jp": "はい",
+  "en": "",
+  "box": "station"
+ },
+ {
+  "id": "station_06:049",
+  "jp": "いいえ",
+  "en": "",
+  "box": "station"
+ },
+ {
+  "id": "station_06:050",
+  "jp": "はい",
+  "en": "",
+  "box": "station",
+  "dup": "station_06:048"
+ },
+ {
+  "id": "station_06:051",
+  "jp": "いいえ",
+  "en": "",
+  "box": "station",
+  "dup": "station_06:049"
+ },
+ {
+  "id": "station_06:052",
+  "jp": "偵察部隊襲撃",
+  "en": "",
+  "box": "station",
+  "dup": "station_04:046"
+ },
+ {
+  "id": "station_06:053",
+  "jp": "狙撃任務",
+  "en": "",
+  "box": "station",
+  "dup": "station_04:047"
+ },
+ {
+  "id": "station_06:054",
+  "jp": "ファルコン：[n]さて、[name]隊の結成直後だが、[n]今回の任務は2種類だ。[n]―つは、偵察部隊の襲撃任務。[n]もう―つはWAP単機による狙撃任務だ。[n]どちらを選択するかは君に任せよう。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:054"
+ },
+ {
+  "id": "station_06:055",
+  "jp": "[name]：[n]偵察部隊の襲撃と、狙撃任務か。[n]そうだな…。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:055"
+ },
+ {
+  "id": "station_06:056",
+  "jp": "ファルコン：[n]偵察部隊襲撃任務か。[n]先ほど諜報部から西ペセタ郊外の平原に、[n]敵補給部隊が集結しているとの情報が[n]入った。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:056"
+ },
+ {
+  "id": "station_06:057",
+  "jp": "[name]：[n]西ペセタ郊外の平原か。[n]見通しのいい平原地帯だ。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:057"
+ },
+ {
+  "id": "station_06:058",
+  "jp": "ファルコン：[n]そうだ。[n][name]隊はこれをかく乱、殲滅せよ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:058"
+ },
+ {
+  "id": "station_06:059",
+  "jp": "[name]：[n]了解だ。[n]それで、敵部隊の情報はあるのか？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:059"
+ },
+ {
+  "id": "station_06:060",
+  "jp": "ファルコン：[n]輸送車輌と護衛の武装車輌で[n]構成されている。[n]尚、敵はポイントB︀に達してしまうと、[n]こちらから手を出せなくなる恐れがある。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:060"
+ },
+ {
+  "id": "station_06:061",
+  "jp": "[name]：[n]輸送車輌の撃破が最優先だな？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:061"
+ },
+ {
+  "id": "station_06:062",
+  "jp": "ファルコン：[n]そうだ。[n]さらに、可能ならばB︀ポイントに敵が[n]たどり着く前に全敵殲滅を目指してくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:062"
+ },
+ {
+  "id": "station_06:063",
+  "jp": "[name]：[n]と言うことは、評価による報酬を[n]期待して良いんだな？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:063"
+ },
+ {
+  "id": "station_06:064",
+  "jp": "ファルコン：[n]もちろんだ。[n]作戦内容に適したセットアップをしてくれ。[n]初任務から失敗されてはかなわんからな。[n]どうだ？このミッションを請けるか？",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:064"
+ },
+ {
+  "id": "station_06:065",
+  "jp": "[name]：[n]請けよう。[n]車輌が相手ならフルオートライフルが[n]有効だな。[n]格納庫にて機体のチェック後、[n]直ちに出撃する。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]"
+ },
+ {
+  "id": "station_06:066",
+  "jp": "ファルコン：[n][name]隊による初任務だ。[n]作戦内容に適したセットアップをしてくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:066"
+ },
+ {
+  "id": "station_06:067",
+  "jp": "ファルコン：[n]もう―つのミッションは、",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:067"
+ },
+ {
+  "id": "station_06:068",
+  "jp": "ファルコン：[n]狙撃任務か。[n]昨夜未明、フリーダム空港に敵の[n]戦地調査団が到着した。[n]現地諜報員より、その調査団が今夜、[n]ペセタへ向かう模様との連絡が入った。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:068"
+ },
+ {
+  "id": "station_06:069",
+  "jp": "[name]：[n]なかなかの獲物だな。[n]当然それなりの護衛部隊が[n]警護しているだろう。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:069"
+ },
+ {
+  "id": "station_06:070",
+  "jp": "ファルコン：[n]大部隊を送り込んでは敵に[n]察知されてしまう。[n]そこで、遠距離攻撃が可能な装備を[n]施したWAP単機による狙撃を行う。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:070"
+ },
+ {
+  "id": "station_06:071",
+  "jp": "[name]：[n]いち早く狙撃ポイントに移動、[n]ターゲットが搭乗している車輌。[n]指揮車を狙えばいいんだな。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:071"
+ },
+ {
+  "id": "station_06:072",
+  "jp": "ファルコン：[n]うむ。[n]それと、機体は所属不明機を装ってくれ。[n]捕虜になっても支援は―切できない。[n]心して任務にあたってくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:072"
+ },
+ {
+  "id": "station_06:073",
+  "jp": "[name]：[n]脱出の支援はあるのか？",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:073"
+ },
+ {
+  "id": "station_06:074",
+  "jp": "ファルコン：[n]無論だ。[n]狙撃が完了したら速やかに[n]ポイントAに移動しろ。[n]回収ヘリをまわす。[n]ただし、10ターンを超えればヘリは[n]基地へ帰還させるぞ。[n]どうだ？このミッションを請けるか？",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:074"
+ },
+ {
+  "id": "station_06:075",
+  "jp": "[name]：[n]請けよう。[n]このミッションは、他の敵に構っている暇は[n]なさそうだな。[n]格納庫にて装備を整えた後、出撃する。",
+  "en": "",
+  "box": "station",
+  "speaker": "[name]",
+  "dup": "station_04:075"
+ },
+ {
+  "id": "station_06:076",
+  "jp": "ファルコン：[n]狙撃が完了したら速やかにポイントAに[n]移動しろ。[n]回収ヘリをまわす。[n]ただし、10ターンを超えればヘリは[n]基地へ帰還させるぞ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:076"
+ },
+ {
+  "id": "station_06:077",
+  "jp": "ファルコン：[n]もう―つのミッションは、",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:067"
+ },
+ {
+  "id": "station_06:078",
+  "jp": "ファルコン：[n][name]話は聞いていたのか？[n]選択肢は2つだ。[n]どちらを請けるのかね？",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:078"
+ },
+ {
+  "id": "station_06:079",
+  "jp": "ファルコン：[n]よし。偵察部隊襲撃任務だな。[n][name]隊による初任務だ。[n]作戦内容に適したセットアップをしてくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:079"
+ },
+ {
+  "id": "station_06:080",
+  "jp": "ファルコン：[n]よし。狙撃任務だな。[n][name]隊による初任務だ。[n]作戦内容に適したセットアップをしてくれ。",
+  "en": "",
+  "box": "station",
+  "speaker": "ファルコン",
+  "dup": "station_04:080"
+ }
+]

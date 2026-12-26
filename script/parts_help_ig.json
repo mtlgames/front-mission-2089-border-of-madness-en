@@ -1,0 +1,282 @@
+[
+ {
+  "id": "parts_help_ig:000",
+  "jp": "グロスター内蔵MG：近[n]攻　４×４５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:001",
+  "jp": "グロスター内蔵CN：近[n]攻　１×６５　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:002",
+  "jp": "ホーネット内蔵バズーカ：近／遠[n]攻　１×２５　　　的　７０　　　射程　１-５　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:003",
+  "jp": "スフィンクス内蔵バズーカ：近／遠[n]攻　１×５８　　　的　７０　　　射程　１-５　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:004",
+  "jp": "ヴァンパイア内蔵MG：近[n]攻　５×１４　　　的　７８　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:005",
+  "jp": "スプリガン内蔵SG：近[n]攻　６×４　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:006",
+  "jp": "ボガート内蔵F︀T：近[n]攻　１×８０　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:007",
+  "jp": "アルゲム内蔵MG：近[n]攻　４×４５　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:008",
+  "jp": "アルゲム内蔵CN：近[n]攻　１×６５　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:009",
+  "jp": "ガスト内蔵MG：近[n]攻　３×４　　　的　７０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:010",
+  "jp": "ビザント内蔵キャノン：近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:011",
+  "jp": "ガロール内蔵MG：近[n]攻　１×３０　　　的　５０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:012",
+  "jp": "テラーン内蔵MG：近[n]攻　４×２５　　　的　９９　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:013",
+  "jp": "65式内蔵キャノン：近[n]攻　３×２０　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:014",
+  "jp": "ワイルドゴート内蔵MG：近[n]攻　３×２０　　　的　７２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:015",
+  "jp": "ヴェイパー内蔵MG：近[n]攻　４×３　　　的　７２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:016",
+  "jp": "クロフ内蔵キャノン：近[n]攻　５×７　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:017",
+  "jp": "インドス内蔵MG：近[n]攻　４×１０　　　的　９０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:018",
+  "jp": "67式内蔵キャノン：近[n]攻　２×３４　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:019",
+  "jp": "67式改内蔵MG：近[n]攻　２×３７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:020",
+  "jp": "ラットマウント内蔵MG：近[n]攻　４×１７　　　的　７４　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:021",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:022",
+  "jp": "カローク内蔵MG：近[n]攻　４×２３　　　的　８２　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:023",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ig",
+  "dup": "parts_help_ig:021"
+ },
+ {
+  "id": "parts_help_ig:024",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ig",
+  "dup": "parts_help_ig:021"
+ },
+ {
+  "id": "parts_help_ig:025",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ig",
+  "dup": "parts_help_ig:021"
+ },
+ {
+  "id": "parts_help_ig:026",
+  "jp": "ワイルドゴートⅡMG：近[n]攻　６×２０　　　的　８６　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:027",
+  "jp": "カロークⅡMG：近[n]攻　８×１０　　　的　７５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:028",
+  "jp": "ビザントⅡMG：近[n]攻　８×６　　　的　６５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:029",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵キャノン：近[n]攻　１×２０　　　的　６５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:030",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵ショットガン：近[n]攻　１×１５　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:031",
+  "jp": "３０１ＴYＰＥ-XＮ内蔵MS：遠[n]攻　２×２０　　　的　８５　　　射程　３-５　　　弾　５",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:032",
+  "jp": "３０２ＴYＰＥ-XＮ内蔵キャノン：近[n]攻　１×３０　　　的　７０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:033",
+  "jp": "３０１ＴYＰＥ-ＲＳ内蔵ＭＧ：近[n]攻　５×８　　　的　７５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:034",
+  "jp": "グロスター内蔵MG＋１：近[n]攻　４×５０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:035",
+  "jp": "グロスター内蔵CN＋１：近[n]攻　１×７０　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:036",
+  "jp": "アルゲム内蔵MG＋１：近[n]攻　４×５０　　　的　８０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:037",
+  "jp": "アルゲム内蔵CN＋１：近[n]攻　１×７０　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:038",
+  "jp": "ガスト内蔵MG＋１：近[n]攻　３×９　　　的　７０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:039",
+  "jp": "ガロール内蔵MG＋１：近[n]攻　１×３５　　　的　５０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:040",
+  "jp": "ダミー",
+  "en": "",
+  "box": "parts_help_ig",
+  "dup": "parts_help_ig:021"
+ },
+ {
+  "id": "parts_help_ig:041",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵キャノン＋１：近[n]攻　１×２５　　　的　６５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:042",
+  "jp": "３０１ＴYＰＥ-XＭ　内蔵ショットガン＋１：近[n]攻　６×４　　　的　８５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:043",
+  "jp": "３０１ＴYＰＥ-XＮ内蔵MS＋１：遠[n]攻　２×２５　　　的　８５　　　射程　３-５　　　弾　５",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:044",
+  "jp": "３１２ＴYＰＥ-XＮ内蔵キャノン＋１：近[n]攻　２×３５　　　的　７０　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ },
+ {
+  "id": "parts_help_ig:045",
+  "jp": "３０１ＴYＰＥ-ＲＳ内蔵ＭＧ＋１：近[n]攻　５×１３　　　的　７５　　　射程　１　　　弾　∞",
+  "en": "",
+  "box": "parts_help_ig"
+ }
+]

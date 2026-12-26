@@ -1,0 +1,224 @@
+[
+ {
+  "id": "tactics_36:000",
+  "jp": "レイン：[n]補給車輌と合流しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_36:001",
+  "jp": "[name]：[n]よし、各機、戦闘準備だ。[n]敵戦力をあぶり出すぞ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_36:002",
+  "jp": "チャンプ：[n]了解だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ",
+  "dup": "tactics_28:041"
+ },
+ {
+  "id": "tactics_36:003",
+  "jp": "ヘパイスト：[n]ふむ。[n]さすがはファルコンの[n]お抱え腕利きチームか。[n]実に手際がいい。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘパイスト"
+ },
+ {
+  "id": "tactics_36:004",
+  "jp": "[name]：[n]ヘパイストは隊の後方に位置してくれ。[n]修理と補給は頼む。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_36:005",
+  "jp": "ヘパイスト：[n]おう、任せてくれ。[n]見ての通りこの車輌には武装が無い。[n]援護はよろしくな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘパイスト"
+ },
+ {
+  "id": "tactics_36:006",
+  "jp": "レイン：[n]了解。[n]援護は慣れてるわ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_36:007",
+  "jp": "オッドアイ：[n]それにしても随分古い車輌ですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_36:008",
+  "jp": "ヘパイスト：[n]はっはっはっ。[n]兵器は使う人次第じゃ。[n]見た目じゃないんじゃよ。[n]おじょうちゃん。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘパイスト"
+ },
+ {
+  "id": "tactics_36:009",
+  "jp": "オッドアイ：[n]おじょうちゃん…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_36:010",
+  "jp": "グレイ：[n]攻撃準備完了、いつでも行けます。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_36:011",
+  "jp": "[name]：[n]作戦開始。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]",
+  "dup": "tactics_08:007"
+ },
+ {
+  "id": "tactics_36:012",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_36:013",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_36:014",
+  "jp": "レイン：[n]敵の増援です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_36:015",
+  "jp": "[name]：[n]増援確認。[n]指揮車を撃墜すると増援が来るようだ。[n]それを利用して、敵を消耗させる。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_36:016",
+  "jp": "グレイ：[n]了解！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ",
+  "dup": "tactics_11:034"
+ },
+ {
+  "id": "tactics_36:017",
+  "jp": "レイン：[n]さらに増援を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_36:018",
+  "jp": "オッドアイ：[n]でもまだ、基地に戦力が残っています。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_36:019",
+  "jp": "[name]：[n]全て掃討する。[n]各機気を抜くな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_36:020",
+  "jp": "レイン：[n]さらに敵増援です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_36:021",
+  "jp": "オッドアイ：[n]これで最後みたいです。[n]基地には戦力の反応ありません。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_36:022",
+  "jp": "[name]：[n]よし、仕上げにかかる。[n]―気に殲滅するぞ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_36:023",
+  "jp": "チャンプ：[n]了解だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ",
+  "dup": "tactics_28:041"
+ },
+ {
+  "id": "tactics_36:024",
+  "jp": "ヘパイスト：[n]ほっほう。[n]良いチームワークだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘパイスト"
+ },
+ {
+  "id": "tactics_36:025",
+  "jp": "レイン：[n]全敵の沈黙を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン",
+  "dup": "tactics_32:034"
+ },
+ {
+  "id": "tactics_36:026",
+  "jp": "[name]：[n]任務完了だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_36:027",
+  "jp": "ヘパイスト：[n]うむ。[n]お見事。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘパイスト"
+ },
+ {
+  "id": "tactics_36:028",
+  "jp": "レイン：[n]ヘパイストも良い働きだったわ。[n]これからも宜しくね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_36:029",
+  "jp": "ヘパイスト：[n]了解じゃ。[n]みんなよろしくな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘパイスト"
+ },
+ {
+  "id": "tactics_36:030",
+  "jp": "チャンプ：[n]おう、頼りにしてるぜ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ }
+]

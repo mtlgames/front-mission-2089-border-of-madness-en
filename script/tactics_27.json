@@ -1,0 +1,302 @@
+[
+ {
+  "id": "tactics_27:000",
+  "jp": "レイン：[n]反抗勢力を発見。[n]WAP5、旧式です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_27:001",
+  "jp": "グレイ：[n]仕掛けられた爆弾はどこだ？[n]そもそもWAPに搭乗したまま[n]探せるんだろうか…って[n]まさかあのコンテナが？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_27:002",
+  "jp": "[name]：[n]うむ。[n]恐らくあのコンテナが時限爆弾だろう。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_27:003",
+  "jp": "オッドアイ：[n]あ、ほんとだ。[n]時限装置の反応ありました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_27:004",
+  "jp": "チャンプ：[n]なら話は早いじゃねーか。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_27:005",
+  "jp": "レイン：[n]爆発物処理班へ。[n]コンテナが時限爆弾です。[n]処理願います。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_27:006",
+  "jp": "爆発物処理班：[n]了解。[n]我々がコンテナに接近し時限装置を[n]破壊する。[n]援護を頼む。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "爆発物処理班"
+ },
+ {
+  "id": "tactics_27:007",
+  "jp": "[name]：[n]了解。[n]爆発物処理班を護衛しつつ、[n]敵機を殲滅する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_27:008",
+  "jp": "グレイ：[n]了解。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ",
+  "dup": "tactics_25:015"
+ },
+ {
+  "id": "tactics_27:009",
+  "jp": "勝利条件：全敵の撃墜か[n]全ての爆弾の処理。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:010",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_27:011",
+  "jp": "レイン：[n]隊長、敵の増援です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_27:012",
+  "jp": "[name]：[n]増援を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_27:013",
+  "jp": "チャンプ：[n]旧式だが結構な数だな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_27:014",
+  "jp": "レイン：[n]処理車輌被弾。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_27:015",
+  "jp": "グレイ：[n]ちっ、処理車輌が居なくなると、[n]時限爆弾の解除が出来ないな…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_27:016",
+  "jp": "チャンプ：[n]最悪コンテナをWAPで破壊するか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_27:017",
+  "jp": "オッドアイ：[n]建造物を破壊する規模の爆発物ですよ？[n]そんなことしたら、もれなく全員爆死です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_27:018",
+  "jp": "[name]：[n]レイン、処理車輌の手配はできるか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_27:019",
+  "jp": "レイン：[n]車輌の手配は可能らしいです。[n]しかし、車輌を失うと経費にペナルティが[n]発生するそうです…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_27:020",
+  "jp": "チャンプ：[n]くっ。[n]赤字はごめんだぜ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_27:021",
+  "jp": "[name]：[n]報酬が欲しければ、処理車輌を[n]護衛しろと言うことだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_27:022",
+  "jp": "爆発物処理班：[g1140][n]全ての時限装置を破壊した。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:023",
+  "jp": "レイン：[n]敵残存戦力武装解除、投降するようです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_27:024",
+  "jp": "[name]：[n]任務完了。[n]これより帰投する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]",
+  "dup": "tactics_05:024"
+ },
+ {
+  "id": "tactics_27:025",
+  "jp": "レイン：[n]敵反抗勢力、沈黙しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_27:026",
+  "jp": "[name]：[n]了解。[n]後は処理班に任せるしか無いな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_27:027",
+  "jp": "オッドアイ：[n]隊長…。[n]時限装置が起動してます！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_27:028",
+  "jp": "グレイ：[n]やば…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_27:029",
+  "jp": "[name]：[n]時間をかけすぎたか。[n]各機、至急このエリアから撤退する。[n]爆発に巻き込まれるなよ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_27:030",
+  "jp": "施設爆破まで残り1ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:031",
+  "jp": "施設爆破まで残り2ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:032",
+  "jp": "施設爆破まで残り3ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:033",
+  "jp": "施設爆破まで残り4ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:034",
+  "jp": "施設爆破まで残り5ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:035",
+  "jp": "施設爆破まで残り6ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:036",
+  "jp": "施設爆破まで残り7ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:037",
+  "jp": "施設爆破まで残り8ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:038",
+  "jp": "施設爆破まで残り9ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:039",
+  "jp": "施設爆破まで残り10ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:040",
+  "jp": "施設爆破まで残り11ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:041",
+  "jp": "施設爆破まで残り12ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:042",
+  "jp": "施設爆破まで残り13ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:043",
+  "jp": "施設爆破まで残り14ターン。",
+  "en": "",
+  "box": "tactics"
+ },
+ {
+  "id": "tactics_27:044",
+  "jp": "施設爆破まで残り15ターン。",
+  "en": "",
+  "box": "tactics"
+ }
+]

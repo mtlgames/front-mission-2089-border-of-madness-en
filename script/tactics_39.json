@@ -1,0 +1,315 @@
+[
+ {
+  "id": "tactics_39:000",
+  "jp": "ライコフ：[n]みなさん準備はよろしいでしょうか？[n]仮想敵機に装備したパーツには[n]時間制限があります。[n]気をつけて下さい。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:001",
+  "jp": "[name]：[n]了解だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]",
+  "dup": "tactics_01:005"
+ },
+ {
+  "id": "tactics_39:002",
+  "jp": "レイン：[n]それにしても…。[n]ライコフさん、よくこんな[n]WAP組みましたね…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_39:003",
+  "jp": "チャンプ：[n]ああ。[n]なんというか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_39:004",
+  "jp": "グレイ：[n]そんな戦力があったら、[n]こっちに回せと言うか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_39:005",
+  "jp": "ライコフ：[n]ふむ。[n]おっしゃりたい事はわかります。[n]これは私の私物というか、趣味で[n]組み上げたものでして…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:006",
+  "jp": "オッドアイ：[n]マニアックすぎですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_39:007",
+  "jp": "ライコフ：[n]あなたに言われてしまうとは！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:008",
+  "jp": "オッドアイ：[n]わ、わたしは…[n]そんな趣味無いですよ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_39:009",
+  "jp": "ライコフ：[n]ふふふ。[n]この仮想敵は見た目だけでは[n]無いのですっ！[n]心して下さい！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:010",
+  "jp": "グレイ：[n]あんたラスボスか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_39:011",
+  "jp": "ライコフ：[n]こほん…。[n]それでは模擬戦闘を開始します。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:012",
+  "jp": "[name]：[n]了解だ。[n]仮想敵を殲滅する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_39:013",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_39:014",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_39:015",
+  "jp": "ライコフ：[n]やはりあなた達は強いですね。[n]それでは本命と行きましょうか！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:016",
+  "jp": "オッドアイ：[n]え？[n]大型機まで！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_39:017",
+  "jp": "グレイ：[n]ライコフのりのりだな…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_39:018",
+  "jp": "レイン：[n]本当に私物…？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_39:019",
+  "jp": "[name]：[n]気にせず叩くぞ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_39:020",
+  "jp": "レイン：[n]仮想敵の反応消えました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_39:021",
+  "jp": "[name]：[n]模擬戦闘は順調だったようだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_39:022",
+  "jp": "オッドアイ：[n]ライコフさ～ん？[n]模擬戦、終わりましたよ～？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_39:023",
+  "jp": "ライコフ：[n]…鬼だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:024",
+  "jp": "[name]：[n]どうかしたか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_39:025",
+  "jp": "ライコフ：[n]いえ…なんでもありません…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:026",
+  "jp": "[name]：[n]任務終了。[n]で、良いな？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_39:027",
+  "jp": "ライコフ：[n]い、良いですよ…。[n]任務終了です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:028",
+  "jp": "グレイ：[n]報酬貰っちゃって良いんだよな？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_39:029",
+  "jp": "ライコフ：[n]貰っちゃって下さい。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:030",
+  "jp": "オッドアイ：[n]あーあ、ライコフさん…、[n]ちょっと可哀想。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_39:031",
+  "jp": "ライコフ：[n]そろそろタイムリミットです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:032",
+  "jp": "オッドアイ：[n]ふう、やっぱり慎重すぎちゃいましたね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_39:033",
+  "jp": "ライコフ：[n]どうですか？[n]私の特殊機の力は！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:034",
+  "jp": "[name]：[n]操縦に迷いがあったようだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_39:035",
+  "jp": "グレイ：[n]…私物って聞いて、遠慮がありましたね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グレイ"
+ },
+ {
+  "id": "tactics_39:036",
+  "jp": "チャンプ：[n]ま、実戦ならこんな事は無いがな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_39:037",
+  "jp": "ライコフ：[n]で、私の特殊機は…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:038",
+  "jp": "レイン：[n]ライコフさん…[n]模擬戦のデータは取れたんですよね？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_39:039",
+  "jp": "ライコフ：[n]あ、はい…。[n]データは取れました。[n]テストは終了です…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ"
+ },
+ {
+  "id": "tactics_39:040",
+  "jp": "[name]：[n]どうかしたか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]",
+  "dup": "tactics_39:024"
+ },
+ {
+  "id": "tactics_39:041",
+  "jp": "ライコフ：[n]いえ…なんでもありません…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ",
+  "dup": "tactics_39:025"
+ },
+ {
+  "id": "tactics_39:042",
+  "jp": "[name]：[n]任務終了。[n]で、良いな？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]",
+  "dup": "tactics_39:026"
+ },
+ {
+  "id": "tactics_39:043",
+  "jp": "ライコフ：[n]い、良いですよ…。[n]任務終了です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ライコフ",
+  "dup": "tactics_39:027"
+ }
+]

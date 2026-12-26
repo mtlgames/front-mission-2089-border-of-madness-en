@@ -1,0 +1,354 @@
+[
+ {
+  "id": "tactics_10:000",
+  "jp": "レイン：[n]…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_10:001",
+  "jp": "チャンプ：[n]バギーめ…[n]連絡ぐらいよこせよ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_10:002",
+  "jp": "オッドアイ：[n]機体故障で[n]動けなくなっているのでしょうか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_10:003",
+  "jp": "チャンプ：[n]それならまだマシなんだが。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_10:004",
+  "jp": "[name]：[n]どちらにしても我々で探し出して[n]連れ戻すしかない。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:005",
+  "jp": "オッドアイ：[n]もちろんです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_10:006",
+  "jp": "チャンプ：[n]待ってろよ。[n]今迎えに行くからな！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_10:007",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_10:008",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_10:009",
+  "jp": "レイン：[n]友軍WAP…バギー機を発見。[n]パイロットは…居ません。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_10:010",
+  "jp": "チャンプ：[n]シートに血痕があるな…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_10:011",
+  "jp": "[name]：[n]バギーの足跡は…これか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:012",
+  "jp": "オッドアイ：[n]ありますね。[n]あれ？隊長…[n]見たことの無いWAPの足跡もあります！[n]バギーさんを追ってるようです。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_10:013",
+  "jp": "チャンプ：[n]…バギーの奴、[n]WAPを棄てて逃げたようだな。[n]隊長、すぐに追いかけよう！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_10:014",
+  "jp": "[name]：[n]待て。[n]接近するローター音を感知した。[n]この機体…。[n]識別コードが―致しない…。[n]アンノウンか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:015",
+  "jp": "グリフォンアイ：[n]グリフォン隊長、[n]ターゲットの部隊を発見しました。[n]WAPの機影４機を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グリフォンアイ"
+ },
+ {
+  "id": "tactics_10:016",
+  "jp": "グリフォン：[n]グリフォンアイ、[n]ターゲットのWAPには注意しろ。[n]今度こそ無傷で捕獲するのだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グリフォン"
+ },
+ {
+  "id": "tactics_10:017",
+  "jp": "グリフォンアイ：[n]こちらグリフォンアイ、了解。[n]直ちに展開中の部隊に連絡します。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グリフォンアイ"
+ },
+ {
+  "id": "tactics_10:018",
+  "jp": "[name]：[n]各機対空迎撃態勢を取れ。[n]バギーの手がかりを掴んだら脱出する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:019",
+  "jp": "オッドアイ：[n]了解です。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ",
+  "dup": "tactics_04:009"
+ },
+ {
+  "id": "tactics_10:020",
+  "jp": "グリフォンアイ：[n]メイデーメイデー！[n]こちらグリフォンアイ。[n]直撃を受けた。[n]だ、だめだ、墜ち…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "グリフォンアイ"
+ },
+ {
+  "id": "tactics_10:021",
+  "jp": "[name]：[n]これでしばらく増援は来ないだろう。[n]各機残りの戦力を叩くぞ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:022",
+  "jp": "レイン：[n]隊長！[n]バギーです！[n]発見しました、酷い怪我をしています。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_10:023",
+  "jp": "バギー：[n]ぐっ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_10:024",
+  "jp": "[name]：[n]怪我人を抱えて戦線を[n]離脱するのは無理だ。[n]残敵を駆逐する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:025",
+  "jp": "チャンプ：[n]了解だ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ",
+  "dup": "tactics_09:012"
+ },
+ {
+  "id": "tactics_10:026",
+  "jp": "レイン：[n]隊長…バギーです。[n]…息をしていません。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_10:027",
+  "jp": "[name]：[n]敵の偵察ヘリを逃したか。[n]増援を警戒する。[n]蘇生処置は戦闘後だ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:028",
+  "jp": "レイン：[n]バギー、しっかりして！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_10:029",
+  "jp": "バギー：[n]レ、レインか…。[n][name]隊長も…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_10:030",
+  "jp": "[name]：[n]チャンプ、[n]ファーストエイドキットはあるな？[n]応急処置だ。[n]バギー、簡単で良い、[n]何があったか話せるか？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:031",
+  "jp": "バギー：[n]センサーがイカレて…。[n]この森に迷い込ん…で…。[n]真っ黒な…WAPが…。[n]う…ぐぐ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_10:032",
+  "jp": "[name]：[n]わかった、もう大丈夫だ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:033",
+  "jp": "チャンプ：[n]出血が止まらない…。[n]くそっ！[n]脈がどんどん弱まってる…。[n]くそう！[n]モルヒネも足りねぇ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_10:034",
+  "jp": "レイン：[n]救援ヘリはとっくに要請してあるのに…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_10:035",
+  "jp": "[name]：[n]ここは敵地だ。[n]簡単に近付けないのだろう…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:036",
+  "jp": "バギー：[n]…か…母さん、ごめんよ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_10:037",
+  "jp": "[name]：[n]バギー、もう喋るな。[n]呼吸を楽にしろ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:038",
+  "jp": "バギー：[n]レイン…。[n]か、母さんに、俺の金…送ってやって…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_10:039",
+  "jp": "レイン：[n]わかったわ…約束する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_10:040",
+  "jp": "バギー：[n]あ、ありが…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_10:041",
+  "jp": "チャンプ：[n]目を開けろ！[n]寝るな！！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_10:042",
+  "jp": "レイン：[n]バギー！！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_10:043",
+  "jp": "[name]：[n]…バギーと機体を回収し帰投する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:044",
+  "jp": "チャンプ：[n]了解…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_10:045",
+  "jp": "チャンプ：[n]ひどく殴られたみたいだな。[n]顔が別人だぜ…。[n]さらに至近距離から頭部に銃創が…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_10:046",
+  "jp": "レイン：[n]バギー…。[n]拷問を受けたのね…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_10:047",
+  "jp": "オッドアイ：[n]ひどすぎます…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_10:048",
+  "jp": "[name]：[n]…バギーと機体を回収し帰投する。[n]レイン、彼の遺品を遺族に[n]送る手配をしてくれ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_10:049",
+  "jp": "レイン：[n]…了解。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ }
+]

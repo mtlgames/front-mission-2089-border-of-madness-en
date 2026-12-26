@@ -1,0 +1,200 @@
+[
+ {
+  "id": "tactics_08:000",
+  "jp": "チャンプ：[n]工場防衛か。[n]ガードマンにでもなったような気分だぜ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_08:001",
+  "jp": "レイン：[n]各機、ヘリはレコン機の撃墜を優先で。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_08:002",
+  "jp": "アルケミスト：[n]我々は、ミサイル装甲車輌で援護します。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "アルケミスト"
+ },
+ {
+  "id": "tactics_08:003",
+  "jp": "レイン：[n]バギー、傷は大丈夫？",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_08:004",
+  "jp": "バギー：[n]レインか。[n]まだあちこち痛いがね。[n]リハビリがてら車輌で援護してやるよ。[n][name]隊はコンテナを守ってくれ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_08:005",
+  "jp": "[name]：[n]了解。[n]地対空車輌部隊と共に、[n]コンテナを防衛する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_08:006",
+  "jp": "オッドアイ：[n]了解。[n]撃ち落とします！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_08:007",
+  "jp": "[name]：[n]作戦開始。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_08:008",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:012"
+ },
+ {
+  "id": "tactics_08:009",
+  "jp": "<Ｍission　Ｓtart>",
+  "en": "",
+  "box": "tactics",
+  "dup": "tactics_01:013"
+ },
+ {
+  "id": "tactics_08:010",
+  "jp": "ヘリパイロット：[n]アサルト被弾！[n]大破確認…対地戦力低下。[n]火力不足だ。[n]増援を要請する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘリパイロット"
+ },
+ {
+  "id": "tactics_08:011",
+  "jp": "敵兵：[n]了解。[n]数分で到着だ。[n]なんとか持ちこたえてくれ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "敵兵"
+ },
+ {
+  "id": "tactics_08:012",
+  "jp": "ヘリパイロット：[n]感謝する。[n]ありったけの弾薬をばら撒いて[n]待ってるさ！",
+  "en": "",
+  "box": "tactics",
+  "speaker": "ヘリパイロット"
+ },
+ {
+  "id": "tactics_08:013",
+  "jp": "レイン：[n]敵、増援部隊を確認。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_08:014",
+  "jp": "オッドアイ：[n]今度は、地上戦ですね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_08:015",
+  "jp": "[name]：[n]引き続き対象を防衛しながら[n]敵増援を迎撃する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ },
+ {
+  "id": "tactics_08:016",
+  "jp": "レイン：[n]敵部隊完全に沈黙しました。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン",
+  "dup": "tactics_07:017"
+ },
+ {
+  "id": "tactics_08:017",
+  "jp": "チャンプ：[n]意外と楽に儲かったな。[n]帰って乾杯でもしたいところだ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_08:018",
+  "jp": "オッドアイ：[n]呑みですか？[n]どうせなら食事にしましょう。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_08:019",
+  "jp": "バギー：[n]呑みなら俺もいくぜ？[n]レインも行くんだろ？[n]なんせ前隊―の酒豪だったしな。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_08:020",
+  "jp": "オッドアイ：[n]おぉ。[n]それならレインさんの呑みっぷりも[n]見てみたいですねぇ。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_08:021",
+  "jp": "レイン：[n]ちょっとバギー…もう、[n]余計な事言わないでよ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_08:022",
+  "jp": "[name]：[n]任務完了。[n]これより帰投する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]",
+  "dup": "tactics_05:024"
+ },
+ {
+  "id": "tactics_08:023",
+  "jp": "レイン：[n]嫌なタイミングで増援が来ましたね。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "レイン"
+ },
+ {
+  "id": "tactics_08:024",
+  "jp": "オッドアイ：[n]コンテナが…[n]せっかくの新品がスクラップに…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "オッドアイ"
+ },
+ {
+  "id": "tactics_08:025",
+  "jp": "チャンプ：[n]くっ、防衛任務は性に合わないぜ…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "チャンプ"
+ },
+ {
+  "id": "tactics_08:026",
+  "jp": "バギー：[n]やっぱ車輌じゃ火力不足だよなぁ…。[n]次回の任務はWAPで行くか…。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "バギー"
+ },
+ {
+  "id": "tactics_08:027",
+  "jp": "[name]：[n]任務は完了だ。[n]帰投する。",
+  "en": "",
+  "box": "tactics",
+  "speaker": "[name]"
+ }
+]

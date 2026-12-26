@@ -1,0 +1,68 @@
+[
+ {
+  "id": "parts_menu_item:000",
+  "jp": "Ｒepair　Ｓ",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:001",
+  "jp": "Ｒepair　Ｍ",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:002",
+  "jp": "Ｒepair　Ｌ",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:003",
+  "jp": "Ｒepair　ＳＰ",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:004",
+  "jp": "Ｓmoke",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:005",
+  "jp": "Ｃhaff",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:006",
+  "jp": "Fｌ︀ash",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:007",
+  "jp": "Ａcid",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:008",
+  "jp": "Ｍine",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:009",
+  "jp": "Ｒepair　２０８９-００",
+  "en": "",
+  "box": "parts_menu_item"
+ },
+ {
+  "id": "parts_menu_item:010",
+  "jp": "Ｒepair　２０８９-０１",
+  "en": "",
+  "box": "parts_menu_item"
+ }
+]
