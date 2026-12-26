@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate: not started. Last build: no English yet, byte-identical to the dump, smoke ok.
+- **Phase:** 7. Insert, fit, check: not started. Last build: whole script and pictures in English, smoke ok.
+- **Phase 6 done (2026-12-26):** all 54 batches merged (every drawn string has English); Codex reviewed every batch and
+  all 61 story chapters (`tools/review.py`), findings applied or turned down (D16-D18), story gate 61/61. Chapters with
+  findings were fixed by the controller, not read a second time by Codex. Pictures: `tools/gfx.py`, every row of
+  `docs/re/graphics.md`. Default name "Storm" works in the name entry and in new games.
 - **Phase 5 done (2026-12-26):** marker ROM (`tools/build.py --marker`) boots and tours without a halt; every group has a
   budget and shot in `docs/boxes.tsv`; width gate `tools/fit.py`; codes, drawing and box limits in `docs/re/text.md`.
   The game's own font is proportional, so no font hack. Gaps: `Result` (mission result) and the save list's
@@ -18,9 +22,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 1 done:** `docs/re/text.md` (`.msg` format, glyph-index encoding, font with proportional Latin, ASCII table),
   `docs/re/graphics.md` (Japanese drawn as graphics), `tbl/jp.tbl`, `tools/msg.py`, `tools/gfxsweep.py`.
 - **Done:** Phase 0 setup: repo wired, DeSmuME QA fork qa-6 in `tools/desmume/`, selfcheck ok with `--mash-key t128,96`, guard blocks the canary in session, smoke route `tools/routes/boot.txt` reaches the title.
-- **Next (phase 6):** glossary, then translate the groups in `docs/boxes.tsv` (wrap `-` groups need none) and redraw the
-  rows of `docs/re/graphics.md`. Static text wider than its surface crashes the game: run `tools/fit.py` on every batch.
-  Own task: name entry offers only kana; give it Latin letters (`font` group) and the default name "Storm" (its storage
-  is not found yet, and existing saves keep the Japanese name).
+- **Next (phase 7):** `romdiff.py` with the allowed ranges (`.msg`, `msgcmn.fnt`, the pictures of `tools/gfx.py`,
+  overlays 3 and 14 for the name), tick `docs/polish.md`, then one check command. Text changes: `batches.py fix FILE.tsv`,
+  then `batches.py chapters`, `qa_gate.py init` and a new verdict for the changed chapters.
+- **For phase 8:** pictures not yet seen in game are named in `docs/re/graphics.md`; the battle command menu's weapon rows
+  use the same new layout as the Colosseum's, which was checked.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking. Not checked: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`); the run is unattended, and scripted touch input works. Check it before the first human playtest.

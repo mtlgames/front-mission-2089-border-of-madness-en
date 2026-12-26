@@ -21,3 +21,9 @@ D1-D9 come from the owner's standing answers, given to every harness run.
 | D11 | 2026-12-26 | Review agent | - | `codex` (harness setting; it wins over this file) |
 | D12 | 2026-12-26 | Font | the game's own font; a new font; VWF hack | The game's own: it is proportional already. Only a 3 px space is added (D6) |
 | D13 | 2026-12-26 | Part names (`parts_menu_*`) and difficulty rows | keep; rewrite | Keep: English or numbers in the original (D6) |
+| D14 | 2026-12-26 | Pictures with Japanese | art files in the repo; drawn by the build | Drawn by `tools/gfx.py` from the ROM's own pictures: no original art in the repo. The title's katakana line is dropped; the web page's tiny unreadable body text is invented filler on the same subject (D6) |
+| D15 | 2026-12-26 | 闘技場 against アリーナ | one word; two | Two: the base's is the Colosseum, the cities' are Arenas (D6) |
+| D16 | 2026-12-26 | 脳筋 / バイ菌 pun | literal; new pun | meathead / pinhead (D6) |
+| D17 | 2026-12-26 | Weapon descriptions | two rows as in Japanese; three | Three rows, so the battle menu's "ammo left" goes on the last one: "Range 1  Ammo ∞  Left: ∞" (D6) |
+| D18 | 2026-12-26 | Lines the original gives to the wrong speaker (station_15:068, 15:071, 32:024) | keep; correct | Corrected with a `label` in the script entry (D6) |
+| D19 | 2026-12-26 | Default hero name | ストーム; Storm | "Storm", in both places the game keeps it (`build.default_name`). Existing saves keep the name they hold (D6) |

@@ -10,6 +10,7 @@ import fnmatch
 import functools
 import json
 import re
+import struct
 from pathlib import Path
 
 import ndspy.rom
@@ -112,6 +113,33 @@ def apply(rom, texts):
         rom.files[fid] = msg.font_en(rom.files[fid])
 
 
+DEFAULT_NAME = 0x2D188  # overlay 3 (ram 020980E8): builds ストーム from four codes when no name is stored
+
+
+def default_name(rom, name="Storm"):
+    """The hero's name before the player types one. A stored name is a list of codes, 386 + place in the name-entry
+    list (`font` group); point the loop that reads it (020980D0, r8 = next, r7 = end) at a table put over the old code."""
+    listed = [re.sub("[\ufe00-\ufe0f]", "", e["jp"]) for e in script() if group(e) == "font"]
+    listed[198] = "l"  # drawn with a full-width look-alike
+    codes = [386 + listed.index(c) for c in name]
+    old = bytes.fromhex("2c119fe574008de28e8700eb")
+    new = struct.pack("<3I", 0xE28F8004, 0xE2887000 | 2 * len(codes), 0xEAFFFFF6)  # add r8,pc,#4; add r7,r8,#n; b
+    new += struct.pack(f"<{len(codes)}H", *codes)
+    fid = rom.loadArm9Overlays([3])[3].fileID
+    data = bytearray(rom.files[fid])
+    assert data[DEFAULT_NAME:DEFAULT_NAME + len(old)] == old
+    data[DEFAULT_NAME:DEFAULT_NAME + len(new)] = new
+    rom.files[fid] = bytes(data)
+    # the name-entry screen opens with its own copy (ram 021FAD58): places in its code list (021FAE7A), end mark FFFF
+    fid = rom.loadArm9Overlays([14])[14].fileID
+    data = bytearray(rom.files[fid])
+    order = struct.unpack_from("<219H", data, 0x39BA)
+    new = struct.pack("<6H", *map(order.index, codes), 0xFFFF)  # shortcut: 5 letters at most, move the table for more
+    assert data[0x3898:0x38A4] == struct.pack("<6H", *map(order.index, (478, 485, 600, 498)), 0xFFFF, 0)
+    data[0x3898:0x38A4] = new
+    rom.files[fid] = bytes(data)
+
+
 def markers(rom, entries):
     font, glyphs, limits = msg.Font(msg.font_en(rom.getFileByName(FONT))), msg.table(), boxes()
     advance = {c: font.text_width(msg.encode_en(c, glyphs, font)) + 1 for c in set(FILLER + "#0123456789")}
@@ -144,6 +172,7 @@ def main():
     if not a.marker:
         import gfx  # it imports this module
         gfx.apply(rom)
+        default_name(rom)
     out = (a.out or (MARKER_OUT if a.marker else OUT)).resolve()
     if a.text and out == OUT:
         ap.error("--text needs --out (or --marker): test text never goes into the release build")

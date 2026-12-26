@@ -47,7 +47,10 @@ E802, E803, E808 and E8FA-E8FE exist in the interpreter; the script doesn't use 
   `docs/boxes.tsv` doesn't. **Overflow is a crash, not a cosmetic bug**: `tools/fit.py` must stay green.
 - Budgets, surfaces and shots per group: `docs/boxes.tsv`. Widest variables: `VARS` in `tools/build.py`.
 - `.msg` files may grow: about 1.1 MB of heap was free at the command post.
-- The name-entry screen offers kana, and its lists are the `font` group. English letters there are their own task.
+- The name-entry screen offers kana, then A-Z and a-z further down (its own tiles, `name/fon00-04`). A stored name is
+  codes: 386 + place in the `font` group. Default name (verified in game, `build.default_name`): ov3 `0209806C` builds it
+  when the saved codes at `02127C80` are empty; the screen itself starts from ov14 `021FAD58` (places in the code list
+  `021FAE7A`, end mark `FFFF`).
 
 ## Font `data/font/msgcmn.fnt` - verified: rendered all glyphs and matched the script
 

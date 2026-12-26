@@ -40,6 +40,17 @@ def test_every_printable_character_has_a_glyph_or_is_refused():
         msg.encode_en("é", glyphs, font)
 
 
+def test_default_name_table_holds_storm():
+    rom, orig = fresh(), fresh()
+    build.default_name(rom)
+    files = [i for i, (a, b) in enumerate(zip(rom.files, orig.files)) if a != b]
+    assert files == [rom.loadArm9Overlays([n])[n].fileID for n in (3, 14)]
+    data = rom.files[files[0]][build.DEFAULT_NAME + 12:]
+    # the original's own codes give the base: ス is entry 92 of the name-entry list and code 0x1DE
+    listed = [e["jp"][0] for e in build.script() if build.group(e) == "font"]
+    assert "".join(listed[int.from_bytes(data[k:k + 2], "little") - (0x1DE - 92)] for k in range(0, 10, 2)) == "Storm"
+
+
 def test_markers_fill_the_budget_without_passing_it():
     rom, entries = fresh(), build.script()
     font, glyphs, limits = msg.Font(msg.font_en(rom.getFileByName(build.FONT))), msg.table(), build.boxes()

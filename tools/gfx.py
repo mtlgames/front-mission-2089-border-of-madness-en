@@ -1,10 +1,10 @@
 """Draw the English into the game's pictures. The build calls apply(); no original art is stored in the repo.
 
-    python -X utf8 tools/gfx.py [GLOB]      -> work/gfx/en/*.png and work/gfx/cmp/*.png (Japanese | English, 2x)
+    python -X utf8 tools/gfx.py [GROUP]     -> work/gfx/en/*.png
 
 A picture is edited in RGB (`Pic.rgb`, h x w x 3) with `Pic.on` (False: transparent), then written back into its own
 tiles at its own size: each touched 8x8 cell takes the palette bank that fits it best, and a tile shared with an
-untouched cell is replaced by one nothing uses. File sizes and palettes never change.
+untouched cell is replaced by one nothing uses. Palettes never change; only the ending scroll's pack grows.
 """
 import fnmatch
 import json
@@ -21,8 +21,7 @@ import gfxsweep as sweep
 import msg
 
 ROOT = Path(__file__).resolve().parent.parent
-BARLOW, SANS, ROBOTO = (str(ROOT / "fonts" / f) for f in
-                        ("BarlowCondensed-SemiBold.ttf", "LiberationSans-Bold.ttf", "RobotoCondensed-Bold.ttf"))
+BARLOW, ROBOTO = (str(ROOT / "fonts" / f) for f in ("BarlowCondensed-SemiBold.ttf", "RobotoCondensed-Bold.ttf"))
 
 
 def nibbles(raw):

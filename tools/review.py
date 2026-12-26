@@ -2,6 +2,7 @@
 
     python -X utf8 tools/review.py batches b001 b002 ... [--per 3] [--jobs 4]   -> work/review/<first>-<last>.md
     python -X utf8 tools/review.py story [CHAPTER_GLOB] [--per 3] [--jobs 4]    -> work/qa/story/reviews/<chapter>.md
+    python -X utf8 tools/review.py verdicts   -> work/qa/story/verdicts/story.tsv, once the story FIXES are dealt with
 
 A job whose answer exists is skipped: delete the file to run it again. Each answer ends in a "FIXES" block, id<TAB>English;
 read it, then put the good ones through `batches.py fix`.
@@ -42,7 +43,28 @@ def ask(brief, body, out):
     return f"{out.name}: {'done' if run.returncode == 0 else 'FAILED ' + (run.stderr or run.stdout)[-300:]}"
 
 
+def verdicts():
+    """The story reports' `ok - ...` / `issue - ...` lines as qa_gate verdicts; an issue counts as fixed: run this only
+    after its FIXES are applied or turned down."""
+    done, bad = {}, []
+    for f in sorted((ROOT / "work/qa/story/reviews").glob("*.md")):
+        for part in re.split(r"(?m)^# (?=\d\d_)", f.read_text(encoding="utf-8"))[1:]:
+            m = re.search(r"(?m)^(ok|issue)\W+(.+)$", part)
+            name = part.split()[0].removesuffix(".txt")
+            if m:
+                done[name] = f"{name}\t{'ok' if m[1] == 'ok' else 'fixed'}\t{m[2].strip()}\n"
+            else:
+                bad.append(name)
+    out = ROOT / "work/qa/story/verdicts"
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "story.tsv").write_text("".join(done.values()), encoding="utf-8", newline="\n")
+    print(f"{len(done)} verdicts; no verdict line in: {bad or 'none'}")
+    return bool(bad)
+
+
 def main():
+    if sys.argv[1:] == ["verdicts"]:
+        return verdicts()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("kind", choices=("batches", "story"))
     ap.add_argument("names", nargs="*")

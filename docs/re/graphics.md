@@ -12,6 +12,10 @@ Source: static sweep (`python -X utf8 tools/gfxsweep.py` -> `work/sweep/`), read
 
 ## Japanese to redraw
 
+**Every row below is redrawn in English by `tools/gfx.py` at build time (2026-12-26).** Seen in game: base headers and
+icons, start menu, setup headers and buttons, title logo, name entry, a mission card, the epilogue card. The other
+pictures were checked as drawn (`work/gfx/en/`), not yet in game: phase 8 shoots each row.
+
 | Group | Files | Text |
 |---|---|---|
 | Attract narration | `AdDemo/Text01-07_ncg.bin` | opening narration, 7 cards |
