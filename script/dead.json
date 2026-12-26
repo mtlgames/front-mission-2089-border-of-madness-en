@@ -1,38 +1,38 @@
 [
  {
   "id": "dead:000",
-  "jp": "[name]：[n]任務…失敗か…。",
+  "jp": "[v0]：[n]任務…失敗か…。",
   "en": "",
   "box": "dead",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "dead:001",
-  "jp": "[name]：[n]これまでか…。",
+  "jp": "[v0]：[n]これまでか…。",
   "en": "",
   "box": "dead",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "dead:002",
-  "jp": "[name]：[n]むぅ…機体を捨てて脱出する。",
+  "jp": "[v0]：[n]むぅ…機体を捨てて脱出する。",
   "en": "",
   "box": "dead",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "dead:003",
-  "jp": "[name]：[n]機体停止…。[n]これまでか…。",
+  "jp": "[v0]：[n]機体停止…。[n]これまでか…。",
   "en": "",
   "box": "dead",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "dead:004",
-  "jp": "[name]：[n]任務続行不能…。",
+  "jp": "[v0]：[n]任務続行不能…。",
   "en": "",
   "box": "dead",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "dead:005",

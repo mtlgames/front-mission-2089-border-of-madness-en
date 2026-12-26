@@ -8,10 +8,10 @@
  },
  {
   "id": "tactics_23:001",
-  "jp": "[name]：[n]了解だ。[n]実弾を使って良いと聞いているが？",
+  "jp": "[v0]：[n]了解だ。[n]実弾を使って良いと聞いているが？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_23:002",
@@ -22,10 +22,10 @@
  },
  {
   "id": "tactics_23:003",
-  "jp": "[name]：[n]了解だ。",
+  "jp": "[v0]：[n]了解だ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]",
+  "speaker": "[v0]",
   "dup": "tactics_01:005"
  },
  {
@@ -37,14 +37,14 @@
  },
  {
   "id": "tactics_23:005",
-  "jp": "[name]：[n]テストを開始する。",
+  "jp": "[v0]：[n]テストを開始する。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_23:006",
-  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
   "en": "",
   "box": "tactics",
   "dup": "tactics_01:012"
@@ -65,10 +65,10 @@
  },
  {
   "id": "tactics_23:009",
-  "jp": "[name]：[n]続けてくれ。",
+  "jp": "[v0]：[n]続けてくれ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_23:010",
@@ -79,10 +79,10 @@
  },
  {
   "id": "tactics_23:011",
-  "jp": "[name]：[n]アームへの反動が強いようにみえる。[n]恐らく関節部のダメージが[n]蕃積しやすいだろう。",
+  "jp": "[v0]：[n]アームへの反動が強いようにみえる。[n]恐らく関節部のダメージが[n]蕃積しやすいだろう。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_23:012",

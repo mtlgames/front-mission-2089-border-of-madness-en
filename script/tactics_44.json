@@ -99,10 +99,10 @@
  },
  {
   "id": "tactics_44:014",
-  "jp": "[name]：[n]ロイ、砲台の数が多くないか？",
+  "jp": "[v0]：[n]ロイ、砲台の数が多くないか？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:015",
@@ -148,10 +148,10 @@
  },
  {
   "id": "tactics_44:021",
-  "jp": "[name]：[n]了解だ。[n]魔道士隊をけん制しつつ、[n]白い機体の撃破を優先する。",
+  "jp": "[v0]：[n]了解だ。[n]魔道士隊をけん制しつつ、[n]白い機体の撃破を優先する。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:022",
@@ -163,7 +163,7 @@
  },
  {
   "id": "tactics_44:023",
-  "jp": "勝利条件：魔道士隊か[n]X︀ｰ00の撃墜。[n]敗北条件：[name]機の撃墜か[n]レイン機の撃墜。",
+  "jp": "勝利条件：魔道士隊か[n]X︀ｰ00の撃墜。[n]敗北条件：[v0]機の撃墜か[n]レイン機の撃墜。",
   "en": "",
   "box": "tactics"
  },
@@ -232,24 +232,24 @@
  },
  {
   "id": "tactics_44:033",
-  "jp": "[name]：[n]間に合わなかったか…。[n]ロイ、単独行動は得意だったな？",
+  "jp": "[v0]：[n]間に合わなかったか…。[n]ロイ、単独行動は得意だったな？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:034",
-  "jp": "ロイ：[n][name]、どうするつもりだ？",
+  "jp": "ロイ：[n][v0]、どうするつもりだ？",
   "en": "",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_44:035",
-  "jp": "[name]：[n]魔道士隊は我々で抑える。[n]ロイはターゲットを追跡してくれ。",
+  "jp": "[v0]：[n]魔道士隊は我々で抑える。[n]ロイはターゲットを追跡してくれ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:036",
@@ -267,10 +267,10 @@
  },
  {
   "id": "tactics_44:038",
-  "jp": "[name]：[n]ロイ、追跡を頼む。",
+  "jp": "[v0]：[n]ロイ、追跡を頼む。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:039",
@@ -302,10 +302,10 @@
  },
  {
   "id": "tactics_44:043",
-  "jp": "[name]：[n]了解。[n]任せておけ。",
+  "jp": "[v0]：[n]了解。[n]任せておけ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:044",
@@ -351,10 +351,10 @@
  },
  {
   "id": "tactics_44:050",
-  "jp": "[name]：[n]これが策か。",
+  "jp": "[v0]：[n]これが策か。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:051",
@@ -386,10 +386,10 @@
  },
  {
   "id": "tactics_44:055",
-  "jp": "[name]：[n]しかし、投降するわけにはいかない。",
+  "jp": "[v0]：[n]しかし、投降するわけにはいかない。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:056",
@@ -470,10 +470,10 @@
  },
  {
   "id": "tactics_44:067",
-  "jp": "[name]：[n]どうしたみんな？",
+  "jp": "[v0]：[n]どうしたみんな？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:068",
@@ -484,10 +484,10 @@
  },
  {
   "id": "tactics_44:069",
-  "jp": "[name]：[n]…かすかにめまいがする程度だ。[n]しかしこの感じ…。",
+  "jp": "[v0]：[n]…かすかにめまいがする程度だ。[n]しかしこの感じ…。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:070",
@@ -498,10 +498,10 @@
  },
  {
   "id": "tactics_44:071",
-  "jp": "[name]：[n]機体を捨てて脱出をしろ曹長！",
+  "jp": "[v0]：[n]機体を捨てて脱出をしろ曹長！",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:072",
@@ -512,10 +512,10 @@
  },
  {
   "id": "tactics_44:073",
-  "jp": "[name]：[n]…私の判断ミス…なのか…。",
+  "jp": "[v0]：[n]…私の判断ミス…なのか…。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:074",
@@ -547,10 +547,10 @@
  },
  {
   "id": "tactics_44:078",
-  "jp": "[name]：[n]このままでは…。",
+  "jp": "[v0]：[n]このままでは…。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:079",
@@ -575,10 +575,10 @@
  },
  {
   "id": "tactics_44:082",
-  "jp": "[name]：[n]レインっ！[n]…また繰り返すと言うのか[n]…私は。",
+  "jp": "[v0]：[n]レインっ！[n]…また繰り返すと言うのか[n]…私は。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:083",
@@ -610,10 +610,10 @@
  },
  {
   "id": "tactics_44:087",
-  "jp": "[name]：[n]し、しかし…。",
+  "jp": "[v0]：[n]し、しかし…。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_44:088",
@@ -645,9 +645,9 @@
  },
  {
   "id": "tactics_44:092",
-  "jp": "[name]：[n]…レイン、意識はあるか？[n]行くぞ。[n]…必ず助ける。",
+  "jp": "[v0]：[n]…レイン、意識はあるか？[n]行くぞ。[n]…必ず助ける。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  }
 ]

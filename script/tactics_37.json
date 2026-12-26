@@ -8,10 +8,10 @@
  },
  {
   "id": "tactics_37:001",
-  "jp": "[name]：[n]了解…。[n]うっ…。[n]あ、あ…。",
+  "jp": "[v0]：[n]了解…。[n]うっ…。[n]あ、あ…。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_37:002",
@@ -22,10 +22,10 @@
  },
  {
   "id": "tactics_37:003",
-  "jp": "[name]：[n]す、すまない…。[n]頭痛が…。",
+  "jp": "[v0]：[n]す、すまない…。[n]頭痛が…。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_37:004",
@@ -43,10 +43,10 @@
  },
  {
   "id": "tactics_37:006",
-  "jp": "[name]：[n]大丈夫だ…。[n]ううっ…。",
+  "jp": "[v0]：[n]大丈夫だ…。[n]ううっ…。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_37:007",
@@ -71,10 +71,10 @@
  },
  {
   "id": "tactics_37:010",
-  "jp": "[name]：[n]す、すまない…。[n]―時戦線を離脱する。",
+  "jp": "[v0]：[n]す、すまない…。[n]―時戦線を離脱する。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_37:011",
@@ -93,7 +93,7 @@
  },
  {
   "id": "tactics_37:013",
-  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜か[n]レイン機の撃墜。",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]レイン機の撃墜。",
   "en": "",
   "box": "tactics"
  },
@@ -246,10 +246,10 @@
  },
  {
   "id": "tactics_37:035",
-  "jp": "[name]：[n]了解…大型機を確認。",
+  "jp": "[v0]：[n]了解…大型機を確認。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_37:036",
@@ -260,10 +260,10 @@
  },
  {
   "id": "tactics_37:037",
-  "jp": "[name]：[n]すまなかった。[n]頭痛は軽くなってきた。[n]奴で最後のようだな。",
+  "jp": "[v0]：[n]すまなかった。[n]頭痛は軽くなってきた。[n]奴で最後のようだな。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_37:038",
@@ -274,24 +274,24 @@
  },
  {
   "id": "tactics_37:039",
-  "jp": "[name]：[n]ああ、奴を撃墜する。[n]消耗の激しい機体は後衛に[n]まわって援護してくれ。",
+  "jp": "[v0]：[n]ああ、奴を撃墜する。[n]消耗の激しい機体は後衛に[n]まわって援護してくれ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_37:040",
-  "jp": "レイン：[n]了解！[n]指揮系統を[name]隊長に戻します。",
+  "jp": "レイン：[n]了解！[n]指揮系統を[v0]隊長に戻します。",
   "en": "",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:041",
-  "jp": "[name]：[n]了解。",
+  "jp": "[v0]：[n]了解。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]",
+  "speaker": "[v0]",
   "dup": "tactics_01:017"
  },
  {
@@ -310,10 +310,10 @@
  },
  {
   "id": "tactics_37:044",
-  "jp": "[name]：[n]…任務完了。",
+  "jp": "[v0]：[n]…任務完了。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_37:045",
@@ -345,9 +345,9 @@
  },
  {
   "id": "tactics_37:049",
-  "jp": "[name]：[n]みんなすまないな。[n]ありがとう。",
+  "jp": "[v0]：[n]みんなすまないな。[n]ありがとう。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  }
 ]

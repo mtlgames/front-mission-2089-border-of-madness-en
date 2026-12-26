@@ -1,10 +1,10 @@
 [
  {
   "id": "tactics_40:000",
-  "jp": "[name]：[n]Aチーム…目標到達。[n]B︀チーム首尾…はどうだ？",
+  "jp": "[v0]：[n]Aチーム…目標到達。[n]B︀チーム首尾…はどうだ？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_40:001",
@@ -15,10 +15,10 @@
  },
  {
   "id": "tactics_40:002",
-  "jp": "[name]：[n]拠点同時攻撃を行う。[n]時刻合わせ良いな？",
+  "jp": "[v0]：[n]拠点同時攻撃を行う。[n]時刻合わせ良いな？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_40:003",
@@ -36,10 +36,10 @@
  },
  {
   "id": "tactics_40:005",
-  "jp": "[name]：[n]時間にずれが…あるようだな。",
+  "jp": "[v0]：[n]時間にずれが…あるようだな。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_40:006",
@@ -50,10 +50,10 @@
  },
  {
   "id": "tactics_40:007",
-  "jp": "[name]：[n]了解。[n]Aチームは1分待って、作戦を始める。[n]B︀チームは予定通り作戦を開始してくれ。",
+  "jp": "[v0]：[n]了解。[n]Aチームは1分待って、作戦を始める。[n]B︀チームは予定通り作戦を開始してくれ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_40:008",
@@ -71,10 +71,10 @@
  },
  {
   "id": "tactics_40:010",
-  "jp": "[name]：[n]健闘を…祈る。",
+  "jp": "[v0]：[n]健闘を…祈る。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_40:011",
@@ -218,10 +218,10 @@
  },
  {
   "id": "tactics_40:031",
-  "jp": "[name]：[n]…了…解…。[n]…こちらも…作戦…。",
+  "jp": "[v0]：[n]…了…解…。[n]…こちらも…作戦…。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_40:032",

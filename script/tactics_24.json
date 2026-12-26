@@ -8,10 +8,10 @@
  },
  {
   "id": "tactics_24:001",
-  "jp": "[name]：[n]バックパックのテストと聞いたが？",
+  "jp": "[v0]：[n]バックパックのテストと聞いたが？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_24:002",
@@ -22,10 +22,10 @@
  },
  {
   "id": "tactics_24:003",
-  "jp": "[name]：[n]了解だ。[n]オッドアイ、聞いての通りだ。[n]実戦だと思え。",
+  "jp": "[v0]：[n]了解だ。[n]オッドアイ、聞いての通りだ。[n]実戦だと思え。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_24:004",
@@ -62,14 +62,14 @@
  },
  {
   "id": "tactics_24:009",
-  "jp": "[name]：[n]よし、攻撃を開始する。",
+  "jp": "[v0]：[n]よし、攻撃を開始する。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_24:010",
-  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
   "en": "",
   "box": "tactics",
   "dup": "tactics_01:012"
@@ -83,10 +83,10 @@
  },
  {
   "id": "tactics_24:012",
-  "jp": "[name]：[n]さて、次は？",
+  "jp": "[v0]：[n]さて、次は？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_24:013",
@@ -112,10 +112,10 @@
  },
  {
   "id": "tactics_24:016",
-  "jp": "[name]：[n]もう終わりか？",
+  "jp": "[v0]：[n]もう終わりか？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_24:017",
@@ -140,10 +140,10 @@
  },
  {
   "id": "tactics_24:020",
-  "jp": "[name]：[n]これで終わりか。",
+  "jp": "[v0]：[n]これで終わりか。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_24:021",

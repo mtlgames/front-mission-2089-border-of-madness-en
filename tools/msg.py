@@ -6,11 +6,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-# control codes as [tokens]; "[name]" is U+E801 plus the NUL after it, which stays inside the main string
-CODES = {"\ue801\0": "[name]", "\ue801": "[e801]", "\ue8ff": "[n]", "\uffff": "[ffff]",
-         **{chr(c): f"[e{c - 0xE000:x}]" for c in range(0xE804, 0xE808)},
-         **{chr(c): f"[c{c & 0xF}]" for c in range(0xE8F5, 0xE8FA)}}
+# control codes as [tokens] (interpreter: ov3 020BB2AC, docs/re/text.md); a NUL inside a string is variable 0's number
+CODES = {"\ue8ff": "[n]", **{chr(c): f"[c{c & 0xF}]" for c in range(0xE8F5, 0xE8FA)}}
 RAW = {v: k for k, v in CODES.items()}
+# codes followed by one character whose value is a number (signed for dx): [v0], [x66], [dx-1]
+ARG_CODES = {"\ue801": "v", "\ue804": "se", "\ue805": "x", "\ue806": "y", "\ue807": "dx"}
+RAW_ARG = {v: k for k, v in ARG_CODES.items()}
 
 
 def parse(data):
@@ -72,9 +73,22 @@ def names(glyphs):
 
 def decode(text, glyphs):
     """A main or second string of parts joined by NUL -> script text."""
-    spelled = names(tuple(glyphs))
-    return "".join(CODES[t] if t in CODES else spelled[ord(t)]
-                   for t in re.findall("\ue801\0|.", text, re.DOTALL))
+    spelled, out, chars = names(tuple(glyphs)), [], iter(text)
+    for c in chars:
+        if c in ARG_CODES:
+            n = ord(next(chars))
+            out.append(f"[{ARG_CODES[c]}{n - 0x10000 if n > 0x7FFF else n}]")
+        else:
+            out.append(CODES[c] if c in CODES else spelled[ord(c)])
+    return "".join(out)
+
+
+def raw_token(token):
+    """[n], [c7], [v0]... -> its characters; None when `token` is a plain character or a [gN] glyph."""
+    if m := re.fullmatch(r"\[([a-z]+)(-?\d+)\]", token):
+        if m[1] in RAW_ARG:
+            return RAW_ARG[m[1]] + chr(int(m[2]) & 0xFFFF)
+    return RAW.get(token)
 
 
 @functools.lru_cache
@@ -82,8 +96,74 @@ def indices(glyphs):
     return {s: i for i, s in enumerate(names(glyphs))}
 
 
+TOKEN = re.compile("\\[[^]]*\\]|.[\ufe00-\ufe0f]?", re.DOTALL)
+
+
 def encode(text, glyphs):
     """Script text -> the glyph-index string decode() read."""
     index = indices(tuple(glyphs))
-    return "".join(RAW[t] if t in RAW else chr(index[t])
-                   for t in re.findall("\\[[^]]*\\]|.[\ufe00-\ufe0f]?", text, re.DOTALL))
+    return "".join(raw_token(t) or chr(index[t]) for t in TOKEN.findall(text))
+
+
+SPACE = 453  # a blank slot of the original font: the English word space (font_en)
+SPACE_W = 3
+
+
+class Font:
+    """data/font/msgcmn.fnt (format: docs/re/text.md)."""
+
+    def __init__(self, data):
+        self.data = bytes(data)
+        self.count = struct.unpack_from("<H", self.data, 10)[0]
+        self.ascii = struct.unpack_from("<128H", self.data, 12)
+        self.offsets = struct.unpack_from(f"<{self.count}I", self.data, 0x10C)
+
+    def width(self, glyph):
+        return self.data[self.offsets[glyph]] if self.offsets[glyph] else 0
+
+    def text_width(self, raw):
+        """Pixels of one line of glyph indices: 1 px after every glyph but the last; codes and inserts count nothing."""
+        raw = re.sub("[\ue800-\ue808].", "", raw, flags=re.DOTALL)
+        ws = [self.width(ord(c)) + 1 for c in raw if ord(c) < self.count]
+        return sum(ws) - 1 if ws else 0
+
+
+def font_en(data):
+    """The font with a narrow word space in slot SPACE (the game's own space is 6 px)."""
+    font = Font(data)
+    if font.offsets[SPACE]:
+        raise ValueError(f"glyph {SPACE} is not blank")
+    out = bytearray(font.data)
+    out += bytes(-len(out) % 4)
+    struct.pack_into("<I", out, 0x10C + 4 * SPACE, len(out))
+    return bytes(out + bytes([SPACE_W, 1]) + bytes(12))
+
+
+def encode_en(text, glyphs, font):
+    """English script text -> glyph indices: ASCII through the font's own table, [tokens] and other glyphs as in jp."""
+    index, out = indices(tuple(glyphs)), []
+    for t in TOKEN.findall(text):
+        if raw := raw_token(t):
+            out.append(raw)
+        elif t == " ":
+            out.append(chr(SPACE))
+        elif t == '"':  # the ASCII table points at an empty glyph; the quote sits one row further
+            out.append(chr(index['"']))
+        elif t != "~" and len(t) == 1 and " " < t < "\x7f":
+            out.append(chr(font.ascii[ord(t)]))
+        elif t in index:
+            out.append(chr(index[t]))
+        else:
+            raise ValueError(f"no glyph for {t!r} in {text!r}")
+    return "".join(out)
+
+
+def replace(data, texts):
+    """The .msg `data` with {(message, is_second): glyph-index string} put in."""
+    messages = parse(data)
+    for (i, second), raw in texts.items():
+        if second:
+            messages[i][-1:] = [raw]
+        else:
+            messages[i][:-1] = raw.split("\0")
+    return build(messages)

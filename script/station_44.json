@@ -8,10 +8,10 @@
  },
  {
   "id": "station_44:001",
-  "jp": "[name]：[n]この非常時に何の騒ぎだ？",
+  "jp": "[v0]：[n]この非常時に何の騒ぎだ？",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:002",
@@ -29,10 +29,10 @@
  },
  {
   "id": "station_44:004",
-  "jp": "[name]：[n]そうなのか？[n]ヘパイスト。",
+  "jp": "[v0]：[n]そうなのか？[n]ヘパイスト。",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:005",
@@ -71,10 +71,10 @@
  },
  {
   "id": "station_44:010",
-  "jp": "[name]：[n]問題が解決したようだな。",
+  "jp": "[v0]：[n]問題が解決したようだな。",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:011",
@@ -106,10 +106,10 @@
  },
  {
   "id": "station_44:015",
-  "jp": "[name]：[n]これが歴戦の勇士の秘訣か…。[n]なかなか真似出来るものではないな。",
+  "jp": "[v0]：[n]これが歴戦の勇士の秘訣か…。[n]なかなか真似出来るものではないな。",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:016",
@@ -179,24 +179,24 @@
  },
  {
   "id": "station_44:025",
-  "jp": "[name]：[n]（さすがヘパイスト…。[n]決戦前に隊員の緊張を[n]ほぐしたと言うところか…。）",
+  "jp": "[v0]：[n]（さすがヘパイスト…。[n]決戦前に隊員の緊張を[n]ほぐしたと言うところか…。）",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:026",
-  "jp": "[name]：[n](さて、そろそろ補給も終わるだろう。[n]司令部で作戦確認に行くとしよう。）",
+  "jp": "[v0]：[n](さて、そろそろ補給も終わるだろう。[n]司令部で作戦確認に行くとしよう。）",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:027",
-  "jp": "[name]：[n]よし、出撃だ。",
+  "jp": "[v0]：[n]よし、出撃だ。",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:028",
@@ -236,17 +236,17 @@
  },
  {
   "id": "station_44:033",
-  "jp": "ロイ：[n]ご苦労。[n][name]隊長、作戦の最終確認を行う。",
+  "jp": "ロイ：[n]ご苦労。[n][v0]隊長、作戦の最終確認を行う。",
   "en": "",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_44:034",
-  "jp": "[name]：[n]了解。",
+  "jp": "[v0]：[n]了解。",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:035",
@@ -257,10 +257,10 @@
  },
  {
   "id": "station_44:036",
-  "jp": "[name]：[n]まるで要塞のようだな。",
+  "jp": "[v0]：[n]まるで要塞のようだな。",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:037",
@@ -271,10 +271,10 @@
  },
  {
   "id": "station_44:038",
-  "jp": "[name]：[n]この要塞の防衛システムは[n]砲台だけなのか？",
+  "jp": "[v0]：[n]この要塞の防衛システムは[n]砲台だけなのか？",
   "en": "",
   "box": "station",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "station_44:039",
@@ -285,10 +285,10 @@
  },
  {
   "id": "station_44:040",
-  "jp": "[name]：[n]了解だ。",
+  "jp": "[v0]：[n]了解だ。",
   "en": "",
   "box": "station",
-  "speaker": "[name]",
+  "speaker": "[v0]",
   "dup": "station_01:036"
  },
  {

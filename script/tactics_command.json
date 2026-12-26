@@ -85,49 +85,49 @@
  },
  {
   "id": "tactics_command:014",
-  "jp": "[e801]の[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]い　︀",
+  "jp": "[v4][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v5]　︀",
   "en": "",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:015",
-  "jp": "[e801]し[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]ン",
+  "jp": "[v8][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v9]",
   "en": "",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:016",
-  "jp": "[e801]な[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]１",
+  "jp": "[v10][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v11]",
   "en": "",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:017",
-  "jp": "[e801]ー[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]て",
+  "jp": "[v12][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v13]",
   "en": "",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:018",
-  "jp": "[e801]か[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]で",
+  "jp": "[v14][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v15]",
   "en": "",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:019",
-  "jp": "[e801]イ[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[e801]、",
+  "jp": "[v6][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v7]",
   "en": "",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:020",
-  "jp": "[e801]ー",
+  "jp": "[v12]",
   "en": "",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:021",
-  "jp": "[e801]か",
+  "jp": "[v14]",
   "en": "",
   "box": "tactics_command"
  },
@@ -278,7 +278,7 @@
  },
  {
   "id": "tactics_command:046",
-  "jp": "左腕パーツを対象とします。[e801]　",
+  "jp": "左腕パーツを対象とします。[v1]",
   "en": "",
   "box": "tactics_command"
  },
@@ -290,7 +290,7 @@
  },
  {
   "id": "tactics_command:048",
-  "jp": "右腕パーツを対象とします。[e801]。",
+  "jp": "右腕パーツを対象とします。[v2]",
   "en": "",
   "box": "tactics_command"
  },
@@ -302,7 +302,7 @@
  },
  {
   "id": "tactics_command:050",
-  "jp": "脚部パーツを対象とします。[e801]：",
+  "jp": "脚部パーツを対象とします。[v3]",
   "en": "",
   "box": "tactics_command"
  },
@@ -314,19 +314,19 @@
  },
  {
   "id": "tactics_command:052",
-  "jp": "[e804]の[c7]⚠[c6]Wa︀r︀n︀i︀n︀g︀！！[n][e805]ー[c9]対象者が範囲内にいません。",
+  "jp": "[se4][c7]⚠[c6]Wa︀r︀n︀i︀n︀g︀！！[n][x12][c9]対象者が範囲内にいません。",
   "en": "",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:053",
-  "jp": "[e801]でを[n]どの機体に使用しますか？",
+  "jp": "[v15]を[n]どの機体に使用しますか？",
   "en": "",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:054",
-  "jp": "パーツを入手しました。[n][e801]で",
+  "jp": "パーツを入手しました。[n][v15]",
   "en": "",
   "box": "tactics_command"
  },
@@ -375,7 +375,7 @@
  },
  {
   "id": "tactics_command:061",
-  "jp": "[e804]の[c8]⚠[c7]Ⅰn︀f︀o︀r︀m︀a︀t︀i︀o︀n︀[c9][n][e805]ー状態異常の為、行動できません。",
+  "jp": "[se4][c8]⚠[c7]Ⅰn︀f︀o︀r︀m︀a︀t︀i︀o︀n︀[c9][n][x12]状態異常の為、行動できません。",
   "en": "",
   "box": "tactics_command"
  },
@@ -807,7 +807,7 @@
  },
  {
   "id": "tactics_command:133",
-  "jp": "[e801]か[n]このスキルを取得します。[n]よろしいですか？",
+  "jp": "[v14][n]このスキルを取得します。[n]よろしいですか？",
   "en": "",
   "box": "tactics_command"
  },

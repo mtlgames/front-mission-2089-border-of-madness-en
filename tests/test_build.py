@@ -1,0 +1,50 @@
+"""English text goes into the .msg files and the font, and nowhere else; markers fill each line to its budget."""
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT / "tools"))
+import build  # noqa: E402
+import msg  # noqa: E402
+
+pytestmark = pytest.mark.skipif(not build.ROM.exists(), reason="no dump in rom/")
+
+
+def fresh():
+    return build.ndspy.rom.NintendoDSRom.fromFile(str(build.ROM))
+
+
+def test_apply_changes_only_the_string_and_the_font():
+    rom, orig = fresh(), fresh()
+    build.apply(rom, {"city_common:002": 'Go to "HQ", [v0][n]now.', "tactics_command:058b": "End phase?"})
+    changed = {rom.filenames.filenameOf(i) for i, (a, b) in enumerate(zip(rom.files, orig.files)) if a != b}
+    assert changed == {build.FONT, *(f"data/font/MsgLabels_{n}.msg" for n in ("city_common", "tactics_command"))}
+    old, new = (msg.parse(r.getFileByName("data/font/MsgLabels_city_common.msg")) for r in (orig, rom))
+    assert [i for i, (a, b) in enumerate(zip(old, new)) if a != b] == [2]
+    font = msg.Font(rom.getFileByName(build.FONT))
+    assert font.width(msg.SPACE) == msg.SPACE_W
+    # every glyph the English uses draws something, the quote included (the ASCII table's own quote is empty)
+    text = "".join(c for p in new[2] for c in p if ord(c) < font.count and ord(c) != msg.SPACE)
+    assert len(text) == len('Goto"HQ",now.') and all(font.width(ord(c)) for c in text)
+
+
+def test_every_printable_character_has_a_glyph_or_is_refused():
+    font, glyphs = msg.Font(fresh().getFileByName(build.FONT)), msg.table()
+    for c in map(chr, range(33, 126)):
+        assert font.width(ord(msg.encode_en(c, glyphs, font))), c
+    with pytest.raises(ValueError):
+        msg.encode_en("~", glyphs, font)
+
+
+def test_markers_fill_the_budget_without_passing_it():
+    rom, entries = fresh(), build.script()
+    font, glyphs, limits = msg.Font(msg.font_en(rom.getFileByName(build.FONT))), msg.table(), build.boxes()
+    marks = build.markers(rom, entries)
+    for e in entries[::97]:
+        if e["id"] in marks:
+            for line in msg.encode_en(marks[e["id"]], glyphs, font).split("\ue8ff"):
+                if line and not any("\ue804" <= c <= "\ue807" for c in line):
+                    limit = limits[build.group(e)][0]
+                    assert limit - 12 < font.text_width(line) <= limit, e["id"]

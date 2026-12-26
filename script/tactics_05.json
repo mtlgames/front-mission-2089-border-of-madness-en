@@ -29,10 +29,10 @@
  },
  {
   "id": "tactics_05:004",
-  "jp": "[name]：[n]WAPの任務としては簡単だが。[n]それだけでは無い気がする。",
+  "jp": "[v0]：[n]WAPの任務としては簡単だが。[n]それだけでは無い気がする。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_05:005",
@@ -43,10 +43,10 @@
  },
  {
   "id": "tactics_05:006",
-  "jp": "[name]：[n]勘ではない。[n]状況判断だ。",
+  "jp": "[v0]：[n]勘ではない。[n]状況判断だ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_05:007",
@@ -57,10 +57,10 @@
  },
  {
   "id": "tactics_05:008",
-  "jp": "[name]：[n]よし、各機持ち場につけ。",
+  "jp": "[v0]：[n]よし、各機持ち場につけ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_05:009",
@@ -71,14 +71,14 @@
  },
  {
   "id": "tactics_05:010",
-  "jp": "[name]：[n]ターゲット確認。[n]各機、攻撃開始！",
+  "jp": "[v0]：[n]ターゲット確認。[n]各機、攻撃開始！",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_05:011",
-  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
   "en": "",
   "box": "tactics",
   "dup": "tactics_01:012"
@@ -120,10 +120,10 @@
  },
  {
   "id": "tactics_05:017",
-  "jp": "[name]：[n]作戦変更だ。[n]各機敵WAPを全力で墜とせ。",
+  "jp": "[v0]：[n]作戦変更だ。[n]各機敵WAPを全力で墜とせ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_05:018",
@@ -141,10 +141,10 @@
  },
  {
   "id": "tactics_05:020",
-  "jp": "[name]：[n]先に輸送車を叩いておいて[n]正解だったようだ。[n]任務完了。[n]これより帰投する。",
+  "jp": "[v0]：[n]先に輸送車を叩いておいて[n]正解だったようだ。[n]任務完了。[n]これより帰投する。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_05:021",
@@ -169,9 +169,9 @@
  },
  {
   "id": "tactics_05:024",
-  "jp": "[name]：[n]任務完了。[n]これより帰投する。",
+  "jp": "[v0]：[n]任務完了。[n]これより帰投する。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  }
 ]

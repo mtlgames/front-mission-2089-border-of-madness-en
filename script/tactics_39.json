@@ -8,10 +8,10 @@
  },
  {
   "id": "tactics_39:001",
-  "jp": "[name]：[n]了解だ。",
+  "jp": "[v0]：[n]了解だ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]",
+  "speaker": "[v0]",
   "dup": "tactics_01:005"
  },
  {
@@ -86,14 +86,14 @@
  },
  {
   "id": "tactics_39:012",
-  "jp": "[name]：[n]了解だ。[n]仮想敵を殲滅する。",
+  "jp": "[v0]：[n]了解だ。[n]仮想敵を殲滅する。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_39:013",
-  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[name]機の撃墜。",
+  "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
   "en": "",
   "box": "tactics",
   "dup": "tactics_01:012"
@@ -135,10 +135,10 @@
  },
  {
   "id": "tactics_39:019",
-  "jp": "[name]：[n]気にせず叩くぞ。",
+  "jp": "[v0]：[n]気にせず叩くぞ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_39:020",
@@ -149,10 +149,10 @@
  },
  {
   "id": "tactics_39:021",
-  "jp": "[name]：[n]模擬戦闘は順調だったようだ。",
+  "jp": "[v0]：[n]模擬戦闘は順調だったようだ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_39:022",
@@ -170,10 +170,10 @@
  },
  {
   "id": "tactics_39:024",
-  "jp": "[name]：[n]どうかしたか？",
+  "jp": "[v0]：[n]どうかしたか？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_39:025",
@@ -184,10 +184,10 @@
  },
  {
   "id": "tactics_39:026",
-  "jp": "[name]：[n]任務終了。[n]で、良いな？",
+  "jp": "[v0]：[n]任務終了。[n]で、良いな？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_39:027",
@@ -240,10 +240,10 @@
  },
  {
   "id": "tactics_39:034",
-  "jp": "[name]：[n]操縦に迷いがあったようだ。",
+  "jp": "[v0]：[n]操縦に迷いがあったようだ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_39:035",
@@ -282,10 +282,10 @@
  },
  {
   "id": "tactics_39:040",
-  "jp": "[name]：[n]どうかしたか？",
+  "jp": "[v0]：[n]どうかしたか？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]",
+  "speaker": "[v0]",
   "dup": "tactics_39:024"
  },
  {
@@ -298,10 +298,10 @@
  },
  {
   "id": "tactics_39:042",
-  "jp": "[name]：[n]任務終了。[n]で、良いな？",
+  "jp": "[v0]：[n]任務終了。[n]で、良いな？",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]",
+  "speaker": "[v0]",
   "dup": "tactics_39:026"
  },
  {

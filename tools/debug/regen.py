@@ -1,6 +1,6 @@
 """Debug tool: boot every scene in tools/debug/scenes.tsv cold, leave a state and a proof shot in work/states/.
 
-    python -X utf8 tools/debug/regen.py [NAME_GLOB ...] [--rom ROM] [--jobs N]
+    python -X utf8 tools/debug/regen.py [NAME_GLOB ...] [--rom ROM --out DIR] [--jobs N] [--log]
 
 A scene is: an edited copy of the base save (mission N, save.py), the load route, then the row's own steps.
 Proof: the final frame is not blank and, for save scenes, RAM 0x02126812 (mission index) equals N.
@@ -26,6 +26,7 @@ import sheet  # noqa: E402
 ROM = 'rom/Front Mission 2089 - Border of Madness.nds'
 BASE = ROOT / 'work' / 'saves' / 'base.dsv'
 OUT = ROOT / 'work' / 'states'
+LOG = []
 MISSION_RAM = 0x02126812
 
 
@@ -104,7 +105,7 @@ def scene(rom, row):
                  '--var', f'SCENE_FLAG={MISSION_RAM:#x}', '--var', f'SCENE_VAL={mission}']
     for word in cheat:  # "a.lua VAR=VAL b.lua"
         args += ['--script', f'tools/debug/{word}'] if word.endswith('.lua') else ['--var', word]
-    rc = emu(rom, run, *args)
+    rc = emu(rom, run, *args, *LOG)
     if rc:
         return f'{name}: {"blank final frame" if rc == 3 else f"emu.py exit {rc}"} ({run})'
     log = (run / 'log.txt').read_text(encoding='utf-8', errors='replace').splitlines()
@@ -120,11 +121,16 @@ def scene(rom, row):
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    global OUT, LOG
+    ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('names', nargs='*')
     ap.add_argument('--rom', default=ROM)
     ap.add_argument('--jobs', type=int, default=8)
+    ap.add_argument('--out', type=Path, default=OUT, help='states and shots of another ROM: never over work/states')
+    ap.add_argument('--log', action='store_true', help='text logs for textmap.py in OUT/_run/<scene>/log.txt')
     a = ap.parse_args()
+    assert a.rom == ROM or a.out.resolve() != OUT, 'a --rom other than the original needs its own --out'
+    OUT, LOG = a.out.resolve(), ['--script', 'tools/debug/textlog.lua', '--script', 'tools/debug/drawlog.lua'] * a.log
     rows = read_scenes((ROOT / 'tools' / 'debug' / 'scenes.tsv').read_text(encoding='utf-8'))
     if a.names:
         rows = [r for r in rows if any(fnmatch.fnmatch(r[0], p) for p in a.names)]

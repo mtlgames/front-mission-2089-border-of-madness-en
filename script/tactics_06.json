@@ -1,28 +1,28 @@
 [
  {
   "id": "tactics_06:000",
-  "jp": "[name]：[n]要人襲撃とは、正規軍には[n]できない仕事だな。[n]とはいえ、護衛もなしに緩衝地帯に[n]出てくるとは考えにくいが…。",
+  "jp": "[v0]：[n]要人襲撃とは、正規軍には[n]できない仕事だな。[n]とはいえ、護衛もなしに緩衝地帯に[n]出てくるとは考えにくいが…。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:001",
-  "jp": "[name]：[n]ターゲット確認。",
+  "jp": "[v0]：[n]ターゲット確認。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:002",
-  "jp": "[name]：[n]これより作戦を実行する。",
+  "jp": "[v0]：[n]これより作戦を実行する。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:003",
-  "jp": "勝利条件：目標の破壊と脱出。[n]敗北条件：[name]機の撃墜か[n]―定ターンの経過。",
+  "jp": "勝利条件：目標の破壊と脱出。[n]敗北条件：[v0]機の撃墜か[n]―定ターンの経過。",
   "en": "",
   "box": "tactics"
  },
@@ -35,24 +35,24 @@
  },
  {
   "id": "tactics_06:005",
-  "jp": "[name]：[n]狙撃ポイントに到達。",
+  "jp": "[v0]：[n]狙撃ポイントに到達。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:006",
-  "jp": "[name]：[n]敵車輌破壊。",
+  "jp": "[v0]：[n]敵車輌破壊。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:007",
-  "jp": "[name]：[n]はずしたか。",
+  "jp": "[v0]：[n]はずしたか。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:008",
@@ -63,10 +63,10 @@
  },
  {
   "id": "tactics_06:009",
-  "jp": "[name]：[n]見つかったか。",
+  "jp": "[v0]：[n]見つかったか。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:010",
@@ -77,10 +77,10 @@
  },
  {
   "id": "tactics_06:011",
-  "jp": "[name]：[n]なるほどな。[n]やはり罠だったか。[n]こちら[name]。[n]敵の待ち伏せにあった。[n]脱出の支援を要請する。",
+  "jp": "[v0]：[n]なるほどな。[n]やはり罠だったか。[n]こちら[v0]。[n]敵の待ち伏せにあった。[n]脱出の支援を要請する。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:012",
@@ -91,10 +91,10 @@
  },
  {
   "id": "tactics_06:013",
-  "jp": "[name]：[n]あぁ、なるべく早く頼む。",
+  "jp": "[v0]：[n]あぁ、なるべく早く頼む。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:014",
@@ -105,10 +105,10 @@
  },
  {
   "id": "tactics_06:015",
-  "jp": "[name]：[n]了解だ。[n]脱出ポイントは丘の上か…。[n]強行突破しかないな。",
+  "jp": "[v0]：[n]了解だ。[n]脱出ポイントは丘の上か…。[n]強行突破しかないな。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:016",
@@ -133,10 +133,10 @@
  },
  {
   "id": "tactics_06:019",
-  "jp": "[name]：[n]レイン、そういう任務だ。[n]構わず帰投しろ。",
+  "jp": "[v0]：[n]レイン、そういう任務だ。[n]構わず帰投しろ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:020",
@@ -147,14 +147,14 @@
  },
  {
   "id": "tactics_06:021",
-  "jp": "[name]：[n]捕虜の準備をする。[n]通信記録を破棄する。[n]…通信を切る。",
+  "jp": "[v0]：[n]捕虜の準備をする。[n]通信記録を破棄する。[n]…通信を切る。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:022",
-  "jp": "レイン：[n][name]隊長！！",
+  "jp": "レイン：[n][v0]隊長！！",
   "en": "",
   "box": "tactics",
   "speaker": "レイン"
@@ -168,10 +168,10 @@
  },
  {
   "id": "tactics_06:024",
-  "jp": "[name]：[n]レインか。",
+  "jp": "[v0]：[n]レインか。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]"
+  "speaker": "[v0]"
  },
  {
   "id": "tactics_06:025",
@@ -182,10 +182,10 @@
  },
  {
   "id": "tactics_06:026",
-  "jp": "[name]：[n]了解だ。",
+  "jp": "[v0]：[n]了解だ。",
   "en": "",
   "box": "tactics",
-  "speaker": "[name]",
+  "speaker": "[v0]",
   "dup": "tactics_01:005"
  },
  {
