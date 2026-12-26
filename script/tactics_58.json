@@ -80,7 +80,7 @@
  {
   "id": "tactics_58:011",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]アイシャ機の撃墜。",
-  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Aisha is shot down.",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Aisha's vehicle is lost.",
   "box": "tactics",
   "dup": "tactics_50:027"
  },
@@ -409,7 +409,7 @@
  {
   "id": "tactics_58:058",
   "jp": "ギルモア：[n]ああ、申し訳ない。[n]あと、私は知人の家に厄介になりますよ。",
-  "en": "Ah, my apologies. As for me, I'll go and impose on an acquaintance of mine.",
+  "en": "Ah, my apologies. I'll be staying with someone I know instead.",
   "box": "tactics",
   "speaker": "ギルモア"
  },

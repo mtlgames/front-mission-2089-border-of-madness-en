@@ -221,7 +221,7 @@
  {
   "id": "station_56:031",
   "jp": "[v0]：[n]ヴァンパイアズは元々、その機体に[n]適合するパイロットを捜していたようだ。[n]そして奴らとの戦闘で負傷したデビットを、[n]わざわざ脳死に追い込んだのも奴らの[n]仕業だ…。",
-  "en": "It seems the Vampires had been searching from the start for a pilot compatible with that machine. And when David was wounded in battle against them, it was they who deliberately drove him to brain death...",
+  "en": "It seems the Vampires had been searching from the start for a pilot compatible with that machine. And when David was wounded fighting them, they deliberately rendered him brain-dead...",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -277,7 +277,7 @@
  {
   "id": "station_56:039",
   "jp": "[v0]：[n]…後悔する気持ちもわかる。[n]しかし、それを繰り返さないためにも、[n]精―杯自分達の力で今出来る事をする。[n]それが真実を知っている人間の責任[n]だと思う。",
-  "en": "...I understand your regret. But so that it is never repeated, we do what we can now, with all the strength we have. I believe that is the responsibility of those who know the truth.",
+  "en": "...I understand your regret. But to keep this from happening again, we must do what we can now, with all the strength we have. I believe that is the responsibility of those who know the truth.",
   "box": "station",
   "speaker": "[v0]"
  },

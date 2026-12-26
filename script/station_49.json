@@ -37,7 +37,7 @@
  {
   "id": "station_49:005",
   "jp": "ヘパイスト：[n]いかにも。[n]キャサリン、モウこまっちゃう！てな。",
-  "en": "That she does. \"Catherine is udderly embarrassed!\" Eh?",
+  "en": "Indeed. \"Catherine is udderly embarrassed!\" Eh?",
   "box": "station",
   "speaker": "ヘパイスト",
   "dup": "station_40:004"
@@ -137,7 +137,7 @@
  {
   "id": "station_49:019",
   "jp": "オッドアイ：[n]…よく聞こえ…ませんよ？[n]…あ！[n]女の子が…。[n]ヤバイデス！[n]なんか女の子が！！[n]怪しい人たちに…助けます！",
-  "en": "...I can't really... hear you, okay? ...Ah! There's a girl... This is super bad! There's some girl!! Some shady people are... I'm gonna go save her!",
+  "en": "...I can barely... hear you! ...Ah! There's a girl... This is super bad! There's some girl!! Some shady people are... I'm gonna go save her!",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -251,7 +251,7 @@
  {
   "id": "station_49:035",
   "jp": "[v0]：[n]（ファルコン司令の事は…[n]今は伏せておこう。）[n]（…まずは任務だ。）",
-  "en": "(I had better not tell them about Commander Falcon yet.) (...The mission comes first.)",
+  "en": "(I will keep Roy's news about Commander Falcon to myself for now.) (...The mission comes first.)",
   "box": "station",
   "speaker": "[v0]"
  },

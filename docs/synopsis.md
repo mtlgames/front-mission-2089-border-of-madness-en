@@ -63,8 +63,9 @@ Battle: Rain protests that four at once is reckless, Falcon says four may not be
 
 ## 02 - Live Combat Training 2
 scripts: station_02.json tactics_02.json
+Ruling: the objective (ta02:007) says "Shoot down all enemies or reach Point B" because that is what the game checks: trainees with both arms broken do not count, destroyed ones do (D20). Falcon only asks for restraint: the way to win without destroying anyone is Point B.
 Rain asks about his past units; he refuses: mercenaries do not reveal past jobs (005). She asks what keeps a man alive: choice "Luck." (000 -> 008-011) or "Rules." (001 -> 012-013).
-Hangar opens. Falcon asks him to give a lesson to newly arrived regular-army NCOs/officers: disable them without destroying the bodies, or reach Point B (028-036).
+Hangar opens. Falcon asks him to give a lesson to newly arrived regular-army NCOs/officers: disable them without destroying the bodies on the way to Point B (028-036).
 Battle: Second Lieutenant Rick is arrogant ("mere mercenaries", "this counts for my promotion", ta02:004). [v0] beats Assault, Launcher and Striker while lecturing on each class (010-020). Falcon orders Rick to report to HQ (023).
 Callbacks: st03:025-026 (the lieutenant is sent home for retraining); Peter complains [v0] wears out the joints (st02:022, st05:067).
 
@@ -254,6 +255,7 @@ scripts: station_24.json tactics_24.json
 
 ## 25 - M-21 Through the Sandstorm
 scripts: station_25.json tactics_25.json
+Ruling: "katana" and "sword" stay lowercase in talk (ta25:011, 031-032, 037-038); capitals are for part names in menus.
 - S25:000-005 Rain brings tea from home. S25:006-015 Champ's Malaysian sunburn nobody can see.
 - S25:016-027 Oddeye asks about the hero's tattoo (dagger, bat wings, "BATS"). He was a test pilot in a secret special-duty test organisation, now disbanded.
 - S25:027-041 Oddeye tells her past while Rain (rule-minded) is away: police, wanted to shoot and shout "Suspect secured!", was put in traffic, moved to the Japanese defense force as radar operator; 16 languages. Gray: isn't she actually amazing?

@@ -107,7 +107,7 @@
  {
   "id": "tactics_28:015",
   "jp": "チャンプ：[n]隊のみんなが俺を捜してたのか…。[n]って当たり前だよな…。[n]隊長すまん！[n]ちょっと知り合いに会っちまってな…。[n]しかもそいつが黒色の機体に[n]乗ってやがった。",
-  "en": "The whole squad came lookin' for me...? Well, 'course you did... Sorry, Captain! I kinda ran into an old acquaintance... And on top of that, he was ridin' one of those black machines.",
+  "en": "The whole squad came lookin' for me...? Well, 'course you did... Sorry, Captain! I kinda ran into a guy I know... And on top of that, he was ridin' one of those black machines.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -156,7 +156,7 @@
  {
   "id": "tactics_28:022",
   "jp": "モンク：[n]WAPでもあんたに勝てないのか…[n]俺は…。",
-  "en": "So I can't beat you even in a WAP... Damn...",
+  "en": "So I can't beat you even in a WAP... I...",
   "box": "tactics",
   "speaker": "モンク"
  },
@@ -232,7 +232,7 @@
  {
   "id": "tactics_28:033",
   "jp": "モンク：[n]ったく、酒好きも相変わらずかよ…。",
-  "en": "Sheesh, still a boozer, too, I see...",
+  "en": "Sheesh... same old Champ. Still a boozer...",
   "box": "tactics",
   "speaker": "モンク"
  },
@@ -365,7 +365,7 @@
  {
   "id": "tactics_28:051",
   "jp": "モンク：[n]ったく、酒好きも相変わらずかよ…。",
-  "en": "Sheesh, still a boozer, too, I see...",
+  "en": "Sheesh... same old Champ. Still a boozer...",
   "box": "tactics",
   "speaker": "モンク",
   "dup": "tactics_28:033"
@@ -612,14 +612,14 @@
  {
   "id": "tactics_28:086",
   "jp": "オッドアイ：[n]…知っている人が、簡単に死んでいく…[n]バギーも…[n]これが戦場なんですね…。",
-  "en": "...People we know just die, so easily... Buggy did, too... This is what a battlefield is, isn't it...",
+  "en": "...People we know die just like that... Buggy, too... So this is what it's like on the battlefield...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_28:087",
   "jp": "チャンプ：[n]…それでも俺達はこの道を選んだ。[n]このハフマンで生き抜くしか道は無い。",
-  "en": "...Even so, we chose this road. All we can do is keep on survivin' here on Huffman.",
+  "en": "...But we chose this life. Now we got no choice but to survive here on Huffman.",
   "box": "tactics",
   "speaker": "チャンプ"
  },

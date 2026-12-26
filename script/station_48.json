@@ -53,7 +53,7 @@
  {
   "id": "station_48:008",
   "jp": "ストーム：あの時のまま・・・か。・・・オッドアイが戻ってくるそうだな。",
-  "en": "Storm: Just as he was that day... ...I hear that Oddeye is coming back.",
+  "en": "Storm: Just as he was that day... I see. ...I hear Oddeye is coming back.",
   "box": "station"
  },
  {
@@ -113,7 +113,7 @@
  {
   "id": "station_48:018",
   "jp": "ストーム：・・・軍のトップが黒幕と言う情報が正しければ無理も無い。",
-  "en": "Storm: ...If the top of the military really is the mastermind, that is no surprise.",
+  "en": "Storm: ...If the head of the military is behind it all, that is no surprise.",
   "box": "station"
  },
  {
@@ -155,7 +155,7 @@
  {
   "id": "station_48:025",
   "jp": "ファルコン：まずは武装ケリラと化した各地のヴァンパイアズ残党を調査し、情報を集めて欲しい。それから、ストーム隊長。オッドアイが現地にいるそうだ。迎えを頼む。",
-  "en": "Falcon: First, gather intelligence on the remnants of the Vampires, now armed guerrillas across the island. Captain Storm, I hear Oddeye is there. Please pick her up.",
+  "en": "Falcon: First, gather intelligence on the remnants of the Vampires, now armed guerrillas across the island. Captain Storm, I hear Oddeye is at the site. Please pick her up.",
   "box": "station"
  }
 ]

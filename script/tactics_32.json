@@ -120,7 +120,7 @@
  {
   "id": "tactics_32:017",
   "jp": "デス：[n]ターゲット確認。[n]任務を開始する。[n]バックパックは使用不可能だが[n]問題ない…。[n]あの車輌を墜とすまでだ。",
-  "en": "Target confirmed. Commencing mission. Backpack unusable. Not a problem... I need only bring down that vehicle.",
+  "en": "Target confirmed. Commencing mission. Backpack unusable. Not a problem... Just one vehicle to take out.",
   "box": "tactics",
   "speaker": "デス"
  },
@@ -269,7 +269,7 @@
  {
   "id": "tactics_32:038",
   "jp": "オッドアイ：[n]空港ですね。[n]いきましょう。",
-  "en": "To the airport, right? Let's go!",
+  "en": "To the terminal, right? Let's go!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },

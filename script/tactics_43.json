@@ -9,7 +9,7 @@
  {
   "id": "tactics_43:001",
   "jp": "デーモン：[n]本当に動くんだろうな？",
-  "en": "It will really move, will it not?",
+  "en": "You are sure that thing will move?",
   "box": "tactics",
   "speaker": "デーモン"
  },
@@ -259,7 +259,7 @@
  {
   "id": "tactics_43:037",
   "jp": "ロイ：[n]レイン離れろ。[n]ナンバーズの機体には、証拠を残さず[n]消し去るために化学反応で爆発する液体が[n]積まれている…。[n]残念ながら、もう反応が始まっている…。",
-  "en": "Rain, get away from there. The Numbers' machines are loaded with a liquid that explodes in a chemical reaction, to wipe them out without leaving any evidence... I am sorry to say the reaction has already begun...",
+  "en": "Rain, get clear. The Numbers' machines carry a liquid that explodes in a chemical reaction. It's meant to destroy all the evidence... I'm sorry. The reaction's already started...",
   "box": "tactics",
   "speaker": "ロイ"
  },
@@ -427,7 +427,7 @@
  {
   "id": "tactics_43:061",
   "jp": "ヘパイスト：[n]ああ、みんな弾薬切れで[n]補給に帰りたかったのじゃ。",
-  "en": "Aye. We're all out of ammo, and we were wanting to get back and resupply.",
+  "en": "Aye. We're all out of ammo. We were hoping to get back and resupply.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },

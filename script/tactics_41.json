@@ -95,7 +95,7 @@
  {
   "id": "tactics_41:013",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "Roger, sir!",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -179,7 +179,7 @@
  {
   "id": "tactics_41:025",
   "jp": "デーモン：[n]青二才が。[n]なめたまねを。",
-  "en": "You greenhorn. How dare you make fools of us.",
+  "en": "You greenhorn. Do not underestimate us.",
   "box": "tactics",
   "speaker": "デーモン"
  },
@@ -235,7 +235,7 @@
  {
   "id": "tactics_41:033",
   "jp": "オッドアイ：[n]了解です。[n]それにあの機体、いままでのナンバーズと[n]―緒です。[n]どんなにチューンアップしても、[n]それほどの性能ではなさそうですよ。",
-  "en": "Roger! And besides, that machine's the same as all the other Numbers so far. No matter how much they tune it up, it doesn't look like its performance is all that great.",
+  "en": "Roger! And besides, that's the same machine the other Numbers have been using. No matter how much they tune it up, it doesn't look all that impressive.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -263,7 +263,7 @@
  {
   "id": "tactics_41:037",
   "jp": "デーモン：[n]この私が被弾しただと！？[n]ちっ…仕方がない、[n]リッチ、要塞を放棄する。[n]やはりダークナイトがスパイだ。[n]奴らと合流したようだ。",
-  "en": "I have taken a hit!? Tch... I have no choice. Lich, I am abandoning the fortress. Dark Knight is the spy, just as we thought. It seems he has joined up with them.",
+  "en": "They actually hit me!? Tch... I have no choice. Lich, I am abandoning the fortress. Dark Knight is the spy, just as we thought. It seems he has joined up with them.",
   "box": "tactics",
   "speaker": "デーモン"
  },
@@ -277,7 +277,7 @@
  {
   "id": "tactics_41:039",
   "jp": "デーモン：[n]そうさせて貰う。",
-  "en": "I shall do just that.",
+  "en": "I will do so.",
   "box": "tactics",
   "speaker": "デーモン"
  },

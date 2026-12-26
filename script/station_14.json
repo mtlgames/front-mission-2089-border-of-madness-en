@@ -46,7 +46,7 @@
  {
   "id": "station_14:006",
   "jp": "チャンプ：[n]ちょっと待ってくれ！[n]ストライカーも追加してくれ！[n]どう考えても俺1機じゃ足りないだろ！",
-  "en": "Hold on a sec! Add another Striker, too! There's no way I can handle it all by myself!",
+  "en": "Hold on a sec! Add another Striker, too! One Striker ain't nearly enough!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_12:006"
@@ -269,7 +269,7 @@
  {
   "id": "station_14:034",
   "jp": "オッドアイ：[n]ツールかぁ。[n]…最近触ってないなぁ。[n]あ、PC調子悪かったんだ。",
-  "en": "Tools, huh? ...I haven't touched any of mine lately. Oh, right, my PC's been acting up.",
+  "en": "Tools, huh? ...I haven't touched any of mine lately. Oh, right, that PC's been acting up.",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_12:034"
@@ -285,7 +285,7 @@
  {
   "id": "station_14:036",
   "jp": "オッドアイ：[n]あ、いえ。[n]なんでもないです。[n]あ、そんな事より、ふれいむすろうわー？[n]火炎放射器？[n]なんか物騒な武器が入荷してましたね。",
-  "en": "Oh, um, it's nothing. Oh, more importantly, there was this... \"Fuh-laym Throw-er\"? As in, it throws flames? Some kinda scary weapon came in.",
+  "en": "Oh, um, it's nothing. Hey, did you see what came in? A \"flame... thrower\"? An actual flamethrower? That's some scary hardware!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_12:036"
@@ -333,7 +333,7 @@
  {
   "id": "station_14:042",
   "jp": "チャンプ：[n]それは丁度良い。[n]たまには―緒にどうだ？[n]体がなまると、ろくな事無ぇしな。[n]俺なんか現役を引退しても、[n]トレーニングをサボると[n]翌朝だるくてだるくて。",
-  "en": "Perfect timing, then. How about joinin' me for once? Nothin' good ever comes of lettin' your body go soft. Even now that I'm retired, if I slack off on my trainin', I can barely drag myself outta bed the next mornin'.",
+  "en": "Perfect timing, then. How about joinin' me today? Nothin' good ever comes of lettin' your body go soft. Even now that I'm retired, if I slack off on my trainin', I can barely drag myself outta bed the next mornin'.",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_12:042"
@@ -499,7 +499,7 @@
  {
   "id": "station_14:063",
   "jp": "グレイ：[n]傭兵の詰所か。[n]みんなここに居たんですね。",
-  "en": "So these are the Mercenary Quarters. So that's where everyone's been.",
+  "en": "The Mercenary Quarters, huh? So this is where everyone's been.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:063"

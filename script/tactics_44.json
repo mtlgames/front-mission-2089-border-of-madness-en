@@ -37,7 +37,7 @@
  {
   "id": "tactics_44:005",
   "jp": "シャーマン：[n]全て奴らに予定を狂わされたと言う事か。",
-  "en": "So they are to blame for upsetting all our plans.",
+  "en": "So they're the ones who threw off all our plans.",
   "box": "tactics",
   "speaker": "シャーマン"
  },
@@ -156,7 +156,7 @@
  {
   "id": "tactics_44:022",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "Roger, sir!",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -576,7 +576,7 @@
  {
   "id": "tactics_44:082",
   "jp": "[v0]：[n]レインっ！[n]…また繰り返すと言うのか[n]…私は。",
-  "en": "Rain! ...Am I to repeat it all over again? ...Am I?",
+  "en": "Rain! ...Am I going to make the same mistake... again?",
   "box": "tactics",
   "speaker": "[v0]"
  },

@@ -301,7 +301,7 @@
  {
   "id": "station_05:043",
   "jp": "レイン：[n]あらあら、[n]話がかみ合ってないみたいですね。",
-  "en": "Oh, my. You two don't seem to be having the same conversation.",
+  "en": "Oh, my. You two don't seem to be on the same wavelength.",
   "box": "station",
   "speaker": "レイン"
  },
@@ -484,7 +484,7 @@
  {
   "id": "station_05:069",
   "jp": "陰気なガブリエル：[n]新しく入ったラプターMG…[n]…俺は好きなんだけど…オッドアイは…[n]グレイブMGだそうだ…かみあわない…",
-  "en": "New RAPTOR machine gun... I like it... Oddeye likes... the GRAVE machine gun... We just don't click...",
+  "en": "New RAPTOR machine gun... I like it... Oddeye likes... the GRAVE machine gun... We're on... different wavelengths...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },

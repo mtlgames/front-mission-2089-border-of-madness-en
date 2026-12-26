@@ -147,14 +147,14 @@
  {
   "id": "station_38:020",
   "jp": "チャンプ：[n]敵だ殴れ！",
-  "en": "Enemy, punch!",
+  "en": "Enemy! Punch!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:021",
   "jp": "オッドアイ：[n]敵だ殴れ！",
-  "en": "Enemy, punch!",
+  "en": "Enemy! Punch!",
   "box": "station",
   "speaker": "オッドアイ"
  },

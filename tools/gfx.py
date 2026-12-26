@@ -423,7 +423,7 @@ WHITE, ORANGE = (248, 248, 248), (248, 72, 0)
 def icons(files):
     """64x32 menu pictures: the place name at the bottom left, two white lines running from it to the edge."""
     for name, text in {"arena": "Colosseum", "exit": "Sortie", "hanger": "Hangar", "hanger2": "Hangar",
-                       "office": "Headquarters", "save-load": "Mission Log", "station": "Mercenaries"}.items():
+                       "office": "Headquarters", "save-load": "Mission Log", "station": "Quarters"}.items():
         pic = files.cells(*[f"Base/Entrance/{name}_icon.mspr.pk"] * 3)[0]
         lines = [y for y in range(20, 32) if pale(pic, 58, y, 6, 1, 180).all()]
         colour = pic.rgb[lines[0], 60].copy()
@@ -544,7 +544,7 @@ def sprites(files):
         pic = files.cells(f"slg/global/{name}.NCBR", f"slg/global/{name}.NCER", f"slg/global/{name}.NCLR")[0]
         pic.rgb[8:56, 8:152] = pic.rgb[10, 10]
         write(pic, text, 80, 41, ORANGE, BARLOW, 26, "c", room=136)
-    for name, text in (("Attacker", "Attacker"), ("Commander", "Commander"), ("Missiler", "Missiler")):
+    for name, text in (("Attacker", "Attacker"), ("Commander", "Commander"), ("Missiler", "Missileer")):
         pic = files.cells(*[f"bustup/{name}.NPK"] * 3)[0]
         red = pic.rgb.sum(2) > 60
         ink = pic.rgb[red & pic.on].max(0)

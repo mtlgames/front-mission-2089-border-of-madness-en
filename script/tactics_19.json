@@ -58,14 +58,14 @@
  {
   "id": "tactics_19:008",
   "jp": "[v0]：[n]いずれにせよ、速やかに掃討作戦を行う。[n]各機油断するな。",
-  "en": "In any case, we carry out the mop-up quickly. All units, stay alert.",
+  "en": "In any case, we will mop them up quickly. All units, stay alert.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_19:009",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "Roger, sir!",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -164,7 +164,7 @@
  {
   "id": "tactics_19:023",
   "jp": "キマイラ：[n]…ターゲット確認。[n]…各機、あの部隊は、[n]―般のWAPに乗っているが、[n]パイロットのレベルが高い。[n]手加減は出来ないぞ。",
-  "en": "...Target confirmed. ...All units, that squad pilots ordinary WAPs, but its pilots are highly skilled. We cannot afford to hold back.",
+  "en": "...Target confirmed. ...All units, that squad has ordinary WAPs but highly skilled pilots. We cannot afford to hold back.",
   "box": "tactics",
   "speaker": "キマイラ"
  },

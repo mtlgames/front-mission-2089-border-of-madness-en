@@ -30,7 +30,7 @@
  {
   "id": "station_10:004",
   "jp": "レイン：[n]昨夜WAPのリハビリをかねて、[n]比較的に楽なシングルミッションに[n]出かけたようです。[n]でも遅いですね。[n]もう帰還していてもおかしくないのに…。",
-  "en": "It seems he went out on a fairly easy solo mission last night, partly as WAP rehab. He's late, though. He should have been back by now...",
+  "en": "It seems he went out on a fairly easy solo mission last night, partly to ease back into piloting a WAP. He's late, though. He should have been back by now...",
   "box": "station",
   "speaker": "レイン"
  },
@@ -51,7 +51,7 @@
  {
   "id": "station_10:007",
   "jp": "[v0]：[n]そうだな。",
-  "en": "So it is.",
+  "en": "I agree.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_08:025"
@@ -256,7 +256,7 @@
  {
   "id": "station_10:036",
   "jp": "[v0]：[n]…彼はWAPのリハビリで、[n]単機での簡単な任務に行ったのでは？",
-  "en": "...Was he not out alone on a simple mission, as part of his WAP rehabilitation?",
+  "en": "...Was he not out alone on a simple mission to ease back into piloting a WAP?",
   "box": "station",
   "speaker": "[v0]"
  },

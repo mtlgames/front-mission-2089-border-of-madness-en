@@ -18,7 +18,7 @@
  {
   "id": "station_30:002",
   "jp": "レイン：[n]確かにそうですね。[n]この間のミッションでも行きましたが、[n]ハフマンの主要都市には、[n]大規模な闘技場、アリーナが[n]建設されていますね。",
-  "en": "That's true. They're building Arenas like the one we saw on our last mission in all of Huffman's major cities. They're like our Colosseum on a much larger scale.",
+  "en": "That's true. They're building Arenas like the one we saw on a recent mission in all of Huffman's major cities. They're like our Colosseum on a much larger scale.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_27:002"
@@ -270,7 +270,7 @@
  {
   "id": "station_30:034",
   "jp": "陰気なガブリエル：[n]…そういえば…[n]オッドアイのお土産…もらえなかった…",
-  "en": "...Come to think of it... I never got... a souvenir from Oddeye...",
+  "en": "...Oh, yeah... I never got... a souvenir... from Oddeye...",
   "box": "station",
   "speaker": "陰気なガブリエル",
   "dup": "station_27:034"

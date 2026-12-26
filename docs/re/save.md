@@ -69,7 +69,11 @@ Known gap: `docs/decisions.md` D10.
   so 0 HP alone shows nothing until an enemy hits Storm. `regen.py` checks the GAME OVER pixels.
 - `arena_lose`: arena battle, "give up" -> result screen (the win text shares that box; not warped).
 - Unit table in mission battles `0x0228CFC0`, arena `0x0228DAA0`; stride 0xFC; parts of 6 bytes (current, max, id):
-  body +0, arm +6, arm +12, legs +18.
+  body +0, arm +6, arm +12, legs +18. A broken part holds `FFFF`; a poked 0 shows "Broken" but the unit still attacks.
+- What wins mission 02 (`go_01`, `disarm.lua`): with both arms of all three trainees broken (one of them by real hits) and
+  each of them attacked after that, none leaves the field and the battle goes on. A trainee whose body is `FFFF`
+  (`--var BODY=1`) leaves on the next attack, with Rick's defeat lines (`tactics_02:017`). So destroyed units count, as the
+  objective's 撃墜 says, not disabled ones. The victory itself was not played to.
 - Battle rolls differ between cold boots (release emulator follows the host clock): recorded battle inputs can miss,
   so a battle row needs its own proof and regen retries.
 

@@ -38,7 +38,7 @@ EN forms (separated by `/`), any case. Speaker labels are separate: `tbl/speaker
 | ユウジ | Yuji | | M | |
 | キノシタ | Kinoshita | | | |
 | サーナ | Sirna | | F, Chariot's captain | Sana, Sarna, Serena |
-| ライコフ | Raikov | | M, engineer | Rykov, Laycov, Lycov |
+| ライコフ / レイコブ | Raikov | | M, engineer | Rykov, Laycov, Lycov |
 | グリフォン | Gryphon | | enemy squad leader | Griffon, Griffin |
 | グリフォンアイ | Gryphon Eye | | his helicopter | |
 | ギルモア | Gilmore | | Dr. | |

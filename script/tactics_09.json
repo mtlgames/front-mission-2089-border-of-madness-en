@@ -16,7 +16,7 @@
  {
   "id": "tactics_09:002",
   "jp": "オッドアイ：[n]傭兵達の共食いみたいなものですよね？[n]こちらも腕試しをされてるみたいで[n]嫌な感じです。",
-  "en": "It's like we're mercenaries eating our own, isn't it? And it feels like they're testing our skills, too. I don't like it.",
+  "en": "Mercenaries eating their own... That's us, isn't it? And it feels like they're testing our skills, too. I don't like it.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -100,7 +100,7 @@
  {
   "id": "tactics_09:014",
   "jp": "[v0]：[n]残りは1機だ。[n]無理に―対―を挑まず、[n]僚機と連携して対処せよ。",
-  "en": "One machine left. Do not force a one-on-one fight. Work together with your wingmates.",
+  "en": "One more machine to locate. Do not force a one-on-one fight. Work together with your wingmates.",
   "box": "tactics",
   "speaker": "[v0]"
  },

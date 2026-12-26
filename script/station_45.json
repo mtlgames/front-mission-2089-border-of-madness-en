@@ -199,7 +199,7 @@
  {
   "id": "station_45:028",
   "jp": "レイン：[n]スーッ、スーッ…。",
-  "en": "Zzz... Zzz...",
+  "en": "(Soft breaths)",
   "box": "station",
   "speaker": "レイン"
  },
@@ -297,7 +297,7 @@
  {
   "id": "station_45:042",
   "jp": "[v0]：[n]当時私は、自分以外を信用しない、[n]機械のような存在だった。[n]それが原因だったのだ…。[n]それを改善すべくこの隊では、他人、[n]いや、仲間を信じ行動しようと決めたのだ。[n]しかし、やはり部隊を壊滅に[n]追い込んでしまった…。",
-  "en": "At the time, I trusted no one but myself. I was like a machine. That was the cause of it... To correct that, I decided that in this unit I would act with trust in others. No, in my comrades. However, I have driven my unit to destruction once again...",
+  "en": "At the time, I trusted no one but myself. I was like a fighting machine. That was the cause of it... To correct that, I decided that in this unit I would act with trust in others. No, in my comrades. However, I have driven my unit to destruction once again...",
   "box": "station",
   "speaker": "[v0]"
  },

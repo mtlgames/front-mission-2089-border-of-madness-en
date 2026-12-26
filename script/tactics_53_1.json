@@ -16,7 +16,7 @@
  {
   "id": "tactics_53_1:002",
   "jp": "レイン：[n]こう見ると二人とも傭兵っぽくないですね。",
-  "en": "Seeing you two like this, you don't look like mercenaries at all.",
+  "en": "Seeing you two like this, I'd never guess you were mercenaries.",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -72,7 +72,7 @@
  {
   "id": "tactics_53_1:010",
   "jp": "レイン：[n]チャンプは顔知られてるでしょ！？",
-  "en": "Everyone knows your face, Champ!",
+  "en": "Who wouldn't recognize you, Champ!?",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -423,7 +423,7 @@
  {
   "id": "tactics_53_1:060",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "Roger, sir!",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"

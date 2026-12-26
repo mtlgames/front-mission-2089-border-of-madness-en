@@ -184,7 +184,7 @@
  {
   "id": "tactics_50:026",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "Roger, sir!",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -192,7 +192,7 @@
  {
   "id": "tactics_50:027",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]アイシャ機の撃墜。",
-  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Aisha is shot down.",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Aisha's vehicle is lost.",
   "box": "tactics"
  },
  {
@@ -247,7 +247,7 @@
  {
   "id": "tactics_50:035",
   "jp": "レイン：[n]アイシャさんの装甲車輌ロスト。[n]確認出来ません。[n]撃墜された形跡もありません…。",
-  "en": "Aisha-san's armored vehicle is lost. I can't locate it. There's no trace of it being shot down, either...",
+  "en": "I've lost track of Aisha-san's armored vehicle. I can't locate it. There's no sign it was destroyed, either...",
   "box": "tactics",
   "speaker": "レイン"
  },

@@ -115,14 +115,14 @@
  {
   "id": "station_36:016",
   "jp": "オッドアイ：[n]はい…。[n]会えました。[n]会えたのに…。[n]なぜ―言言ってくれなかったのかと…[n]その感情を抑えられなくなってしまい…。[n]あの人を傷つけたかもしれませんね。",
-  "en": "Yes... I did. I got to see him, and yet... Why hadn't he said even one word to me? I couldn't hold that feeling back anymore, and... I might have hurt him.",
+  "en": "Yes... I did. I got to see him, and yet... Why couldn't he have told me he was alive? I couldn't hold it in anymore, and... I might have hurt him.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:017",
   "jp": "[v0]：[n]彼は特殊部隊の中でもエリート部隊の[n]隊長だ。[n]全てを捨てて任務を遂行する覚悟を[n]していたはずだ。[n]しかし、戦場で君に再会し、[n]言葉をもらえた。[n]それだけで人として幸せだったはずだ。",
-  "en": "He commands an elite unit even by special forces standards. He must have been prepared to give up everything to carry out his mission. But he saw you again on the battlefield, and you spoke to him. He is still human. That alone must have made him happy.",
+  "en": "As captain of an elite special forces unit, he must have been prepared to give up everything to carry out his mission. But even a soldier is human. He saw you again on the battlefield, and you spoke to him. That alone must have made him happy.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -323,7 +323,7 @@
  {
   "id": "station_36:046",
   "jp": "君がこの手記を見ることがあったら、[n]既に私はこの世に居ないだろう。[n]この作戦で、私の得た情報を書き残そう。[n]この情報のほとんどは親友ロイから[n]得たものだ。[n]彼に会う事があったら、[n]礼を言っていたと伝えて欲しい。[n]黒い部隊はサカタインダストリィ[n]私設傭兵部隊ヴァンパイアズ。[n]部隊の目的は優秀な[n]WAPパイロットを集める事。[n]主にWAP傭兵を敵前逃亡と[n]見せかけ捕獲する。[n]部隊の背後では、捕獲した傭兵に[n]なんらかの生体実験を施し、それを元に[n]次世代兵器の開発を行っている疑いがある。[n]もっとも傭兵達は、それ以上の話は[n]知らされていないようだ。[n][n]しかし、我々の情報でさえ[n]漏洩していたと言う事は、[n]軍上層部からの力添えがあると思う。[n]証拠は無いが、我々の想像以上に[n]強力な組織と言える。",
-  "en": "If you are reading this note, I am most likely no longer in this world. I will write down the information I gained in this operation. Most of it came from my best friend, Roy. If you ever meet him, please tell him how grateful I was. The black unit is the Vampires, a private mercenary unit of Sakata Industries. Its purpose is to collect skilled WAP pilots. Its main method is to capture WAP mercenaries and make it look as if they deserted in the face of the enemy. I suspect the people behind the unit are conducting some kind of biological experiments on the captured mercenaries and using the results to develop next-generation weapons. The unit's own mercenaries, however, do not seem to have been told any more than that.[n][n]But if even our information was being leaked, I believe they have help from the military's top brass. I have no proof, but this organization is more powerful than we imagined.",
+  "en": "If you are reading this note, I am most likely no longer in this world. I will write down the information I gained in this operation. Most of it came from my best friend, Roy. If you ever meet him, please tell him how grateful I was. The black unit is the Vampires, a private mercenary unit of Sakata Industries. Its purpose is to collect skilled WAP pilots. Its main method is to capture WAP mercenaries and make it look as if they deserted in the face of the enemy. I suspect the people behind the unit are conducting some kind of biological experiments on the captured mercenaries and using the results to develop next-generation weapons. The unit's own mercenaries, however, do not seem to have been told any more than that.[n][n]The fact that even our information was leaked leads me to believe they have help from the military's top brass. I have no proof, but this organization is more powerful than we imagined.",
   "box": "station"
  },
  {

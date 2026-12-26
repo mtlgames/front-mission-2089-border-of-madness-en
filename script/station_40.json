@@ -30,7 +30,7 @@
  {
   "id": "station_40:004",
   "jp": "ヘパイスト：[n]いかにも。[n]キャサリン、モウこまっちゃう！てな。",
-  "en": "That she does. \"Catherine is udderly embarrassed!\" Eh?",
+  "en": "Indeed. \"Catherine is udderly embarrassed!\" Eh?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
@@ -390,7 +390,7 @@
  {
   "id": "station_40:055",
   "jp": "トマス：[n]（この隊長はダメだな。[n]ごまかせん。）[n]あーすまん。[n]観念した。[n]勝手に持ち出したのは本当だ。[n]許して欲しい。",
-  "en": "(This captain's no good. There's no fooling him.) Ahh, sorry. You've got me. It's true, I took the stuff without permission. I hope you can forgive me.",
+  "en": "(No good. There's no fooling this captain.) Ahh, sorry. You've got me. It's true, I took the stuff without permission. I hope you can forgive me.",
   "box": "station",
   "speaker": "トマス"
  },
@@ -425,7 +425,7 @@
  {
   "id": "station_40:060",
   "jp": "[v0]：[n]……食糧の配給は確かに多いと[n]思っていた。[n]食糧庫の3分の1程度なら[n]持って行ってかまわん。[n]武器、弾薬はもうだめだ。[n]これから必要となる。[n]それから、もうこの基地には[n]来ないほうがいい。[n]これ以上は足がつく可能性が高い。",
-  "en": "...I did think that our food rations were rather large. You may take up to a third of the food store. Weapons and ammunition are out of the question. We will need them. Also, you should not come to this base again. Any more of this, and you are likely to be traced.",
+  "en": "...I did think that our food rations were rather large. You may take up to a third of our food supplies. Weapons and ammunition are out of the question. We will need them. Also, you should not come to this base again. Any more of this, and you are likely to be traced.",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -670,7 +670,7 @@
  {
   "id": "station_40:095",
   "jp": "リッチ：[n]…読めたぞ。[n]俺たちが[v0]隊を排除して、[n]今のプランが成功するならそれで良し。[n]仮に[v0]隊が俺たちを倒したら、[n]プランは諦めてシラを切る。[n]ヴァンパイアズという証拠は[v0]が[n]消してくれるわけだからな。",
-  "en": "...Ahh, I get it. If we get rid of [v0]'s squad and the current plan works out, then all's well. And if [v0]'s squad takes us down, you give up on the plan and play dumb. After all, [v0] will have wiped out the evidence for you, namely the Vampires.",
+  "en": "...Ahh, I get it. If we get rid of [v0]'s squad and the current plan works out, then all's well. And if [v0]'s squad takes us down, you give up on the plan and play dumb. And the evidence? That's us Vampires, and [v0] will have wiped us out for you.",
   "box": "station",
   "speaker": "リッチ"
  },
@@ -684,7 +684,7 @@
  {
   "id": "station_40:097",
   "jp": "リッチ：[n]俺は…戦うさ。[n]前金でかなり頂いたしな。[n]レイブンとの約束もある。[n]それにアー…いや、[n][v0]とはこんどこそ決着を[n]つけたいからな。",
-  "en": "Me...? I'll fight. I got a pretty fat advance, after all. And there's my promise with Raven. Besides, I wanna settle things with A... no, with [v0] once and for all.",
+  "en": "Me...? I'll fight. I got a pretty fat advance, after all. Then there's the promise Raven and I made. Besides, I wanna settle things with A... no, with [v0] once and for all.",
   "box": "station",
   "speaker": "リッチ"
  },

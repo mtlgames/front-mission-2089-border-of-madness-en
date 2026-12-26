@@ -159,7 +159,7 @@
  {
   "id": "station_33:022",
   "jp": "チャンプ：[n]はっはっは！[n]いくら脳筋男でも、そこまで考え無しでは[n]行動しないぜ？",
-  "en": "Hahaha! I may be a meathead, but even I ain't that thoughtless, y'know?",
+  "en": "Hahaha! I may be a meathead, but even I ain't that dumb, y'know?",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -245,7 +245,7 @@
  {
   "id": "station_33:034",
   "jp": "陰気なガブリエル：[n]…くくく…酔っ払いで…お調子者の[n]…変な…脳筋…くくく…",
-  "en": "...Heh heh heh... weird... drunken... ...show-off... meathead... Heh heh heh...",
+  "en": "...Heh heh heh... weird... drunken... show-off... meathead... Heh heh heh...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
@@ -266,7 +266,7 @@
  {
   "id": "station_33:037",
   "jp": "ファルコン：[n]うむ。[n]実は、昨日輸送部隊から、[n]現在輸送に使用しているルートで[n]敵影を確認する前に撃墜されたと[n]報告がある。",
-  "en": "Indeed. As it happens, we had a report from a transport unit yesterday. They were shot down on the route now used for transport, before they could even sight the enemy.",
+  "en": "Indeed. A transport unit reported yesterday that they were taken out on the current transport route before they could even sight the enemy.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -287,7 +287,7 @@
  {
   "id": "station_33:040",
   "jp": "[v0]：[n]なるほど。[n]撃墜された部隊の残骸から、[n]敵部隊の痕跡は残っていたのか？",
-  "en": "I see. Was there any trace of the enemy unit in the wreckage of the unit that was shot down?",
+  "en": "I see. Was there any trace of the enemy unit in the wreckage of the transports?",
   "box": "station",
   "speaker": "[v0]"
  },
@@ -316,7 +316,7 @@
  {
   "id": "station_33:044",
   "jp": "僕らが身を挺して守った情報は、[n]レイチェルとともに本国に送られた。[n][n]ハフマン島で、今起きている事件。[n]暗躍する黒色の部隊。[n]見え隠れする背後の組織。[n]そして隊長の言っていたレイチェルが[n]本当に探していたもの。[n]これらが公に発表されれば、事件の[n]肥大化を未然に防ぐことも[n]できたかもしれない。[n][n]しかし、レイチェルがニュースを[n]公表することはなかった…。",
-  "en": "The information we'd risked our lives to protect went back home with Rachel.[n][n]What was happening on Huffman Island. The black unit operating in the shadows. The glimpses we'd caught of the organization behind it. And what Rachel had really come for, something even the captain said he didn't know. If all of that had been made public, maybe we could've kept things from getting out of hand.[n][n]But Rachel's story never aired...",
+  "en": "The information we'd risked our lives to protect went back home with Rachel.[n][n]What was happening on Huffman Island. The black unit operating in the shadows. The glimpses we'd caught of the organization behind it. And what the captain said Rachel had really been looking for. If all of that had been made public, maybe we could've kept things from getting out of hand.[n][n]But Rachel's story never aired...",
   "box": "station"
  }
 ]

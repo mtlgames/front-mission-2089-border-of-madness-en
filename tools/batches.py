@@ -31,6 +31,7 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -446,9 +447,21 @@ def merge(new, overwrite):
     print(f"merged: {changed} entries changed")
 
 
+def name_pairs(entries):
+    """name:000-107 are Latin names, name:108-215 the same people in Japanese: what each pair draws must agree (an entry
+    without English draws the original). In the Latin list a plain ｌ is a capital I; a real l has a variation selector."""
+    def drawn(e):
+        jp = re.sub("ｌ(?!\ufe00)", "I", e["jp"])
+        return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", e.get("en") or jp).lower())
+    # name:000 (NoPilot) / name:108 (Rick) are not a pair
+    pairs = [(entries[f"name:{n:03d}"], entries[f"name:{n + 108:03d}"]) for n in range(1, 108)]
+    return [f"{a['id']} / {b['id']}: paired names differ: {drawn(a)} / {drawn(b)}" for a, b in pairs if drawn(a) != drawn(b)]
+
+
 def check_all(entries, terms, strict):
     """All shipped English; strict (lint) also fails JP with no English unless script/keep_jp.txt lists it."""
     bad = [f"{i}: {p}: {e['en']!r}" for i, e in entries.items() if e.get("en") for p in problems(e, e["en"], terms)]
+    bad += name_pairs(entries)
     if strict:
         path = SCRIPT / "keep_jp.txt"
         rows = [line.split(None, 1) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
@@ -535,8 +548,10 @@ def chapters(synopsis, out):
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
-        rows = [f">> {entry_key(e)} | {layout.speaker(e)} |{batch_jp(e)}\n   {e.get('en', '')}\n"
-                if not e.get("dup") else f">> {entry_key(e)} = {e['dup']}\n" for e in entries if e.get("jp")]
+        # a repeated line is written out too: the reviewer reads one or two chapters, not the one it repeats
+        rows = [f">> {entry_key(e)} | {layout.speaker(e)} |{batch_jp(e)}"
+                + (f" | same text as {e['dup']}" if e.get("dup") else "")
+                + f"\n   {e.get('en') or '(drawn as in the original)'}\n" for e in entries if e.get("jp")]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)

@@ -332,7 +332,7 @@
  {
   "id": "tactics_31:046",
   "jp": "デス：[n]やはり生きていたか。[n]…任務は成し遂げてみせる。",
-  "en": "Still alive, as expected. ...The mission will be accomplished.",
+  "en": "Still alive, as expected. ...I will complete the mission.",
   "box": "tactics",
   "speaker": "デス"
  },
@@ -431,7 +431,7 @@
  {
   "id": "tactics_31:060",
   "jp": "レイチェル：[n]グレイ…。[n]ホントにごめんなさい…。[n]戦闘で邪魔をしちゃったみたいで…。",
-  "en": "Gray... I'm really sorry... I think I got in the way of the fight...",
+  "en": "Gray... I'm really sorry... I guess I got in your way out there...",
   "box": "tactics",
   "speaker": "レイチェル"
  },

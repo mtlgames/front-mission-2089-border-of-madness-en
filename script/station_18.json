@@ -94,14 +94,14 @@
  {
   "id": "station_18:013",
   "jp": "オッドアイ：[n]それにしてもチャンプ、[n]なぜアルケミストがスパイだって[n]わかったんですか？[n]出会い頭にいきなり殴り倒して[n]ましたけど…。",
-  "en": "By the way, Champ, how did you know Alchemist was a spy? I mean, you just walked up and knocked him flat, no warning...",
+  "en": "By the way, Champ, how did you know Alchemist was a spy? I mean, you knocked him flat the second you saw him...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:014",
   "jp": "チャンプ：[n]あの野郎、レインに無理やり抱きつこうと[n]していたんだ。[n]それを見て反射的に殴っただけだ…。",
-  "en": "That bastard was tryin' to force his arms around Rain. I saw it, and I just slugged him on reflex, that's all...",
+  "en": "That bastard was tryin' to get his arms around Rain. I saw it and just slugged him on reflex, that's all...",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -248,7 +248,7 @@
  {
   "id": "station_18:035",
   "jp": "エレン：[n]基地にスパイが侵入したんですってね。[n]あなた方に事情を聞いて来いって[n]言われたんだけど。",
-  "en": "I hear a spy got into the base. They told me to go and get the story from you people.",
+  "en": "I hear a spy got into the base. They sent me to get the story from you guys.",
   "box": "station",
   "speaker": "エレン"
  },

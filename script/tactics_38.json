@@ -167,7 +167,7 @@
  {
   "id": "tactics_38:023",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "Roger, sir!",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -342,7 +342,7 @@
  {
   "id": "tactics_38:048",
   "jp": "ダークナイト：[n]想像に任せる。[n]―つ忠告させてくれ。[n][v0]隊に前隊の生き残りが[n]居るはずだ。",
-  "en": "I leave that to your imagination. I have a warning for the survivor of the previous unit. You serve under [v0] now, do you not?",
+  "en": "I leave that to your imagination. A word of warning. I believe a survivor of the previous unit serves under [v0].",
   "box": "tactics",
   "speaker": "ダークナイト"
  },

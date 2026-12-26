@@ -336,7 +336,7 @@
  {
   "id": "station_07:043",
   "jp": "レイン：[n]あらあら、[n]話がかみ合ってないみたいですね。",
-  "en": "Oh, my. You two don't seem to be having the same conversation.",
+  "en": "Oh, my. You two don't seem to be on the same wavelength.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:043"
@@ -543,7 +543,7 @@
  {
   "id": "station_07:069",
   "jp": "陰気なガブリエル：[n]…オッドアイとは…うまく話…[n]かみあわない…",
-  "en": "...I try talking... to Oddeye... We just don't click...",
+  "en": "...I try talking... to Oddeye... We're on... different wavelengths...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },

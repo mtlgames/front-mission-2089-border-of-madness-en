@@ -500,7 +500,7 @@
  {
   "id": "station_06:064",
   "jp": "ファルコン：[n]もちろんだ。[n]作戦内容に適したセットアップをしてくれ。[n]初任務から失敗されてはかなわんからな。[n]どうだ？このミッションを請けるか？",
-  "en": "Of course. Choose a setup that suits the operation. I can't have you failing your very first mission. Well? Will you accept this mission?",
+  "en": "Of course. Choose a setup that suits the operation. I cannot have your squad fail its first mission. Well? Will you accept this mission?",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_04:064"

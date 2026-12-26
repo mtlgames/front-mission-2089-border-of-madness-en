@@ -178,7 +178,7 @@
  {
   "id": "station_55:025",
   "jp": "アイシャ：[n]施設に混沌を招いてくれた[n]皆さんのおかげでした。",
-  "en": "It was all thanks to you guys, for bringing chaos to the facility.",
+  "en": "It was all thanks to the chaos you guys caused at the facility.",
   "box": "station",
   "speaker": "アイシャ"
  },
@@ -326,7 +326,7 @@
  {
   "id": "station_55:046",
   "jp": "ロイ：[n]元々チャリオット隊は[n]私の直属の部下が指揮をとっていた。[n]しかし、先の対ヴァンパイアズ作戦の[n]被害により、基地と隊長を失ってしまい、[n]トーネードに引き継いでもらったのさ。",
-  "en": "Chariot was originally commanded by one of my own direct subordinates. But the losses in the operation against the Vampires cost them their base and their captain, so I had Tornado take over.",
+  "en": "Chariot's captain originally reported directly to me. But they lost both their base and their captain in the operation against the Vampires, so I had Tornado take over.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -354,7 +354,7 @@
  {
   "id": "station_55:050",
   "jp": "ロイ：[n]なるほど。[n]彼をスカウトした傭兵基地とは、[n]君達が居た基地だったのか…。[n]彼らには、逃亡したナンバーズの[n]行方を追わせていた。",
-  "en": "I see. So the mercenary base they scouted him from was the one you were at... I have had them tracking down one of the Numbers, who got away.",
+  "en": "I see. So the mercenary base they scouted him from was the one you were at... I've had Chariot tracking down one of the Numbers who got away.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -396,7 +396,7 @@
  {
   "id": "station_55:056",
   "jp": "ロイ：[n]チャリオット隊の得た情報からすると、[n]ヴァンパイアズの研究組織が[n]手がけていたのは、[n]PS(パペットソルジャー）︀プランと[n]呼ばれていた。[n]「兵士を人形のように操る」のが[n]目的だそうだ。[n][n]そしてアイシャを誘拐した新しい組織は、[n]そのPSプランを元に新たな研究を[n]行っているらしい。[n]とりあえず我々はこの組織を[n]「B︀組織」と称する事にした。[n][n]先日アイシャを保護したB︀組織の[n]施設は最近増築されたものだが、[n]今回は旧医療施設を調査してもらいたい。",
-  "en": "According to the information Chariot obtained, what the Vampires' research group was working on was called the PS (Puppet Soldier) Plan. Its purpose, I am told, was \"to control soldiers like puppets.\"[n][n]And the new organization that abducted Aisha seems to be conducting new research based on that PS Plan. For the time being, we have decided to call it \"B Organization\".[n][n]The B Organization facility where you secured Aisha the other day was a recent extension. This time, I want you to investigate the old medical facility.",
+  "en": "According to Chariot's findings, the Vampires' researchers were working on what they called the PS (Puppet Soldier) Plan. Its purpose, I am told, was \"to control soldiers like puppets.\"[n][n]And the new organization that abducted Aisha seems to be conducting new research based on that PS Plan. For the time being, we have decided to call it \"B Organization.\"[n][n]The B Organization facility where you secured Aisha the other day was a recent extension. This time, I want you to investigate the old medical facility.",
   "box": "station",
   "speaker": "ロイ"
  },

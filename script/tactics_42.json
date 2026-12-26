@@ -156,7 +156,7 @@
  {
   "id": "tactics_42:022",
   "jp": "デーモン：[n]貴様の自己満足に付き合う余裕は無い。[n]今は貴様1機とて無駄には出来んのだ。[n]私と連携しろ。[n]単機で挑んで勝てる相手かどうか、[n]見極めるのだ。",
-  "en": "I have no time to indulge you. Right now we cannot afford to lose a single machine, even yours. Work with me. Judge for yourself whether you can beat them alone.",
+  "en": "I have no time to indulge you. Right now we cannot afford to lose even a single machine. Work with me. Judge for yourself whether you can beat them alone.",
   "box": "tactics",
   "speaker": "デーモン"
  },
@@ -170,7 +170,7 @@
  {
   "id": "tactics_42:024",
   "jp": "ドラグーン：[n]（私が倒されても…結果は同じか…[n]リッチめ…。）[n]…了解。[n]無駄な消耗はすまい。",
-  "en": "(Even if I fall... the outcome is the same? Damn you, Lich...) ...Roger. I will avoid needless losses.",
+  "en": "(So even if I fall... nothing changes... Damn you, Lich...) ...Roger. I will avoid needless losses.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
@@ -247,7 +247,7 @@
  {
   "id": "tactics_42:035",
   "jp": "レイン：[n]また退却…。[n]ランサー…[n]まともに戦うこともできなくなったの…。",
-  "en": "Retreating again... Lancer... Can't you even put up a proper fight anymore...?",
+  "en": "Retreating again... Lancer... You can't even fight the way you used to...?",
   "box": "tactics",
   "speaker": "レイン"
  },

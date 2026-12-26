@@ -233,7 +233,7 @@
  {
   "id": "tactics_47:033",
   "jp": "リッチ：[n]操縦技術だけってアナログな兵は、[n]この先不必要なんだよ。",
-  "en": "Analog soldiers who've got nothing but piloting skill aren't needed from here on out.",
+  "en": "All you can do is pilot a machine. Who needs analog soldiers like you anymore?",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -360,7 +360,7 @@
  {
   "id": "tactics_47:051",
   "jp": "オッドアイ：[n]目がオッドアイなんですよ。[n]ほら…。[n]…。[n]わたしね、小さい頃、[n]よくいじめられてたんです。[n]ほら、目がオッドアイでしょ？[n]周りの人と違うから…。[n]だから、最初に会う人には、[n]まず目を見せるんです…。[n]それで友達になれたら、[n]ずっとずっと大切にしようかなぁって。[n]そしたらクセになっちゃったみたい。",
-  "en": "'Cause my eyes are odd, you see. Oddeye. Look... ...You know, when I was little, I used to get bullied a lot. 'Cause, look, my eyes are odd, right? I'm different from the people around me... So when I meet somebody for the first time, I show them my eyes before anything else... And if we get to be friends after that, I figure I'll treasure them forever and ever. And I guess it just turned into a habit.",
+  "en": "My eyes are odd, you see. Oddeyes. Look... ...You know, when I was little, I used to get bullied a lot. 'Cause, look, my eyes are odd, right? I'm different from the people around me... So when I meet somebody for the first time, I show them my eyes before anything else... And if we get to be friends after that, I figure I'll treasure them forever and ever. And I guess it just turned into a habit.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -465,7 +465,7 @@
  {
   "id": "tactics_47:066",
   "jp": "オッドアイ：[n]…隊長ぉ…。[n]遅いですよぉ…。",
-  "en": "...Captain... You're too late...",
+  "en": "...Captain... What took so long...?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
@@ -563,7 +563,7 @@
  {
   "id": "tactics_47:080",
   "jp": "[v0]：[n]お前が私の…。[n]B︀ATS壊滅は嘘の記憶だったと[n]言うことか…。",
-  "en": "You did this to me... Then the destruction of BATS was a false memory...",
+  "en": "You did this to me... Then my memory of wiping out BATS was false...",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -640,7 +640,7 @@
  {
   "id": "tactics_47:091",
   "jp": "レイン：[n]ダメです！[n]隊長も―緒に！！",
-  "en": "No! You're coming with us, Captain!!",
+  "en": "No! Come with us, Captain!!",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -823,7 +823,7 @@
  {
   "id": "tactics_47:117",
   "jp": "リッチ：[n]もうお前は俺の理想じゃない…[n]だが、やっと理解できた。[n]最後にはアナログのほうが[n]強いって事をな。[n]…こりゃ、次のプロジェクトも失敗だわ。[n]…聞こえるか、レイブン。[n]俺は先に行くぜ…。",
-  "en": "You're not my ideal anymore... But I finally get it. In the end, it's analog that's stronger. ...Man, the next project's gonna be a flop, too. ...You hear me, Raven? I'm going on ahead...",
+  "en": "You're not my ideal anymore... But I finally get it. In the end, analog soldiers are stronger. ...Man, the next project's gonna be a flop, too. ...You hear me, Raven? I'm going on ahead...",
   "box": "tactics",
   "speaker": "リッチ"
  },
@@ -837,7 +837,7 @@
  {
   "id": "tactics_47:119",
   "jp": "グレイ：[n]…隊長！[n]調査官が！！[n]チャンプ、人工呼吸器と止血剤を！",
-  "en": "...Captain! The investigator's hurt!! Champ, get me a respirator and something to stop the bleeding!",
+  "en": "...Captain! The Investigator...!! Champ, get me a respirator and something to stop the bleeding!",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -851,7 +851,7 @@
  {
   "id": "tactics_47:121",
   "jp": "グレイ：[n]上等！[n]…出血しているが大丈夫、[n]調査官は気を失ってるだけだ。[n]・・・これでなんとか。[n]・・・。[n]…フェイスレスは…。[n]くそっ、このケーブル…[n]どうなってんだ…。[n]…だめだ…僕ではさっぱりわからん。",
-  "en": "Perfect! ...He's bleeding, but he'll be fine. The investigator's only passed out. ...That should do it. ... ...Now, Faceless... Damn it, these cables... How does any of this work...? ...It's no good... I can't make heads or tails of it.",
+  "en": "Perfect! ...He's bleeding, but he'll be fine. The Investigator's only passed out. ...That should do it. ... ...Now, Faceless... Damn it, these cables... How does any of this work...? ...It's no good... I can't make heads or tails of it.",
   "box": "tactics",
   "speaker": "グレイ"
  },
@@ -921,7 +921,7 @@
  {
   "id": "tactics_47:131",
   "jp": "リッチ：[n]バレット[v0]！！[n]―緒に行こうぜ！",
-  "en": "Bullet [v0]!! You're coming with me!",
+  "en": "Bullet [v0]!! Let's go together!",
   "box": "tactics",
   "speaker": "リッチ"
  },

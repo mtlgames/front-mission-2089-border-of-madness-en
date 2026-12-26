@@ -109,7 +109,7 @@
  {
   "id": "station_43:015",
   "jp": "グレイ：[n]そのおかげで、この前散々な目に[n]あわされたしなぁ。[n]僕達まで巻き込まないでくれよ。",
-  "en": "And thanks to that, I had a terrible time of it the other day. Don't go dragging us into it, too.",
+  "en": "And thanks to that, we had a pretty rough time the other day. Leave us out of it next time, will you?",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -293,7 +293,7 @@
  {
   "id": "station_43:041",
   "jp": "ロイ：[n]あの現場には死体が無かった。[n]そうなると、すでに施設に[n]送られた可能性がある。",
-  "en": "There was no body at the scene. If so, it's possible that he has already been sent to the facility.",
+  "en": "There was no body at the scene. That means he may already have been sent to the facility.",
   "box": "station",
   "speaker": "ロイ"
  },
@@ -314,7 +314,7 @@
  {
   "id": "station_43:044",
   "jp": "オッドアイ：[n]…可能性があるなら、よかったです。[n]さて、わたしは格納庫で[n]戦闘の準備をしておきます！",
-  "en": "...If there's a possibility, then I'm glad. Okay, I'm gonna go get ready for battle in the hangar!",
+  "en": "...I'm glad there's still a chance. Okay, I'm gonna go get ready for battle in the hangar!",
   "box": "station",
   "speaker": "オッドアイ"
  },

@@ -65,7 +65,7 @@
  {
   "id": "tactics_54:009",
   "jp": "勝利条件：アイシャの救助。[n]敗北条件：[v0]機の撃墜か[n]アイシャを乗せたWAPの撃墜。",
-  "en": "Victory condition:[n]Rescue Aisha.[n]Defeat condition:[n][v0] or Aisha's WAP is shot down.",
+  "en": "Victory condition:[n]Rescue Aisha.[n]Defeat condition:[n]Lose [v0] or the WAP with Aisha.",
   "box": "tactics"
  },
  {

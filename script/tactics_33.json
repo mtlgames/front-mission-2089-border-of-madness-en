@@ -176,14 +176,14 @@
  {
   "id": "tactics_33:025",
   "jp": "フェイスレス：[n]（…その声、話し方、…まさか。）[n]謎の組織…後で話を聞こう。",
-  "en": "(...That voice, that way of speaking... It cannot be.) A mystery organization... I will hear about it later.",
+  "en": "(...That voice, that way of speaking... It cannot be.) A mystery organization... Tell me more later.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:026",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "Roger, sir!",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -247,7 +247,7 @@
  {
   "id": "tactics_33:035",
   "jp": "フェイスレス：[n]それにしても、また―段と[n]強くなったようだな。",
-  "en": "Even so, it appears you have grown stronger yet again.",
+  "en": "You have gotten even stronger since we last met.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },

@@ -1,13 +1,17 @@
 """Text reviews through the project's review agent (docs/decisions.md): one prompt per job, a few at a time.
 
     python -X utf8 tools/review.py batches b001 b002 ... [--per 3] [--jobs 4]   -> work/review/<first>-<last>.md
-    python -X utf8 tools/review.py story [CHAPTER_GLOB] [--per 3] [--jobs 4]    -> work/qa/story/reviews/<chapter>.md
-    python -X utf8 tools/review.py verdicts   -> work/qa/story/verdicts/story.tsv, once the story FIXES are dealt with
+    python -X utf8 tools/review.py story [CHAPTER_GLOB] [--jobs 4]   one reviewer per chapter -> work/qa/story/reviews/
+    python -X utf8 tools/review.py verdicts [--polish docs/polish.md]   -> work/qa/story/verdicts/, one per chapter
 
-A job whose answer exists is skipped: delete the file to run it again. Each answer ends in a "FIXES" block, id<TAB>English;
-read it, then put the good ones through `batches.py fix`.
+A batch job whose answer exists is skipped: delete the file to run it again. A story report counts only for the chapter
+text it read (<chapter>.sha1 beside it): `story` runs again for every chapter that changed, `verdicts` writes nothing for
+one. A verdict is the reviewer's own: after an `issue`, fix the line (or put the ruling into the slot's section of
+docs/synopsis.md, which the reviewer reads), regenerate the chapters and review again. --polish: file the Minors there.
+Each answer ends in a "FIXES" block, id<TAB>English; read it, then put the good ones through `batches.py fix`.
 """
 import argparse
+import hashlib
 import re
 import subprocess
 import sys
@@ -17,6 +21,7 @@ from pathlib import Path
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parent.parent
+STORY = ROOT / "work/qa/story"
 AGENT = "codex"
 
 
@@ -27,7 +32,7 @@ def text(path):
 def slots(body):
     """The synopsis: its overview and rulings, and the sections of the slots whose entries `body` holds."""
     head, *sections = re.split(r"(?m)^(?=## \d\d - )", text("docs/synopsis.md"))
-    want = {m[1] for m in re.finditer(r"(?:station|tactics)_(\d\d)\w*:\d", body)}
+    want = {m[1] for m in re.finditer(r"(?m)^(?:>> |   )?(?:station|tactics)_(\d\d)\w*:\d", body)}
     return head + "".join(s for s in sections if s[3:5] in want)
 
 
@@ -43,45 +48,62 @@ def ask(brief, body, out):
     return f"{out.name}: {'done' if run.returncode == 0 else 'FAILED ' + (run.stderr or run.stdout)[-300:]}"
 
 
-def verdicts():
-    """The story reports' `ok - ...` / `issue - ...` lines as qa_gate verdicts; an issue counts as fixed: run this only
-    after its FIXES are applied or turned down."""
-    done, bad = {}, []
-    for f in sorted((ROOT / "work/qa/story/reviews").glob("*.md")):
-        for part in re.split(r"(?m)^# (?=\d\d_)", f.read_text(encoding="utf-8"))[1:]:
-            m = re.search(r"(?m)^(ok|issue)\W+(.+)$", part)
-            name = part.split()[0].removesuffix(".txt")
-            if m:
-                done[name] = f"{name}\t{'ok' if m[1] == 'ok' else 'fixed'}\t{m[2].strip()}\n"
-            else:
-                bad.append(name)
-    out = ROOT / "work/qa/story/verdicts"
-    out.mkdir(parents=True, exist_ok=True)
-    (out / "story.tsv").write_text("".join(done.values()), encoding="utf-8", newline="\n")
-    print(f"{len(done)} verdicts; no verdict line in: {bad or 'none'}")
+def report(chapter):
+    """(the chapter's report, whether it was written about the text the chapter holds now)"""
+    out = STORY / "reviews" / f"{chapter.stem}.md"
+    read = out.with_suffix(".sha1")
+    return out, out.exists() and read.exists() and read.read_text() == hashlib.sha1(chapter.read_bytes()).hexdigest()
+
+
+def story_job(chapter):
+    out, current = report(chapter)
+    if current:
+        return f"{out.name}: kept"
+    data = chapter.read_bytes()
+    out.unlink(missing_ok=True)
+    done = ask("docs/story-reviewer-brief.md", f"# CHAPTER FILE {chapter.name}\n{data.decode('utf-8')}", out)
+    if "FAILED" not in done:
+        out.with_suffix(".sha1").write_text(hashlib.sha1(data).hexdigest())
+    return done
+
+
+def verdicts(polish):
+    """One qa_gate verdict per chapter from its current report, unchanged: an issue stays an issue."""
+    bad = []
+    for chapter in sorted((STORY / "chapters").glob("*.txt")):
+        out, current = report(chapter)
+        to = STORY / "verdicts" / f"{chapter.stem}.tsv"
+        to.unlink(missing_ok=True)
+        if not current:
+            bad.append(f"{chapter.stem}: no report on its current text")
+        elif (run := subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/qa_gate.py", "verdict", str(out), str(to),
+                                     *(["--polish", polish] if polish else [])],
+                                    cwd=ROOT, capture_output=True, encoding="utf-8")).returncode:
+            bad.append(f"{chapter.stem}: {(run.stdout + run.stderr).strip()}")
+        elif "\tissue\t" in (said := to.read_text(encoding="utf-8")):
+            bad.append(said.strip())
+    print("\n".join(bad + [f"{len(bad)} chapters without an ok"]))
     return bool(bad)
 
 
 def main():
-    if sys.argv[1:] == ["verdicts"]:
-        return verdicts()
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("kind", choices=("batches", "story"))
+    ap.add_argument("kind", choices=("batches", "story", "verdicts"))
     ap.add_argument("names", nargs="*")
-    ap.add_argument("--per", type=int, default=3)
+    ap.add_argument("--per", type=int, default=3, help="batches per reviewer")
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--polish")
     a = ap.parse_args()
+    if a.kind == "verdicts":
+        return verdicts(a.polish)
     if a.kind == "batches":
         groups = [a.names[i:i + a.per] for i in range(0, len(a.names), a.per)]
     else:
-        files = sorted((ROOT / "work/qa/story/chapters").glob(a.names[0] if a.names else "*.txt"))
-        groups = [files[i:i + a.per] for i in range(0, len(files), a.per)]
+        groups = sorted((STORY / "chapters").glob(a.names[0] if a.names else "*.txt"))
 
     def job(group):
         if a.kind == "story":
-            name = group[0].stem[:2] + "-" + group[-1].stem[:2]
-            body = "\n\n".join(f"# CHAPTER FILE {f.name}\n{f.read_text(encoding='utf-8')}" for f in group)
-            return ask("docs/story-reviewer-brief.md", body, ROOT / "work/qa/story/reviews" / f"{name}.md")
+            return story_job(group)
         name = f"{group[0]}-{group[-1]}"
         pairs = ROOT / "work/review" / f"{name}.txt"
         subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "pairs", *group, "--out", str(pairs)],

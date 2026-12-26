@@ -170,7 +170,7 @@
  {
   "id": "tactics_59:024",
   "jp": "レイン：[n]U.S.N.海兵隊の沈黙を確認。[n]もしくは撤退しました。",
-  "en": "The U.S.N. Marines have gone silent. Either that, or they've withdrawn.",
+  "en": "All U.S.N. Marine units are confirmed out of action or have withdrawn.",
   "box": "tactics",
   "speaker": "レイン"
  },
@@ -288,7 +288,7 @@
  {
   "id": "tactics_59:041",
   "jp": "レイン：[n]私は…。父や兄とは違う。[n]公的な組織には加わりたくないと、[n]傭兵になったわ…。",
-  "en": "I... I'm not like my father and brother. I became a mercenary because I didn't want to join any public organization...",
+  "en": "I... I'm not like my father and brother. I became a mercenary because I didn't want to join any government organization...",
   "box": "tactics",
   "speaker": "レイン"
  },

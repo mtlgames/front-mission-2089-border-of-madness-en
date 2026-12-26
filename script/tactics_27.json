@@ -30,7 +30,7 @@
  {
   "id": "tactics_27:004",
   "jp": "チャンプ：[n]なら話は早いじゃねーか。",
-  "en": "Well, that makes things simple.",
+  "en": "Well, ain't that simple!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -205,7 +205,7 @@
  {
   "id": "tactics_27:029",
   "jp": "[v0]：[n]時間をかけすぎたか。[n]各機、至急このエリアから撤退する。[n]爆発に巻き込まれるなよ。",
-  "en": "Did we take too long? All units, withdraw from this area immediately. Do not get caught in the explosion.",
+  "en": "We took too long. All units, withdraw from this area immediately. Do not get caught in the explosion.",
   "box": "tactics",
   "speaker": "[v0]"
  },

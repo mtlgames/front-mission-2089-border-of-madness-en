@@ -27,3 +27,5 @@ D1-D9 come from the owner's standing answers, given to every harness run.
 | D17 | 2026-12-26 | Weapon descriptions | two rows as in Japanese; three | Three rows, so the battle menu's "ammo left" goes on the last one: "Range 1  Ammo ∞  Left: ∞" (D6) |
 | D18 | 2026-12-26 | Lines the original gives to the wrong speaker (station_15:068, 15:071, 32:024) | keep; correct | Corrected with a `label` in the script entry (D6) |
 | D19 | 2026-12-26 | Default hero name | ストーム; Storm | "Storm", in both places the game keeps it (`build.default_name`). Existing saves keep the name they hold (D6) |
+| D20 | 2026-12-26 | Training mission 02: the objective says "shoot down", Falcon says "disable" | "Disable all enemies"; keep "Shoot down" | Keep "Shoot down all enemies or reach Point B": tested in the emulator, disarmed trainees do not count, destroyed ones do (`docs/re/save.md`). Falcon's lines now read as restraint on the way to Point B (D6) |
+| D21 | 2026-12-26 | Story-pass verdicts | an issue counts as fixed once its fix is applied; review again | Review again: a verdict belongs to the exact chapter text the reviewer read (`tools/review.py`), one reviewer per chapter (D6) |

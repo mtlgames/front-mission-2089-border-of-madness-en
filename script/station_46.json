@@ -2,7 +2,7 @@
  {
   "id": "station_46:000",
   "jp": "グレイ：[n]隊長のおかげで助かりました。[n]何と言ったらいいか。",
-  "en": "We were saved thanks to you, Captain. I don't know what to say.",
+  "en": "You saved us, Captain. I don't know what to say.",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -30,7 +30,7 @@
  {
   "id": "station_46:004",
   "jp": "チャンプ：[n]わかった。[n]グレイ、後で俺達も礼を言っておこう。",
-  "en": "Got it. Gray, let's you and me go thank him, too, later on.",
+  "en": "Got it. Gray, let's go thank him later, too.",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -58,7 +58,7 @@
  {
   "id": "station_46:008",
   "jp": "グレイ：[n]…いや、それも傭兵の[n]任務外行動になってしまう。",
-  "en": "...No, that would count as mercenaries acting outside of a mission, too.",
+  "en": "...No, that'd be outside our duties as mercenaries, too.",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -149,7 +149,7 @@
  {
   "id": "station_46:021",
   "jp": "レイン：[n]スーッ、スーッ…。",
-  "en": "Zzz... Zzz...",
+  "en": "(Soft breaths)",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_45:028"
@@ -157,7 +157,7 @@
  {
   "id": "station_46:022",
   "jp": "レイン：[n]スーッ、スーッ…。",
-  "en": "Zzz... Zzz...",
+  "en": "(Soft breaths)",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_45:028"

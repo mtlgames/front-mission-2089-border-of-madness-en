@@ -281,7 +281,7 @@
  {
   "id": "station_22:040",
   "jp": "エレン：[n]グレイの言うとおりよ、レイン。[n]あまり気にしないでね。[n]また会いましょう。",
-  "en": "It's just like Gray says, Rain. Don't let it get to you, okay? Let's meet again.",
+  "en": "It's just like Gray says, Rain. Don't let it get to you, okay? See you around.",
   "box": "station",
   "speaker": "エレン"
  },
@@ -379,7 +379,7 @@
  {
   "id": "station_22:054",
   "jp": "ファルコン：[n]今回は私も作戦指揮に入る。[n]大型WAPの実戦配備については、[n]まだ日が浅い。[n]君達の実戦データを参考に作戦稼動時間を[n]推定すると、大型WAPは10ターンを[n]目処に攻撃を打ち切り撤退行動に[n]移るだろう。[n]それまでなんとしても防衛してくれ。",
-  "en": "This time I will take part in commanding the operation as well. Heavy WAPs have only recently been deployed in combat. Estimating their operating time from your combat data, they should break off the attack at around 10 turns and begin to withdraw. Defend the base until then, whatever it takes.",
+  "en": "This time I will take part in commanding the operation as well. Heavy WAPs have only recently been deployed in combat. Based on your combat data, I estimate they will break off the attack at around 10 turns and begin to withdraw. Defend the base until then, whatever it takes.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -393,7 +393,7 @@
  {
   "id": "station_22:056",
   "jp": "ファルコン：[n]今回は私も作戦指揮に入る。[n]大型WAPの実戦配備については、[n]まだ日が浅い。[n]君達の実戦データを参考に作戦稼動時間を[n]推定すると、大型WAPは10ターンを[n]目処に攻撃を打ち切り撤退行動に[n]移るだろう。[n]それまでなんとしても防衛してくれ。",
-  "en": "This time I will take part in commanding the operation as well. Heavy WAPs have only recently been deployed in combat. Estimating their operating time from your combat data, they should break off the attack at around 10 turns and begin to withdraw. Defend the base until then, whatever it takes.",
+  "en": "This time I will take part in commanding the operation as well. Heavy WAPs have only recently been deployed in combat. Based on your combat data, I estimate they will break off the attack at around 10 turns and begin to withdraw. Defend the base until then, whatever it takes.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_22:054"

@@ -2,7 +2,7 @@
  {
   "id": "tactics_02:000",
   "jp": "ファルコン：[n][v0]機がポイントB︀に到着するか、[n]3機とも戦闘不能になった時点で[n]少尉達の負けだ。[n]今後の配属にも影響する重要な演習だ。[n]心してかかってくれ。",
-  "en": "If [v0] reaches Point B or all three of your machines are disabled, your side loses, Second Lieutenant. This is an important exercise that will also affect your postings. Give it everything you have.",
+  "en": "If [v0] reaches Point B or all three of your machines are out of action, your side loses, Second Lieutenant. This is an important exercise that will also affect your postings. Give it everything you have.",
   "box": "tactics",
   "speaker": "ファルコン"
  },

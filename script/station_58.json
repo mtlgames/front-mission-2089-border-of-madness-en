@@ -71,7 +71,7 @@
  {
   "id": "station_58:010",
   "jp": "チャンプ：[n]嘘だろ…？[n]なんでファルコンが…。",
-  "en": "You're kiddin', right...? Why would Falcon...",
+  "en": "You're kiddin'... Why'd it have to be Falcon...?",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -127,7 +127,7 @@
  {
   "id": "station_58:018",
   "jp": "チャンプ：[n]…くそっ、黒幕だかなんだか知らねぇが、[n]陰でこそこそ汚ねぇ事しやがって…。",
-  "en": "...Damn it. I dunno if they're masterminds or what, but sneakin' around in the shadows, pullin' dirty crap like this...",
+  "en": "...Damn it. I don't care who's pullin' the strings. Sneakin' around in the shadows, pullin' dirty crap like this...",
   "box": "station",
   "speaker": "チャンプ"
  },
@@ -184,7 +184,7 @@
  {
   "id": "station_58:026",
   "jp": "チャンプ：[n]嘘だろ…？[n]なんでファルコンが…。",
-  "en": "You're kiddin', right...? Why would Falcon...",
+  "en": "You're kiddin'... Why'd it have to be Falcon...?",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_58:010"
@@ -244,7 +244,7 @@
  {
   "id": "station_58:034",
   "jp": "チャンプ：[n]…くそっ、黒幕だかなんだか知らねぇが、[n]陰でこそこそ汚ねぇ事しやがって…。",
-  "en": "...Damn it. I dunno if they're masterminds or what, but sneakin' around in the shadows, pullin' dirty crap like this...",
+  "en": "...Damn it. I don't care who's pullin' the strings. Sneakin' around in the shadows, pullin' dirty crap like this...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_58:018"
@@ -359,7 +359,7 @@
  {
   "id": "station_58:050",
   "jp": "オッドアイ：[n]いえ、ありがとうございます。[n]良いアドバイスだと思います！",
-  "en": "No, thank you, sir. I think it's great advice!",
+  "en": "I think it's great advice, sir! Thank you!",
   "box": "station",
   "speaker": "オッドアイ"
  },

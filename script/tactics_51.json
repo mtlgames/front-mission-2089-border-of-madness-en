@@ -156,7 +156,7 @@
  {
   "id": "tactics_51:022",
   "jp": "[v0]：[n]…目的はプロジェクトの復活か。[n]何にせよ―企業の出来る事では[n]なさそうだ。[n]各機、敵をヴァンパイアズクラスの戦力と[n]仮定して殲滅に当たれ。",
-  "en": "...So the goal is to revive the project. In any case, this does not look like something a single company could do. All units, assume the enemy's strength is on the level of the Vampires, and wipe them out.",
+  "en": "...Are they trying to revive the project? In any case, this does not look like something a single company could do. All units, assume the enemy's strength is on the level of the Vampires, and wipe them out.",
   "box": "tactics",
   "speaker": "[v0]"
  },
@@ -247,7 +247,7 @@
  {
   "id": "tactics_51:035",
   "jp": "チャンプ：[n]くそぅ…。",
-  "en": "Damn iiit...",
+  "en": "Damn it...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
@@ -367,14 +367,14 @@
  {
   "id": "tactics_51:052",
   "jp": "[v0]：[n]了解だ。[n]しかし、思わぬ敵戦力が現れ、[n]こちらも消耗が激しい。[n]発信機の信号を拾いつつ、[n]―度帰投して態勢を立て直す。",
-  "en": "Roger. However, the enemy had forces we did not expect, and it has worn us down badly. We will keep tracking the transmitter's signal, return to base for now, and regroup.",
+  "en": "Roger. However, the unexpected enemy reinforcements have taken a heavy toll on us. We will keep tracking the transmitter's signal as we return to base to regroup.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_51:053",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "Roger, sir!",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"

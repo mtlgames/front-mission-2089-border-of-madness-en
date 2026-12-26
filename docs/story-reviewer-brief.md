@@ -6,7 +6,8 @@ Read-only: no edits, no git, no commands. Return the report as your final messag
 
 ## Inputs (in this prompt)
 - Chapter files, each headed `# CHAPTER FILE <name>`: every line in story order, `>> id | speaker | JP` / `EN`. Read ALL
-  of each before judging. `[v0]` is the hero's name. Some lines are optional talk or alternative branches (routes A/B, a
+  of each before judging. `| same text as <id>` marks a line used in several places: a fix must suit them all.
+  `(drawn as in the original)`: the game's own Latin text or dots, kept. `[v0]` is the hero's name. Some lines are optional talk or alternative branches (routes A/B, a
   choice's answers), so not every line follows from the one above it.
 - The synopsis (plot, who is who, late reveals, rulings, traps), `docs/style-reference.md` (voice per character),
   `glossary.md` (rulings at the top).
@@ -19,7 +20,8 @@ Read-only: no edits, no git, no commands. Return the report as your final messag
 - Emotion: anger, fear, grief and comedy beats are as strong as the Japanese; a running gag keeps its punchline.
 - Accuracy only where a line breaks one of the above; single-line accuracy was reviewed already.
 
-Report only what a careful editor would really change; most lines are fine. Don't restyle to taste.
+Report only what a careful editor would really change; most lines are fine. Don't restyle to taste. A `Ruling:` line in the
+synopsis settles its question: don't raise it again.
 
 ## Report: for each chapter file, under a heading `# <file name>`
 ### Issues
