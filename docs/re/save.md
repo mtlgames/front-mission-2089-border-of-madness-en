@@ -12,6 +12,7 @@
 | 3 | flags: bit 2 cleared = "no mission accepted" |
 | 4 bits 0-6 | event script started by leaving the base (59 = credits) |
 | 4 bit 7, byte 5 bits 0-5 | mission index (name on the base screen): `b7 + 2*byte5` |
+| 143 bit 7 on | hero's name: 6 `u16` codes (386 + place in the `font` group), end mark `FFFF`; `save.hero()` writes it |
 
 - Set both to N for mission N (0-59; 47 = a name entry, 40 starts its mission on load).
 - RAM after load: mission index `u8` at `0x02126812`, chapter index `u16` at `0x02126810`.

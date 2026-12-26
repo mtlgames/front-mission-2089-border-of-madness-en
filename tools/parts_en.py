@@ -119,7 +119,7 @@ def english(jp):
     if kinds[0] == FRAMES.get(kind):  # "ZENITH Body: Body"
         kinds = kinds[1:]
     rows_ = [": ".join(filter(None, (title, "/".join(kinds)))), *("  ".join(stats[i:i + 2]) for i in range(0, len(stats), 2))]
-    if layout.line_width(rows_[0], msg.table(), font()) > 228:  # the message bar
+    if layout.line_width(rows_[0], msg.table(), font()) > build.boxes()["parts_help_arm"][0]:  # the message bar
         rows_[:2] = title, f"{'/'.join(kinds)}  {rows_[1]}"
     return "[n]".join(rows_)
 

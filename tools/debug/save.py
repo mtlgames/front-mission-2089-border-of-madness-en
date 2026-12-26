@@ -36,6 +36,17 @@ def patch(sav, edits):
     return bytes(out)
 
 
+def hero(sav, codes):
+    """patch() edits that store the hero's name: up to 6 codes (386 + place in the `font` group), end mark FFFF."""
+    data = read_slot(sav)
+    bits = int.from_bytes(data, 'little')
+    for i, code in enumerate((list(codes) + [0xFFFF] * 6)[:6]):
+        at = 1151 + 16 * i
+        bits = bits & ~(0xFFFF << at) | code << at
+    new = bits.to_bytes(len(data), 'little')
+    return {i: b for i, b in enumerate(new) if b != data[i]}
+
+
 if __name__ == '__main__':
     base, *rest = sys.argv[1:]
     sav = open(base, 'rb').read()

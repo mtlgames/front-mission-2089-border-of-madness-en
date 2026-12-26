@@ -20,4 +20,7 @@ One line each: the reference file it belongs in, then the fact.
 - `references/translation.md` §Review: lines written straight into the script (UI fix files, rule-made part descriptions) are in no batch, so a "reviewed every batch" claim misses them. Check coverage against the script, not the batch files.
 - `references/pipeline.md` §Recon: a name can live in a third list (ASCII captions in an overlay, ending in `@`); search every spelling of one name over all overlays before calling the lists paired.
 - assets/batches.py: an `unreviewed` check that reads ignored work/ fails a clean clone; commit digests of reviewed text instead.
+- `references/emulator-qa.md` §Long runs: stop your own runs by exact PID only. A "kill what matches this text" script had an empty pattern (`$args` inside a PowerShell `Where-Object` block is the block's own) and killed every Python and bash process on the machine, other projects' harness runs included. List the matches and read them before killing anything.
+- `references/pipeline.md` §Width gate: test a row of exactly the budget with another row after it; the wrap test can count the gap after the last glyph, so the true limit is 1 px less.
+- `references/platform-nds.md`: exec hooks on a typed-text drawer that log glyph and x are enough to prove a whole script page by page; holding B may type several times faster.
 - references/graphics.md: test redraws by decoding the rebuilt files, not the pictures before save(): tile merging and bank choice recolour outside the redraw.

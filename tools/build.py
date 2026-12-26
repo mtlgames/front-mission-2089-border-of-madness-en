@@ -204,6 +204,30 @@ def markers(rom, entries):
             if group(e) in shown() and not e["box"].startswith("parts_menu_")}
 
 
+def text_key(data):
+    """What tools/debug/textlog.lua logs for a fetched message (32 bits): the same text has the same key on any build."""
+    key = 0
+    for b in data:
+        key = (key * 31 + b) % 2**32
+    return key
+
+
+def exports(rom, entries, out):
+    """out/strings.tsv (id, key) for textcover.py and out/text.tsv (id, group, jp, en) for qa_gate.py scope."""
+    files, keys, texts = {}, [], ["id\tgroup\tjp\ten"]
+    for e in entries:
+        name, i = e["id"].split(":")
+        if not e["en"] or not i.isdigit():
+            continue
+        if name not in files:
+            files[name] = msg.parse(bytes(rom.getFileByName(f"data/font/MsgLabels_{name}.msg")))
+        data = "\0".join(files[name][int(i)][:-1]).encode("utf-8") + b"\0"
+        keys.append(f"{e['id']}\t{text_key(data):08X}")
+        texts.append(f"{e['id']}\t{group(e)}\t{e['jp']}\t{e['en']}")
+    (out / "strings.tsv").write_text("\n".join(keys) + "\n", encoding="utf-8", newline="\n")
+    (out / "text.tsv").write_text("\n".join(texts) + "\n", encoding="utf-8", newline="\n")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--marker", nargs="?", const="*", metavar="ID_GLOB[,ID_GLOB]", help="only these ids (bisecting a hang)")
@@ -234,6 +258,8 @@ def main():
     if a.text and out == OUT:
         ap.error("--text needs --out (or --marker): test text never goes into the release build")
     out.parent.mkdir(exist_ok=True)
+    if out == OUT:
+        exports(rom, entries, out.parent)
     out.write_bytes(ndsrom.save(rom, orig))
     print(out.relative_to(ROOT) if out.is_relative_to(ROOT) else out)
 

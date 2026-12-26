@@ -6,10 +6,10 @@
 # Descriptions (parts_help_*) use all 3 rows of the message bar; the Japanese used 2.
 # Kept: parts_menu_* names are already English in the original; keep them (their px = the original's widest).
 # group	wrap	px	shot	lines	ids	note
-station	px	228	work/qa/shots/story_torture_b.png	24	-	story dialogue, surface 240x80. engine wraps mid-word past 228 (torture shot: 232, 234, 236 px lines all spill); 3 rows show, longer text scrolls row by row
-tactics	px	228	work/qa/shots/tactics.png	24	-	battle dialogue, same window
-common	px	228	work/qa/shots/common.png	24	-	instructor dialogue, same window
-dead	px	228	work/qa/shots/tactics.png	3	-	last words in battle: same window and drawer (surface 240x80 logged in go_over, frame 19109)
+station	px	227	work/qa/shots/story_torture_b.png	24	-	story dialogue, surface 240x80. engine wraps mid-word past 228 (torture shot: 232, 234, 236 px lines all spill); 3 rows show, longer text scrolls row by row
+tactics	px	227	work/qa/shots/tactics.png	24	-	battle dialogue, same window
+common	px	227	work/qa/shots/common.png	24	-	instructor dialogue, same window
+dead	px	227	work/qa/shots/tactics.png	3	-	last words in battle: same window and drawer (surface 240x80 logged in go_over, frame 19109)
 choice	px	91	work/qa/shots/choice.png	1	common:010-029 station_02:000-001 station_04:046-053 station_05:000-001 station_06:046-053 station_07:000-001 station_12:000-002 station_12:077-084 station_14:000-002 station_14:077-084 station_24:000-001 station_27:035-044 station_30:035-044 station_53:043-044	answer list, surface 120x80
 row_yesno	px	43	work/qa/shots/row_yesno.png	1	city_common:000-001 city_common:020-021 city_common:029-032 city_common:051-052 city_common:060-061 hanger:003-004 tactics_command:055-056 dummy:019-020	yes/no, surface 72x32
 row_command	px	91	work/qa/shots/row_command.png	1	city_common:033 hanger:005-011 tactics_command:000 tactics_command:002 tactics_command:004 tactics_command:006 tactics_command:008 tactics_command:010 tactics_command:012 tactics_command:022 tactics_command:024-026 tactics_command:028-029 tactics_command:043 tactics_command:045 tactics_command:047 tactics_command:049 tactics_command:064-071 tactics_command:080-086 tactics_command:094-100 tactics_command:108-114 tactics_command:122-126 tactics_command:142	battle commands, targets and skills, surface 120x64 or 120x80; skill rows not reached
@@ -20,25 +20,25 @@ save_state	px	64	work/qa/shots/save_column.png	1	city_common:073-075 city_common
 row_wide	px	219	work/qa/shots/row_wide.png	1	hanger:000-002 game:054-057 tactics_command:030 tactics_command:032 tactics_command:034 tactics_command:062	hangar, config and battle system menus, surface 248x48 to 248x80
 sort_name	px	100	work/qa/shots/bar.png	1	hanger:080-096	inserted into hanger:079 on the message bar; leaves 128 px for the sentence
 difficulty	px	91	work/qa/shots/row_command.png	1	game:006-009 game:013-016	x1 to x10, numbers only: keep
-city_common	px	228	work/qa/shots/bar.png	3	-	message bar, surface 240x80, 3 rows visible, does not scroll
-hanger	px	228	work/qa/shots/bar.png	3	-	message bar
-game	px	228	work/qa/shots/bar_game.png	3	-	message bar
-tactics_command	px	228	work/qa/shots/bar_battle.png	3	-	message bar
-GeInfo	px	228	work/qa/shots/geinfo.png	4	-	terrain panel: line 1 is the title in the panel, the rest the message bar from y 16
-Result	px	228	work/qa/shots/bar_battle.png	2	-	mission result: NOT reached itself. Inferred: it is typed text ([se1] per character) and all 640 logged typed runs use this surface
-mission_name	px	228	work/qa/shots/mission_name.png	1	-	second line of the message bar on the base screen
+city_common	px	227	work/qa/shots/bar.png	3	-	message bar, surface 240x80, 3 rows visible, does not scroll
+hanger	px	227	work/qa/shots/bar.png	3	-	message bar
+game	px	227	work/qa/shots/bar_game.png	3	-	message bar
+tactics_command	px	227	work/qa/shots/bar_battle.png	3	-	message bar
+GeInfo	px	227	work/qa/shots/geinfo.png	4	-	terrain panel: line 1 is the title in the panel, the rest the message bar from y 16
+Result	px	227	work/qa/shots/bar_battle.png	2	-	mission result: NOT reached itself. Inferred: it is typed text ([se1] per character) and all 640 logged typed runs use this surface
+mission_name	px	227	work/qa/shots/mission_name.png	1	-	second line of the message bar on the base screen
 name	px	92	work/qa/shots/name.png	1	-	name plate in the hangar, surface 96x16; also inserted into the message bar
-parts_help_arm	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_body	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_bp	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_cp	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_d	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_grip	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_ig	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_ip	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_item	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_leg	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
-parts_help_shoulder	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_arm	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_body	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_bp	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_cp	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_d	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_grip	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_ig	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_ip	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_item	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_leg	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_shoulder	px	227	work/qa/shots/parts_help.png	3	-	part description on the message bar
 parts_menu_arm	px	149	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
 parts_menu_body	px	149	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
 parts_menu_bp	px	65	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original

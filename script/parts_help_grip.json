@@ -1443,13 +1443,13 @@
  {
   "id": "parts_help_grip:222",
   "jp": "モストロ24　︀MG＋１：手武器／近[n]攻　５×６　　　的　７４　　　射程　１　　　弾　∞",
-  "en": "MOSTRO-24 Machine Gun +1: Hand/Short[n]Attack 5x6  Hit 74[n]Range 1  Ammo ∞",
+  "en": "MOSTRO-24 Machine Gun +1[n]Hand/Short  Attack 5x6  Hit 74[n]Range 1  Ammo ∞",
   "box": "parts_help_grip"
  },
  {
   "id": "parts_help_grip:223",
   "jp": "モストロ24　︀MG＋１：手武器／近[n]攻　５×６　　　的　７４　　　射程　１　　　弾　∞",
-  "en": "MOSTRO-24 Machine Gun +1: Hand/Short[n]Attack 5x6  Hit 74[n]Range 1  Ammo ∞",
+  "en": "MOSTRO-24 Machine Gun +1[n]Hand/Short  Attack 5x6  Hit 74[n]Range 1  Ammo ∞",
   "box": "parts_help_grip",
   "dup": "parts_help_grip:222"
  },
@@ -1820,13 +1820,13 @@
  {
   "id": "parts_help_grip:280",
   "jp": "レオスタンB︀　︀MG＋１：手武器／近[n]攻　４×２２　　　的　７４　　　射程　１　　　弾　∞",
-  "en": "LEO STAN B Machine Gun +1: Hand/Short[n]Attack 4x22  Hit 74[n]Range 1  Ammo ∞",
+  "en": "LEO STAN B Machine Gun +1[n]Hand/Short  Attack 4x22  Hit 74[n]Range 1  Ammo ∞",
   "box": "parts_help_grip"
  },
  {
   "id": "parts_help_grip:281",
   "jp": "レオスタンB︀　︀MG＋１：手武器／近[n]攻　４×２２　　　的　７４　　　射程　１　　　弾　∞",
-  "en": "LEO STAN B Machine Gun +1: Hand/Short[n]Attack 4x22  Hit 74[n]Range 1  Ammo ∞",
+  "en": "LEO STAN B Machine Gun +1[n]Hand/Short  Attack 4x22  Hit 74[n]Range 1  Ammo ∞",
   "box": "parts_help_grip",
   "dup": "parts_help_grip:280"
  },

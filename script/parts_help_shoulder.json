@@ -242,13 +242,13 @@
  {
   "id": "parts_help_shoulder:036",
   "jp": "ドンキー　︀Mランチャー：肩武器／遠[n]攻　３×２０　　　的　７８　　　射程　３-６　　　弾　２",
-  "en": "DONKEY Missile Launcher: Shoulder/Long[n]Attack 3x20  Hit 78[n]Range 3-6  Ammo 2",
+  "en": "DONKEY Missile Launcher[n]Shoulder/Long  Attack 3x20  Hit 78[n]Range 3-6  Ammo 2",
   "box": "parts_help_shoulder"
  },
  {
   "id": "parts_help_shoulder:037",
   "jp": "ドンキー　︀Mランチャー：肩武器／遠[n]攻　３×２０　　　的　７８　　　射程　３-６　　　弾　２",
-  "en": "DONKEY Missile Launcher: Shoulder/Long[n]Attack 3x20  Hit 78[n]Range 3-6  Ammo 2",
+  "en": "DONKEY Missile Launcher[n]Shoulder/Long  Attack 3x20  Hit 78[n]Range 3-6  Ammo 2",
   "box": "parts_help_shoulder",
   "dup": "parts_help_shoulder:036"
  },

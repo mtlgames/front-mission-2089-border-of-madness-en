@@ -1,6 +1,6 @@
 """Debug tool: boot every scene in tools/debug/scenes.tsv cold, leave a state and a proof shot in work/states/.
 
-    python -X utf8 tools/debug/regen.py [NAME_GLOB ...] [--rom ROM --out DIR] [--jobs N] [--log]
+    python -X utf8 tools/debug/regen.py [NAME_GLOB ...] [--rom ROM --out DIR] [--jobs N] [--log] [--shot-every N]
 
 A scene is: an edited copy of the base save (mission N, save.py), the load route, then the row's own steps.
 Proof: the final frame is not blank and, for save scenes, RAM 0x02126812 (mission index) equals N.
@@ -70,12 +70,20 @@ def emu(rom, out, *args):
 
 def make_base(rom):
     out = OUT / '_base'
-    rc = emu(rom, out, '--route', 'tools/routes/save.txt')
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir(parents=True)
+    head, tail = (ROOT / 'tools' / 'routes' / 'save.txt').read_text(encoding='utf-8').rsplit('\n900 -\n', 1)
+    # the English runs longer: taps on the Mission Log icon page it, and only highlight the icon once the base is up
+    more = '\n6 t125,116\n34 -' * 80 if rom != ROM else ''
+    (out / 'route.txt').write_text(f'{head}{more}\n900 -\n{tail}', encoding='utf-8', newline='\n')
+    rc = emu(rom, out, '--route', str(out / 'route.txt'))
     made = next(out.glob('*.dsv'), None)
     assert rc == 0 and made, f'base save run failed: exit {rc}, {out}'
-    save.read_slot(made.read_bytes())  # raises unless slot 1 was written
+    sav = made.read_bytes()
+    save.read_slot(sav)  # raises unless slot 1 was written
     BASE.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy(made, BASE)
+    # the route's presses type kana after the default name: store "Storm" alone in the English save
+    BASE.write_bytes(save.patch(sav, save.hero(sav, (565, 592, 587, 590, 585))) if rom != ROM else sav)
 
 
 def game_over_shown(png):
@@ -123,22 +131,26 @@ def scene(rom, row):
 
 
 def main():
-    global OUT, LOG
+    global OUT, LOG, BASE
     ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('names', nargs='*')
     ap.add_argument('--rom', default=ROM)
     ap.add_argument('--jobs', type=int, default=8)
     ap.add_argument('--out', type=Path, default=OUT, help='states and shots of another ROM: never over work/states')
     ap.add_argument('--log', action='store_true', help='text logs for textmap.py in OUT/_run/<scene>/log.txt')
+    ap.add_argument('--shot-every', type=int, metavar='N', help='also a shot every N frames in OUT/_run/<scene>/')
     a = ap.parse_args()
     assert a.rom == ROM or a.out.resolve() != OUT, 'a --rom other than the original needs its own --out'
     OUT, LOG = a.out.resolve(), ['--script', 'tools/debug/textlog.lua', '--script', 'tools/debug/drawlog.lua',
                                        '--script', 'tools/debug/panic.lua'] * a.log
+    LOG += ['--shot-every', str(a.shot_every)] if a.shot_every else []
     rows = read_scenes((ROOT / 'tools' / 'debug' / 'scenes.tsv').read_text(encoding='utf-8'))
     if a.names:
         rows = [r for r in rows if any(fnmatch.fnmatch(r[0], p) for p in a.names)]
     assert rows, 'no scene matches'
     OUT.mkdir(parents=True, exist_ok=True)
+    if a.rom != ROM:  # a save keeps the hero's name of the ROM that made it
+        BASE = BASE.with_name('base_en.dsv')
     if not BASE.exists() and any(r[1] is not None for r in rows):
         make_base(a.rom)
     with ThreadPoolExecutor(a.jobs) as pool:

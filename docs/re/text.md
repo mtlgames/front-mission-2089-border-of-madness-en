@@ -47,7 +47,8 @@ E802, E803, E808 and E8FA-E8FE exist in the interpreter; the script doesn't use 
 - Getter ov0 `02046AD8` (reader, index, part). Part comes from byte `021C80D0`, read once and never written: the second
   strings (`b` ids) are never shown. `WindowMessageForTest` was never fetched; `dummy` only 0, 19, 20, 30.
 - Glyph drawer ov0 `020468DC`; the pen moves by glyph width + 1, so the game already has a VWF: no font hack.
-- Typed dialogue `020B18BC`: surface 240x80, 3 rows, scrolls. A line past 228 px breaks mid-word.
+- Typed dialogue `020B18BC`: surface 240x80, 3 rows, scrolls. A line past 228 px breaks mid-word, and a line of exactly
+  228 px gets a blank row after it (the pen, 1 px further, passes the limit: ov3 `020BB070`), so the budget is 227.
 - Static text `020BAEB4`: breaks at the surface's width onto rows that may not exist, which overwrites memory. The first
   marker build (139 px in a 72 px yes/no row) went black in `OS_Terminate` (`0200D194`); the build that keeps to
   `docs/boxes.tsv` doesn't. **Overflow is a crash, not a cosmetic bug**: `tools/fit.py` must stay green.

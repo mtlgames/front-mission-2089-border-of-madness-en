@@ -2,7 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Last build: whole script and pictures in English, smoke ok.
+- **Phase:** 8. QA in the emulator: started, no sheet reviewed yet. Last build `9fe9818c`; smoke not run on it yet.
+- **Phase 8 so far (2026-12-27):** message boxes hold 227 px, not 228 (a 228 px row got a blank row after it; about 230
+  rows re-wrapped, 6 part texts reworded and reviewed). New tools: `tools/debug/viewall.py` (every message-box text in the
+  game, glyphs and rows checked; resumable, 39 of 385 blocks done in `work/qa/view_all`), `swap.py` (terrain panel;
+  untested), `sheets.py` (runs -> review sheets and `work/qa/cover`; untested), `regen.py --shot-every`, an English base
+  save (`work/saves/base_en.dsv`), `build/strings.tsv` + `text.tsv`, `docs/visual-qa-brief.md`.
+- **Phase 8, next steps:** (1) `viewall.py --jobs 5` to the end; (2) `regen.py --rom build/fm2089bom_en.nds --out
+  work/qa/tour_en --log`: menus, `go_*` with `--shot-every 90`, a few `base_*`/`cmd_*` (`work/qa/run/tour.sh`; it started
+  over at the end of this session); (3) terrain panel, answer lists, pictures not on any scene (attract, help and tutorial
+  pictures, web page, banners, result, ending scroll), stress saves (`save.hero()` writes the name); (4) `sheets.py`, then
+  `qa_gate.py init/todo`, `vqa.py codex`, `textcover.py`. `text.tsv` should hold the wrapped text, or `qa_gate.py scope`
+  misses a change of layout only. The machine is shared: emulators queue for slots, so start runs in the background.
 - **Phase 7 done (2026-12-26):** check in `docs/status.json` (`tools/check.py` now runs `batches.py lint` and `unreviewed`;
   `tests/test_build.py` proves the build writes only the allowed files and overlay ranges; `tests/test_gfx.py` bounds every
   redraw). `docs/polish.md` all ticked (D25); the reworded lines' chapters re-reviewed, 61/61 ok.
