@@ -1,9 +1,8 @@
--- Battle cheat: units FIRST..LAST whose other body field still reads MAX get body field OFF held at 1.
--- Unit table: 0x0228CFC0, stride 0xFC, u16 current body HP at +0 (OFF=0), max at +2 (OFF=2). OFF=0 kills on the next
--- hit; go_over's recorded route was made with OFF=2 (the players still die). The MAX check keeps it off other data.
+-- Battle cheat for go_over: units whose max body HP is 33 (mission 26's two player wanzers) are held at 0, so the
+-- next action ends in GAME OVER. Unit table 0x0228CFC0, stride 0xFC, u16 current body HP at +0, max at +2.
 L.on_frame(function()
-  for i = FIRST, LAST do
+  for i = 0, 31 do
     local a = 0x0228CFC0 + i * 0xFC
-    if memory.readword(a + 2 - OFF) == MAX and memory.readword(a + OFF) > 1 then memory.writeword(a + OFF, 1) end
+    if memory.readword(a + 2) == 33 then memory.writeword(a, 0) end
   end
 end)

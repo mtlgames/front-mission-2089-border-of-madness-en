@@ -15,5 +15,7 @@ D1-D9 come from the owner's standing answers, given to every harness run.
 | D5 | 2026-12-26 | Graphics text left in Japanese | none (default), list | Translate all (titles, menus, banners, cards); keep the original Japanese logo only if there is no official English version |
 | D6 | 2026-12-26 | Specs and plans | need approval, pre-approved | Pre-approved; go through every checkpoint without asking |
 | D7 | 2026-12-26 | Existing saves or savestates | - | None provided; build the debug tool |
-| D8 | 2026-12-26 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` (harness setting; it wins over this file) |
+| D8 | 2026-12-26 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` (harness setting; it wins over this file). Replaced by D11 |
 | D9 | 2026-12-26 | Publishing | - | Commit and push to main; never `gh release create`, never change the repo's visibility. The run ends at a built, verified release zip |
+| D10 | 2026-12-26 | Battles of missions 27, 34-37, 39, 41-44, 46 have no warp (departure aborts) | keep tracing the script roster; record as a gap | Recorded as a known gap (pre-approved by D6): the scenes are warped up to the sortie selection screen, their strings are viewable with `tools/debug/view.py`, and `go_26` covers the battle UI. Reopen if `textcover.py` or a player report needs one of these battles |
+| D11 | 2026-12-26 | Review agent | - | `codex` (harness setting; it wins over this file) |

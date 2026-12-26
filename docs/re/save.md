@@ -56,12 +56,17 @@
 - NOPing the three "place unit" calls (`020A6BB8`, `020A7044`, `020A73F4`) only moves the assert to `02077B78`.
 - Exec hooks need `--debugger` (they stay silent under JIT).
 
+Second pass (2026-12-26): entering both pilots (tap each portrait, `a` past the "Storm must sortie" message), Go, then
+はい (the box defaults to いいえ; bottom-screen 200,111) still panics the same way, and `0209A434` is not called after the
+confirm. `b0`-`bf` = `01`/`22`/`33`/`FF`, or every empty 8-bit `FF` field in slot 1 filled with ids, also end black.
+Known gap: `docs/decisions.md` D10.
+
 ## Battle screens - verified: scene shots
 
-- `go_over` (commented out in `scenes.tsv`): go_26 battle, recorded inputs (`tools/routes/gameover.txt`), `hp.lua`;
-  `regen.py` checks the GAME OVER pixels. Reached in some runs only. Fix idea, untested: fix the battle seed (ov3
-  `02094DF4` seeds a Mersenne Twister from r1; patch `02094DF8` `E5801000` -> `E580F000`, `str pc`), then make the
-  `go_26` state and record the inputs again with that patch on.
+- `go_over`: go_26 battle, `hp.lua` holds both player bodies at 0, `seed.lua` fixes the RNG (ov3 `02094DF4` seeds a
+  Mersenne Twister from r1; `02094DF8` `E5801000` -> `E580F000`, `str pc`), recorded end-turn inputs
+  (`tools/routes/gameover.txt`, from a `play.py` session via `--route`). Defeat is checked when a unit is attacked,
+  so 0 HP alone shows nothing until an enemy hits Storm. `regen.py` checks the GAME OVER pixels.
 - `arena_lose`: arena battle, "give up" -> result screen (the win text shares that box; not warped).
 - Unit table in mission battles `0x0228CFC0`, arena `0x0228DAA0`; stride 0xFC; parts of 6 bytes (current, max, id):
   body +0, arm +6, arm +12, legs +18.

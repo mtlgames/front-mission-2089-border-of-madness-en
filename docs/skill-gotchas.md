@@ -10,3 +10,4 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-nds.md`: some touch buttons need one tap to highlight and `a` (or a second tap) to press.
 - `references/platform-nds.md`: DeSmuME QA fork qa-6 release build follows the host clock, so battle RNG differs between cold boots; recorded battle inputs need a proof per scene (gui.getpixel in Lua works headless) and retries.
 - `scripts/play.py`: presses given on the call that creates a session are ignored (it only waits and shoots).
+- `references/emulator-qa.md` §Debug tool: on a machine shared with other runs, emulator launches can fail with exit 0xC0000142 (3221225794); two regens of one repo also clobber each other's run dirs. Check no other run is alive, rerun.
