@@ -4,7 +4,7 @@
 
 A picture is edited in RGB (`Pic.rgb`, h x w x 3) with `Pic.on` (False: transparent), then written back into its own
 tiles at its own size: each touched 8x8 cell takes the palette bank that fits it best, and a tile shared with an
-untouched cell is replaced by one nothing uses. Palettes never change; only the ending scroll's pack grows.
+untouched cell is replaced by one nothing uses. File sizes and palettes never change.
 """
 import fnmatch
 import json
@@ -156,19 +156,11 @@ class Files:
         self.pics.append((name, pic, put))
         return pic
 
-    def screen(self, stem, extra=0):
-        """`X_ncg.bin` + `_ncl` + `_nsc`, or an .msur.pk pack of the three, which may take `extra` more tiles."""
+    def screen(self, stem):
+        """`X_ncg.bin` + `_ncl` + `_nsc`, or an .msur.pk pack of the three."""
         ncg, ncl, nsc = (stem,) * 3 if stem.endswith(".pk") else (f"{stem}_{k}.bin" for k in ("ncg", "ncl", "nsc"))
         px, start = self.chars(ncg)
         d = self.data(nsc)
-        if extra:  # pack header: u32 x 4, the last the offset of the NCL behind the tiles
-            end = start + len(px) // 2
-            if end != struct.unpack_from("<I", d, 12)[0] or d[end:end + 4] != b"NCL\0":
-                raise ValueError(f"{stem}: the palette does not follow the tiles")
-            d[end:end] = bytes(extra * 32)
-            struct.pack_into("<I", d, 12, end + extra * 32)
-            struct.pack_into("<I", d, start - 4, len(px) // 64 + extra)
-            px, start = self.chars(ncg)
         o = d.find(b"NSC\0")
         count, wide = struct.unpack_from("<IB", d, o + 4)
         pic = Screen(px, list(struct.unpack_from(f"<{count}H", d, o + 12)), wide or 32, self.colours(ncl))
@@ -497,9 +489,9 @@ NARRATION = [["2089"], ["Huffman, an island in the Pacific."],
              ["Among them were some who were drawn into", "the great powers' schemes, to strange fates."],
              ["On this island at the border of madness,", "their battle now begins\u2014"]]
 ENDING = ["The fight of Delta and C.I.S.U.", "to uncover the truth bore fruit at last.",
-          "In 2094, both the O.C.U. and the U.S.N.", "admitted their part in",
+          "In 2094, the O.C.U. and U.S.N.", "both admitted their part in",
           "the Sakata Industries incident", "during the Second Huffman Conflict.",
-          "The conspiracy around the PS Plan,", "B Organization, and the weapon called B.D.",
+          "The plot around the PS Plan,", "B Organization and the weapon B.D.",
           "seemed to have come to light.", "", "But what shadow will the new B.D.",
           "found by Delta cast upon the future...?", "They have yet to find out."]
 
@@ -508,7 +500,7 @@ def narration(files):
     """Pale text with a black line on nothing: the opening's cards, the ending's scroll."""
     cards = [(f"AdDemo/Text{n:02d}", lines, 101 - 8 * (len(lines) - 1), 16) for n, lines in enumerate(NARRATION, 1)]
     for stem, lines, y, pitch in cards + [("Ending/ed_text.msur.pk", ENDING, 212, 16)]:
-        pic = files.screen(stem, 256 if lines is ENDING else 0)
+        pic = files.screen(stem)
         ink = pic.rgb[pic.on].max(0)
         blank(pic, 0, 0, *pic.on.shape[::-1])
         for i, line in enumerate(lines):
