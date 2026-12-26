@@ -107,6 +107,8 @@ def encode(text, glyphs):
 
 SPACE = 453  # a blank slot of the original font: the English word space (font_en)
 SPACE_W = 3
+# '"' and '~' are wrong in the font's ASCII table (an empty glyph, a quote); it has no dash but the kanji for "one"
+ALIAS = {'"': '"', "~": "～", "—": "―"}
 
 
 class Font:
@@ -147,9 +149,9 @@ def encode_en(text, glyphs, font):
             out.append(raw)
         elif t == " ":
             out.append(chr(SPACE))
-        elif t == '"':  # the ASCII table points at an empty glyph; the quote sits one row further
-            out.append(chr(index['"']))
-        elif t != "~" and len(t) == 1 and " " < t < "\x7f":
+        elif t in ALIAS:
+            out.append(chr(index[ALIAS[t]]))
+        elif len(t) == 1 and " " < t < "\x7f":
             out.append(chr(font.ascii[ord(t)]))
         elif t in index:
             out.append(chr(index[t]))

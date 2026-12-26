@@ -11,3 +11,8 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-nds.md`: DeSmuME QA fork qa-6 release build follows the host clock, so battle RNG differs between cold boots; recorded battle inputs need a proof per scene (gui.getpixel in Lua works headless) and retries.
 - `scripts/play.py`: presses given on the call that creates a session are ignored (it only waits and shoots).
 - `references/emulator-qa.md` §Debug tool: on a machine shared with other runs, emulator launches can fail with exit 0xC0000142 (3221225794); two regens of one repo also clobber each other's run dirs. Check no other run is alive, rerun.
+- `references/pipeline.md` §Marker: a marker wider than its surface can corrupt memory and halt the game far from the box; markers must already keep to measured budgets, and variables and `[x]` columns must be counted.
+- `references/pipeline.md` §Width gate: `boxes.py` has no "never drawn" wrap; drop those groups from its text file.
+- `references/platform-nds.md`: `arm9.bin` is stored compressed; disassemble it from a RAM dump. The overlays here are plain.
+- `scripts/emu.py`: a `timeout` around it can expire while it waits for one of the machine's emulator slots: rc 124 is then inconclusive, not a hang.
+- `scripts/emu.py`: `--route-str` has no `N*(...)` repeat (this repo's `regen.py` expands it).

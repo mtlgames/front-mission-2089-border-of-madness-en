@@ -109,6 +109,8 @@ def scene(rom, row):
     if rc:
         return f'{name}: {"blank final frame" if rc == 3 else f"emu.py exit {rc}"} ({run})'
     log = (run / 'log.txt').read_text(encoding='utf-8', errors='replace').splitlines()
+    if any(ln.startswith('PANIC') for ln in log):
+        return f'{name}: the game halted itself, see PANIC in {run / "log.txt"}'
     if mission is not None and proof:
         if [ln.split()[0] for ln in log if ln.startswith('SCENE_')][-1:] != ['SCENE_OK']:
             return f'{name}: mission index is not {mission} at the end ({run})'
@@ -130,7 +132,8 @@ def main():
     ap.add_argument('--log', action='store_true', help='text logs for textmap.py in OUT/_run/<scene>/log.txt')
     a = ap.parse_args()
     assert a.rom == ROM or a.out.resolve() != OUT, 'a --rom other than the original needs its own --out'
-    OUT, LOG = a.out.resolve(), ['--script', 'tools/debug/textlog.lua', '--script', 'tools/debug/drawlog.lua'] * a.log
+    OUT, LOG = a.out.resolve(), ['--script', 'tools/debug/textlog.lua', '--script', 'tools/debug/drawlog.lua',
+                                       '--script', 'tools/debug/panic.lua'] * a.log
     rows = read_scenes((ROOT / 'tools' / 'debug' / 'scenes.tsv').read_text(encoding='utf-8'))
     if a.names:
         rows = [r for r in rows if any(fnmatch.fnmatch(r[0], p) for p in a.names)]

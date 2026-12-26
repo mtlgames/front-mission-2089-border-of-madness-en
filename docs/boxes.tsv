@@ -1,45 +1,61 @@
-# group	wrap	line_max (px)	shot	lines	note
-00system	px	236	-	1	draft: JP widest 613 px, 14 strings, 1 lines over 238
-GeInfo	px	236	-	4	draft: JP widest 236 px, 47 strings, 0 lines over 238
-Result	px	235	-	2	draft: JP widest 235 px, 3 strings, 0 lines over 238
-WindowMessageForTest	px	236	-	2	draft: JP widest 407 px, 23 strings, 6 lines over 238
-city_common	px	226	-	3	draft: JP widest 226 px, 115 strings, 0 lines over 238
-common	px	224	-	24	draft: JP widest 224 px, 72 strings, 0 lines over 238
-dead	px	150	-	3	draft: JP widest 150 px, 25 strings, 0 lines over 238
-dummy	px	139	-	1	draft: JP widest 139 px, 26 strings, 0 lines over 238
-font	px	11	-	1	draft: JP widest 11 px, 219 strings, 0 lines over 238
-game	px	209	-	3	draft: JP widest 209 px, 51 strings, 0 lines over 238
-hanger	px	236	-	3	draft: JP widest 238 px, 97 strings, 0 lines over 238
-mission_name	px	171	-	1	draft: JP widest 171 px, 60 strings, 0 lines over 238
-name	px	110	-	1	draft: JP widest 110 px, 217 strings, 0 lines over 238
-parts_help_arm	px	209	-	2	draft: JP widest 209 px, 410 strings, 0 lines over 238
-parts_help_body	px	226	-	2	draft: JP widest 226 px, 247 strings, 0 lines over 238
-parts_help_bp	px	222	-	2	draft: JP widest 222 px, 10 strings, 0 lines over 238
-parts_help_cp	px	222	-	2	draft: JP widest 222 px, 51 strings, 0 lines over 238
-parts_help_d	px	52	-	1	draft: JP widest 52 px, 6 strings, 0 lines over 238
-parts_help_grip	px	231	-	2	draft: JP widest 231 px, 594 strings, 0 lines over 238
-parts_help_ig	px	223	-	2	draft: JP widest 223 px, 46 strings, 0 lines over 238
-parts_help_ip	px	216	-	2	draft: JP widest 216 px, 160 strings, 0 lines over 238
-parts_help_item	px	187	-	2	draft: JP widest 187 px, 11 strings, 0 lines over 238
-parts_help_leg	px	210	-	2	draft: JP widest 210 px, 252 strings, 0 lines over 238
-parts_help_legb	px	144	-	1	draft: JP widest 144 px, 224 strings, 0 lines over 238
-parts_help_shoulder	px	226	-	2	draft: JP widest 226 px, 210 strings, 0 lines over 238
-parts_help_shoulderb	px	122	-	1	draft: JP widest 122 px, 3 strings, 0 lines over 238
-parts_menu_arm	px	149	-	1	draft: JP widest 149 px, 408 strings, 0 lines over 238
-parts_menu_body	px	149	-	1	draft: JP widest 149 px, 246 strings, 0 lines over 238
-parts_menu_bp	px	65	-	1	draft: JP widest 65 px, 10 strings, 0 lines over 238
-parts_menu_cp	px	95	-	1	draft: JP widest 95 px, 51 strings, 0 lines over 238
-parts_menu_d	px	39	-	1	draft: JP widest 39 px, 6 strings, 0 lines over 238
-parts_menu_grip	px	126	-	1	draft: JP widest 126 px, 594 strings, 0 lines over 238
-parts_menu_ig	px	103	-	1	draft: JP widest 103 px, 47 strings, 0 lines over 238
-parts_menu_ip	px	111	-	1	draft: JP widest 111 px, 160 strings, 0 lines over 238
-parts_menu_ipb	px	88	-	1	draft: JP widest 88 px, 1 strings, 0 lines over 238
-parts_menu_item	px	88	-	1	draft: JP widest 88 px, 11 strings, 0 lines over 238
-parts_menu_leg	px	149	-	1	draft: JP widest 149 px, 251 strings, 0 lines over 238
-parts_menu_legb	px	144	-	1	draft: JP widest 144 px, 223 strings, 0 lines over 238
-parts_menu_shoulder	px	115	-	1	draft: JP widest 115 px, 210 strings, 0 lines over 238
-parts_menu_shoulderb	px	122	-	1	draft: JP widest 122 px, 3 strings, 0 lines over 238
-station	px	236	-	24	draft: JP widest 1607 px, 3357 strings, 29 lines over 238
-tactics	px	224	-	19	draft: JP widest 224 px, 2754 strings, 0 lines over 238
-tactics_command	px	215	-	4	draft: JP widest 215 px, 144 strings, 0 lines over 238
-tactics_commandb	px	236	-	1	draft: JP widest 275 px, 1 strings, 1 lines over 238
+# Boxes: how wide and how tall the English may be. Read by tools/build.py (markers) and tools/fit.py (the width gate).
+# px = right edge of the last glyph, from the box's text origin. ids: the entries in this box; "-" = the whole file group.
+# wrap: px = drawn with stored breaks, the engine breaks mid-word past the budget; "-" = never drawn, needs no English.
+# List rows end at the right screen edge and the OK tag covers their last 27 px, so budget = surface - 29. A row that
+# passes its SURFACE wraps onto rows that don't exist and corrupts memory (black screen), so these are hard limits.
+# Kept: parts_menu_* names are already English in the original; keep them (their px = the original's widest).
+# group	wrap	px	shot	lines	ids	note
+station	px	228	work/qa/shots/story_torture_b.png	24	-	story dialogue, surface 240x80. engine wraps mid-word past 228 (torture shot: 232, 234, 236 px lines all spill); 3 rows show, longer text scrolls row by row
+tactics	px	228	work/qa/shots/tactics.png	24	-	battle dialogue, same window
+common	px	228	work/qa/shots/common.png	24	-	instructor dialogue, same window
+dead	px	228	work/qa/shots/tactics.png	3	-	last words in battle: same window and drawer (surface 240x80 logged in go_over, frame 19109)
+choice	px	91	work/qa/shots/choice.png	1	common:010-029 station_02:000-001 station_04:046-053 station_05:000-001 station_06:046-053 station_07:000-001 station_12:000-002 station_12:077-084 station_14:000-002 station_14:077-084 station_24:000-001 station_27:035-044 station_30:035-044 station_53:043-044	answer list, surface 120x80
+row_yesno	px	43	work/qa/shots/row_yesno.png	1	city_common:000-001 city_common:020-021 city_common:029-032 city_common:051-052 city_common:060-061 hanger:003-004 tactics_command:055-056 dummy:019-020	yes/no, surface 72x32
+row_command	px	91	work/qa/shots/row_command.png	1	city_common:033 hanger:005-011 tactics_command:000 tactics_command:002 tactics_command:004 tactics_command:006 tactics_command:008 tactics_command:010 tactics_command:012 tactics_command:022 tactics_command:024-026 tactics_command:028-029 tactics_command:043 tactics_command:045 tactics_command:047 tactics_command:049 tactics_command:064-071 tactics_command:080-086 tactics_command:094-100 tactics_command:108-114 tactics_command:122-126 tactics_command:142	battle commands, targets and skills, surface 120x64 or 120x80; skill rows not reached
+row_start	px	115	work/qa/shots/row_start.png	1	game:000-005	start menu, surface 144x64
+row_save	px	203	work/qa/shots/row_save.png	1	city_common:058-059 game:036-037	save / load, surface 232x32
+save_label	px	46	work/qa/shots/save_column.png	1	city_common:064-072	file list column 1, surface 232x64: starts at 2, column 2 shows from 50 (DRAW log; [x] here = N - 24)
+save_state	px	64	work/qa/shots/save_column.png	1	city_common:073-075 city_common:107	file list column 2: 50 to 131, less the 2 mission digits after 073. 074, 075, 107 not reached themselves
+row_wide	px	219	work/qa/shots/row_wide.png	1	hanger:000-002 game:054-057 tactics_command:030 tactics_command:032 tactics_command:034 tactics_command:062	hangar, config and battle system menus, surface 248x48 to 248x80
+sort_name	px	100	work/qa/shots/bar.png	1	hanger:080-096	inserted into hanger:079 on the message bar; leaves 128 px for the sentence
+difficulty	px	91	work/qa/shots/row_command.png	1	game:006-009 game:013-016	x1 to x10, numbers only: keep
+city_common	px	228	work/qa/shots/bar.png	3	-	message bar, surface 240x80, 3 rows visible, does not scroll
+hanger	px	228	work/qa/shots/bar.png	3	-	message bar
+game	px	228	work/qa/shots/bar_game.png	3	-	message bar
+tactics_command	px	228	work/qa/shots/bar_battle.png	3	-	message bar
+GeInfo	px	228	work/qa/shots/geinfo.png	4	-	terrain panel: line 1 is the title in the panel, the rest the message bar from y 16
+Result	px	228	work/qa/shots/bar_battle.png	2	-	mission result: NOT reached itself. Inferred: it is typed text ([se1] per character) and all 640 logged typed runs use this surface
+mission_name	px	228	work/qa/shots/mission_name.png	1	-	second line of the message bar on the base screen
+name	px	92	work/qa/shots/name.png	1	-	name plate in the hangar, surface 96x16; also inserted into the message bar
+parts_help_arm	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_body	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_bp	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_cp	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_d	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_grip	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_ig	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_ip	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_item	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_leg	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_shoulder	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_menu_arm	px	149	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_body	px	149	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_bp	px	65	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_cp	px	95	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_d	px	91	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_grip	px	126	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_ig	px	103	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_ip	px	111	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_item	px	91	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_leg	px	149	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_menu_shoulder	px	115	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
+parts_help_legb	-	0	-	1	-	never fetched in any logged scene (second strings: part 1 is never asked for)
+parts_help_shoulderb	-	0	-	1	-	never fetched in any logged scene (second strings)
+parts_menu_ipb	-	0	-	1	-	never fetched in any logged scene (second strings)
+parts_menu_legb	-	0	-	1	-	never fetched in any logged scene (second strings)
+parts_menu_shoulderb	-	0	-	1	-	never fetched in any logged scene (second strings)
+tactics_commandb	-	0	-	1	-	never fetched in any logged scene (a label name left in by the developers)
+WindowMessageForTest	-	0	-	1	-	never fetched in any logged scene (programming proverbs, test data)
+dummy	-	0	-	1	-	never fetched in any logged scene (only 019, 020 and the name in 030 are used)
+font	-	0	-	1	-	name-entry characters, one glyph each: name entry is its own task
+00system	-	0	-	1	-	digits and the character set

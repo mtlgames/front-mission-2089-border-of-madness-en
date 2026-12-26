@@ -19,3 +19,5 @@ D1-D9 come from the owner's standing answers, given to every harness run.
 | D9 | 2026-12-26 | Publishing | - | Commit and push to main; never `gh release create`, never change the repo's visibility. The run ends at a built, verified release zip |
 | D10 | 2026-12-26 | Battles of missions 27, 34-37, 39, 41-44, 46 have no warp (departure aborts) | keep tracing the script roster; record as a gap | Recorded as a known gap (pre-approved by D6): the scenes are warped up to the sortie selection screen, their strings are viewable with `tools/debug/view.py`, and `go_26` covers the battle UI. Reopen if `textcover.py` or a player report needs one of these battles |
 | D11 | 2026-12-26 | Review agent | - | `codex` (harness setting; it wins over this file) |
+| D12 | 2026-12-26 | Font | the game's own font; a new font; VWF hack | The game's own: it is proportional already. Only a 3 px space is added (D6) |
+| D13 | 2026-12-26 | Part names (`parts_menu_*`) and difficulty rows | keep; rewrite | Keep: English or numbers in the original (D6) |

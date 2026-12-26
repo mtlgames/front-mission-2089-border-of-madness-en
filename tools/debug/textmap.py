@@ -15,12 +15,13 @@ import msg  # noqa: E402
 
 
 def runs(log):
-    """[(frame, surface, width, x0, y, x1, caller, text)] of a log's DRAW lines."""
+    """[(frame, surface, "WxH", x0, y, x1, caller, text)] of a log's DRAW lines."""
     glyphs = msg.table()
+    glyphs[msg.SPACE] = ' '
     out = []
-    for m in re.finditer(r'DRAW (\d+) (\w{8}) (\d+) (\d+) (\d+) (\d+) (\w{8}) (\S+)', log):
-        f, surf, w, x0, y, x1, lr, hexes = m.groups()
-        out.append((int(f), surf, int(w), int(x0), int(y), int(x1), lr,
+    for m in re.finditer(r'DRAW (\d+) (\w{8}) (\d+x\d+) (\d+) (\d+) (\d+) (\w{8}) (\S+)', log):
+        f, surf, size, x0, y, x1, lr, hexes = m.groups()
+        out.append((int(f), surf, size, int(x0), int(y), int(x1), lr,
                     ''.join(glyphs[int(h, 16)] for h in hexes.split(','))))
     return out
 
@@ -40,11 +41,11 @@ def main():
     known, all_ids = lines(), [e['id'] for e in build.script()]
     for path in sys.argv[1:]:
         print('==', path)
-        for f, _, w, x0, y, x1, lr, text in runs(Path(path).read_text(encoding='utf-8', errors='replace')):
+        for f, _, size, x0, y, x1, lr, text in runs(Path(path).read_text(encoding='utf-8', errors='replace')):
             ids = known.get(text.strip('\u3000'), [])
             if m := re.match('#([\uff10-\uff19\\d]+)', text):  # build.py --marker: the entry's number in script()
                 ids = [all_ids[int(m[1])]] if int(m[1]) < len(all_ids) else []
-            print(f, lr, f'w{w}', f'x{x0}-{x1}', f'y{y}', text, ' '.join(ids[:3]) + (f' +{len(ids) - 3}' if ids[3:] else ''))
+            print(f, lr, size, f'x{x0}-{x1}', f'y{y}', text, ' '.join(ids[:3]) + (f' +{len(ids) - 3}' if ids[3:] else ''))
 
 
 if __name__ == '__main__':

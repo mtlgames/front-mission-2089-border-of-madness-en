@@ -6,6 +6,8 @@
     python -X utf8 tools/build.py --out X.nds --text "common:002=Some text[n]line 2" [--text ...]   single overrides
 """
 import argparse
+import fnmatch
+import functools
 import json
 import re
 from pathlib import Path
@@ -21,8 +23,13 @@ ROM = ROOT / "rom" / "Front Mission 2089 - Border of Madness.nds"
 OUT = ROOT / "build" / "fm2089bom_en.nds"
 MARKER_OUT = ROOT / "build" / "fm2089bom_marker.nds"
 FONT = "data/font/msgcmn.fnt"
+# widest value of each variable in px: 0 the hero's name (6 characters), 1 a name plate, 6 9 10 12 15 a part or weapon
+# name (parts_menu_*), 14 a skill, 2 an item name or odds, 5 8 a paint or a name, the rest numbers
+VARS = {0: 60, 1: 92, 2: 88, 3: 50, 4: 30, 5: 60, 6: 149, 7: 20, 8: 60, 9: 149, 10: 149, 11: 20, 12: 149, 13: 20, 14: 91, 15: 149}
+# entries where a slot holds something shorter: ammo counts, odds, a sort order
+VARS_AT = {"tactics_command:015": {9: 20}, "tactics_command:018": {15: 20}, "city_common:048": {2: 30}, "hanger:079": {15: 100}}
+FIRST_LINE = {"GeInfo": 128}  # px of line 1 where it has a box of its own: the terrain panel's title
 FILLER = "The quick brown fox jumps over the lazy dog, 0123456789. Pack my box with five dozen jugs; WAP M-02! "
-KEEP = {"font", "00system"}  # single kana (name entry) and the character set: not sentences
 
 
 def script():
@@ -30,35 +37,62 @@ def script():
     return [e for p in sorted((ROOT / "script").glob("*.json")) for e in json.loads(p.read_text(encoding="utf-8"))]
 
 
-def boxes():
-    """group -> (line budget in px, lines), from docs/boxes.tsv."""
-    rows = [r.split("\t") for r in (ROOT / "docs" / "boxes.tsv").read_text(encoding="utf-8").splitlines()
+@functools.lru_cache
+def box_rows():
+    """docs/boxes.tsv: [group, wrap, px, shot, lines, ids, note] per row."""
+    return [r.split("\t") for r in (ROOT / "docs" / "boxes.tsv").read_text(encoding="utf-8").splitlines()
             if r and not r.startswith("#")]
-    return {r[0]: (int(r[2]), int(r[4])) for r in rows}
+
+
+def boxes():
+    """group -> (line budget in px, lines)."""
+    return {r[0]: (int(r[2]), int(r[4])) for r in box_rows()}
+
+
+def shown():
+    """The groups the game draws (wrap is not "-")."""
+    return {r[0] for r in box_rows() if r[1] != "-"}
+
+
+@functools.lru_cache
+def claimed():
+    """entry id -> group, for the rows that name their ids ("game:000-005 hanger:009")."""
+    out = {}
+    for row in box_rows():
+        for word in row[5].split() if row[5] != "-" else ():
+            name, span = word.split(":")
+            first, _, last = span.partition("-")
+            for i in range(int(first), int(last or first) + 1):
+                if out.setdefault(f"{name}:{i:03d}", row[0]) != row[0]:
+                    raise ValueError(f"docs/boxes.tsv: {name}:{i:03d} is in {out[f'{name}:{i:03d}']} and {row[0]}")
+    return out
 
 
 def group(e):
-    """The box an entry is drawn in: its file group, "b" for second strings."""
-    return e["box"] + ("b" if e["id"].endswith("b") else "")
+    """The box an entry is drawn in: the docs/boxes.tsv row naming its id, else its file group ("b": second strings)."""
+    return claimed().get(e["id"]) or e["box"] + ("b" if e["id"].endswith("b") else "")
 
 
 def marker(n, e, limit, advance):
     """"#" and the entry number (its place in script()), then filler, every line up to `limit` px; `advance`: px per
-    character. Variables are kept (not counted), lines that place or play something ([x] [y] [dx] [se]) stay whole."""
-    out = []
+    character. Variables stay and count as their widest value (VARS); a line that is only a variable, or that places or
+    plays something ([x] [y] [dx] [se]), stays whole."""
+    out, widest = [], VARS | VARS_AT.get(e["id"], {})
     for i, line in enumerate(e["jp"].split("[n]")):
-        if not line or re.search(r"\[(x|y|dx|se)-?\d+\]", line):
-            out.append(line)
+        start = re.match(r"(\[(y|c)\d+\])*", line)[0]  # a row and colour set at the line's start stay
+        line = line[len(start):]
+        if not line or re.search(r"\[(x|y|dx|se)-?\d+\]", line) or re.fullmatch(r"\[v\d+\]", line):
+            out.append(start + line)
             continue
-        text = f"#{n}" if i == 0 else f"{i + 1}"
-        px = sum(advance[c] for c in text) - 1  # no spacing after the last glyph
-        text += "".join(re.findall(r"\[v\d+\]", line))
+        text, inserts = f"#{n}" if i == 0 else f"{i + 1}", re.findall(r"\[v(\d+)\]", line)
+        px = sum(advance[c] for c in text) + sum(widest[int(v)] + 1 for v in inserts) - 1  # no spacing after the last glyph
+        text += "".join(f"[v{v}]" for v in inserts)
         for c in " " + FILLER * 3:
             px += advance[c]
-            if px > limit:
+            if px > (limit if i else FIRST_LINE.get(group(e), limit)):
                 break
             text += c
-        out.append(text)
+        out.append(start + text)
     return "[n]".join(out)
 
 
@@ -81,12 +115,14 @@ def apply(rom, texts):
 def markers(rom, entries):
     font, glyphs, limits = msg.Font(msg.font_en(rom.getFileByName(FONT))), msg.table(), boxes()
     advance = {c: font.text_width(msg.encode_en(c, glyphs, font)) + 1 for c in set(FILLER + "#0123456789")}
-    return {e["id"]: marker(n, e, limits[group(e)][0], advance) for n, e in enumerate(entries) if e["box"] not in KEEP}
+    # parts_menu_* stays: English already, and its shop width would overrun the battle menu (docs/boxes.tsv)
+    return {e["id"]: marker(n, e, limits[group(e)][0], advance) for n, e in enumerate(entries)
+            if group(e) in shown() and not e["box"].startswith("parts_menu_")}
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--marker", action="store_true")
+    ap.add_argument("--marker", nargs="?", const="*", metavar="ID_GLOB[,ID_GLOB]", help="only these ids (bisecting a hang)")
     ap.add_argument("--text", action="append", default=[], metavar="ID=TEXT")
     ap.add_argument("--out", type=Path)
     a = ap.parse_args()
@@ -94,6 +130,8 @@ def main():
     orig = ROM.read_bytes()
     rom, entries = ndspy.rom.NintendoDSRom(orig), script()
     texts = markers(rom, entries) if a.marker else {e["id"]: e["en"] for e in entries if e["en"]}
+    if a.marker:
+        texts = {k: v for k, v in texts.items() if any(fnmatch.fnmatch(k, p) for p in a.marker.split(","))}
     over = dict(t.split("=", 1) for t in a.text)
     if unknown := over.keys() - {e["id"] for e in entries}:
         ap.error(f"no such entry: {sorted(unknown)}")

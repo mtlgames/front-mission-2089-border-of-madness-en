@@ -76,3 +76,11 @@ Known gap: `docs/decisions.md` D10.
 ## Not reached yet
 
 - Battles of missions 27, 34-37, 39, 41-44, 46.
+
+## Debug scripts for text and crashes (`tools/debug/*.lua`, run with `emu.py --script`)
+
+- `regen.py SCENES --rom BUILD --out DIR --log`: tour of another build with `textlog.lua` (messages fetched), `drawlog.lua`
+  (glyph runs, surface sizes) and `panic.lua` (fails the scene when the game halts itself). `textmap.py LOG` reads the logs.
+- `surface.lua` logs surface creation, `heap.lua` the free heap.
+- On a marker ROM the long lines shift battle timing: `battle_command` and `go_over` miss their screen there, not on the
+  original.

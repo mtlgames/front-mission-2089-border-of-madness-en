@@ -14,25 +14,40 @@
 ## Script (`script/<name>.json`, from `tools/extract.py`)
 
 - Entries `id` (`name:message`, `b` = second string), `jp`, `en`, `box` (file group), `speaker`, `dup` (same jp).
-- Tokens: `[n]` E8FF, `[name]` E801+NUL, `[e801]`, `[e804]`-`[e807]`, `[ffff]`, `[c5]`-`[c9]` E8F5-E8F9, `[gN]` a
+- Tokens: the codes below, and `[gN]` a
   blank or button glyph. An invisible U+FE0x after a character marks its second glyph (keeps the roundtrip exact).
 - Roundtrip and coverage: `tests/test_extract.py` (every file rebuilds byte-identical from the script form).
-- Test data, not yet proved unused (phase 5): `dummy`, `WindowMessageForTest`. `font` is a list of single kana
-  (name entry, guess).
 - No other file holds a `.msg` (`TEXT` magic), LZ10 files included.
 - Groups: `station_*` and `tactics_*` = story dialogue, `tactics_command` battle messages, `parts_help_*` /
   `parts_menu_*` parts text, `name`, `mission_name`, `game`, `common`, `city_common`, `hanger`, `GeInfo`, `dead`,
-  `Result`, `00system`. `dummy`, `WindowMessageForTest`, `font` look like test data (guess).
+  `Result`, `00system`. `font` = name-entry kana.
 
-## Codes (U+E8xx) - meanings are guesses from context, prove them in phase 5
+## Codes (U+E8xx) - verified: interpreter ov3 `020BB2AC` / `020BB540` read, tokens drawn in game (torture line)
 
-| Code | Count | Guess |
+| Code | Token | Meaning |
 |---|---|---|
-| E8FF | 13270 | line break |
-| E801 | 1869 | name variable (inline in `city_common`), or a whole part of its own |
-| E804-E807 | 126 | layout or variable inserts (`Result`, `tactics_command`, `hanger`) |
-| E8F5-E8F9 | 153 | text colour (E8F9 = back to default) |
-| FFFF | 16 | after E807 in `hanger`; argument |
+| E8FF | `[n]` | line break |
+| E801 n | `[vN]` | insert variable n; 0 is the hero's name in dialogue |
+| E804 n | `[seN]` | play sound effect n (`Result` types itself out with it) |
+| E805 n | `[xN]` | set x (E800 does the same). In the save list the shown x is N - 24 |
+| E806 n | `[yN]` | set y |
+| E807 n | `[dxN]` | move x by signed n |
+| E8F5-E8F9 | `[c5]`-`[c9]` | text colour: black, red, yellow, blue, white (default) |
+
+E802, E803, E808 and E8FA-E8FE exist in the interpreter; the script doesn't use them. `tools/msg.py` holds the tokens.
+
+## Drawing and boxes - verified: disassembly plus draw logs (`tools/debug/drawlog.lua`, `textlog.lua`, `textmap.py`)
+
+- Getter ov0 `02046AD8` (reader, index, part). Part comes from byte `021C80D0`, read once and never written: the second
+  strings (`b` ids) are never shown. `WindowMessageForTest` was never fetched; `dummy` only 0, 19, 20, 30.
+- Glyph drawer ov0 `020468DC`; the pen moves by glyph width + 1, so the game already has a VWF: no font hack.
+- Typed dialogue `020B18BC`: surface 240x80, 3 rows, scrolls. A line past 228 px breaks mid-word.
+- Static text `020BAEB4`: breaks at the surface's width onto rows that may not exist, which overwrites memory. The first
+  marker build (139 px in a 72 px yes/no row) went black in `OS_Terminate` (`0200D194`); the build that keeps to
+  `docs/boxes.tsv` doesn't. **Overflow is a crash, not a cosmetic bug**: `tools/fit.py` must stay green.
+- Budgets, surfaces and shots per group: `docs/boxes.tsv`. Widest variables: `VARS` in `tools/build.py`.
+- `.msg` files may grow: about 1.1 MB of heap was free at the command post.
+- The name-entry screen offers kana, and its lists are the `font` group. English letters there are their own task.
 
 ## Font `data/font/msgcmn.fnt` - verified: rendered all glyphs and matched the script
 
@@ -40,7 +55,9 @@
 - `0x0C`: 128 `u16` ASCII code -> glyph index (FFFF = none). All of 0x20-0x7E is present.
 - `0x10C`: 1830 `u32` glyph offsets (0 = blank).
 - Glyph: `u8 width`, `u8 bytes per row`, then 12 rows, 2 bits per pixel, low bits first.
-- Widths are per glyph (Latin 2-10 px, kanji 11): the game already draws proportionally (guess until a box shows it).
+- Widths are per glyph (Latin 2-10 px, kanji 11): the game draws proportionally (verified).
+- English (`msg.encode_en`) uses the ASCII table. The font's space is 6 px, so `msg.font_en` fills the empty glyph 453
+  as a 3 px one. A backslash shows as a yen sign.
 - `font_ncl.bin`: palette.
 
 ## Other text
@@ -49,7 +66,8 @@
   text is images.
 - `data/Ending/ClosingCredits.txt.pk` (LZ10, Shift-JIS): staff roll, names already in English.
 - arm9 and the 46 overlays (none compressed): no Shift-JIS or glyph-coded runs found. u16 glyph-index strings were
-  not searched; the marker build (phase 5) is the check.
+  not searched. On the marker screens toured in phase 5 the only Japanese left was graphics, names stored in the
+  save and kept part names.
 
 ## Containers and space
 

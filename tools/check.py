@@ -1,4 +1,4 @@
-"""check.py: the repo's one-command check (the pre-commit hook runs it): every test, plus the text lint once it exists.
+"""check.py: the repo's one-command check (the pre-commit hook runs it): every test, the width lint, plus the text lint once it exists.
 
     python -X utf8 tools/check.py
 """
@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CMDS = [["-m", "pytest", "-q", "tests"]]
+CMDS = [["-m", "pytest", "-q", "tests"], ["tools/fit.py", "--lint"]]
 if (ROOT / "tools" / "batches.py").exists():
     CMDS.append(["tools/batches.py", "check"])
 

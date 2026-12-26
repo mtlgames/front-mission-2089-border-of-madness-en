@@ -1,4 +1,5 @@
 """English text goes into the .msg files and the font, and nowhere else; markers fill each line to its budget."""
+import re
 import sys
 from pathlib import Path
 
@@ -7,6 +8,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
+import fit  # noqa: E402
 import msg  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not build.ROM.exists(), reason="no dump in rom/")
@@ -32,19 +34,20 @@ def test_apply_changes_only_the_string_and_the_font():
 
 def test_every_printable_character_has_a_glyph_or_is_refused():
     font, glyphs = msg.Font(fresh().getFileByName(build.FONT)), msg.table()
-    for c in map(chr, range(33, 126)):
+    for c in [*map(chr, range(33, 127)), "—", "…"]:
         assert font.width(ord(msg.encode_en(c, glyphs, font))), c
     with pytest.raises(ValueError):
-        msg.encode_en("~", glyphs, font)
+        msg.encode_en("é", glyphs, font)
 
 
 def test_markers_fill_the_budget_without_passing_it():
     rom, entries = fresh(), build.script()
     font, glyphs, limits = msg.Font(msg.font_en(rom.getFileByName(build.FONT))), msg.table(), build.boxes()
     marks = build.markers(rom, entries)
-    for e in entries[::97]:
+    for e in [*entries[::97], *(e for e in entries if e["box"] == "GeInfo")]:
         if e["id"] in marks:
-            for line in msg.encode_en(marks[e["id"]], glyphs, font).split("\ue8ff"):
-                if line and not any("\ue804" <= c <= "\ue807" for c in line):
+            for i, line in enumerate(marks[e["id"]].split("[n]")):
+                if line and not re.search(r"\[(x|dx|se)|^\[v\d+\]$", line):
                     limit = limits[build.group(e)][0]
-                    assert limit - 12 < font.text_width(line) <= limit, e["id"]
+                    limit = limit if i else build.FIRST_LINE.get(build.group(e), limit)
+                    assert limit - 12 < fit.line_width(line, glyphs, font, e["id"]) <= limit, e["id"]
