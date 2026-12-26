@@ -2329,13 +2329,13 @@
  {
   "id": "parts_help_arm:361",
   "jp": "アルゲム　︀アーム＋１：近[n]防　６０　　　ＨＰ　１４０　　　的　９９　　　重　９３",
-  "en": "ALGEM Arm +1[n]Defense 60  HP 140[n]Hit 99  Weight 93",
+  "en": "ALGEM Arm +1: Short[n]Defense 60  HP 140[n]Hit 99  Weight 93",
   "box": "parts_help_arm"
  },
  {
   "id": "parts_help_arm:362",
   "jp": "アルゲム　︀アーム＋１：近[n]防　６０　　　ＨＰ　１４０　　　的　９９　　　重　９３",
-  "en": "ALGEM Arm +1[n]Defense 60  HP 140[n]Hit 99  Weight 93",
+  "en": "ALGEM Arm +1: Short[n]Defense 60  HP 140[n]Hit 99  Weight 93",
   "box": "parts_help_arm",
   "dup": "parts_help_arm:361"
  },

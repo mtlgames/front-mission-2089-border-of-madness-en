@@ -149,7 +149,7 @@
  {
   "id": "city_common:024",
   "jp": "[v1]に話し掛けています。",
-  "en": "Talking to [v1].",
+  "en": "[v1] is listening.",
   "box": "city_common"
  },
  {
@@ -261,7 +261,7 @@
  {
   "id": "city_common:042",
   "jp": "[v4][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数[v5]　︀",
-  "en": "[v4]  Left: [v5]",
+  "en": "[v4]  Ammo: [v5]",
   "box": "city_common"
  },
  {
@@ -291,13 +291,13 @@
  {
   "id": "city_common:047",
   "jp": "[v1]の対戦相手です。[n]オッズ[v2]",
-  "en": "Your opponent is [v1].[n]Odds: [v2]",
+  "en": "[v1] faces this opponent.[n]Odds: [v2]",
   "box": "city_common"
  },
  {
   "id": "city_common:048",
   "jp": "[v1]の対戦相手です。[n]オッズ[v2]　︀　︀　︀賭け金[v3]Ｈ$︀",
-  "en": "Your opponent is [v1].[n]Odds: [v2]   Bet: [v3]H$",
+  "en": "[v1] faces this opponent.[n]Odds: [v2]   Bet: [v3]H$",
   "box": "city_common"
  },
  {
@@ -608,7 +608,7 @@
  {
   "id": "city_common:099",
   "jp": "データの初期化を行います。[n]Ａボタンを押すか、[n]タッチスクリーンをタッチしてください。",
-  "en": "The save data will be initialized.[n]Press A or touch the Touch Screen.",
+  "en": "The save data will be initialized.[n]Press A or tap the Touch Screen.",
   "box": "city_common"
  },
  {

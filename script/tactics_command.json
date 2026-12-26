@@ -321,7 +321,7 @@
  {
   "id": "tactics_command:053",
   "jp": "[v15]を[n]どの機体に使用しますか？",
-  "en": "Use this on which unit?[n][v15]",
+  "en": "Which unit is this for?[n][v15]",
   "box": "tactics_command"
  },
  {
@@ -376,7 +376,7 @@
  {
   "id": "tactics_command:061",
   "jp": "[se4][c8]⚠[c7]Ⅰn︀f︀o︀r︀m︀a︀t︀i︀o︀n︀[c9][n][x12]状態異常の為、行動できません。",
-  "en": "[se4][c8]⚠[c7]Information[c9][n][x12]This unit cannot act in its condition.",
+  "en": "[se4][c8]⚠[c7]Information[c9][n][x12]A status effect keeps this unit from acting.",
   "box": "tactics_command"
  },
  {
@@ -472,7 +472,7 @@
  {
   "id": "tactics_command:077",
   "jp": "スピード　︀Ｌv１：近[n]複数回攻撃武器の攻撃回数を増加します。[n]攻撃回数　︀＋１",
-  "en": "Speed Lv1: Short[n]Adds shots to a weapon that fires several times. Shots +1",
+  "en": "Speed Lv1: Short[n]Multi-shot weapons fire 1 extra shot per attack.",
   "box": "tactics_command"
  },
  {
@@ -562,7 +562,7 @@
  {
   "id": "tactics_command:092",
   "jp": "スピード　︀Ｌv２：近[n]複数回攻撃武器の攻撃回数を増加します。[n]攻撃回数　︀＋２",
-  "en": "Speed Lv2: Short[n]Adds shots to a weapon that fires several times. Shots +2",
+  "en": "Speed Lv2: Short[n]Multi-shot weapons fire 2 extra shots per attack.",
   "box": "tactics_command"
  },
  {
@@ -646,7 +646,7 @@
  {
   "id": "tactics_command:106",
   "jp": "スピード　︀Ｌv３：近[n]複数回攻撃武器の攻撃回数を増加します。[n]攻撃回数　︀＋３",
-  "en": "Speed Lv3: Short[n]Adds shots to a weapon that fires several times. Shots +3",
+  "en": "Speed Lv3: Short[n]Multi-shot weapons fire 3 extra shots per attack.",
   "box": "tactics_command"
  },
  {
@@ -730,7 +730,7 @@
  {
   "id": "tactics_command:120",
   "jp": "スピード　︀Ｌast：近[n]複数回攻撃武器の攻撃回数を増加します。[n]攻撃回数　︀＋３",
-  "en": "Speed Last: Short[n]Adds shots to a weapon that fires several times. Shots +3",
+  "en": "Speed Last: Short[n]Multi-shot weapons fire 3 extra shots per attack.",
   "box": "tactics_command"
  },
  {

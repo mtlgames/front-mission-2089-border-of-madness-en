@@ -21,7 +21,8 @@ import msg
 FRAMES = {"アーム": "Arm", "ボディ": "Body", "レッグ": "Legs"}
 KINDS = {**FRAMES, "MG": "Machine Gun", "SG": "Shotgun", "FT": "Flamethrower", "MS": "Missile", "CN": "Cannon",
          "ライフル": "Rifle", "バズーカ": "Bazooka", "シールド": "Shield", "Mランチャー": "Missile Launcher",
-         "Rランチャー": "Rocket Launcher", "ショットガン": "Shotgun", "キャノン": "Cannon", "打撃機構": "Arm Punch"}
+         "Rランチャー": "Rocket Launcher", "ショットガン": "Shotgun", "キャノン": "Cannon", "打撃機構": "Arm Punch",
+         "グレネード": "Grenade", "バルカン": "Vulcan", "RF": "Rifle", "BZ": "Bazooka", "ランチャー": "Launcher"}
 TYPES = {"腕": "Arm", "胴体": "Body", "脚部": "Legs", "背部": "Backpack", "手武器": "Hand", "肩武器": "Shoulder",
          "COM": "Computer", "アイテム": "Item", "格": "Fight", "近": "Short", "遠": "Long", "盾": "Shield",
          "リペア機能": "Repair function"}
@@ -29,7 +30,8 @@ STATS = {"防": "Defense", "HP": "HP", "的": "Hit", "重": "Weight", "出": "Po
          "射程": "Range", "弾": "Ammo", "アイテム": "Items", "格闘": "Fight", "近": "Short", "遠": "Long", "回避": "Agility"}
 FILES = "arm body bp cp grip ig ip item leg shoulder".split()
 # where the vote is a tie, or no parts_menu_* entry belongs to the name
-NAMES = {"イノーヴァ": "INNOVA", "シーキング": "SEAKING", "ガベル": "GAVEL", "バンヤン": "BANYAN", "コンラード": "CONRADO",
+NAMES = {"ツィーゲライフルP": "ZIEGE P Rifle", "ヘキサファイアMkーII": "HEXAFIRE-MkII",
+         "プロトタイプVPー6Gr": "SI Prototype", "イノーヴァ": "INNOVA", "シーキング": "SEAKING", "ガベル": "GAVEL", "バンヤン": "BANYAN", "コンラード": "CONRADO",
          "フェザント": "PHEASANT", "ギガス": "GIGAS", "コング": "K.O.N.G.", "プロトタイプ": "PROTOTYPE", "ビューレン": "BUREN",
          "クリントンタイプ": "CLINTON", "クリントン型": "CLINTON", "クリントン試作型": "PROTOTYPE",
          "T.C.K.アサルト": "T.C.K. ASSAULT", "T.C.K.強襲型": "T.C.K. ASSAULT", "ウルス": "OURS", "ゴッドウィット": "GODWIT",
@@ -111,9 +113,10 @@ def english(jp):
         return None
     if kind and label.split()[-1] in ABBREVIATIONS:
         label = label.rsplit(" ", 1)[0]
-    title = " ".join(filter(None, (label, KINDS.get(kind), bonus)))
+    fitted = "Built-in" if built_in and kind != "打撃機構" else ""  # an arm punch always is
+    title = " ".join(filter(None, (label, fitted, KINDS.get(kind), bonus)))
     stats = [f"{STATS[s]} {v.replace('×', 'x')}" for s, v in pairs]
-    if kind in FRAMES:  # "ZENITH Body: Body"
+    if kinds[0] == FRAMES.get(kind):  # "ZENITH Body: Body"
         kinds = kinds[1:]
     rows_ = [": ".join(filter(None, (title, "/".join(kinds)))), *("  ".join(stats[i:i + 2]) for i in range(0, len(stats), 2))]
     if layout.line_width(rows_[0], msg.table(), font()) > 228:  # the message bar

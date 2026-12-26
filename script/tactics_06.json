@@ -23,7 +23,7 @@
  {
   "id": "tactics_06:003",
   "jp": "勝利条件：目標の破壊と脱出。[n]敗北条件：[v0]機の撃墜か[n]―定ターンの経過。",
-  "en": "Victory condition:[n]Destroy the target and escape.[n]Defeat condition:[n][v0] is shot down or time runs out.",
+  "en": "Victory condition:[n]Destroy the target and escape.[n]Defeat condition:[n][v0] is shot down or turns run out.",
   "box": "tactics"
  },
  {

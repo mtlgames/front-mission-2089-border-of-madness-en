@@ -51,6 +51,25 @@ def test_default_name_table_holds_storm():
     assert "".join(listed[int.from_bytes(data[k:k + 2], "little") - (0x1DE - 92)] for k in range(0, 10, 2)) == "Storm"
 
 
+def test_pilot_captions_match_the_names_above_them():
+    rom, orig = fresh(), fresh()
+    names = {e["id"]: build.letters(build.latin_name(e)) for e in build.script() if e["box"] == "name"}
+    before = build.captions(rom)
+    assert ("Sazaland", 69) in before and names["name:069"] == "sutherland"
+    build.pilot_captions(rom)
+    after = build.captions(rom)
+    assert len(after) == build.PILOT_COUNT and [n for _, n in after] == [n for _, n in before]
+    assert [(c, n) for c, n in after if build.letters(c) != names[f"name:{n:03d}"]] == []
+    assert all(a == b for (a, n), (b, _) in zip(after, before) if build.letters(b) == names[f"name:{n:03d}"])
+    # nothing written but the captions and their pointers
+    fid = rom.loadArm9Overlays([3])[3].fileID
+    assert [i for i, (a, b) in enumerate(zip(rom.files, orig.files)) if a != b] == [fid]
+    for i, (a, b) in enumerate(zip(rom.files[fid], orig.files[fid])):
+        if a != b:
+            record = build.PILOTS <= i < build.PILOTS + build.PILOT_SIZE * build.PILOT_COUNT
+            assert build.CAPTIONS[0] <= i < build.CAPTIONS[1] or record and (i - build.PILOTS) % build.PILOT_SIZE < 4
+
+
 def test_markers_fill_the_budget_without_passing_it():
     rom, entries = fresh(), build.script()
     font, glyphs, limits = msg.Font(msg.font_en(rom.getFileByName(build.FONT))), msg.table(), build.boxes()

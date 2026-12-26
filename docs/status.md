@@ -9,7 +9,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 6 review fixes (2026-12-26):** chapters write repeated lines out in full; one Codex reviewer per chapter, its
   verdict tied to the exact text it read (D21), reviewed again after each fix until 61/61 were `ok`; Minors in
   `docs/polish.md`. Mission 02's objective tested in the emulator (D20). `batches.py check` compares the Latin and Japanese
-  name lists. Not yet seen in game: the "Quarters" icon and the "Missileer" portrait (checked as pictures only).
+  name lists. Not yet seen in game: the "Missileer" portrait (checked as a picture only).
+- **Phase 6 second review fixes (2026-12-26):** Colosseum lines show the entrant again; names keep the row start (D22, lint);
+  pilot captions follow the names (D23); Codex read the ~2,600 interface lines no batch held (`review.py rest`), findings
+  applied but the two of D22; `batches.py unreviewed` proves coverage against the script (0 left). Seen on a cold boot:
+  both Colosseum steps, "Pilot: Sutherland", "Yuji is listening.". Not seen in game: the reworded trade and sort lines
+  (`hanger:054`, `055`, `079`) and the 116 longer part descriptions (width-checked only): put them in the phase 8 tour.
 - **Phase 5 done (2026-12-26):** marker ROM (`tools/build.py --marker`) boots and tours without a halt; every group has a
   budget and shot in `docs/boxes.tsv`; width gate `tools/fit.py`; codes, drawing and box limits in `docs/re/text.md`.
   The game's own font is proportional, so no font hack. Gaps: `Result` (mission result) and the save list's
@@ -26,7 +31,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `docs/re/graphics.md` (Japanese drawn as graphics), `tbl/jp.tbl`, `tools/msg.py`, `tools/gfxsweep.py`.
 - **Done:** Phase 0 setup: repo wired, DeSmuME QA fork qa-6 in `tools/desmume/`, selfcheck ok with `--mash-key t128,96`, guard blocks the canary in session, smoke route `tools/routes/boot.txt` reaches the title.
 - **Next (phase 7):** `romdiff.py` with the allowed ranges (`.msg`, `msgcmn.fnt`, the pictures of `tools/gfx.py`,
-  overlays 3 and 14 for the name), tick `docs/polish.md`, then one check command. Text changes: `batches.py fix FILE.tsv`,
+  overlay 3 for the name and the pilot captions, overlay 14 for the name), tick `docs/polish.md`, then one check command
+  (with `batches.py unreviewed`). Text changes: `batches.py fix FILE.tsv`,
   then `batches.py chapters`, `review.py story`, `qa_gate.py init`, `review.py verdicts` (an `issue` stays one: fix, repeat).
 - **For phase 8:** pictures not yet seen in game are named in `docs/re/graphics.md`; the battle command menu's weapon rows
   use the same new layout as the Colosseum's, which was checked.

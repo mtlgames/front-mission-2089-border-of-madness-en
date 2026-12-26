@@ -18,6 +18,8 @@
                                                           one story-pass file per chapter, in story order
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
                                                           --id: that entry's limit and every check, as check runs them
+    python -X utf8 tools/batches.py unreviewed            shipped English in no reviewed pairs file and no chapter
+                                                          (`review.py rest` has it reviewed); exit 1 if any
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
 
 Copied from the skill's assets/batches.py. Fit the ADAPTER section to this game's text format; the rest is shared.
@@ -53,6 +55,9 @@ BLANK = " 　"
 TOKEN = re.compile(r"\[[^\]\n]*\]")  # control codes and placeholders; must survive translation
 FREE = {"[n]", "[se1]"}  # [se1]: Result's typing click, one per character. Layout codes the English may place freely; one ending in ":" frees every argument ("{pause:")
 VARIABLE = r"\[v\d+\]"  # a number the game draws: "1st" comes out as "1th"
+# variables holding a name: outside typed dialogue the game can drop one, or the text after it, that the Japanese starts a
+# row with and the English doesn't (docs/re/text.md). Not [v5] [v8], the paints: seen whole behind a label
+NAME_VARS = {f"[v{n}]" for n in (0, 1, 6, 9, 10, 12, 14, 15)}
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan", "様": "-sama"}  # D1: kept
 NEWLINE = "[n]"  # how the script writes a line break inside en, e.g. "[nl]"
@@ -184,6 +189,14 @@ def width_problems(entry, en):
     return [p.split(": ", 1)[1] for p in fit_lint.problems([{**entry, "en": en}], build.boxes(), glyphs(), font())]
 
 
+def moved_names(entry, en):
+    """Name variables that start a row in the Japanese but not in the English, outside typed dialogue."""
+    if entry.get("box") in layout.DIALOGUE:
+        return []
+    first, start = (set(re.findall(rf"(?:^|\[n\])({VARIABLE})", t)) for t in (entry["jp"], en))
+    return [f"{v} must start a row, as in the JP" for v in sorted((first - start) & NAME_VARS) if v in en]
+
+
 def story(synopsis):
     """[(chapter, [entries in story order])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs
     under script/, in story order). Replace when chapters split inside one script file or follow a route table."""
@@ -285,6 +298,7 @@ def problems(entry, en, terms):
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
+    out += moved_names(entry, en)
     jp_plain = TOKEN.sub("", jp)
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
@@ -449,10 +463,10 @@ def merge(new, overwrite):
 
 def name_pairs(entries):
     """name:000-107 are Latin names, name:108-215 the same people in Japanese: what each pair draws must agree (an entry
-    without English draws the original). In the Latin list a plain ｌ is a capital I; a real l has a variation selector."""
+    without English draws the original). The third list, the captions in overlay 3, takes its names from these in the
+    build (build.pilot_captions; test_build.py compares them)."""
     def drawn(e):
-        jp = re.sub("ｌ(?!\ufe00)", "I", e["jp"])
-        return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", e.get("en") or jp).lower())
+        return build.letters(build.latin_name(e))
     # name:000 (NoPilot) / name:108 (Rick) are not a pair
     pairs = [(entries[f"name:{n:03d}"], entries[f"name:{n + 108:03d}"]) for n in range(1, 108)]
     return [f"{a['id']} / {b['id']}: paired names differ: {drawn(a)} / {drawn(b)}" for a, b in pairs if drawn(a) != drawn(b)]
@@ -505,10 +519,70 @@ def reviewed(name):
     return f"work/review/{max(hits, key=len)}.txt" if hits else None
 
 
-def pairs(names, out, lang2=None):
-    """Reviewer pairs file: `>> id | JP` / EN for each batch entry, neighbours within 2 lines as context.
-    EN is the batch output until the script holds something newer: after a merge and fixes the output is old text."""
-    want, new = set(), {}
+def unreviewed(entries):
+    """{key: entry} of shipped English no reviewer has read: in no pairs file with a report, in no story chapter, and not
+    a repeat ("dup") of a line that is, with the same English."""
+    seen = {r[0] for h in (ROOT / "work/review").glob("*.txt.hashes")
+            if (md := h.with_name(h.name[:-len(".txt.hashes")] + ".md")).exists() and md.stat().st_size for r in read_tsv(h)}
+    for p in (ROOT / "work/qa/story/chapters").glob("*.txt"):
+        seen |= set(re.findall(r"(?m)^>> (\S+) \|", p.read_text(encoding="utf-8")))
+    return {k: e for k, e in entries.items() if e.get("en") and k not in seen
+            and not (e.get("dup") in seen and entries[e["dup"]].get("en") == e["en"])}
+
+
+def parts_pairs(entries, out):
+    """Reviewer file for part descriptions (tools/parts_en.py writes them by rule): each different first row (name and
+    type, "+1" left off), each different pattern of stat rows, and whole every entry whose numbers differ from the JP's."""
+    def split_up(text):
+        first, *rest = unicodedata.normalize("NFKC", re.sub("[\ufe00-\ufe0f]", "", text)).split("[n]")
+        head, plus = re.sub(r" ?\+\d+", "", first), re.findall(r"\+\d+", first)
+        return head, " / ".join(re.sub(r"\d+", "#", r) for r in rest), plus + re.findall(r"\d+", " ".join(rest))
+    heads, stats, odd = {}, {}, []
+    for k, e in entries.items():
+        (jh, js, jn), (eh, es, en) = split_up(e["jp"]), split_up(e["en"])
+        heads.setdefault((jh, eh), []).append(k)
+        stats.setdefault((js, es), []).append(k)
+        if jn != en:
+            odd.append(k)
+    text = [f"# {len(entries)} part descriptions by pattern; numbers and +N compared by script, {len(odd)} differ (listed whole)"]
+    for title, rows in (("First rows", heads), ("Stat rows (# = a number)", stats)):
+        text.append(f"## {title}")
+        text += [f">> {ks[0]} | x{len(ks)} | {j}\n   {e}" for (j, e), ks in rows.items()]
+    text += ["## Numbers differ"] + [f">> {k} | | {entries[k]['jp']}\n   {entries[k]['en']}" for k in odd]
+    write_pairs(out, text, {k: e["en"] for k, e in entries.items()})
+
+
+def write_pairs(out, text, shown):
+    """The pairs file, and beside it the English each reviewed line had, so `fix --since` won't put a fix over a line
+    edited after the review."""
+    text.append(f"## END - {len(shown)} entries")  # reviewers stop after one Read pass; this tells them they did
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
+    (out.parent / f"{out.name}.hashes").write_text("".join(f"{k}\t{digest(v)}\n" for k, v in sorted(shown.items())),
+                                                   encoding="utf-8", newline="\n")
+    print(f"{len(shown)} entries to {out}")
+
+
+def unreviewed_pairs(size=250):
+    """work/review/ui_NN.txt for everything unreviewed() lists -> the files."""
+    left, folder, files = unreviewed(index()), ROOT / "work/review", []
+    parts = {k: e for k, e in left.items() if e["box"].startswith("parts_help")}
+    plain = [k for k in left if k not in parts]
+    jobs = [set(plain[i:i + size]) for i in range(0, len(plain), size)]
+    boxes = sorted({e["box"] for e in parts.values()})
+    by_file = [{k: e for k, e in parts.items() if e["box"] in boxes[i:i + 4]} for i in range(0, len(boxes), 4)]
+    n = max((int(p.stem[3:]) for p in folder.glob("ui_[0-9][0-9].md")), default=0)
+    for job in jobs + by_file:
+        n += 1
+        files.append(folder / f"ui_{n:02d}.txt")
+        parts_pairs(job, files[-1]) if isinstance(job, dict) else pairs([], files[-1], want=job)
+    return files
+
+
+def pairs(names, out, lang2=None, want=()):
+    """Reviewer pairs file: `>> id | JP` / EN for each batch entry (and each id of `want`), neighbours within 2 lines as
+    context. EN is the batch output until the script holds something newer: after a merge and fixes it is old text."""
+    want, new = set(want), {}
     for b in names:
         want |= {r[0] for r in read_tsv(TL / f"{b}.tsv")}
         made = max((f.stat().st_mtime for f in TL.glob(f"{b}.out.*")), default=0)
@@ -530,14 +604,7 @@ def pairs(names, out, lang2=None):
             text.append(f"   {english[k]}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
-    text.append(f"## END - {len(want)} entries")  # reviewers stop after one Read pass; this tells them they did
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
-    # the English each reviewed line had, so `fix --since` won't put a fix over a line edited after the review
-    shown = {k: english.get(k, "") for k in want}
-    (out.parent / f"{out.name}.hashes").write_text("".join(f"{k}\t{digest(v)}\n" for k, v in sorted(shown.items())),
-                                                   encoding="utf-8", newline="\n")
-    print(f"{len(want)} entries to {out}")
+    write_pairs(out, text, {k: english.get(k, "") for k in want})
     return 0
 
 
@@ -623,6 +690,10 @@ def main(argv):
         return split(int(args[args.index("--size") + 1]) if "--size" in args else 3500)
     if cmd == "terms":
         return terms()
+    if cmd == "unreviewed":
+        left = list(unreviewed(index()))
+        print(f"{len(left)} shipped lines no reviewer has read: {left[:20]}")
+        return 1 if left else 0
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)

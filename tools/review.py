@@ -2,6 +2,8 @@
 
     python -X utf8 tools/review.py batches b001 b002 ... [--per 3] [--jobs 4]   -> work/review/<first>-<last>.md
     python -X utf8 tools/review.py story [CHAPTER_GLOB] [--jobs 4]   one reviewer per chapter -> work/qa/story/reviews/
+    python -X utf8 tools/review.py rest [--jobs 4]   every shipped line in no batch or chapter review (menus, names, part
+                                                     descriptions by pattern) -> work/review/ui_NN.md
     python -X utf8 tools/review.py verdicts [--polish docs/polish.md]   -> work/qa/story/verdicts/, one per chapter
 
 A batch job whose answer exists is skipped: delete the file to run it again. A story report counts only for the chapter
@@ -18,11 +20,21 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import batches
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parent.parent
 STORY = ROOT / "work/qa/story"
 AGENT = "codex"
+UI_NOTE = """This job is interface text, not story: menus, message bars, battle messages, unit and mission names, part
+descriptions. Judge what the player is told: which action, on whose side, in which state, with which number or name.
+Most entries come from different screens, so a neighbour is not always context. [v0] is the hero's name, [v1] another
+pilot's, [v2] odds or an item, [v3] [v4] [v7] amounts, [v5] [v8] paints, [v6] [v9] [v10] [v12] a part or weapon, [v14] a
+skill, [v15] a part or a sort order. Ruled already: a name variable that starts a row in the Japanese must start one in the
+English too (the game can drop it elsewhere); part names stay as the game's own Latin list has them, so a Japanese name in
+kana beside a different-looking Latin one is no mistake; rows of the part descriptions are abbreviations in the Japanese
+written out in English. Files of part descriptions list each different first row and each different pattern of stat rows
+once: a fix for a pattern names the first id and says "pattern" in the issue line."""
 
 
 def text(path):
@@ -88,7 +100,7 @@ def verdicts(polish):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("kind", choices=("batches", "story", "verdicts"))
+    ap.add_argument("kind", choices=("batches", "rest", "story", "verdicts"))
     ap.add_argument("names", nargs="*")
     ap.add_argument("--per", type=int, default=3, help="batches per reviewer")
     ap.add_argument("--jobs", type=int, default=4)
@@ -98,12 +110,17 @@ def main():
         return verdicts(a.polish)
     if a.kind == "batches":
         groups = [a.names[i:i + a.per] for i in range(0, len(a.names), a.per)]
+    elif a.kind == "rest":
+        groups = batches.unreviewed_pairs()
     else:
         groups = sorted((STORY / "chapters").glob(a.names[0] if a.names else "*.txt"))
 
     def job(group):
         if a.kind == "story":
             return story_job(group)
+        if a.kind == "rest":
+            return ask("docs/reviewer-brief.md", f"{UI_NOTE}\n\n# PAIRS FILE\n" + group.read_text(encoding="utf-8"),
+                       group.with_suffix(".md"))
         name = f"{group[0]}-{group[-1]}"
         pairs = ROOT / "work/review" / f"{name}.txt"
         subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "pairs", *group, "--out", str(pairs)],

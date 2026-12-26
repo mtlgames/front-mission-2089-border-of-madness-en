@@ -110,19 +110,19 @@
  {
   "id": "hanger:018",
   "jp": "ＳＨＯＰ：パーツの売買　︀[c7]ⓍⓎ[c9]：パイロット変更[n][c7]ⓁⓇ[c9]：部位変更　︀[c7][g984][dx-1][g1028][dx-1][g1029][c9]：ソート表示[n]",
-  "en": "SHOP: Trade parts  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Slot  [c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by sort order",
+  "en": "SHOP: Buy/sell parts  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Slot  [c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by sort order",
   "box": "hanger"
  },
  {
   "id": "hanger:019",
   "jp": "ＳＨＯＰ：パーツの売買　︀[c7]ⓍⓎ[c9]：パイロット変更[n][c7]ⓁⓇ[c9]：ソート変更　︀[c7][g984][dx-1][g1028][dx-1][g1029][c9]：部位表示[n]",
-  "en": "SHOP: Trade parts  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Sort  [c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by slot",
+  "en": "SHOP: Buy/sell parts  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Sort  [c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by slot",
   "box": "hanger"
  },
  {
   "id": "hanger:020",
   "jp": "ＳＨＯＰ：アイテムの売買　︀[c7]ⓍⓎ[c9]：パイロット変更[n][c7]ⓁⓇ[c9]：部位変更",
-  "en": "SHOP: Trade items  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Slot",
+  "en": "SHOP: Buy/sell items  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Slot",
   "box": "hanger"
  },
  {
@@ -152,19 +152,19 @@
  {
   "id": "hanger:025",
   "jp": "ＳＨＯＰ：パーツの売買　︀[c7]ⓁⓇ[c9]：部位変更[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]：ソート表示",
-  "en": "SHOP: Trade parts  [c7]ⓁⓇ[c9]: Slot[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by sort order",
+  "en": "SHOP: Buy/sell parts  [c7]ⓁⓇ[c9]: Slot[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by sort order",
   "box": "hanger"
  },
  {
   "id": "hanger:026",
   "jp": "ＳＨＯＰ：パーツの売買　︀[c7]ⓁⓇ[c9]：ソート変更[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]：部位表示",
-  "en": "SHOP: Trade parts  [c7]ⓁⓇ[c9]: Sort[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by slot",
+  "en": "SHOP: Buy/sell parts  [c7]ⓁⓇ[c9]: Sort[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by slot",
   "box": "hanger"
  },
  {
   "id": "hanger:027",
   "jp": "ＳＨＯＰ：アイテムの売買　︀[c7]ⓁⓇ[c9]：部位変更",
-  "en": "SHOP: Trade items  [c7]ⓁⓇ[c9]: Slot",
+  "en": "SHOP: Buy/sell items  [c7]ⓁⓇ[c9]: Slot",
   "box": "hanger"
  },
  {
@@ -236,19 +236,19 @@
  {
   "id": "hanger:039",
   "jp": "装備中の属性：耐炎熱属性[n]炎熱攻撃に有効な装甲。",
-  "en": "Current resistance: Fire[n]Armor effective against fire attacks.",
+  "en": "Equipped: Fire-Resistant[n]Armor effective against fire attacks.",
   "box": "hanger"
  },
  {
   "id": "hanger:040",
   "jp": "装備中の属性：耐衝撃属性[n]衝撃攻撃に有効な装甲。",
-  "en": "Current resistance: Impact[n]Armor effective against impact attacks.",
+  "en": "Equipped: Impact-Resistant[n]Armor effective against impact attacks.",
   "box": "hanger"
  },
  {
   "id": "hanger:041",
   "jp": "装備中の属性：耐貫通属性[n]貫通攻撃に有効な装甲。",
-  "en": "Current resistance: Piercing[n]Armor effective against piercing attacks.",
+  "en": "Equipped: Pierce-Resistant[n]Armor effective against piercing attacks.",
   "box": "hanger"
  },
  {
@@ -330,13 +330,13 @@
  {
   "id": "hanger:054",
   "jp": "[v6]を[n]トレードします。[n]交換する相手を選択してください。",
-  "en": "Choose who to trade with.[n]Item: [v6]",
+  "en": "Trade this item with whom?[n][v6]",
   "box": "hanger"
  },
  {
   "id": "hanger:055",
   "jp": "[v6]を[n]トレードします。[n]交換するアイテムを選択してください。",
-  "en": "Choose an item to trade for.[n]Item: [v6]",
+  "en": "Trade this item for which one?[n][v6]",
   "box": "hanger"
  },
  {
@@ -444,13 +444,13 @@
  {
   "id": "hanger:073",
   "jp": "外したパーツが所持数を[n]オーバーしてしまいます。[n]所持数を確認してください。",
-  "en": "You cannot hold any more of the parts you removed. Check how many you own.",
+  "en": "Removing these parts would put you over the limit. Check how many you own.",
   "box": "hanger"
  },
  {
   "id": "hanger:074",
   "jp": "外したアイテムが所持数を[n]オーバーしてしまいます。[n]所持数を確認してください。",
-  "en": "You cannot hold any more of the items you removed. Check how many you own.",
+  "en": "Removing these items would put you over the limit. Check how many you own.",
   "box": "hanger"
  },
  {
@@ -481,7 +481,7 @@
  {
   "id": "hanger:079",
   "jp": "[v15]で表示しています。",
-  "en": "Sort order: [v15]",
+  "en": "[v15] (sort order)",
   "box": "hanger"
  },
  {

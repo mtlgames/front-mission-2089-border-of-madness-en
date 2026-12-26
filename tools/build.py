@@ -11,6 +11,7 @@ import functools
 import json
 import re
 import struct
+import unicodedata
 from pathlib import Path
 
 import ndspy.rom
@@ -140,6 +141,50 @@ def default_name(rom, name="Storm"):
     rom.files[fid] = bytes(data)
 
 
+PILOTS, PILOT_SIZE, PILOT_COUNT = 0x9B9D4, 0x2C, 969  # overlay 3: u32 caption, .., u16 at 8 = CAPTION_MSG + name message
+CAPTION_MSG = 834
+CAPTIONS = 0xB92D8, 0xB9658  # the caption strings ("Storm@"), pointed at by the pilot records only
+
+
+def latin_name(e):
+    """A `name` entry as the game draws it. In the Latin list a plain ｌ is a capital I; a real l has a selector."""
+    jp = re.sub("[\ufe00-\ufe0f]", "", re.sub("ｌ(?!\ufe00)", "I", e["jp"]))
+    return unicodedata.normalize("NFKC", e["en"] or jp)
+
+
+def letters(name):
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def captions(rom):
+    """[(the "Pilot: ..." caption, its name message)] per pilot record."""
+    ov = rom.loadArm9Overlays([3])[3]
+    data, out = rom.files[ov.fileID], []
+    for at in range(PILOTS, PILOTS + PILOT_SIZE * PILOT_COUNT, PILOT_SIZE):
+        text = struct.unpack_from("<I", data, at)[0] - ov.ramAddress
+        assert CAPTIONS[0] <= text < CAPTIONS[1]
+        out.append((data[text:data.index(b"@", text)].decode("ascii"), struct.unpack_from("<H", data, at + 8)[0] - CAPTION_MSG))
+    return out
+
+
+def pilot_captions(rom):
+    """The tile-font caption under a portrait is a third copy of the names: where its letters differ from the name drawn
+    above it, take that name (an all-capitals one in the captions' own mixed case)."""
+    ov = rom.loadArm9Overlays([3])[3]
+    data, names = bytearray(rom.files[ov.fileID]), {e["id"]: e for e in script() if e["box"] == "name"}
+    block, places = b"", {}
+    for i, (old, n) in enumerate(captions(rom)):
+        new = latin_name(names[f"name:{n:03d}"])
+        text = old if letters(new) == letters(old) else new.title() if new.isupper() else new
+        if text not in places:
+            places[text] = ov.ramAddress + CAPTIONS[0] + len(block)
+            block += text.encode("ascii") + b"@\0"
+        struct.pack_into("<I", data, PILOTS + i * PILOT_SIZE, places[text])
+    assert len(block) <= CAPTIONS[1] - CAPTIONS[0], "pilot captions outgrew their place"
+    data[CAPTIONS[0]:CAPTIONS[1]] = block.ljust(CAPTIONS[1] - CAPTIONS[0], b"\0")
+    rom.files[ov.fileID] = bytes(data)
+
+
 def markers(rom, entries):
     font, glyphs, limits = msg.Font(msg.font_en(rom.getFileByName(FONT))), msg.table(), boxes()
     advance = {c: font.text_width(msg.encode_en(c, glyphs, font)) + 1 for c in set(FILLER + "#0123456789")}
@@ -173,6 +218,7 @@ def main():
         import gfx  # it imports this module
         gfx.apply(rom)
         default_name(rom)
+        pilot_captions(rom)
     out = (a.out or (MARKER_OUT if a.marker else OUT)).resolve()
     if a.text and out == OUT:
         ap.error("--text needs --out (or --marker): test text never goes into the release build")

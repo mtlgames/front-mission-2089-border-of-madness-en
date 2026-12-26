@@ -47,3 +47,8 @@ apply them all in one `batches.py fix`, then `tools/review.py story` once.
 - [ ] tactics_55:026 - The Sweeper Leader hesitates before reporting defeat - The consecutive ellipses read like duplicated punctuation in English.
 - [ ] station_58:030 - Abduction and murder disguised as suicide - On the non-Rachel route, only Falcon's death has been reported. The plural "killed them" extends the staged suicide claim to the missing base staff.
 - [ ] tactics_59:015 - We're already doing that, sir! - Marine B's strained insistence and deference are muted, weakening the shift to outright panic at :017.
+- [ ] tests/test_gfx.py - only the headers have a check on which pixels a redraw changed. Add a before/after check of every clear rectangle (the skill's `rectcover.py`, or asserts) for each picture of `tools/gfx.py`, exceptions noted.
+- [ ] Pilot caption "Joe the Apache": the panel under the portrait holds about 12 letters, so its end is clipped (the original clips "Joe the Apach" too). Shorten the caption alone, or leave it.
+- [ ] hanger:054 - Choose a trading partner - stiff prompt; try "Who will you trade with?[n][v6]".
+- [ ] hanger:055 - Choose the item to get in exchange - stiff prompt; try "What will you take for this?[n][v6]".
+- [ ] tactics_06:003 - Turn limit in the defeat condition - "turns run out" is awkward; try "[v0]'s unit is shot down or you run out of turns." (chapter 07 needs its story pass again).

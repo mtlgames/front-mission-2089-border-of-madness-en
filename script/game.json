@@ -297,19 +297,19 @@
  {
   "id": "game:069",
   "jp": "[v1][n]友好度[x48][v2][n]達成度[x48][v3]",
-  "en": "[v1][n]Trust[x48][v2][n]Success[x48][v3]",
+  "en": "[v1][n]Trust[x48][v2][n]Progress[x48][v3]",
   "box": "game"
  },
  {
   "id": "game:070",
   "jp": "Ａボタンを押すか、[n]タッチスクリーンをタッチすると、[n]次の画面に移行します。",
-  "en": "Press A or touch the Touch Screen to go to the next screen.",
+  "en": "Press A or tap the Touch Screen to go to the next screen.",
   "box": "game"
  },
  {
   "id": "game:071",
   "jp": "Ａボタンを押すか、[n]タッチスクリーンをタッチすると、[n]この画面を終了します。",
-  "en": "Press A or touch the Touch Screen to close this screen.",
+  "en": "Press A or tap the Touch Screen to close this screen.",
   "box": "game"
  }
 ]

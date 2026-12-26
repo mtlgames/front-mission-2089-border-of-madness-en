@@ -268,13 +268,13 @@
  {
   "id": "parts_help_shoulder:040",
   "jp": "マジックボックスランチャー：肩武器／遠[n]攻　３×２２　　　的　７８　　　射程　４-６　　　弾　２",
-  "en": "MAGIC BOX: Shoulder/Long[n]Attack 3x22  Hit 78[n]Range 4-6  Ammo 2",
+  "en": "MAGIC BOX Launcher: Shoulder/Long[n]Attack 3x22  Hit 78[n]Range 4-6  Ammo 2",
   "box": "parts_help_shoulder"
  },
  {
   "id": "parts_help_shoulder:041",
   "jp": "マジックボックスランチャー：肩武器／遠[n]攻　３×２２　　　的　７８　　　射程　４-６　　　弾　２",
-  "en": "MAGIC BOX: Shoulder/Long[n]Attack 3x22  Hit 78[n]Range 4-6  Ammo 2",
+  "en": "MAGIC BOX Launcher: Shoulder/Long[n]Attack 3x22  Hit 78[n]Range 4-6  Ammo 2",
   "box": "parts_help_shoulder",
   "dup": "parts_help_shoulder:040"
  },
@@ -320,13 +320,13 @@
  {
   "id": "parts_help_shoulder:048",
   "jp": "ブラックパンサーランチャー：肩武器／遠[n]攻　３×３３　　　的　８０　　　射程　３-６　　　弾　３",
-  "en": "BLACK PANTHER: Shoulder/Long[n]Attack 3x33  Hit 80[n]Range 3-6  Ammo 3",
+  "en": "BLACK PANTHER Launcher[n]Shoulder/Long  Attack 3x33  Hit 80[n]Range 3-6  Ammo 3",
   "box": "parts_help_shoulder"
  },
  {
   "id": "parts_help_shoulder:049",
   "jp": "ブラックパンサーランチャー：肩武器／遠[n]攻　３×３３　　　的　８０　　　射程　３-６　　　弾　３",
-  "en": "BLACK PANTHER: Shoulder/Long[n]Attack 3x33  Hit 80[n]Range 3-6  Ammo 3",
+  "en": "BLACK PANTHER Launcher[n]Shoulder/Long  Attack 3x33  Hit 80[n]Range 3-6  Ammo 3",
   "box": "parts_help_shoulder",
   "dup": "parts_help_shoulder:048"
  },
@@ -455,7 +455,7 @@
  {
   "id": "parts_help_shoulder:069",
   "jp": "３０１ＴYＰＥ-XＮ内蔵MS：遠[n]攻　３×２０　　　的　８５　　　射程　３-６　　　弾　５",
-  "en": "TYPE301XN Missile: Long[n]Attack 3x20  Hit 85[n]Range 3-6  Ammo 5",
+  "en": "TYPE301XN Built-in Missile: Long[n]Attack 3x20  Hit 85[n]Range 3-6  Ammo 5",
   "box": "parts_help_shoulder"
  },
  {
@@ -728,13 +728,13 @@
  {
   "id": "parts_help_shoulder:110",
   "jp": "マジックボックスランチャー＋１：肩武器／遠[n]攻　３×２３　　　的　７８　　　射程　４-６　　　弾　２",
-  "en": "MAGIC BOX +1: Shoulder/Long[n]Attack 3x23  Hit 78[n]Range 4-6  Ammo 2",
+  "en": "MAGIC BOX Launcher +1: Shoulder/Long[n]Attack 3x23  Hit 78[n]Range 4-6  Ammo 2",
   "box": "parts_help_shoulder"
  },
  {
   "id": "parts_help_shoulder:111",
   "jp": "マジックボックスランチャー＋１：肩武器／遠[n]攻　３×２３　　　的　７８　　　射程　４-６　　　弾　２",
-  "en": "MAGIC BOX +1: Shoulder/Long[n]Attack 3x23  Hit 78[n]Range 4-6  Ammo 2",
+  "en": "MAGIC BOX Launcher +1: Shoulder/Long[n]Attack 3x23  Hit 78[n]Range 4-6  Ammo 2",
   "box": "parts_help_shoulder",
   "dup": "parts_help_shoulder:110"
  },
@@ -781,13 +781,13 @@
  {
   "id": "parts_help_shoulder:118",
   "jp": "ブラックパンサーランチャー＋１：肩武器／遠[n]攻　３×３４　　　的　８０　　　射程　３-６　　　弾　３",
-  "en": "BLACK PANTHER +1: Shoulder/Long[n]Attack 3x34  Hit 80[n]Range 3-6  Ammo 3",
+  "en": "BLACK PANTHER Launcher +1[n]Shoulder/Long  Attack 3x34  Hit 80[n]Range 3-6  Ammo 3",
   "box": "parts_help_shoulder"
  },
  {
   "id": "parts_help_shoulder:119",
   "jp": "ブラックパンサーランチャー＋１：肩武器／遠[n]攻　３×３４　　　的　８０　　　射程　３-６　　　弾　３",
-  "en": "BLACK PANTHER +1: Shoulder/Long[n]Attack 3x34  Hit 80[n]Range 3-6  Ammo 3",
+  "en": "BLACK PANTHER Launcher +1[n]Shoulder/Long  Attack 3x34  Hit 80[n]Range 3-6  Ammo 3",
   "box": "parts_help_shoulder",
   "dup": "parts_help_shoulder:118"
  },
@@ -916,7 +916,7 @@
  {
   "id": "parts_help_shoulder:139",
   "jp": "３０１ＴYＰＥ-XＮ内蔵MS＋１：遠[n]攻　３×２１　　　的　８５　　　射程　３-６　　　弾　５",
-  "en": "TYPE301XN Missile +1: Long[n]Attack 3x21  Hit 85[n]Range 3-6  Ammo 5",
+  "en": "TYPE301XN Built-in Missile +1: Long[n]Attack 3x21  Hit 85[n]Range 3-6  Ammo 5",
   "box": "parts_help_shoulder"
  },
  {
@@ -1189,13 +1189,13 @@
  {
   "id": "parts_help_shoulder:180",
   "jp": "マジックボックスランチャー＋２：肩武器／遠[n]攻　３×２４　　　的　７８　　　射程　４-６　　　弾　２",
-  "en": "MAGIC BOX +2: Shoulder/Long[n]Attack 3x24  Hit 78[n]Range 4-6  Ammo 2",
+  "en": "MAGIC BOX Launcher +2: Shoulder/Long[n]Attack 3x24  Hit 78[n]Range 4-6  Ammo 2",
   "box": "parts_help_shoulder"
  },
  {
   "id": "parts_help_shoulder:181",
   "jp": "マジックボックスランチャー＋２：肩武器／遠[n]攻　３×２４　　　的　７８　　　射程　４-６　　　弾　２",
-  "en": "MAGIC BOX +2: Shoulder/Long[n]Attack 3x24  Hit 78[n]Range 4-6  Ammo 2",
+  "en": "MAGIC BOX Launcher +2: Shoulder/Long[n]Attack 3x24  Hit 78[n]Range 4-6  Ammo 2",
   "box": "parts_help_shoulder",
   "dup": "parts_help_shoulder:180"
  },
@@ -1242,13 +1242,13 @@
  {
   "id": "parts_help_shoulder:188",
   "jp": "ブラックパンサーランチャー＋２：肩武器／遠[n]攻　３×３５　　　的　８０　　　射程　３-６　　　弾　３",
-  "en": "BLACK PANTHER +2: Shoulder/Long[n]Attack 3x35  Hit 80[n]Range 3-6  Ammo 3",
+  "en": "BLACK PANTHER Launcher +2[n]Shoulder/Long  Attack 3x35  Hit 80[n]Range 3-6  Ammo 3",
   "box": "parts_help_shoulder"
  },
  {
   "id": "parts_help_shoulder:189",
   "jp": "ブラックパンサーランチャー＋２：肩武器／遠[n]攻　３×３５　　　的　８０　　　射程　３-６　　　弾　３",
-  "en": "BLACK PANTHER +2: Shoulder/Long[n]Attack 3x35  Hit 80[n]Range 3-6  Ammo 3",
+  "en": "BLACK PANTHER Launcher +2[n]Shoulder/Long  Attack 3x35  Hit 80[n]Range 3-6  Ammo 3",
   "box": "parts_help_shoulder",
   "dup": "parts_help_shoulder:188"
  },
@@ -1382,7 +1382,7 @@
  {
   "id": "parts_help_shoulder:209",
   "jp": "３０１ＴYＰＥ-XＮ内蔵MS＋２：遠[n]攻　３×２２　　　的　８５　　　射程　３-６　　　弾　５",
-  "en": "TYPE301XN Missile +2: Long[n]Attack 3x22  Hit 85[n]Range 3-6  Ammo 5",
+  "en": "TYPE301XN Built-in Missile +2: Long[n]Attack 3x22  Hit 85[n]Range 3-6  Ammo 5",
   "box": "parts_help_shoulder"
  }
 ]

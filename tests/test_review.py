@@ -36,6 +36,27 @@ def test_chapters_write_repeated_lines_out(tmp_path):
     assert repeats and all(lines[n + 1].strip() for n in repeats)
 
 
+def test_names_stay_at_the_row_start():
+    e = {"id": "city_common:047", "box": "city_common", "jp": "[v1]の対戦相手です。[n]オッズ[v2]"}
+    assert batches.moved_names(e, "Your opponent is [v1].[n]Odds: [v2]")
+    assert not batches.moved_names(e, "[v1] faces this opponent.[n]Odds: [v2]")
+    assert not batches.moved_names({**e, "box": "station"}, "Your opponent is [v1].[n]Odds: [v2]")
+
+
+def test_unreviewed_lists_what_no_reviewer_read(tmp_path, monkeypatch):
+    monkeypatch.setattr(batches, "ROOT", tmp_path)
+    folder = tmp_path / "work/review"
+    row = {"box": "parts_help_arm", "jp": "ガルボ：腕／格[n]防　16　HP　25", "en": "GALVO: Fight[n]Defense 16  HP 25"}
+    entries = {"a:1": row, "a:2": {**row, "dup": "a:1"}, "a:3": {**row, "dup": "a:1", "en": "Other"},
+               "a:4": {**row, "en": "GALVO: Fight[n]Defense 61  HP 25"}}
+    batches.parts_pairs({"a:1": row, "a:4": entries["a:4"]}, folder / "ui_01.txt")
+    said = (folder / "ui_01.txt").read_text(encoding="utf-8")
+    assert "x2 |" in said and ">> a:4 |" in said.split("## Numbers differ")[1]
+    assert list(batches.unreviewed(entries)) == ["a:1", "a:2", "a:3", "a:4"]  # a pairs file without a report counts for nothing
+    (folder / "ui_01.md").write_text("Approved", encoding="utf-8")
+    assert list(batches.unreviewed(entries)) == ["a:3"]
+
+
 def test_paired_names_agree():
     entries = batches.index()
     assert batches.name_pairs(entries) == []

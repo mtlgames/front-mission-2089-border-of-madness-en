@@ -16,3 +16,6 @@ One line each: the reference file it belongs in, then the fact.
 - `references/platform-nds.md`: `arm9.bin` is stored compressed; disassemble it from a RAM dump. The overlays here are plain.
 - `scripts/emu.py`: a `timeout` around it can expire while it waits for one of the machine's emulator slots: rc 124 is then inconclusive, not a hang.
 - `scripts/emu.py`: `--route-str` has no `N*(...)` repeat (this repo's `regen.py` expands it).
+- `references/pipeline.md` §Checks: in some boxes a variable drawn off the row start vanishes (or eats the text after it), although the same code works in other boxes. Test one moved name per box, then lint: a name that starts a row in the Japanese starts one in the English.
+- `references/translation.md` §Review: lines written straight into the script (UI fix files, rule-made part descriptions) are in no batch, so a "reviewed every batch" claim misses them. Check coverage against the script, not the batch files.
+- `references/pipeline.md` §Recon: a name can live in a third list (ASCII captions in an overlay, ending in `@`); search every spelling of one name over all overlays before calling the lists paired.

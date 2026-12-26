@@ -34,6 +34,12 @@
 | E807 n | `[dxN]` | move x by signed n |
 | E8F5-E8F9 | `[c5]`-`[c9]` | text colour: black, red, yellow, blue, white (default) |
 
+A name variable that starts a row in the Japanese must start one in the English, outside typed dialogue - verified in
+game with test builds: in `city_common:048` (Colosseum) `[v1]` draws nothing anywhere but at the start of a row, any row;
+in `city_common:024` (Quarters) a mid-row `[v1]` drew, but the full stop after it didn't. Not every screen does it
+(`city_common:022` and the paints in `hanger:047`, `hanger:049` draw whole mid-row); cause not traced. `batches.py check`
+enforces the rule.
+
 E802, E803, E808 and E8FA-E8FE exist in the interpreter; the script doesn't use them. `tools/msg.py` holds the tokens.
 
 ## Drawing and boxes - verified: disassembly plus draw logs (`tools/debug/drawlog.lua`, `textlog.lua`, `textmap.py`)
@@ -71,6 +77,10 @@ E802, E803, E808 and E8FA-E8FE exist in the interpreter; the script doesn't use 
 - arm9 and the 46 overlays (none compressed): no Shift-JIS or glyph-coded runs found. u16 glyph-index strings were
   not searched. On the marker screens toured in phase 5 the only Japanese left was graphics, names stored in the
   save and kept part names.
+- Pilot captions ("Pilot: Storm" under a portrait, tile font): a third copy of the names, ASCII ending in `@`, at file
+  offset `0xB92D8`-`0xB9658` of ov3. 969 pilot records of `0x2C` bytes at `0x9B9D4` point at them (nothing else does);
+  the u16 at +8 is the name's message, 834 = `name:000`. `build.pilot_captions` respells the 21 that differ from the name.
+- Other `@` strings (stat labels, unit names such as "WOLF HEAD") are English in the original and left alone.
 
 ## Containers and space
 

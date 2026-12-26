@@ -176,7 +176,7 @@
  {
   "id": "GeInfo:029",
   "jp": "[c5]橋「昼」[n][y16][c9]地形効果が高い地形。",
-  "en": "[c5]Bridge (Day)[n][y16][c9]Terrain with a high terrain effect.",
+  "en": "[c5]Bridge (Day)[n][y16][c9]High terrain effect.",
   "box": "GeInfo"
  },
  {
@@ -218,13 +218,13 @@
  {
   "id": "GeInfo:036",
   "jp": "[c5]空挺基地、前線基地「昼」[n][y16][c9]移動しやすく、地形効果も高い地形。",
-  "en": "[c5]Airbase/Front (Day)[n][y16][c9]Easy to move through, with a high terrain effect.",
+  "en": "[c5]Airbase/Forward Base (Day)[n][y16][c9]Easy to move through, with a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:037",
   "jp": "[c5]空挺基地、前線基地「夜」[n][y16][c9]移動しやすい上、夜のため[n]地形効果が高くなっている地形。",
-  "en": "[c5]Airbase/Front (Night)[n][y16][c9]Easy to move through, and night gives it a high terrain effect.",
+  "en": "[c5]Airbase/Forward Base (Night)[n][y16][c9]Easy to move through, and night gives it a high terrain effect.",
   "box": "GeInfo"
  },
  {
@@ -242,13 +242,13 @@
  {
   "id": "GeInfo:040",
   "jp": "[c5]山岳、前線（道）「昼」[n][y16][c9]舗装されていないため、[n]タイヤタイプによる移動が困難。",
-  "en": "[c5]Mountain Road (Day)[n][y16][c9]Unpaved ground: hard going for wheeled legs.",
+  "en": "[c5]Mountain/Front Road (Day)[n][y16][c9]Unpaved ground: hard going for wheeled legs.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:041",
   "jp": "[c5]山岳、前線（道）「夜」[n][y16][c9]舗装されていないため、[n]タイヤタイプによる移動が困難。",
-  "en": "[c5]Mountain Road (Night)[n][y16][c9]Unpaved ground: hard going for wheeled legs.",
+  "en": "[c5]Mountain/Front Road (Night)[n][y16][c9]Unpaved ground: hard going for wheeled legs.",
   "box": "GeInfo"
  },
  {
