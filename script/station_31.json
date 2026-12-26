@@ -2,315 +2,315 @@
  {
   "id": "station_31:000",
   "jp": "レイン：[n]あら、レイチェルさん。",
-  "en": "",
+  "en": "Oh, Rachel-san.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_31:001",
   "jp": "レイチェル：[n]みんなここに居ると聞いたわ。[n]えぇと、レインさんだったわね。",
-  "en": "",
+  "en": "I heard I'd find everyone here. Um, you're Rain-san, right?",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:002",
   "jp": "レイン：[n]はい。[n]ここが基地の息抜きの場所なんです。[n]今もみんなくつろいでますよ。",
-  "en": "",
+  "en": "Yes. This is where everyone at the base comes to unwind. They're all taking it easy right now, too.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_31:003",
   "jp": "グレイ：[n]あれ？レイチェル…さん、[n]こんな所でどうかしました？",
-  "en": "",
+  "en": "Huh? Rachel...-san. What brings you to a place like this?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_31:004",
   "jp": "レイチェル：[n]レイチェルで良いわ。[n]みんなに先日のお礼がしたかったので。",
-  "en": "",
+  "en": "Just Rachel is fine. I wanted to thank you all for the other day.",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:005",
   "jp": "チャンプ：[n]民間の人がここに来るのも珍しいな。",
-  "en": "",
+  "en": "We don't get a lotta civilians in here.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_31:006",
   "jp": "オッドアイ：[n]そういえばそうですね。",
-  "en": "",
+  "en": "Now that you mention it, we sure don't.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_31:007",
   "jp": "レイチェル：[n]え？　︀チャンプって…[n]あのスタン！？",
-  "en": "",
+  "en": "Huh? Wait, Champ... You're THE Stan!?",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:008",
   "jp": "チャンプ：[n]はははっ、[n]昔はそんな名前で知られていたな。",
-  "en": "",
+  "en": "Hahaha! Yeah, that's the name folks used to know me by.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_31:009",
   "jp": "グレイ：[n]おどろいた？[n]本人さ。",
-  "en": "",
+  "en": "Surprised? He's the real thing.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_31:010",
   "jp": "レイチェル：[n]すごい…[n]伝説の格闘家にこんなところで[n]会えるなんて…。",
-  "en": "",
+  "en": "Wow... I can't believe I'm meeting a legendary fighter in a place like this...",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:011",
   "jp": "オッドアイ：[n]へぇ。[n]ホントにチャンプって有名人なんですね。[n]私はただの変な酔っ払いの脳筋男だと[n]思ってましたよ。",
-  "en": "",
+  "en": "Whoa. So Champ really IS famous, huh? I always figured he was just some weird, drunken meathead.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_31:012",
   "jp": "レイチェル：[n]変な…脳筋男…。",
-  "en": "",
+  "en": "A weird... meathead...",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:013",
   "jp": "レイン：[n]すみません、レイチェルさん、[n]彼女のコメントは気にしないで[n]ください…。",
-  "en": "",
+  "en": "I'm sorry, Rachel-san. Please pay no attention to her comments...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_31:014",
   "jp": "オッドアイ：[n]あーまたレインさん、ひどい事を…。",
-  "en": "",
+  "en": "Aww, there goes Rain-san being mean again...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_31:015",
   "jp": "チャンプ：[n]お前の方がひどいと思うぞ…。",
-  "en": "",
+  "en": "Pretty sure you're the mean one here...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_31:016",
   "jp": "レイチェル：[n]隊長ですね、先日は[n]ありがとうございました。",
-  "en": "",
+  "en": "You're the captain, aren't you? Thank you so much for the other day.",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:017",
   "jp": "[v0]：[n]任務を遂行したまでだ。[n]礼は司令官に言ってくれ。",
-  "en": "",
+  "en": "We merely carried out our mission. Give your thanks to the commander.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_31:018",
   "jp": "レイチェル：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:019",
   "jp": "レイン：[n]すみません、レイチェルさん、[n]隊長のコメントも気にしないで[n]ください…。[n]そっけない所もありますが、悪気が[n]あるわけではありませんので…。",
-  "en": "",
+  "en": "I'm sorry, Rachel-san. Please pay no attention to the captain's comments, either... He can be a little curt, but he doesn't mean anything by it...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_31:020",
   "jp": "レイチェル：[n]わかったわ…。",
-  "en": "",
+  "en": "I see...",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:021",
   "jp": "[v0]：[n]ところで、他のスタッフ達は無事か？",
-  "en": "",
+  "en": "By the way, is the rest of your crew safe?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_31:022",
   "jp": "レイチェル：[n]軽傷だったスタッフは先ほど[n]ハフマンから離れたわ。[n]―番重傷だったジョンストンは医療施設で[n]集中治療をしています。[n]明日にも帰国するでしょうね。[n]（あれ？隊長のタトゥのデザインって…[n]どこかで…。）",
-  "en": "",
+  "en": "The ones with minor injuries left Huffman a little while ago. Johnston was hurt the worst, so he's in intensive care at a medical facility. He should be flying home as early as tomorrow. (Huh? The design of the captain's tattoo... Where have I seen that...?)",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:023",
   "jp": "[v0]：[n]そうか。[n]それは何よりだ。",
-  "en": "",
+  "en": "I see. I am glad to hear it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_31:024",
   "jp": "グレイ：[n]レイチェルさんはしばらくここで？",
-  "en": "",
+  "en": "Will you be staying here for a while, Rachel-san?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_31:025",
   "jp": "レイチェル：[n]あ、そうね。[n]仕事を終わらせないと国には[n]帰れないでしょうね。[n]たとえ私―人でもやるしかないわ。",
-  "en": "",
+  "en": "Oh, yeah. I can't really go home until the job's done. I've got to do it, even if I'm on my own.",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:026",
   "jp": "グレイ：[n]ほう、仕事熱心な事で。",
-  "en": "",
+  "en": "Huh. That's what I call dedication.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_31:027",
   "jp": "レイチェル：[n]そういう道を選んじゃったし、[n]仕方ないわね。[n]それにしても、ここに居る傭兵の人達って、[n]みんな良い人ばかりね。[n]あとで個人インタビューとか司令に[n]申請してみようかなぁ。",
-  "en": "",
+  "en": "Well, it's the path I picked, so what can you do? You know, though, the mercenaries here are all such nice people. Maybe I'll ask the commander later if I can do some one-on-one interviews.",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:028",
   "jp": "チャンプ：[n]俺なら今からでもいいぜ？[n]何なら呑みながらでもどうだ？",
-  "en": "",
+  "en": "I'm free right now, y'know? How about we do it over a few drinks?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_31:029",
   "jp": "レイチェル：[n]へぇ、さっすがチャンプ。[n]あなたはインタビュー慣れしてる[n]でしょうね。",
-  "en": "",
+  "en": "Ooh, that's Champ for you. I bet you're an old hand at interviews.",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:030",
   "jp": "[v0]：[n]…傭兵個人の話は記事にしない方が良い。[n]恐らく司令に申請しても通らないと思うが。",
-  "en": "",
+  "en": "...It is best not to write about individual mercenaries. Even if you ask the commander, I doubt he will approve it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_31:031",
   "jp": "レイチェル：[n]あら…。[n]なぜかしら…。",
-  "en": "",
+  "en": "Oh... Why is that, I wonder...?",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:032",
   "jp": "グレイ：[n]…それは、君と同じように、[n]そういう仕事だから、かな。[n]あまり触れて欲しくない過去もあるし、[n]ここに居ることが知られると困る[n]人間もいるってことでね。[n]あ、気を悪くしたなら謝ります。",
-  "en": "",
+  "en": "...I guess it's because, same as with you, it comes with the job. We've got pasts we'd rather not have touched, and some people here would be in trouble if word got out where they are. Ah, I'm sorry if I've offended you.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_31:033",
   "jp": "レイチェル：[n]そういうことね。[n]こちらこそごめんなさい。[n]これも職業病かな…。[n]つい好奇心で先走っちゃうのよね…。[n]（ねぇ、レインさん？）",
-  "en": "",
+  "en": "So that's how it is. No, I'm the one who should apologize. Call it an occupational hazard... My curiosity just runs away with me... (Hey, Rain-san?)",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:034",
   "jp": "レイン：[n]（は、はい？）",
-  "en": "",
+  "en": "(Y-Yes?)",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_31:035",
   "jp": "レイチェル：[n]（クールな隊長さんのフォローも[n]大変そうね）",
-  "en": "",
+  "en": "(It must be hard work, smoothing things over for that cool captain of yours.)",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:036",
   "jp": "レイン：[n]（あ、いえ…。[n]ああ見えても優しい人ですから）",
-  "en": "",
+  "en": "(Oh, no... He may not look it, but he's a kind person.)",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_31:037",
   "jp": "レイチェル：[n]（へぇ、そうは見えないけど…[n]恋は盲目ってヤツかしら？）",
-  "en": "",
+  "en": "(Really? He sure doesn't look it to me... Is this what they call \"love is blind\"?)",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:038",
   "jp": "レイン：[n]（な、何を言ってるんですか！[n]そ、そ、そんなんじゃ、ありませんよ！！）",
-  "en": "",
+  "en": "(Wh-What are you saying!? I-I-It's nothing like that!!)",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_31:039",
   "jp": "レイチェル：[n]（ふふふ、顔赤いわよ？）[n]さて、それでは宿舎に戻ります。[n]おやすみなさい！",
-  "en": "",
+  "en": "(Hehehe, your face is red, you know?) Well then, I'm heading back to my quarters. Good night!",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:040",
   "jp": "レイン：[n]ふぅ、もう…。",
-  "en": "",
+  "en": "Phew... Honestly...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_31:041",
   "jp": "[v0]：[n]レインどうかしたのか？",
-  "en": "",
+  "en": "Is something wrong, Rain?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_31:042",
   "jp": "レイン：[n]い、いえ、な、なんでもありません。[n]失礼します。",
-  "en": "",
+  "en": "N-No, i-it's nothing. Please excuse me.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_31:043",
   "jp": "オッドアイ：[n]レイチェルさんに何か[n]言われたみたいですね。",
-  "en": "",
+  "en": "Looks like Rachel-san told her something juicy.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_31:044",
   "jp": "レイン：[n]い、いえ、な、なんでもありません。[n]失礼します。",
-  "en": "",
+  "en": "N-No, i-it's nothing. Please excuse me.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_31:042"
@@ -318,7 +318,7 @@
  {
   "id": "station_31:045",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -326,14 +326,14 @@
  {
   "id": "station_31:046",
   "jp": "チャンプ：[n]隊長、インタビューくらい別に[n]良いと思うぞ？",
-  "en": "",
+  "en": "Captain, what's the harm in a little interview?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_31:047",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -341,14 +341,14 @@
  {
   "id": "station_31:048",
   "jp": "オッドアイ：[n]レインさんレイチェルさんに何を[n]言われてたんですかね？",
-  "en": "",
+  "en": "I wonder what Rachel-san was saying to Rain-san?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_31:049",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -356,14 +356,14 @@
  {
   "id": "station_31:050",
   "jp": "グレイ：[n]やはり民間人と傭兵では、壁があります。[n]仕方がないことですが…。",
-  "en": "",
+  "en": "I guess there really is a wall between civilians and mercenaries. Not much we can do about it, but still...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_31:051",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -371,84 +371,84 @@
  {
   "id": "station_31:052",
   "jp": "レイチェル：[n][v0]隊長、さっきはゴメンなさい。[n]傭兵の事、結構勉強していたつもり[n]だったのに、伝説のチャンプを見て[n]舞い上がっちゃったのかな…。",
-  "en": "",
+  "en": "Captain [v0], I'm sorry about earlier. I thought I'd really done my homework on mercenaries, but I guess I got carried away when I saw the legendary Champ...",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:053",
   "jp": "レイチェル：[n]依頼した事、よろしくお願いします。",
-  "en": "",
+  "en": "I'm counting on you for that job I requested.",
   "box": "station",
   "speaker": "レイチェル"
  },
  {
   "id": "station_31:054",
   "jp": "汗かきのスレッシュ：[n]今度、この島のU.S.N.軍が[n]増強されるらしいんだ。[n]これは、絶対、戦争が始まる前兆さ。[n]お前らも格納庫の新製品で、[n]WAPを強化しといたほうがいいぞ！",
-  "en": "",
+  "en": "They say the U.S.N. forces on this island are getting reinforced soon. That's a sign, I'm telling you, a sure sign war's about to break out. You guys better beef up your WAPs with the new stuff in the hangar, too!",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_31:055",
   "jp": "太り気味のマット：[n]スレッシュ、そんな当てにならない情報[n]信じるなよ。[n]あれ？　︀知らない顔がいるな。[n]挨拶してみようか。",
-  "en": "",
+  "en": "Thresh, don't go believing every half-baked rumor you hear. Huh? There's a face I don't know. Maybe I'll go say hello.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_31:056",
   "jp": "陰気なガブリエル：[n]…あれ？…あの人…見たことある…",
-  "en": "",
+  "en": "...Huh...? ...That woman... I've seen her before...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_31:057",
   "jp": "ファルコン：[n]今回はジャーナリストの取材協力が[n]任務だ。",
-  "en": "",
+  "en": "Your mission this time is to assist a journalist with her coverage.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_31:058",
   "jp": "[v0]：[n]取材協力？[n]傭兵はツアーコンダクターにでも[n]なったと言うのか。",
-  "en": "",
+  "en": "Assist with coverage? Are you telling me that mercenaries have become tour conductors?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_31:059",
   "jp": "ファルコン：[n]そういうな。[n]軍の上層部を通しての依頼だ。[n]依頼主は先日我々が救った[n]レイチェル･パーキンスだ。[n]彼女の希望で、我が軍統治区の案内を[n]して欲しいとのことだ。",
-  "en": "",
+  "en": "Do not be like that. The request came down through the military's top brass. The client is Rachel Perkins, whom we rescued the other day. She has asked to be shown around our army's zone of control.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_31:060",
   "jp": "[v0]：[n]…案内か。[n]しかし、傭兵への依頼だ。[n]観光気分でいける場所ではないのだろう？",
-  "en": "",
+  "en": "...Shown around. But it is a request made to mercenaries. I take it this is not a place one can visit in a tourist's frame of mind?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_31:061",
   "jp": "ファルコン：[n]察しが良いな。[n]取材エリアは、統治区と言えども[n]武装ゲリラの活動が絶えない地域だ。[n]くれぐれも警戒を怠らずに[n]彼女を護衛してくれ。",
-  "en": "",
+  "en": "You catch on quickly. The area she wants to cover may be in our zone of control, but armed guerrillas are constantly active there. Escort her, and do not let your guard down for a moment.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_31:062",
   "jp": "[v0]：[n]了解だ。[n]スタッフの準備が整い次第出発しよう。",
-  "en": "",
+  "en": "Understood. Let us depart as soon as the staff is ready.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_31:063",
   "jp": "ファルコン：[n]取材エリアは、統治区と言えども[n]武装ゲリラの活動が絶えない地域だ。[n]くれぐれも警戒を怠らずに[n]彼女を護衛してくれ。",
-  "en": "",
+  "en": "The area she wants to cover may be in our zone of control, but armed guerrillas are constantly active there. Escort her, and do not let your guard down for a moment.",
   "box": "station",
   "speaker": "ファルコン"
  }

@@ -2,70 +2,70 @@
  {
   "id": "tactics_19:000",
   "jp": "レイン：[n]敵残存部隊の潜伏するエリアに[n]到着しました。",
-  "en": "",
+  "en": "We've arrived in the area where the enemy remnants are hiding.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_19:001",
   "jp": "オッドアイ：[n]樹木が多いですね。[n]あ、あれですか？[n]前方に敵部隊を発見しました。[n]規模は大きくないようです。",
-  "en": "",
+  "en": "Trees, trees, and more trees! Oh, is that them? Enemy force spotted up ahead. Doesn't look like a big one.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_19:002",
   "jp": "グレイ：[n]車輌交じりの小隊か。[n]まあ楽なミッションだな。",
-  "en": "",
+  "en": "A platoon with some vehicles mixed in. Well, this should be an easy mission.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_19:003",
   "jp": "チャンプ：[n]しかし、こういうときに限って[n]面倒なことが起きるものさ。",
-  "en": "",
+  "en": "Yeah, but it's always times like this when some kinda trouble comes along.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_19:004",
   "jp": "グレイ：[n]チャンプ、珍しく慎重じゃないか？",
-  "en": "",
+  "en": "You're being careful for once, aren't you, Champ?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_19:005",
   "jp": "チャンプ：[n]この周辺には山賊とか[n]出没するらしいしな！",
-  "en": "",
+  "en": "Well, I hear there's bandits and stuff prowlin' around these parts!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_19:006",
   "jp": "オッドアイ：[n]山賊って…。[n]WAP相手に何してくるんですか？",
-  "en": "",
+  "en": "Bandits...? What are bandits gonna do against a WAP?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_19:007",
   "jp": "レイン：[n]山賊では無いけれど…。[n]第三勢力による被害の噂は確かよ。",
-  "en": "",
+  "en": "They aren't bandits, but... The rumors of losses to a third party are true.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_19:008",
   "jp": "[v0]：[n]いずれにせよ、速やかに掃討作戦を行う。[n]各機油断するな。",
-  "en": "",
+  "en": "In any case, we carry out the mop-up quickly. All units, stay alert.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_19:009",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -73,7 +73,7 @@
  {
   "id": "tactics_19:010",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -87,161 +87,161 @@
  {
   "id": "tactics_19:012",
   "jp": "レイン：[n]敵部隊沈黙。掃討完了です。",
-  "en": "",
+  "en": "Enemy force silenced. Mop-up complete.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_19:013",
   "jp": "[v0]：[n]了解。[n]任務完了だ。",
-  "en": "",
+  "en": "Roger. Mission complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_19:014",
   "jp": "チャンプ：[n]グレイ、戻ったらすぐに―杯だぜ。",
-  "en": "",
+  "en": "Gray, soon as we're back, we're havin' a drink.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_19:015",
   "jp": "グレイ：[n]って、もちろんチャンプのおごりだよな？",
-  "en": "",
+  "en": "And you're buying, of course. Right, Champ?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_19:016",
   "jp": "オッドアイ：[n]え？なんですかあれ！[n]…もしかしてあれが山賊ですか？",
-  "en": "",
+  "en": "Huh? What are those!? ...Wait, are those the bandits?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_19:017",
   "jp": "[v0]：[n]まだWAP隊が残っていたのか。[n]各機、弾薬は残っているな？[n]このまま残存勢力を叩くぞ。",
-  "en": "",
+  "en": "So there was still a WAP unit left. All units, you have ammunition remaining? We will strike these remnants as well.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_19:018",
   "jp": "レイン：[n]待ってください。[n]以前戦闘した大型機と…[n]データに無い機体が2機です！",
-  "en": "",
+  "en": "Please wait. It's the large machine we fought before, and... two machines that aren't in our data!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_19:019",
   "jp": "チャンプ：[n]奴の仲間か…。[n]ちっ、グレイ、おごりは今度な！",
-  "en": "",
+  "en": "So that thing's got friends... Tch, Gray, I'm buyin' next time instead!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_19:020",
   "jp": "グレイ：[n]了解だチャンプ…。[n]しかし―体どこの部隊なんだ…。",
-  "en": "",
+  "en": "Roger that, Champ... But what unit could they possibly be from...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_19:021",
   "jp": "[v0]：[n]これが山賊の正体かもしれないな。[n]向こうは既に敵対行動を取っている。[n]各機、警戒しつつアンノウン機を[n]迎撃する。",
-  "en": "",
+  "en": "These may be your bandits. They have already taken hostile action. All units, stay on guard and intercept the unknown machines.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_19:022",
   "jp": "オッドアイ：[n]山賊退治、了解です！",
-  "en": "",
+  "en": "Bandit hunting, roger that!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_19:023",
   "jp": "キマイラ：[n]…ターゲット確認。[n]…各機、あの部隊は、[n]―般のWAPに乗っているが、[n]パイロットのレベルが高い。[n]手加減は出来ないぞ。",
-  "en": "",
+  "en": "...Target confirmed. ...All units, that squad pilots ordinary WAPs, but its pilots are highly skilled. We cannot afford to hold back.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_19:024",
   "jp": "ウィザード：[n]面白い。",
-  "en": "",
+  "en": "Interesting.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_19:025",
   "jp": "バーサーカー：[n]さすがリッチだ。[n]上手く誘き出してくれた。[n]各機、隊長機に注意しろ。[n]こちらは機体のテストも兼ねている。[n]可能な限り消耗は避けるぞ。",
-  "en": "",
+  "en": "Impressive as ever, Lich. You have lured them out nicely. All units, beware of the captain's machine. This is also a test of our own machines. Avoid attrition as far as possible.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_19:026",
   "jp": "キマイラ：[n]…了解。",
-  "en": "",
+  "en": "...Roger.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_19:027",
   "jp": "バーサーカー：[n]…リッチが気にしているだけの事は[n]あると言うことか。[n]ターゲットの捕獲は別の機会にする。[n]ここは退くぞ。",
-  "en": "",
+  "en": "...So there is good reason for Lich to take such an interest in them. We shall capture the target on another occasion. For now, we withdraw.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_19:028",
   "jp": "ウィザード：[n]こっちはまだやれるが？",
-  "en": "",
+  "en": "I can still fight, you know.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_19:029",
   "jp": "バーサーカー：[n]今回はデータさえ取れればいい。",
-  "en": "",
+  "en": "This time, it is enough to have the data.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_19:030",
   "jp": "キマイラ：[n]データに関しては問題無い。",
-  "en": "",
+  "en": "No problems with the data.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_19:031",
   "jp": "バーサーカー：[n]帰還するぞ。",
-  "en": "",
+  "en": "We are returning to base.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_19:032",
   "jp": "ウィザード：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_19:033",
   "jp": "ウィザード：[n]本機、出力低下。",
-  "en": "",
+  "en": "My machine is losing power.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_19:034",
   "jp": "バーサーカー：[n]…リッチが気にしているだけの事は[n]あると言うことか。[n]ターゲットの捕獲は別の機会にする。[n]ここは退くぞ。",
-  "en": "",
+  "en": "...So there is good reason for Lich to take such an interest in them. We shall capture the target on another occasion. For now, we withdraw.",
   "box": "tactics",
   "speaker": "バーサーカー",
   "dup": "tactics_19:027"
@@ -249,21 +249,21 @@
  {
   "id": "tactics_19:035",
   "jp": "ウィザード：[n]まだやれるが？",
-  "en": "",
+  "en": "I can still fight, you know.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_19:036",
   "jp": "キマイラ：[n]問題無い。[n]こちらのデータは十分取れた。",
-  "en": "",
+  "en": "No problems here. I have gathered enough data.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_19:037",
   "jp": "バーサーカー：[n]帰還するぞ。",
-  "en": "",
+  "en": "We are returning to base.",
   "box": "tactics",
   "speaker": "バーサーカー",
   "dup": "tactics_19:031"
@@ -271,14 +271,14 @@
  {
   "id": "tactics_19:038",
   "jp": "キマイラ：[n]…出力低下。[n]この機体もまだまだだな。　︀　︀",
-  "en": "",
+  "en": "...Losing power. This machine still has a long way to go.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_19:039",
   "jp": "バーサーカー：[n]…リッチが気にしているだけの事は[n]あると言うことか。[n]ターゲットの捕獲は別の機会にする。[n]ここは退くぞ。",
-  "en": "",
+  "en": "...So there is good reason for Lich to take such an interest in them. We shall capture the target on another occasion. For now, we withdraw.",
   "box": "tactics",
   "speaker": "バーサーカー",
   "dup": "tactics_19:027"
@@ -286,7 +286,7 @@
  {
   "id": "tactics_19:040",
   "jp": "ウィザード：[n]こっちはまだやれるが？",
-  "en": "",
+  "en": "I can still fight, you know.",
   "box": "tactics",
   "speaker": "ウィザード",
   "dup": "tactics_19:028"
@@ -294,7 +294,7 @@
  {
   "id": "tactics_19:041",
   "jp": "バーサーカー：[n]今回はデータさえ取れればいい。",
-  "en": "",
+  "en": "This time, it is enough to have the data.",
   "box": "tactics",
   "speaker": "バーサーカー",
   "dup": "tactics_19:029"
@@ -302,49 +302,49 @@
  {
   "id": "tactics_19:042",
   "jp": "ウィザード：[n]了解。　︀　︀",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_19:043",
   "jp": "レイン：[n]アンノウン機、後退していきます…。",
-  "en": "",
+  "en": "The unknown machines are pulling back...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_19:044",
   "jp": "チャンプ：[n]おいおい、まだ動けるのかよ。[n]やつら化け物か…。",
-  "en": "",
+  "en": "Hey, hey, they can still move after that? What are they, monsters...?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_19:045",
   "jp": "グレイ：[n]見たことも無い機体だったな…。",
-  "en": "",
+  "en": "I've never seen machines like those before...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_19:046",
   "jp": "オッドアイ：[n]びっくりです…。",
-  "en": "",
+  "en": "Talk about a shock...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_19:047",
   "jp": "[v0]：[n]間違いなくパイロットは[n]ベテラン揃いのようだな。[n]おそらく、あの機体の慣熟操縦でも[n]していたのだろう…。[n]こちらもかなり消耗した。[n]全機、帰投する。[n]レイン、この件は私から司令に報告する。",
-  "en": "",
+  "en": "There is no doubt that their pilots are all veterans. They were most likely familiarizing themselves with those machines... We have taken considerable losses ourselves. All units, return to base. Rain, I will report this matter to the Commander myself.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_19:048",
   "jp": "レイン：[n]了解です。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_11:053"

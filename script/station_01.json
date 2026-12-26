@@ -2,285 +2,285 @@
  {
   "id": "station_01:000",
   "jp": "レイン：[n]あなたが、今日着任された…",
-  "en": "",
+  "en": "You must be the one who's reporting in today...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:001",
   "jp": "[v0]：[n]コードネーム：[v0]だ。[n]君は？",
-  "en": "",
+  "en": "Codename: [v0]. And you are?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:002",
   "jp": "レイン：[n]あなたの補佐を務めます。[n]レインです。",
-  "en": "",
+  "en": "I will be serving as your aide. My name is Rain.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:003",
   "jp": "[v0]：[n]この傭兵部隊では補佐が付くのか？",
-  "en": "",
+  "en": "Aides are assigned in this mercenary unit?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:004",
   "jp": "レイン：[n]はい、軍の脱走者対策です。[n]当基地での規則です。[n]何かご不満でも？",
-  "en": "",
+  "en": "Yes, to deal with army deserters. It is a rule at this base. Do you have a problem with that?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:005",
   "jp": "[v0]：[n]不満は無い。[n]しかし君も傭兵ではないのか？[n]そのような脱走の監視役はたいてい[n]正規軍の人間が当たるはずだ。",
-  "en": "",
+  "en": "No problem. But are you not a mercenary as well? Watching for deserters is a duty that usually falls to someone from the regular army.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:006",
   "jp": "レイン：[n]あなたも知ってのとおり、現在正規軍は[n]人手が足りないのです。[n]そのための傭兵募集です。",
-  "en": "",
+  "en": "As you know, the regular army is short of personnel at present. That is why mercenaries are being recruited.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:007",
   "jp": "[v0]：[n]…そうだったな。",
-  "en": "",
+  "en": "...That is true.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:008",
   "jp": "レイン：[n]ところで、基地には慣れましたか？",
-  "en": "",
+  "en": "By the way, have you gotten used to the base?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:009",
   "jp": "[v0]：[n]着任してまだ半日だ。[n]基地も予想外に広い。[n]残念ながら把握しきれてはいない。",
-  "en": "",
+  "en": "I arrived only half a day ago. The base is also larger than I expected. Unfortunately, I do not have a full grasp of it yet.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:010",
   "jp": "レイン：[n]そうですか。[n]司令部には行かれましたか？",
-  "en": "",
+  "en": "I see. Have you been to Headquarters?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:011",
   "jp": "[v0]：[n]いや？",
-  "en": "",
+  "en": "No. Why?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:012",
   "jp": "レイン：[n]ファルコン司令があなたをお捜しでした。[n]司令部の場所はご存知ですか？",
-  "en": "",
+  "en": "Commander Falcon was looking for you. Do you know where Headquarters is?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:013",
   "jp": "[v0]：[n]ここの建物の隣だったな？[n]行ってみる。",
-  "en": "",
+  "en": "Next to this building, correct? I will go there.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:014",
   "jp": "レイン：[n]基地施設についてわからない事が[n]ありましたら、下の欄に表示されている[n]おじさんのアイコンをタッチしてください。[n]整備係のユウジ･キノシタが親切に[n]教えてくれます。[n]それから当基地でのルールで、[n]選択肢を決定するときは、[n]選択肢右側の〇K︀パネルをタッチするか、[n]Aボタンを押してください。",
-  "en": "",
+  "en": "If there is anything you don't understand about the base facilities, please touch the icon of the middle-aged man in the panel below. Yuji Kinoshita from maintenance will kindly explain. Also, a rule at this base: to confirm a choice, please touch the OK panel to the right of the choices, or press the A Button.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:015",
   "jp": "[v0]：[n]わかった。[n]すぐに慣れるだろう。",
-  "en": "",
+  "en": "Understood. I will get used to it soon.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:016",
   "jp": "レイン：[n]項目をキャンセルしたいときは[n]B︀a︀c︀k︀パネルをタッチしてください。[n]B︀ボタンを押すとB︀a︀c︀k︀パネルに[n]移動します。[n]さらにAボタンまたはB︀ボタンで[n]キャンセルできます。[n]それから、当基地では[n]ヴァンツァーのことを、主にWAPと[n]呼んでいます。[n]覚えておいてください。",
-  "en": "",
+  "en": "When you want to cancel, please touch the Back panel. Pressing the B Button moves the cursor to the Back panel, and pressing the A or B Button again then cancels. Also, at this base we mostly refer to wanzers as WAPs. Please keep that in mind.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:017",
   "jp": "レイン：[n]ファルコン司令とは会えましたか？",
-  "en": "",
+  "en": "Were you able to meet Commander Falcon?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:018",
   "jp": "レイン：[n]演習には私も参加します。",
-  "en": "",
+  "en": "I'll be taking part in the exercise as well.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_01:019",
   "jp": "[v0]：[n]（ここが傭兵の詰所。[n]ミッションを請けるのは司令部だったな。[n]司令部はこの建物の隣か…。）︀",
-  "en": "",
+  "en": "(So this is the Mercenary Quarters. Missions are accepted at Headquarters. That is the building next to this one...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:020",
   "jp": "[v0]：[n]（この基地は意外と広いようだ…。）",
-  "en": "",
+  "en": "(This base is larger than I expected...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:021",
   "jp": "[v0]：[n]（出撃だ。）︀",
-  "en": "",
+  "en": "(Time to sortie.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:022",
   "jp": "きさくなピーター：[n]新入りさんか？　︀[n][v0]っていうのか。[n]よろしくな。[n]俺はヴァンツァーの整備をやってるんだ。",
-  "en": "",
+  "en": "Hey, you the new guy? [v0], is it? Nice to meet you. I'm one of the guys who keep the wanzers running.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_01:023",
   "jp": "太り気味のマット：[n]噂のスゴ腕ってのは、お前か？　︀[n]オペレーターのマットだ。[n]よろしく。",
-  "en": "",
+  "en": "You the hotshot everybody's talkin' about? I'm Matt, operator. Good to meet you.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_01:024",
   "jp": "陰気なガブリエル：[n]…ガブリエル………オペレーター……",
-  "en": "",
+  "en": "...Gabriel......... Operator......",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_01:025",
   "jp": "ファルコン：[n]コードネーム：[v0]か。[n]入ってくれ。",
-  "en": "",
+  "en": "Codename: [v0], is it? Come in.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_01:026",
   "jp": "[v0]：[n]司令。[n]私を捜していたようだな。",
-  "en": "",
+  "en": "Commander. I hear you were looking for me.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:027",
   "jp": "ファルコン：[n]着任早々悪いが、[n]君の実力を見せてもらいたい。",
-  "en": "",
+  "en": "I am sorry to ask this when you have only just arrived, but I would like you to show me what you can do.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_01:028",
   "jp": "[v0]：[n]了解だ。[n]敵の情報は？",
-  "en": "",
+  "en": "Understood. What do we know about the enemy?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:029",
   "jp": "ファルコン：[n]…いや、待ってくれ。[n]実戦ではない。[n]WAP用のキルハウスで、実弾演習を[n]行ってもらう。",
-  "en": "",
+  "en": "...No, wait. This is not real combat. You will be taking part in a live-ammo exercise in the kill house for WAPs.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_01:030",
   "jp": "[v0]：[n]キルハウス…演習場のことだな。[n]演習では実力を出せないが？",
-  "en": "",
+  "en": "Kill house... The training ground. I cannot show my real ability in an exercise.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:031",
   "jp": "ファルコン：[n]そう言うな。[n]演習内容は至ってシンプルだ。[n]キルハウスに設置してあるWAPを[n]全て戦闘不能にしてみろ。[n]格納庫には専用のWAPを用意した。[n]セットアップは既に完了してある。",
-  "en": "",
+  "en": "Don't say that. The exercise itself is very simple. Put every WAP placed in the kill house out of action. I have a WAP ready for you in the Hangar. Its setup is already complete.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_01:032",
   "jp": "[v0]：[n]了解だ。[n]出撃する。",
-  "en": "",
+  "en": "Understood. I will sortie.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:033",
   "jp": "ファルコン：[n]出撃前に、君の補佐役を紹介しよう。",
-  "en": "",
+  "en": "Before you sortie, let me introduce your aide.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_01:034",
   "jp": "[v0]：[n]レインだな。[n]彼女にはもう会った。",
-  "en": "",
+  "en": "You mean Rain. I have already met her.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:035",
   "jp": "ファルコン：[n]そうか。[n]それなら話は早い。[n]わからない事があったら、キルハウスで[n]彼女に聞くと良い。",
-  "en": "",
+  "en": "I see. That makes things simple. If there is anything you do not understand, ask her in the kill house.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_01:036",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Understood.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_01:037",
   "jp": "ファルコン：[n]実弾演習の準備をしてくれ。",
-  "en": "",
+  "en": "Prepare for the live-ammo exercise.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_01:038",
   "jp": "これは、大国の陰謀に翻弄された[n]傭兵部隊……[n][n]歴史に名を残さぬ、[n]傭兵たちの物語である。",
-  "en": "",
+  "en": "This is the story of a mercenary unit caught up in the schemes of great nations...[n][n]A tale of mercenaries who left no name in history.",
   "box": "station"
  },
  {
   "id": "station_01:039",
   "jp": "西暦2089年。[n]初夏。[n][n]〇.C.U.陸防軍、[n]第1軍機械化師団国境維持部隊。",
-  "en": "",
+  "en": "The year 2089. Early summer.[n][n]O.C.U. Ground Defense Force, 1st Army, Mechanized Division, Border Security Unit.",
   "box": "station"
  },
  {
   "id": "station_01:040",
   "jp": "第18傭兵部隊基地、詰所。",
-  "en": "",
+  "en": "18th Mercenary Unit Base, Mercenary Quarters.",
   "box": "station"
  }
 ]

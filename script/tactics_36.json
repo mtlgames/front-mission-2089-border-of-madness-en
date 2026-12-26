@@ -2,21 +2,21 @@
  {
   "id": "tactics_36:000",
   "jp": "レイン：[n]補給車輌と合流しました。",
-  "en": "",
+  "en": "We've linked up with the supply vehicle.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_36:001",
   "jp": "[v0]：[n]よし、各機、戦闘準備だ。[n]敵戦力をあぶり出すぞ。",
-  "en": "",
+  "en": "Good. All units, prepare for battle. We will smoke out the enemy forces.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_36:002",
   "jp": "チャンプ：[n]了解だ。",
-  "en": "",
+  "en": "Roger that.",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_28:041"
@@ -24,63 +24,63 @@
  {
   "id": "tactics_36:003",
   "jp": "ヘパイスト：[n]ふむ。[n]さすがはファルコンの[n]お抱え腕利きチームか。[n]実に手際がいい。",
-  "en": "",
+  "en": "Hmm. So this is Falcon's own crack team, eh? You do work smoothly, I'll give you that.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_36:004",
   "jp": "[v0]：[n]ヘパイストは隊の後方に位置してくれ。[n]修理と補給は頼む。",
-  "en": "",
+  "en": "Hephaestus, take a position at the rear of the unit. We are counting on you for repairs and supplies.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_36:005",
   "jp": "ヘパイスト：[n]おう、任せてくれ。[n]見ての通りこの車輌には武装が無い。[n]援護はよろしくな。",
-  "en": "",
+  "en": "Aye, leave it to me. As you can see, this vehicle's got no weapons. I'll be counting on you lot to cover me.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_36:006",
   "jp": "レイン：[n]了解。[n]援護は慣れてるわ。",
-  "en": "",
+  "en": "Roger. We're used to covering people.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_36:007",
   "jp": "オッドアイ：[n]それにしても随分古い車輌ですね。",
-  "en": "",
+  "en": "That's one seriously old vehicle, though.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_36:008",
   "jp": "ヘパイスト：[n]はっはっはっ。[n]兵器は使う人次第じゃ。[n]見た目じゃないんじゃよ。[n]おじょうちゃん。",
-  "en": "",
+  "en": "Hahaha. A weapon's only as good as the one using it. It's not about looks, missy.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_36:009",
   "jp": "オッドアイ：[n]おじょうちゃん…。",
-  "en": "",
+  "en": "Missy...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_36:010",
   "jp": "グレイ：[n]攻撃準備完了、いつでも行けます。",
-  "en": "",
+  "en": "Ready to attack. We can go anytime.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_36:011",
   "jp": "[v0]：[n]作戦開始。",
-  "en": "",
+  "en": "Begin the operation.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_08:007"
@@ -88,7 +88,7 @@
  {
   "id": "tactics_36:012",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -102,21 +102,21 @@
  {
   "id": "tactics_36:014",
   "jp": "レイン：[n]敵の増援です。",
-  "en": "",
+  "en": "Enemy reinforcements.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_36:015",
   "jp": "[v0]：[n]増援確認。[n]指揮車を撃墜すると増援が来るようだ。[n]それを利用して、敵を消耗させる。",
-  "en": "",
+  "en": "Reinforcements confirmed. It seems they arrive whenever we shoot down a command car. We will use that to wear the enemy down.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_36:016",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -124,49 +124,49 @@
  {
   "id": "tactics_36:017",
   "jp": "レイン：[n]さらに増援を確認。",
-  "en": "",
+  "en": "More reinforcements confirmed.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_36:018",
   "jp": "オッドアイ：[n]でもまだ、基地に戦力が残っています。",
-  "en": "",
+  "en": "But there are still forces left in the base.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_36:019",
   "jp": "[v0]：[n]全て掃討する。[n]各機気を抜くな。",
-  "en": "",
+  "en": "We will sweep up every last one. All units, stay alert.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_36:020",
   "jp": "レイン：[n]さらに敵増援です。",
-  "en": "",
+  "en": "Even more enemy reinforcements.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_36:021",
   "jp": "オッドアイ：[n]これで最後みたいです。[n]基地には戦力の反応ありません。",
-  "en": "",
+  "en": "Looks like these are the last ones. I'm not picking up any more forces in the base.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_36:022",
   "jp": "[v0]：[n]よし、仕上げにかかる。[n]―気に殲滅するぞ。",
-  "en": "",
+  "en": "Good. Time to finish this. We will wipe them out in one push.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_36:023",
   "jp": "チャンプ：[n]了解だ。",
-  "en": "",
+  "en": "Roger that.",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_28:041"
@@ -174,14 +174,14 @@
  {
   "id": "tactics_36:024",
   "jp": "ヘパイスト：[n]ほっほう。[n]良いチームワークだ。",
-  "en": "",
+  "en": "Ho ho. Now that's fine teamwork.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_36:025",
   "jp": "レイン：[n]全敵の沈黙を確認。",
-  "en": "",
+  "en": "All enemies confirmed silent.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_32:034"
@@ -189,35 +189,35 @@
  {
   "id": "tactics_36:026",
   "jp": "[v0]：[n]任務完了だ。",
-  "en": "",
+  "en": "Mission complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_36:027",
   "jp": "ヘパイスト：[n]うむ。[n]お見事。",
-  "en": "",
+  "en": "Hmm. Splendid work.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_36:028",
   "jp": "レイン：[n]ヘパイストも良い働きだったわ。[n]これからも宜しくね。",
-  "en": "",
+  "en": "You did good work too, Hephaestus. We look forward to having you with us.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_36:029",
   "jp": "ヘパイスト：[n]了解じゃ。[n]みんなよろしくな。",
-  "en": "",
+  "en": "Roger that. Pleased to be with you all.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_36:030",
   "jp": "チャンプ：[n]おう、頼りにしてるぜ。",
-  "en": "",
+  "en": "You bet, we're countin' on ya.",
   "box": "tactics",
   "speaker": "チャンプ"
  }

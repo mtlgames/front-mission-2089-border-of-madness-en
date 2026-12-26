@@ -14,306 +14,306 @@
  {
   "id": "station_24:002",
   "jp": "オッドアイ：[n]あ、隊長。",
-  "en": "",
+  "en": "Oh, Captain.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_24:003",
   "jp": "[v0]：[n]オッドアイ、休暇はどうした？",
-  "en": "",
+  "en": "Oddeye, what happened to your leave?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:004",
   "jp": "オッドアイ：　[n]ん～。[n]それが…この時期トウキョウに行っても、[n]特にイベントもなかったので、[n]帰ってきちゃいました。[n]あ、隊長これお土産です。",
-  "en": "",
+  "en": "Oddeye:[n]Hmmm. Well, it turns out there's nothing much going on in Tokyo this time of year, event-wise, so I just came back. Oh, Captain, this is for you. A souvenir!",
   "box": "station"
  },
  {
   "id": "station_24:005",
   "jp": "[v0]：[n]…ありがとう。[n]…これはいったい？",
-  "en": "",
+  "en": "...Thank you. ...What exactly is this?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:006",
   "jp": "オッドアイ：　[n]オデンの缶詰です。[n]他にもラーメンの缶詰とかもありますけど、[n]こっちが良いですか？[n]自分用に買ったんですが、[n]お好きなほうをあげちゃいます。",
-  "en": "",
+  "en": "Oddeye:[n]It's canned oden! I've got other stuff too, like canned ramen. Would you rather have that? I bought them for myself, but you can have whichever one you like.",
   "box": "station"
  },
  {
   "id": "station_24:007",
   "jp": "[v0]：[n]そうか、それでは…",
-  "en": "",
+  "en": "I see. In that case...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:008",
   "jp": "[v0]：[n]オデンのほうを貰おう。",
-  "en": "",
+  "en": "I will take the oden.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:009",
   "jp": "オッドアイ：[n]さすが隊長、定番がわかってますねぇ！[n]やっぱりアキバと言ったら、[n]オデンの缶詰ですよ。[n]隊長も喜んでくれると思っていました！",
-  "en": "",
+  "en": "That's my Captain, you know your classics! When you say Akihabara, it's just gotta be canned oden. I knew you'd be happy with it, sir!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_24:010",
   "jp": "[v0]：[n]そうなのか。[n]…後で司令と頂くとしよう。",
-  "en": "",
+  "en": "Is that so. ...I will have it with the Commander later.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:011",
   "jp": "[v0]：[n]ラーメンのほうが気になるな。",
-  "en": "",
+  "en": "The ramen interests me more.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:012",
   "jp": "オッドアイ：[n]どうぞどうぞ、自分の分は箱で[n]注文してあるので、大丈夫です。[n]それはサンプル品ですが。",
-  "en": "",
+  "en": "Go ahead, go ahead! I've got a whole case of my own on order, so I'm all set. That one's just a sample, though.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_24:013",
   "jp": "[v0]：[n]賞味期限が近いな。[n]後で司令と頂くとしよう。",
-  "en": "",
+  "en": "It is close to its best-before date. I will have it with the Commander later.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:014",
   "jp": "オッドアイ：[n]ところで、隊長はずっと基地に[n]いたんですか？",
-  "en": "",
+  "en": "By the way, Captain, were you at the base this whole time?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_24:015",
   "jp": "[v0]：[n]そうだな。[n]新兵器のテストを手伝っていた。",
-  "en": "",
+  "en": "Yes. I was helping with a new weapon test.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:016",
   "jp": "オッドアイ：[n]！！[n]そんなおいしい事をしてたんですね！",
-  "en": "",
+  "en": "!! You got to do something that sweet!?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_24:017",
   "jp": "[v0]：[n]おいしい…？[n]まぁ、それなりの稼ぎにはなったな。",
-  "en": "",
+  "en": "Sweet...? Well, it did earn me a fair amount.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:018",
   "jp": "オッドアイ：[n]いいなぁ。[n]わたしも新兵器のテストを[n]してみたいですー。",
-  "en": "",
+  "en": "Lucky you. I wanna test new weapons, too!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_24:019",
   "jp": "[v0]：[n]それならまだ派遣技術員が居たはずだ。[n]また声がかかるかもしれない。[n]その時はオッドアイを推薦してみよう。",
-  "en": "",
+  "en": "In that case, the engineer they sent should still be here. They may call on us again. When they do, I will recommend you, Oddeye.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:020",
   "jp": "オッドアイ：[n]わ、ありがとうございます！[n]早く帰ってきて良かったです！",
-  "en": "",
+  "en": "Wow, thank you so much! I'm so glad I came back early!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_24:021",
   "jp": "オッドアイ：[n]早く帰ってきて良かったです！",
-  "en": "",
+  "en": "I'm so glad I came back early!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_24:022",
   "jp": "オッドアイ：[n]新兵器のテストはまだですかー？",
-  "en": "",
+  "en": "Is it time for the new weapon test yet?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_24:023",
   "jp": "ライコフ：[n][v0]隊長ですね。[n]先日はありがとうございました。",
-  "en": "",
+  "en": "Captain [v0], I believe. Thank you very much for the other day.",
   "box": "station",
   "speaker": "ライコフ"
  },
  {
   "id": "station_24:024",
   "jp": "[v0]：[n]こちらも良い暇つぶしになった。",
-  "en": "",
+  "en": "It was a good way to pass the time for me as well.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:025",
   "jp": "ライコフ：[n]しかし、[v0]隊長、腕が良いですね。[n]今まではチャリオット隊のサーナ隊長が[n]―番と思っていましたが、[n]それ以上のようです。",
-  "en": "",
+  "en": "I must say, Captain [v0], you are highly skilled. Until now I had thought Captain Sirna of Chariot Squad to be the best, but it appears you surpass even her.",
   "box": "station",
   "speaker": "ライコフ"
  },
  {
   "id": "station_24:026",
   "jp": "[v0]：[n]チャリオット隊か。[n]かなり優秀な部隊だそうだな。[n]隊長とは何度か顔を合わせたことがある。",
-  "en": "",
+  "en": "Chariot Squad. I hear it is quite an outstanding unit. I have met its captain several times.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:027",
   "jp": "ライコフ：[n]ほほう、顔見知りでしたか。[n]サーナ隊長は強くてお美しく、[n]すばらしいお方です。",
-  "en": "",
+  "en": "Oh ho, so you are acquainted. Captain Sirna is strong and beautiful. A truly splendid person.",
   "box": "station",
   "speaker": "ライコフ"
  },
  {
   "id": "station_24:028",
   "jp": "[v0]：[n]何処と無く秘めたものが気になるがな。",
-  "en": "",
+  "en": "Though there is something hidden about her that makes me wonder.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:029",
   "jp": "ライコフ：[n]その秘めた雰囲気もすばらしい。[n]…ってまさか、[v0]隊長は[n]ああいうタイプの女性がお好みですか？",
-  "en": "",
+  "en": "That air of mystery is splendid as well. ...Wait, surely you do not mean, Captain [v0], that she is the type of woman you prefer?",
   "box": "station",
   "speaker": "ライコフ"
  },
  {
   "id": "station_24:030",
   "jp": "[v0]：[n]いや、そういう意味ではない。[n]同じ戦場にいる仲間に、[n]異性も同性もない。[n]特に前線に立っていれば、[n]特別な感情を抱く余裕は無いものだ。",
-  "en": "",
+  "en": "No, that is not what I meant. Among comrades on the same battlefield, there are no men or women. On the front line especially, one has no room to harbor special feelings.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:031",
   "jp": "ライコフ：[n]いやはや、素晴らしい平等主義と[n]言いますか…。[n]そういえば、先ほど司令部に[n]申請したのですが、是非もう―度テストに[n]参加してください。",
-  "en": "",
+  "en": "My, my, what a splendid sense of equality, if I may call it that... Incidentally, I have just submitted a request to Headquarters. By all means, please take part in another test.",
   "box": "station",
   "speaker": "ライコフ"
  },
  {
   "id": "station_24:032",
   "jp": "[v0]：[n]了解。[n]早速司令に話を聞いてみよう。",
-  "en": "",
+  "en": "Understood. I will go and ask the Commander about it at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:033",
   "jp": "ライコフ：[n]是非もう―度テストに参加してください。",
-  "en": "",
+  "en": "By all means, please take part in another test.",
   "box": "station",
   "speaker": "ライコフ"
  },
  {
   "id": "station_24:034",
   "jp": "汗かきのスレッシュ：[n]ピーターとは…親友だった…。[n]ピーターの奴、[n]あんたのために武器を強化してたんだ。[n]あいつの形見だと思って、[n]これもらってくれよ。",
-  "en": "",
+  "en": "Me and Peter... we were best friends... Peter, he was powering up a weapon for you, see. Think of it as something to remember him by and take it, will you?",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_24:035",
   "jp": "ファルコン：[n][v0]隊長、休暇のところ悪いが、[n]仕事の話だ。[n]ん？これはなんだ？",
-  "en": "",
+  "en": "Captain [v0], I am sorry to disturb your leave, but this is about work. Hm? What is this?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_24:036",
   "jp": "[v0]：[n]オッドアイのお土産らしい。[n]―□どうだ？",
-  "en": "",
+  "en": "A souvenir from Oddeye, it seems. Will you have a bite?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:037",
   "jp": "ファルコン：[n]ふむ。[n]…中々の味だ。[n]缶のデザインも可愛らしいじゃないか。[n]…しかし、温めた方が旨いかもしれんな。",
-  "en": "",
+  "en": "Hm. ...That is not bad at all. The design on the can is rather charming, too. ...Though it might taste better warmed up.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_24:038",
   "jp": "[v0]：[n]…そうだな。[n]仕事の話を聞こう。",
-  "en": "",
+  "en": "...True. Let us hear about the work.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:039",
   "jp": "ファルコン：[n]うむ。[n]今回も新型パーツのテストの依頼だ。[n]先方から直に君の名前を[n]リクエストしてきた。[n]なかなかの人気ぶりじゃないか。",
-  "en": "",
+  "en": "Yes. It is another request to test new parts. They asked for you directly, by name. You are quite popular, it seems.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_24:040",
   "jp": "[v0]：[n]詰所でライコフとは会ったが、[n]詳細は聞いていない。[n]今回はどのような内容だ？",
-  "en": "",
+  "en": "I met Raikov at the quarters, but I have not heard the details. What does it involve this time?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:041",
   "jp": "ファルコン：[n]バックパックの実戦形式での[n]テストとだけ聞いている。[n]尚、君とランチャーの合計2名で[n]参加して欲しいとの事だ。[n]新兵器についてはオッドアイが[n]適任だろう。",
-  "en": "",
+  "en": "All I have been told is that it is a test of a backpack under combat conditions. Also, they would like two people to take part: you and a Launcher. For this new weapon, Oddeye should be the right choice.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_24:042",
   "jp": "[v0]：[n]丁度いい。[n]彼女を推薦しようと思っていた。[n]こちらからの要望は通るか？[n]遮蔽物は残しておいて欲しい。[n]でないとすぐに終わってしまうのでな。",
-  "en": "",
+  "en": "That works out well. I was thinking of recommending her. Can we make a request of our own? I would like them to leave the cover in place. Otherwise it will be over too quickly.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:043",
   "jp": "ファルコン：[n]そのあたりは先方も考慮しているとの事だ。[n]おそらくターゲットも変更してくるだろう。",
-  "en": "",
+  "en": "I am told they have taken that into account as well. They will most likely change the targets, too.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_24:044",
   "jp": "[v0]：[n]了解。[n]キルハウスに向かう。",
-  "en": "",
+  "en": "Understood. We will head for the kill house.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_24:045",
   "jp": "ファルコン：[n]バックパックの実戦形式でのテストだ。[n]尚、君とオッドアイの2名で[n]参加してくると良い。",
-  "en": "",
+  "en": "It is a test of a backpack under combat conditions. You and Oddeye should go and take part, the two of you.",
   "box": "station",
   "speaker": "ファルコン"
  }

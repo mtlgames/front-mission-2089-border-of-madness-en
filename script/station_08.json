@@ -2,77 +2,77 @@
  {
   "id": "station_08:000",
   "jp": "レイン：[n]隊長、隊員候補の2名を紹介します。[n]コードネーム：バギーです。[n]彼は前の部隊での仲間です。",
-  "en": "",
+  "en": "Captain, let me introduce two candidates for the squad. This is codename: Buggy. We were together in my previous unit.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_08:001",
   "jp": "バギー：[n][v0]隊長、レインから活躍は[n]聞いてるぜ。[n]ランチャーのバギーだ。[n]宜しくな！",
-  "en": "",
+  "en": "Captain [v0], Rain's been telling me all about what you've done. I'm Buggy, a Launcher. Good to meet ya!",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_08:002",
   "jp": "[v0]：[n]宜しく。[n]体の具合は良いのか？",
-  "en": "",
+  "en": "Good to meet you. Have you recovered?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:003",
   "jp": "バギー：[n]そろそろWAPで暴れたいところさ。[n]レイン、あの頭痛はもう大丈夫か？",
-  "en": "",
+  "en": "I'm about ready to go wild in a WAP again. Say, Rain, that headache of yours all cleared up?",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_08:004",
   "jp": "レイン：[n]ええ、あれ以来は無いわね。[n]それともう―人、[n]コードネーム：アルケミスト。[n]先日の模擬戦でトップスコアでした。",
-  "en": "",
+  "en": "Yes, I haven't had one since then. And this is our other candidate, codename: Alchemist. He got the top score in the mock battle the other day.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_08:005",
   "jp": "アルケミスト：[n]アルケミスト。[n]アサルト志願です。",
-  "en": "",
+  "en": "I am Alchemist. I am applying as an Assault.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_08:006",
   "jp": "[v0]：[n]トップスコアか。[n]頼もしいな。",
-  "en": "",
+  "en": "The top score? That is reassuring.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:007",
   "jp": "アルケミスト：[n]いえいえ、たまたま隊長と同じ得点が[n]出せただけです。[n]宜しくお願いします。",
-  "en": "",
+  "en": "Oh, not at all. I merely happened to get the same score as you, Captain. I look forward to working with you.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_08:008",
   "jp": "[v0]：[n]二人とも宜しく。[n]",
-  "en": "",
+  "en": "Welcome, both of you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:009",
   "jp": "レイン：[n]二人はまだ候補ですが、すぐに主戦力に[n]なりそうですね。",
-  "en": "",
+  "en": "They're still only candidates, but it looks like they'll be a core part of our force in no time.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_08:010",
   "jp": "レイン：[n]二人はまだ候補ですが、すぐに主戦力に[n]なりそうですね。",
-  "en": "",
+  "en": "They're still only candidates, but it looks like they'll be a core part of our force in no time.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_08:009"
@@ -80,7 +80,7 @@
  {
   "id": "station_08:011",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -88,168 +88,168 @@
  {
   "id": "station_08:012",
   "jp": "チャンプ：[n]うぅ…隊長…。",
-  "en": "",
+  "en": "Urgh... Captain...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_08:013",
   "jp": "[v0]：[n]どうしたチャンプ。[n]顔色が悪いな。",
-  "en": "",
+  "en": "What is wrong, Champ? You look pale.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:014",
   "jp": "チャンプ：[n]いや、なんでもねぇ…。",
-  "en": "",
+  "en": "Nah, it ain't nothin'...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_08:015",
   "jp": "レイン：[n]あら、チャンプ。[n]腹痛は治ったの？",
-  "en": "",
+  "en": "Oh, Champ. Is your stomachache better?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_08:016",
   "jp": "[v0]：[n]腹痛？",
-  "en": "",
+  "en": "Stomachache?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:017",
   "jp": "レイン：[n]なんでも、冷蔵庫の外に[n]出しっぱなしだったミルクを飲んで、[n]お腹を壊したそうです。",
-  "en": "",
+  "en": "Apparently, he drank some milk that had been left out of the refrigerator, and it upset his stomach.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_08:018",
   "jp": "チャンプ：[n]ミルクなんかじゃねぇ！[n]特製プロテインだ。[n]って…う、だめだ…[n]チャンプ撤退！！",
-  "en": "",
+  "en": "It wasn't no milk! It was my special protein mix. I mean... urk, can't hold it... Champ, retreatin'!!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_08:019",
   "jp": "レイン：[n]あらあら…。",
-  "en": "",
+  "en": "Oh, dear...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_08:020",
   "jp": "[v0]：[n]…健康管理にも[n]気をつけて欲しいものだな。",
-  "en": "",
+  "en": "...I would like him to take better care of his health as well.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:021",
   "jp": "レイン：[n]ですね…。",
-  "en": "",
+  "en": "So would I...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_08:022",
   "jp": "チャンプ：[n]うぅ、だめだ…。",
-  "en": "",
+  "en": "Urgh, I can't take it...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_08:023",
   "jp": "チャンプ：[n]出撃か。[n]…う、う、その前に…！！",
-  "en": "",
+  "en": "We movin' out? ...Urk, urgh, but first, I gotta...!!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_08:024",
   "jp": "オッドアイ：[n]あ、隊長。[n]ここもなんだかにぎやかですね。",
-  "en": "",
+  "en": "Oh, Captain. It's getting pretty lively around here, huh?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_08:025",
   "jp": "[v0]：[n]そうだな。",
-  "en": "",
+  "en": "So it is.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:026",
   "jp": "オッドアイ：[n]にぎやかと言えば。[n]隊長は、日本のアキバに[n]行った事あります？",
-  "en": "",
+  "en": "Speaking of lively, have you ever been to Akihabara in Japan, Captain?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_08:027",
   "jp": "[v0]：[n]エレクトロニカルタウンだな？[n]前に2回ほど観光した事がある。",
-  "en": "",
+  "en": "The Electronical Town, correct? I have been there twice as a tourist.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:028",
   "jp": "オッドアイ：[n]エレクトロ…[n]あ、電気街の事ですね。[n]最近のアキバは、映像やトイなどの[n]娯楽商品の聖地であり、[n]―方、軍の払い下げ品のジャンクショップ[n]などがありますね。",
-  "en": "",
+  "en": "Electroni... Oh, you mean Electric Town! These days Akihabara is a holy land for entertainment goods, like videos and toys. Then there are the junk shops that sell military surplus.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_08:029",
   "jp": "[v0]：[n]そこに行けば、なんでも手に入りそうだな。",
-  "en": "",
+  "en": "It sounds as if one could get anything there.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:030",
   "jp": "オッドアイ：[n]そうでも無いんですよ。[n]この島に来る直前に行って来たのですが、[n]同じ商品を探している人が世界中から[n]集まって来るので、結局手に入らない事が[n]多いです。[n]そう考えると、地方のマニアックなショップに[n]行った方が、手に入れやすいですね。",
-  "en": "",
+  "en": "Actually, no! I went right before I came to this island, but people come from all over the world looking for the same stuff, so a lot of the time you don't get it after all. When you think about it, it's easier to find things at the geeky little shops out in the country.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_08:031",
   "jp": "[v0]：[n]なるほど。[n]考える事はみんな同じ。[n]常に裏をかいた方が良いという事か。[n]戦場と同じだな。",
-  "en": "",
+  "en": "I see. Everyone thinks alike, so it is better to always do what others do not expect. Just as on the battlefield.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:032",
   "jp": "オッドアイ：[n]ですねぇ。[n]あ、隊長。やっと意見が合いましたね。",
-  "en": "",
+  "en": "Exactly! Oh, Captain! We finally agree on something!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_08:033",
   "jp": "[v0]：[n]そのようだな。",
-  "en": "",
+  "en": "So it would seem.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:034",
   "jp": "オッドアイ：[n]ここもなんだかにぎやかですね。",
-  "en": "",
+  "en": "It's getting pretty lively around here, huh?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_08:035",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -257,63 +257,63 @@
  {
   "id": "station_08:036",
   "jp": "バギー：[n][v0]隊長か。",
-  "en": "",
+  "en": "Oh, Captain [v0].",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_08:037",
   "jp": "[v0]：[n]バギーはランチャーだったな。",
-  "en": "",
+  "en": "You are a Launcher, as I recall, Buggy.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:038",
   "jp": "バギー：[n]ああ、遠距離攻撃は任せてくれ。",
-  "en": "",
+  "en": "Yeah. Long-range attacks? Just leave 'em to me.",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_08:039",
   "jp": "[v0]：[n]WAPで参戦するのか？",
-  "en": "",
+  "en": "Will you be joining us in a WAP?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:040",
   "jp": "バギー：[n]いや、WAPに乗るにはもうしばらく[n]リハビリが必要だとさ。",
-  "en": "",
+  "en": "Nah, they tell me I need a bit more rehab before I can ride a WAP.",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_08:041",
   "jp": "[v0]：[n]確かに、運動障害、骨折などの怪我は[n]WAP操作に影響するからな。",
-  "en": "",
+  "en": "True. Injuries such as broken bones or impaired movement do affect how one handles a WAP.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:042",
   "jp": "バギー：[n]今WAPに乗っても、お荷物に[n]なっちまうしな。[n]しばらくは車輌で稼がせてもらうさ。",
-  "en": "",
+  "en": "If I got in a WAP now, I'd just be dead weight, y'know? I'll earn my keep in a vehicle for a while.",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_08:043",
   "jp": "バギー：[n]遠距離攻撃は任せてくれ。[n]",
-  "en": "",
+  "en": "Long-range attacks? Just leave 'em to me.",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_08:044",
   "jp": "バギー：[n]遠距離攻撃は任せてくれ。[n]",
-  "en": "",
+  "en": "Long-range attacks? Just leave 'em to me.",
   "box": "station",
   "speaker": "バギー",
   "dup": "station_08:043"
@@ -321,49 +321,49 @@
  {
   "id": "station_08:045",
   "jp": "アルケミスト：[n][v0]隊長。[n]どうかしましたか？",
-  "en": "",
+  "en": "Captain [v0]. Is something the matter?",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_08:046",
   "jp": "[v0]：[n]いや。[n]大したことではない。",
-  "en": "",
+  "en": "No. It is nothing important.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:047",
   "jp": "アルケミスト：[n]気になりますね。",
-  "en": "",
+  "en": "Now you have me curious.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_08:048",
   "jp": "[v0]：[n]君からは、軍の…それも何か特殊な[n]部隊独特の雰囲気が感じられる。[n]いや、詮索する気は無いのだが、[n]気になったのでな。",
-  "en": "",
+  "en": "There is something of the military about you... the air of some special unit, even. I do not mean to pry. It simply caught my attention.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:049",
   "jp": "アルケミスト：[n]…隊長の思いすごしですよ。[n]しかし、特殊部隊のようなエリートと[n]間違われて光栄です。[n]雰囲気と言われても、なんでしょうね？[n]特に訓練を受けたわけでも無いのですが。",
-  "en": "",
+  "en": "...You must be imagining things, Captain. Still, I'm honored to be mistaken for one of the special forces elite. An air, you say? I wonder what it could be. It isn't as if I've had any special training.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_08:050",
   "jp": "[v0]：[n]そうだな、たたずまいというか、[n]身のこなしというか。[n]いや、すまない。[n]忘れてくれ。",
-  "en": "",
+  "en": "Yes, well... It is your bearing, perhaps, or the way you carry yourself. No, forgive me. Forget I said anything.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:051",
   "jp": "アルケミスト：[n][v0]隊長。[n]どうかしましたか？",
-  "en": "",
+  "en": "Captain [v0]. Is something the matter?",
   "box": "station",
   "speaker": "アルケミスト",
   "dup": "station_08:045"
@@ -371,7 +371,7 @@
  {
   "id": "station_08:052",
   "jp": "アルケミスト：[n][v0]隊長。[n]どうかしましたか？",
-  "en": "",
+  "en": "Captain [v0]. Is something the matter?",
   "box": "station",
   "speaker": "アルケミスト",
   "dup": "station_08:045"
@@ -379,14 +379,14 @@
  {
   "id": "station_08:053",
   "jp": "[v0]：[n](ここも随分とにぎやかになってきたな。）︀",
-  "en": "",
+  "en": "(It has become quite lively around here.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:054",
   "jp": "[v0]：[n](ここも随分とにぎやかになってきたな。）︀",
-  "en": "",
+  "en": "(It has become quite lively around here.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_08:053"
@@ -394,7 +394,7 @@
  {
   "id": "station_08:055",
   "jp": "[v0]：[n](よし。出撃だ。）︀",
-  "en": "",
+  "en": "(Good. Time to sortie.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_02:021"
@@ -402,98 +402,98 @@
  {
   "id": "station_08:056",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]バギーが帰って来たんだな。[n]格納庫に新しいパーツも[n]入ったことだし、[n]WAPの整備でもしておくか。",
-  "en": "",
+  "en": "Hey, [v0]. So Buggy's back, huh? We've got new parts in the hangar, too, so maybe I'll get some WAP maintenance done.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_08:057",
   "jp": "太り気味のマット：[n]アルケミストの演習の成績は[n]お前と―緒だった。[n]スゴ腕の傭兵が集まってくるな、[n]この基地は。",
-  "en": "",
+  "en": "Alchemist's score in the exercise was the same as yours. This base sure does draw some crack mercenaries.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_08:058",
   "jp": "陰気なガブリエル：[n]…また……ライバル…増えた……",
-  "en": "",
+  "en": "...Another... rival... for me......",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_08:059",
   "jp": "ファルコン：[n]今回は工場施設の防衛任務だ。[n]増援としてミサイル装甲車輌を用意した。[n]増援と共に事に当たれば[n]そう難しい任務でもあるまい。",
-  "en": "",
+  "en": "Your mission this time is to defend a factory. I have arranged armored missile carriers as reinforcements. If you work together with them, it should not be too difficult a mission.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_08:060",
   "jp": "[v0]：[n]いくら数がいようとも、工場全体を[n]守ることは不可能だ。",
-  "en": "",
+  "en": "No matter how many of us there are, protecting the entire factory is impossible.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:061",
   "jp": "ファルコン：[n]分かっている。[n]恐らく敵対勢力の目標は工場内の[n]コンテナだ。[n]機動力に富んだ戦闘ヘリで[n]強襲という手が定石だな。",
-  "en": "",
+  "en": "I am aware of that. The enemy's target is most likely the containers inside the factory. The standard move would be to strike with combat helicopters, which are highly mobile.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_08:062",
   "jp": "[v0]：[n]戦闘ヘリ…、対空戦か。[n]夜間になるとレコン…[n]偵察ヘリも出現するな。",
-  "en": "",
+  "en": "Combat helicopters... An anti-air battle, then. At night, they will bring recons... recon helicopters, as well.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:063",
   "jp": "ファルコン：[n]うむ。[n]尚、今のところ動きは[n]見せていないようだが、[n]敵地上部隊の機影も確認されている。",
-  "en": "",
+  "en": "Yes. Also, enemy ground units have been sighted, though they have shown no sign of moving so far.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_08:064",
   "jp": "[v0]：[n]なるほど。[n]レコンヘリを取り残すと厄介なことになる。",
-  "en": "",
+  "en": "I see. If we leave the recon helicopters in the air, things will get troublesome.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:065",
   "jp": "ファルコン：[n]現在、工場には20基ほどの[n]コンテナがある。[n]もし、攻撃を受けたとしても、[n]被害は10基程度で抑えて[n]もらいたいものだな。",
-  "en": "",
+  "en": "There are currently about 20 containers at the factory. Even if you come under attack, I would like you to hold the losses to around 10.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_08:066",
   "jp": "[v0]：[n]目標を守れなくては[n]防衛任務にはならない。",
-  "en": "",
+  "en": "It is not a defense mission if we fail to protect the target.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:067",
   "jp": "ファルコン：[n]うむ。[n]増援のミサイル装甲車輌には、[n]次の補充傭兵が搭乗している。[n]合流後任務を開始してくれ。",
-  "en": "",
+  "en": "Very well. The reinforcing missile carriers are crewed by the next mercenaries due to join you. Begin the mission once you have linked up with them.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_08:068",
   "jp": "[v0]：[n]了解だ。直ちに出撃する。",
-  "en": "",
+  "en": "Understood. We will move out at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_08:069",
   "jp": "ファルコン：[n]増援のミサイル装甲車輌には、[n]次の補充傭兵が搭乗している。[n]合流後任務を開始してくれ。",
-  "en": "",
+  "en": "The reinforcing missile carriers are crewed by the next mercenaries due to join you. Begin the mission once you have linked up with them.",
   "box": "station",
   "speaker": "ファルコン"
  }

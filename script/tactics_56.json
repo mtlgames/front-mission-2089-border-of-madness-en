@@ -2,63 +2,63 @@
  {
   "id": "tactics_56:000",
   "jp": "レイン：[n]所属不明機が目撃された地点に[n]到着しました。",
-  "en": "",
+  "en": "We've arrived at the point where the unidentified machines were sighted.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_56:001",
   "jp": "オッドアイ：[n]あの廃墟ですか？",
-  "en": "",
+  "en": "You mean those ruins?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_56:002",
   "jp": "グレイ：[n]奴らの基地である可能性…。[n]いや、特にそうは見えないか…。",
-  "en": "",
+  "en": "It could be their base... No, it doesn't really look like one...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_56:003",
   "jp": "チャンプ：[n]武装集団が演習でも[n]してたんじゃねぇのか？",
-  "en": "",
+  "en": "Maybe it was just some armed group doin' exercises?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_56:004",
   "jp": "[v0]：[n]こんな場所だからこそ、何か[n]策があると言う事だろう。[n]各機、慎重に行動せよ。",
-  "en": "",
+  "en": "The very fact that it is a place like this suggests they have some scheme in mind. All units, proceed with caution.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_56:005",
   "jp": "グレイ：[n]罠…。[n]確かにそう考えた方がしっくり来ますね。",
-  "en": "",
+  "en": "A trap... True, it does make more sense to see it that way.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_56:006",
   "jp": "レイン：[n]ソナーに反応。[n]WAPの反応12。",
-  "en": "",
+  "en": "Sonar contact. Twelve WAP signals.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_56:007",
   "jp": "[v0]：[n]よし、各機迎撃態勢だ。[n]敵の出方を待つ。",
-  "en": "",
+  "en": "Very well. All units, prepare to intercept. We will wait for the enemy to make a move.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_56:008",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -72,49 +72,49 @@
  {
   "id": "tactics_56:010",
   "jp": "[v0]：[n]レイン、逃亡機体かどうかの確認を。",
-  "en": "",
+  "en": "Rain, check whether those are the machines that fled.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_56:011",
   "jp": "レイン：[n]了解。[n]機影照合…。[n]旧研究施設で逃亡したヴァンツァーと[n]同型機発見。[n]別の機体も混ざっています。",
-  "en": "",
+  "en": "Roger. Matching silhouettes... I've found the same model as the wanzers that fled the old research facility. There are other machines mixed in as well.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_56:012",
   "jp": "[v0]：[n]逃亡した機体と、別の機体…。[n]オッドアイ、周囲に爆発物の反応は？",
-  "en": "",
+  "en": "The machines that fled, and others... Oddeye, any sign of explosives in the area?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_56:013",
   "jp": "オッドアイ：[n]いえ、ここに到着してから[n]探査してますが、反応ありません。",
-  "en": "",
+  "en": "No, sir. I've been scanning ever since we got here, but there's nothing.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_56:014",
   "jp": "グレイ：[n]ただの逃亡先だというのか…。",
-  "en": "",
+  "en": "So this is simply where they ran to...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_56:015",
   "jp": "[v0]：[n]ならば戦力を無力化し、[n]情報を聞き出すまでだ。",
-  "en": "",
+  "en": "Then we will neutralize their forces and get the information out of them.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_56:016",
   "jp": "チャンプ：[n]了解だ。",
-  "en": "",
+  "en": "Roger that.",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_28:041"
@@ -122,28 +122,28 @@
  {
   "id": "tactics_56:017",
   "jp": "B︀組織部隊：[n]なんて奴らだ…。[n]これがナンバーズを倒した部隊の[n]力なのか…。[n]くそっ、このままでは段取りが狂う。[n]かまわん、対拠点強襲機を出せ！",
-  "en": "",
+  "en": "What are these people...? Is this the strength of the squad that beat the Numbers...? Damn it, at this rate the plan falls apart. I don't care, send out the base assault machine!",
   "box": "tactics",
   "speaker": "B︀組織部隊"
  },
  {
   "id": "tactics_56:018",
   "jp": "オッドアイ：[n]え？何あれ…。[n]大型機？[n]いえWAPです！[n]隊長！",
-  "en": "",
+  "en": "Huh? What is that...? A heavy machine? No, it's a WAP! Captain!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_56:019",
   "jp": "[v0]：[n]なるほど、やはり伏兵が居たか。[n]我々が消耗したところを特殊大型機で[n]制圧する段取りだったようだ。[n]各機、連携して対処せよ。",
-  "en": "",
+  "en": "I see. So they did have an ambush ready. The plan was apparently to wear us down and then overwhelm us with a special heavy machine. All units, work together to deal with it.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_56:020",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_01:022"
@@ -151,21 +151,21 @@
  {
   "id": "tactics_56:021",
   "jp": "レイン：[n]特殊大型機の沈黙を確認。",
-  "en": "",
+  "en": "Special heavy machine confirmed silent.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_56:022",
   "jp": "B︀組織部隊：[n]化け物め…。[n]…残存戦力で、なんとしても墜とせ！[n]最悪道連れにしろ…。",
-  "en": "",
+  "en": "Monsters... ...All remaining forces, bring them down at any cost! If it comes to the worst, take them with you...",
   "box": "tactics",
   "speaker": "B︀組織部隊"
  },
  {
   "id": "tactics_56:023",
   "jp": "レイン：[n]全敵の沈黙を確認。",
-  "en": "",
+  "en": "All enemies confirmed silent.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_32:034"
@@ -173,42 +173,42 @@
  {
   "id": "tactics_56:024",
   "jp": "[v0]：[n]了解。[n]生存者に告げる。[n]武装を解除して投降せよ。",
-  "en": "",
+  "en": "Roger. Attention, survivors. Disarm yourselves and surrender.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_56:025",
   "jp": "B︀組織部隊：[n]すまないなみんな…。[n]…イレイサー発動…。",
-  "en": "",
+  "en": "I'm sorry, everyone... ...Activating Eraser...",
   "box": "tactics",
   "speaker": "B︀組織部隊"
  },
  {
   "id": "tactics_56:026",
   "jp": "[v0]：[n]繰り返す。[n]武装を解除して投降せよ。[n]これ以上の戦闘は無意味だ。",
-  "en": "",
+  "en": "I repeat. Disarm yourselves and surrender. Further fighting is pointless.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_56:027",
   "jp": "オッドアイ：[n]隊長！[n]敵隊長機…爆液の反応！[n]…自爆します！！",
-  "en": "",
+  "en": "Captain! The enemy leader's machine... I'm reading explosive fluid! ...It's gonna self-destruct!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_56:028",
   "jp": "チャンプ：[n]なんて事だ…。[n]命をなんだと思ってやがる…。",
-  "en": "",
+  "en": "You gotta be kiddin' me... What the hell do they think a life is...?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_56:029",
   "jp": "[v0]：[n]…やはりこれが奴らのやり方。[n]撤退だ。[n]各機、爆発に巻き込まれるなよ。",
-  "en": "",
+  "en": "...So this really is how they do things. Withdraw. All units, do not get caught in the explosion.",
   "box": "tactics",
   "speaker": "[v0]"
  }

@@ -2,189 +2,189 @@
  {
   "id": "tactics_50:000",
   "jp": "レイン：[n]空港エリアに入ります。",
-  "en": "",
+  "en": "We're entering the airport area.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_50:001",
   "jp": "[v0]：[n]敵対勢力の気配は無いようだな。",
-  "en": "",
+  "en": "There appears to be no sign of hostile forces.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_50:002",
   "jp": "チャンプ：[n]さすがに行く先々で戦闘なんて[n]あるわけねぇか。",
-  "en": "",
+  "en": "Well, sure. Ain't like there's gonna be a fight every single place we go.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_50:003",
   "jp": "オッドアイ：[n]それにしても、アイシャって[n]すごいですね。",
-  "en": "",
+  "en": "You know, Aisha, you're really amazing.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:004",
   "jp": "アイシャ：[n]え？なにが？",
-  "en": "",
+  "en": "Huh? What about me?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_50:005",
   "jp": "オッドアイ：[n]脳神経学の有名人なんですよね？",
-  "en": "",
+  "en": "You're famous in neurology, right?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:006",
   "jp": "アイシャ：[n]別にすごくないよ。[n]私なんかよりも、戦場を生き抜いてる[n]あなた達の方がよっぽどすごいと思う。",
-  "en": "",
+  "en": "I'm really not amazing. You all keep surviving on the battlefield. I think that's way more amazing than anything I do.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_50:007",
   "jp": "レイン：[n]アイシャ･ロマリアフ。[n]2071年生まれ。[n]14歳の時に既に4つの博士号を取得…。",
-  "en": "",
+  "en": "Aisha Romaliav. Born in 2071. Already held four doctorates at the age of 14...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_50:008",
   "jp": "オッドアイ：[n]えぇ！2071年って事は…[n]わたしと2歳しか違わないんですか…！[n]なんだかショックです…。",
-  "en": "",
+  "en": "Whaaat!? Born in 2071... That's only two years' difference from me...! I'm kinda in shock here...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:009",
   "jp": "レイン：[n]…色々驚きね。",
-  "en": "",
+  "en": "...That's surprising in more ways than one.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_50:010",
   "jp": "アイシャ：[n]でも私、18にしては幼く見られるのが[n]コンプレックスで…。",
-  "en": "",
+  "en": "But I look so young for 18. I've got a real complex about it...",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_50:011",
   "jp": "オッドアイ：[n]…確かに、14歳くらいかと思いました。",
-  "en": "",
+  "en": "...Yeah, I totally thought you were about 14.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:012",
   "jp": "アイシャ：[n]よく言われるの…。[n]カルシウムとか色々摂ってるのに…。",
-  "en": "",
+  "en": "I get that a lot... And I take my calcium and everything...",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_50:013",
   "jp": "オッドアイ：[n]良いじゃないですか。[n]カワイければ何でも許されます！",
-  "en": "",
+  "en": "What's wrong with that? If you're cute, you can get away with anything!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:014",
   "jp": "アイシャ：[n]あはは。",
-  "en": "",
+  "en": "Ahaha.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_50:015",
   "jp": "レイン：[n]目標地点に到着。",
-  "en": "",
+  "en": "We've arrived at the target point.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_50:016",
   "jp": "グレイ：[n]特に問題なく、見送りできそうだな。",
-  "en": "",
+  "en": "Looks like we'll get to see her off without any trouble.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_50:017",
   "jp": "[v0]：[n]警戒レベルをイエローに。[n]各機、アイシャの見送りを許可する。",
-  "en": "",
+  "en": "Set alert level to yellow. All units, you have permission to see Aisha off.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_50:018",
   "jp": "アイシャ：[n]みなさん。[n]色々ありがとうございました。[n]オッドアイ、落ち着いたらメールするね。[n]あ、それから、シシさんのペンダント、[n]大事にするね～。",
-  "en": "",
+  "en": "Everyone, thank you so much for everything. Oddeye, I'll e-mail you once things settle down. Oh, and the Shishi-san pendant? I'll treasure it!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_50:019",
   "jp": "オッドアイ：[n]はーい。[n]またねー！",
-  "en": "",
+  "en": "Okaaay! See you!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:020",
   "jp": "オッドアイ：[n]え？熱源！？",
-  "en": "",
+  "en": "Huh? Heat sources!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:021",
   "jp": "グレイ：[n]ん、なんだこの機影は…！？",
-  "en": "",
+  "en": "Hm? What are these machines on radar...!?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_50:022",
   "jp": "チャンプ：[n]戦闘ヘリもいるな。",
-  "en": "",
+  "en": "They got combat helicopters, too.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_50:023",
   "jp": "[v0]：[n]アイシャ、急いで空港施設に退避してくれ。",
-  "en": "",
+  "en": "Aisha, hurry and take shelter in the airport building.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_50:024",
   "jp": "アイシャ：[n]はい！",
-  "en": "",
+  "en": "Okay!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_50:025",
   "jp": "[v0]：[n]どうやら追っ手のようだ。[n]各機、敵対勢力を駆逐する。",
-  "en": "",
+  "en": "They appear to be after her. All units, drive off the hostile forces.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_50:026",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -192,7 +192,7 @@
  {
   "id": "tactics_50:027",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]アイシャ機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Aisha is shot down.",
   "box": "tactics"
  },
  {
@@ -205,91 +205,91 @@
  {
   "id": "tactics_50:029",
   "jp": "謎の部隊：[n]ターゲット捕捉。[n]間違いない、確定した。[n]装甲車輌ごと捕らえろ。",
-  "en": "",
+  "en": "Target acquired. No mistake, identity confirmed. Capture her, armored vehicle and all.",
   "box": "tactics",
   "speaker": "謎の部隊"
  },
  {
   "id": "tactics_50:030",
   "jp": "[v0]：[n]…残党にしては。[n]統率が取れている。",
-  "en": "",
+  "en": "...For remnants, they are well coordinated.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_50:031",
   "jp": "チャンプ：[n]ったく、どこの部隊だ…？",
-  "en": "",
+  "en": "Damn, what unit are these guys from...?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_50:032",
   "jp": "オッドアイ：[n]守ってみせる！",
-  "en": "",
+  "en": "I'm going to protect her!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:033",
   "jp": "レイン：[n]敵対勢力全機沈黙を確認。",
-  "en": "",
+  "en": "Confirmed, all hostile machines silenced.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_50:034",
   "jp": "オッドアイ：[n]はっ…隊長っ！[n]通信回線が途切れました…。[n]応答してください、アイシャ…！[n]返事して！",
-  "en": "",
+  "en": "Ah...! Captain! The comm line just went dead... Aisha, come in, please...! Answer me!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:035",
   "jp": "レイン：[n]アイシャさんの装甲車輌ロスト。[n]確認出来ません。[n]撃墜された形跡もありません…。",
-  "en": "",
+  "en": "Aisha-san's armored vehicle is lost. I can't locate it. There's no trace of it being shot down, either...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_50:036",
   "jp": "[v0]：[n]消えた？[n]どういうことだ。",
-  "en": "",
+  "en": "It vanished? What does this mean?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_50:037",
   "jp": "オッドアイ：[n]あ、隊長、シシさんの…。[n]発信機が動いてます。[n]このスピードは…ヘリです！[n]いつのまに捕まって[n]しまったんでしょう…。",
-  "en": "",
+  "en": "Oh, Captain, it's Shishi-san... The transmitter's moving. At this speed... it's a helicopter! When did they manage to catch her...?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:038",
   "jp": "チャンプ：[n]追いかけるのか？",
-  "en": "",
+  "en": "Do we go after 'em?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_50:039",
   "jp": "オッドアイ：[n]ダメです…。[n]あと5秒で信号受信限界距離です。[n]…3…2[n]ロストしました…。[n]",
-  "en": "",
+  "en": "It's no good... Five more seconds and it's out of signal range. ...3 ...2 ...Signal lost...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:040",
   "jp": "[v0]：[n]やむを得まい…敵の残骸を持ち帰り、[n]基地で部隊の特定と目的を[n]割り出してもらう。[n]どうやらあの敵はヴァンパイアズの[n]残党ではないようだ…。",
-  "en": "",
+  "en": "We have no choice... We will take the enemy wreckage back to base and have them determine which unit this was and what it was after. It seems that enemy was not a remnant of the Vampires...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_50:041",
   "jp": "グレイ：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_25:015"
@@ -297,21 +297,21 @@
  {
   "id": "tactics_50:042",
   "jp": "オッドアイ：[n]アイシャ…大丈夫かな…。",
-  "en": "",
+  "en": "Aisha... I hope she's okay...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:043",
   "jp": "オッドアイ：[n]アイシャ…！！",
-  "en": "",
+  "en": "Aisha...!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_50:044",
   "jp": "[v0]：[n]くっ！守りきれなかったか…。",
-  "en": "",
+  "en": "Ngh! We could not protect her...",
   "box": "tactics",
   "speaker": "[v0]"
  }

@@ -2,28 +2,28 @@
  {
   "id": "tactics_43:000",
   "jp": "ヴァンパイアズ兵：[n]敵機捕捉。[n]X︀ｰ03の反応もキャッチしました。",
-  "en": "",
+  "en": "Enemy machines acquired. We're also picking up a signal from X-03.",
   "box": "tactics",
   "speaker": "ヴァンパイアズ兵"
  },
  {
   "id": "tactics_43:001",
   "jp": "デーモン：[n]本当に動くんだろうな？",
-  "en": "",
+  "en": "It will really move, will it not?",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_43:002",
   "jp": "研究員：[n]理論的には…。[n]しかし5ターンが限界です。[n]それ以上はB︀1試作機と同じように[n]制御不能になります。",
-  "en": "",
+  "en": "In theory... But 5 turns is the limit. Any longer than that, and it will go out of control, just like the B1 prototype.",
   "box": "tactics",
   "speaker": "研究員"
  },
  {
   "id": "tactics_43:003",
   "jp": "デーモン：[n]しかし、それだけあれば、[n]WAP1個師団程度は粉砕できよう…。[n]よし、奴らがターゲットだ！[n]殲滅しろ！",
-  "en": "",
+  "en": "Still, that should be time enough to crush a whole division of WAPs... Very well. They are your target! Annihilate them!",
   "box": "tactics",
   "speaker": "デーモン"
  },
@@ -37,84 +37,84 @@
  {
   "id": "tactics_43:005",
   "jp": "デーモン：[n]どうした、起動しないようだが？",
-  "en": "",
+  "en": "What is wrong? It does not appear to be starting up.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_43:006",
   "jp": "研究員：[n]ま、待て！[n]敵は私ではないっ。[n]あのWAP部隊だ！",
-  "en": "",
+  "en": "W-wait! I'm not the enemy! It's that WAP unit over there!",
   "box": "tactics",
   "speaker": "研究員"
  },
  {
   "id": "tactics_43:007",
   "jp": "？？？：[n]…作戦を…開始する…。",
-  "en": "",
+  "en": "...Beginning... operation...",
   "box": "tactics",
   "speaker": "？？？"
  },
  {
   "id": "tactics_43:008",
   "jp": "デーモン：[n]やっと起動したか…。[n]しかし、あてにはならんと言う事か…。[n]ドラグーン、やはり我々で何とかしないと[n]いけないようだ。[n]連携するぞ。",
-  "en": "",
+  "en": "So it has finally started up... But it seems we cannot count on it... Dragoon, it looks like we will have to manage this ourselves after all. We attack together.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_43:009",
   "jp": "ドラグーン：[n]…了解。",
-  "en": "",
+  "en": "...Roger.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_43:010",
   "jp": "レイン：[n]敵機確認、待ち伏せています。[n]調査官、あの白い機体がターゲットですか？",
-  "en": "",
+  "en": "Enemy machines confirmed. They're lying in wait. Investigator, is that white machine our target?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_43:011",
   "jp": "ロイ：[n]そうだ…[n]だがあのぎこちない動き…[n]まだ不完全のようだな。",
-  "en": "",
+  "en": "It is... But look how clumsily it moves... It would seem it is still incomplete.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_43:012",
   "jp": "[v0]：[n]あの白い機体を追い払うのだな。",
-  "en": "",
+  "en": "So we are to drive off that white machine.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_43:013",
   "jp": "ロイ：[n]そのつもりだったが、試作機が[n]不完全ならば、ナンバーズの撃墜を[n]優先した方が良いだろう。[n]白い機体は私が抑える。[n][v0]隊は2機のナンバーズを[n]墜としてくれ。",
-  "en": "",
+  "en": "That was the plan, but if the prototype is incomplete, we had better give priority to shooting down the Numbers. I will hold off the white machine. I want your unit to bring down the two Numbers, Captain [v0].",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_43:014",
   "jp": "[v0]：[n]了解だ。[n]ロイ、死に急ぐなよ。",
-  "en": "",
+  "en": "Roger. Roy, do not be in a hurry to die.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_43:015",
   "jp": "ロイ：[n]大丈夫だ。[n]私にはまだまだやるべき事が[n]たくさんあるのでな。[n]行くぞ！",
-  "en": "",
+  "en": "No fear of that. I still have a great many things left to do. Let's go!",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_43:016",
   "jp": "勝利条件：ナンバーズの撃墜。[n]敗北条件：[v0]機の撃墜か[n]レイン機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]The Numbers are shot down.[n]Defeat condition:[n][v0] or Rain is shot down.",
   "box": "tactics"
  },
  {
@@ -127,363 +127,363 @@
  {
   "id": "tactics_43:018",
   "jp": "ドラグーン：[n]レインこれで良い…。",
-  "en": "",
+  "en": "Rain, this is for the best...",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_43:019",
   "jp": "レイン：[n]…ドラグーン機沈黙。",
-  "en": "",
+  "en": "...Dragoon's machine has gone silent.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_43:020",
   "jp": "デーモン：[n]これまでか…。[n][v0]隊…なんという強さだ。[n]しかし…。",
-  "en": "",
+  "en": "So this is as far as I go... [v0]'s unit... What incredible strength. However...",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_43:021",
   "jp": "レイン：[n]デーモン機…まさか特攻？",
-  "en": "",
+  "en": "Demon's machine... It can't be. A suicide attack?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_43:022",
   "jp": "[v0]：[n]まずい、目標はレイン機だ。[n]レイン、離脱しろ！",
-  "en": "",
+  "en": "This is bad. The target is Rain's machine. Rain, break away!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_43:023",
   "jp": "デーモン：[n]1機でも多く、道連れに…！！",
-  "en": "",
+  "en": "I will take as many of you with me as I can...!!",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_43:024",
   "jp": "グレイ：[n]だめだ、間に合わんっ！",
-  "en": "",
+  "en": "It's no good, we won't make it in time!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_43:025",
   "jp": "レイン：[n]きゃぁぁぁぁっ！[n]…。[n]…！？",
-  "en": "",
+  "en": "Aaaaaaah![n]...[n]...!?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_43:026",
   "jp": "オッドアイ：[n]まさか…。[n]ドラグーン機が…[n]レインさんをかばってます！",
-  "en": "",
+  "en": "No way... Dragoon's machine is... It's shielding Rain-san!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_43:027",
   "jp": "デーモン：[n]おのれドラグーン…。[n]貴様、邪魔をするというのか…。[n]私もこれで…。",
-  "en": "",
+  "en": "Curse you, Dragoon... So you would stand in my way... Then I, too, am finished...",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_43:028",
   "jp": "ドラグーン：[n]レイン…久しぶりだな…。[n]ごほっ…。",
-  "en": "",
+  "en": "Rain... It's been a long time... *cough*...",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_43:029",
   "jp": "レイン：[n]ランサー隊長…なぜ…。",
-  "en": "",
+  "en": "Captain Lancer... Why...?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_43:030",
   "jp": "ドラグーン：[n]隊の仲間を…人質にされてな…。[n]ごほっ、ごほっ…。",
-  "en": "",
+  "en": "They took my squadmates... hostage, you see... *cough*, *cough*...",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_43:031",
   "jp": "ロイ：[n]なるほど…リッチのやりそうな事だ。[n]ドラグーン、リッチが人質を[n]生かしておくと思うのか？",
-  "en": "",
+  "en": "I see... That sounds like Lich's handiwork. Dragoon, do you really think Lich would keep hostages alive?",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_43:032",
   "jp": "ドラグーン：　[n]ダークナイトか…。[n]さっきな…研究員達に、全員処刑されたと[n]聞いたよ…。[n]いまさらだが、私の行動は[n]間違っていたようだ…。",
-  "en": "",
+  "en": "Dragoon:[n]Is that Dark Knight...? A little while ago... the researchers told me they had all been executed... It's too late to say this now, but it seems what I did was wrong...",
   "box": "tactics"
  },
  {
   "id": "tactics_43:033",
   "jp": "レイン：[n]いえ、私を助けてくれました。",
-  "en": "",
+  "en": "No. You saved me.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_43:034",
   "jp": "ドラグーン：[n]…レイン…―人にさせてしまうな。[n]いや…今の隊の仲間がいるか…。[n]仲間を…大切にな…。",
-  "en": "",
+  "en": "...Rain... I'm leaving you all alone, aren't I? No... you have the comrades in your unit now... Take good care... of your comrades...",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_43:035",
   "jp": "レイン：[n]ランサー隊長、脱出し、すぐに手当てを…。",
-  "en": "",
+  "en": "Captain Lancer, eject, and we'll get you treated right away...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_43:036",
   "jp": "ドラグーン：[n]いや…コクピットブロックが潰れて[n]身動きが取れん。[n]機体もそろそろ誘爆するだろう…。[n]脱出は無理だ…離れてくれ。",
-  "en": "",
+  "en": "No... The cockpit block is crushed. I can't move. And this machine will go up before long... I can't get out... Get away from me.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_43:037",
   "jp": "ロイ：[n]レイン離れろ。[n]ナンバーズの機体には、証拠を残さず[n]消し去るために化学反応で爆発する液体が[n]積まれている…。[n]残念ながら、もう反応が始まっている…。",
-  "en": "",
+  "en": "Rain, get away from there. The Numbers' machines are loaded with a liquid that explodes in a chemical reaction, to wipe them out without leaving any evidence... I am sorry to say the reaction has already begun...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_43:038",
   "jp": "レイン：[n]…あなたは変わっていなかったようです。[n]それが確認できてうれしかったです…。[n]さようなら…ランサー。",
-  "en": "",
+  "en": "...It seems you had not changed after all. I am glad I was able to see that for myself... Goodbye... Lancer.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_43:039",
   "jp": "オッドアイ：[n]レインさん…。[n]ナンバーズ2機とも大破です。[n]残りは白い機体のみです！",
-  "en": "",
+  "en": "Rain-san... Both of the Numbers' machines are wrecked. The white one's the only one left!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_43:040",
   "jp": "？？？：[n]す、すま…な…い。[n]助け…られない…のか…。",
-  "en": "",
+  "en": "I'm... s-sor...ry. Can't... save...?",
   "box": "tactics",
   "speaker": "？？？"
  },
  {
   "id": "tactics_43:041",
   "jp": "研究員：[n]まずい、意識の断片が表層化する…。[n]このままでは暴走してしまう！",
-  "en": "",
+  "en": "This is bad. Fragments of consciousness are coming to the surface... At this rate, it'll go berserk!",
   "box": "tactics",
   "speaker": "研究員"
  },
  {
   "id": "tactics_43:042",
   "jp": "リッチ：[n]撤収しろ。",
-  "en": "",
+  "en": "Pull it out.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_43:043",
   "jp": "研究員：[n]りょ、了解…。[n]撤収します。[n]動力切断しろっ！[n]神経接続フィルターを強化するんだっ！",
-  "en": "",
+  "en": "R-Roger... Withdrawing it now. Cut the power! And strengthen the neural link filter!",
   "box": "tactics",
   "speaker": "研究員"
  },
  {
   "id": "tactics_43:044",
   "jp": "オッドアイ：[n]白い機体退却します…。",
-  "en": "",
+  "en": "The white machine's retreating...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_43:045",
   "jp": "ロイ：[n]とりあえず目的は果たした。[n]撤退先は分かっている。[n][v0]隊長、―度補給し[n]部隊を整えそこを攻めよう。[n]しかし、あの動き…誰なんだ？[n]だれが犠牲者だ…？",
-  "en": "",
+  "en": "We have achieved our objective, for now. I know where it is retreating to. Captain [v0], let us resupply, get the unit back in order and attack it there. Still, the way it moved... Who is it? Who is the victim...?",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_43:046",
   "jp": "オッドアイ：[n]まずいです！[n]敵の増援です！",
-  "en": "",
+  "en": "This is bad! Enemy reinforcements!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_43:047",
   "jp": "ヘパイスト：[n]まずい、これ以上はとても…。",
-  "en": "",
+  "en": "Bad news indeed. These old bones can't take much more...",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_43:048",
   "jp": "レイン：[n]さらに2機増援を確認。",
-  "en": "",
+  "en": "Confirming two more reinforcements.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_43:049",
   "jp": "ロイ：[n]くっ…。[n]こちらも消耗が激しい。",
-  "en": "",
+  "en": "Kh... We are badly worn down on our side, too.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_43:050",
   "jp": "ヒュン：[n]あっれー？[n]ヘパイストじゃない？",
-  "en": "",
+  "en": "Huuuh? If it isn't Hephaestus!",
   "box": "tactics",
   "speaker": "ヒュン"
  },
  {
   "id": "tactics_43:051",
   "jp": "ヘパイスト：[n]！？",
-  "en": "",
+  "en": "!?",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_43:052",
   "jp": "バッカス：[n]よう爺さん。",
-  "en": "",
+  "en": "Hey there, old man.",
   "box": "tactics",
   "speaker": "バッカス"
  },
  {
   "id": "tactics_43:053",
   "jp": "ヘパイスト：[n]お前達か！",
-  "en": "",
+  "en": "Well, if it isn't you two!",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_43:054",
   "jp": "ヒュン：[n]あははっ！[n]セクハラ爺ちゃん、[n]まだ元気そうじゃない。",
-  "en": "",
+  "en": "Ahaha! Still going strong, I see, you handsy old grandpa.",
   "box": "tactics",
   "speaker": "ヒュン"
  },
  {
   "id": "tactics_43:055",
   "jp": "オッドアイ：[n]セ、セクハラ爺ちゃん…！？[n]お知り合いですか？",
-  "en": "",
+  "en": "H-Handsy old grandpa...!? Do you know these people?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_43:056",
   "jp": "ヘパイスト：[n]知り合いも何も、こいつらは[n]わしの弟子達じゃ。",
-  "en": "",
+  "en": "Know them? Bah, these two are my pupils!",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_43:057",
   "jp": "グレイ：[n]弟子…どんな関係だ…。",
-  "en": "",
+  "en": "Pupils... What kind of relationship was that...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_43:058",
   "jp": "ヒュン：[n]弟子！？何言ってるの？[n]あたしらが爺ちゃんの面倒[n]みてあげてたんじゃない。",
-  "en": "",
+  "en": "Pupils!? What are you talking about? We were the ones looking after you, Grandpa!",
   "box": "tactics",
   "speaker": "ヒュン"
  },
  {
   "id": "tactics_43:059",
   "jp": "バッカス：[n]爺さん、加勢するぜ？",
-  "en": "",
+  "en": "Want us to pitch in, old man?",
   "box": "tactics",
   "speaker": "バッカス"
  },
  {
   "id": "tactics_43:060",
   "jp": "ヒュン：[n]まぁいいわ。[n]後はあたしらに任せて。[n]お爺ちゃん達どこか行くんでしょう？",
-  "en": "",
+  "en": "Oh, whatever. Just leave the rest to us. You've got somewhere to be, don't you, Grandpa?",
   "box": "tactics",
   "speaker": "ヒュン"
  },
  {
   "id": "tactics_43:061",
   "jp": "ヘパイスト：[n]ああ、みんな弾薬切れで[n]補給に帰りたかったのじゃ。",
-  "en": "",
+  "en": "Aye. We're all out of ammo, and we were wanting to get back and resupply.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_43:062",
   "jp": "ロイ：[n]良いのかヘパイスト？[n]彼らは攻撃ヘリと旧式の戦車の[n]ようだが…。",
-  "en": "",
+  "en": "Are you sure about this, Hephaestus? What they have looks to be an attack helicopter and an outdated tank...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_43:063",
   "jp": "ヘパイスト：[n]ふむ…。[n]まぁ、任せておけ。[n]旧式というのは、その分歴史が[n]あるものじゃ。[n]こいつらは、その歴史で戦う術を[n]知っておるのじゃ。[n]お前達、無理をせんようにな。",
-  "en": "",
+  "en": "Hmm... Well, you can leave it to them. When a thing's outdated, that only means it has that much more history behind it, eh? And these two know how to fight with that history. Don't you go overdoing it, you two.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_43:064",
   "jp": "ヒュン：[n]大丈夫よ！[n]もう少ししたら、みんな来てくれるし。",
-  "en": "",
+  "en": "We'll be fine! Everyone else will be here in a little while, too.",
   "box": "tactics",
   "speaker": "ヒュン"
  },
  {
   "id": "tactics_43:065",
   "jp": "ヘパイスト：[n]ほう、そうか、お前達が…。[n]ふむ。[n]みんなによろしくな。",
-  "en": "",
+  "en": "Oh? I see, so you lot are the ones... Hmm. Give everyone my best, eh?",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_43:066",
   "jp": "バッカス：[n]落ち着いたらまた飲もうぜ！[n]なっ！爺さん。",
-  "en": "",
+  "en": "Let's go drinking again when things settle down! Right, old man?",
   "box": "tactics",
   "speaker": "バッカス"
  },
  {
   "id": "tactics_43:067",
   "jp": "ヘパイスト：[n]それまで生きてやるわい。[n]隊長、奴らに任せてくれて結構。",
-  "en": "",
+  "en": "Bah, I'll stay alive till then, just you watch. Captain, you can leave this to them.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_43:068",
   "jp": "[v0]：[n]了解だ。[n]―度補給して試作機を追跡する。",
-  "en": "",
+  "en": "Roger. We will resupply, then go after the prototype.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_43:069",
   "jp": "ロイ：[n]了解だ。",
-  "en": "",
+  "en": "Roger that.",
   "box": "tactics",
   "speaker": "ロイ"
  }

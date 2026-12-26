@@ -2,98 +2,98 @@
  {
   "id": "station_32:000",
   "jp": "レイン：[n]隊長、グレイが攻撃を防いだおかげで、[n]レイチェルさんは、殆ど[n]無傷だったようです。[n]まだ入院しているようですが。",
-  "en": "",
+  "en": "Captain, thanks to Gray blocking that attack, it seems Rachel-san was almost unhurt. She's still in the hospital, though.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_32:001",
   "jp": "[v0]：[n]そのグレイの容体は？",
-  "en": "",
+  "en": "And what is Gray's condition?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:002",
   "jp": "レイン：[n]グレイは昨夜意識を取り戻し、[n]安静にしているみたいです。[n]早くて2、3日で退院できるそうです。",
-  "en": "",
+  "en": "Gray came to last night, and it seems he's resting now. They say he could be discharged in two or three days at the earliest.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_32:003",
   "jp": "[v0]：[n]そうか。[n]それは良かった。[n]後で面会してみよう。",
-  "en": "",
+  "en": "I see. That is good news. I will pay him a visit later.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:004",
   "jp": "チャンプ：[n]しかし、あいつも無茶するよな。[n]普段冷静な奴なのに何かあったんだろうか。",
-  "en": "",
+  "en": "That was one crazy stunt he pulled, though. He's usually such a cool head. Wonder if somethin' happened.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_32:005",
   "jp": "オッドアイ：[n]レイチェルさんが誰かに似ていたとか[n]言ってましたね。",
-  "en": "",
+  "en": "He did say that Rachel-san looks like somebody, didn't he?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_32:006",
   "jp": "レイン：[n]国の恋人か何かかしら？",
-  "en": "",
+  "en": "A girlfriend back home, maybe?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_32:007",
   "jp": "オッドアイ：[n]恋人かぁ…。[n]なんだかうらやましいです。",
-  "en": "",
+  "en": "A girlfriend, huh... I'm kinda jealous.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_32:008",
   "jp": "チャンプ：[n]案外、あのドサクサにレイチェルに[n]コクっただけかもな。",
-  "en": "",
+  "en": "Hey, maybe he just used all that chaos to tell Rachel he's sweet on her.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_32:009",
   "jp": "レイン：[n]チャンプじゃないんだから…。",
-  "en": "",
+  "en": "He's not you, Champ...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_32:010",
   "jp": "チャンプ：[n]なんだよ、俺はそんな事はしねぇぞ？[n]国に帰れば、ファンの娘達に[n]取り囲まれるしな！",
-  "en": "",
+  "en": "Whaddya mean? I'd never do that. Back home I got girl fans crowdin' all around me, y'know!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_32:011",
   "jp": "レイン：[n]はいはい、英雄様は違うわね。",
-  "en": "",
+  "en": "Yes, yes. It must be different for a big hero.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_32:012",
   "jp": "チャンプ：[n]どういう扱いだよ…。",
-  "en": "",
+  "en": "What kinda treatment is that...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_32:013",
   "jp": "レイン：[n]グレイは昨夜意識を取り戻し、[n]安静にしているみたいです。[n]早くて2、3日で退院できるそうです。",
-  "en": "",
+  "en": "Gray came to last night, and it seems he's resting now. They say he could be discharged in two or three days at the earliest.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_32:002"
@@ -101,7 +101,7 @@
  {
   "id": "station_32:014",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -109,7 +109,7 @@
  {
   "id": "station_32:015",
   "jp": "チャンプ：[n]しかし、あいつも無茶するよな。[n]普段冷静な奴なのに何かあったんだろうか。",
-  "en": "",
+  "en": "That was one crazy stunt he pulled, though. He's usually such a cool head. Wonder if somethin' happened.",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_32:004"
@@ -117,7 +117,7 @@
  {
   "id": "station_32:016",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -125,7 +125,7 @@
  {
   "id": "station_32:017",
   "jp": "オッドアイ：[n]恋人かぁ…。[n]なんだかうらやましいです。",
-  "en": "",
+  "en": "A girlfriend, huh... I'm kinda jealous.",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_32:007"
@@ -133,7 +133,7 @@
  {
   "id": "station_32:018",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -141,84 +141,84 @@
  {
   "id": "station_32:019",
   "jp": "グレイ：[n]…隊長。[n]色々すみません。",
-  "en": "",
+  "en": "...Captain. I'm sorry about all this.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_32:020",
   "jp": "[v0]：[n]グレイ、そのまま楽にしていてくれ。[n]顔を見に来ただけだ。",
-  "en": "",
+  "en": "Stay as you are, Gray. I only came to see how you were.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:021",
   "jp": "グレイ：[n]すみません。[n]もう動けるのでミッションがあったら[n]言って下さい。",
-  "en": "",
+  "en": "Sorry, sir. I can move around already, so if there's a mission, just say the word.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_32:022",
   "jp": "[v0]：[n]しかし、もう少し安静にしていたほうが[n]良いと聞いたが。",
-  "en": "",
+  "en": "I was told, however, that you should rest a while longer.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:023",
   "jp": "グレイ：[n]この傷なら大したことありません。[n]身体に入っていた破片も綺麗に取り除き、[n]止血処理も上手くいきましたし、[n]感染症もありません。[n]WAPのコクピットに居たのが幸いです。",
-  "en": "",
+  "en": "This wound's nothing serious. They got all the fragments out of me cleanly, the bleeding was stopped properly, and there's no infection. I was lucky to be in a WAP's cockpit.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_32:024",
   "jp": "グレイ：[n]ふむ。[n]さすが元特殊部隊員だな。[n]ここの医者より詳しいのでは？",
-  "en": "",
+  "en": "Hm. As expected of a former special forces man. Do you not know more than the doctors here?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_32:025",
   "jp": "グレイ：[n]はは、色々叩き込まれましたからねぇ。[n]傷□を見ればわかります。[n]そういえば、レイチェルは[n]どうなったか知ってます？",
-  "en": "",
+  "en": "Haha, well, they drilled all sorts of things into us. I can tell by looking at the wound. By the way, do you know what happened to Rachel?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_32:026",
   "jp": "[v0]：[n]まだ入院しているようだが、[n]グレイのおかげで、軽傷だったようだ。[n]詳しい話がわかったら知らせよう。",
-  "en": "",
+  "en": "It seems she is still in the hospital, but thanks to you, Gray, her injuries were minor. I will let you know when I learn more.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:027",
   "jp": "グレイ：[n]いえ、それで十分です。[n]しかし、民間人を[n]怪我させてしまったのは…[n]まだまだ僕も未熟ですね。",
-  "en": "",
+  "en": "No, that's plenty. Still, I let a civilian get hurt... I guess I've got a long way to go.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_32:028",
   "jp": "[v0]：[n]しかし、命は守れた。[n]今はそれで良い。",
-  "en": "",
+  "en": "But you kept her alive. For now, that is enough.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:029",
   "jp": "グレイ：[n]隊長に言ってもらえると救われます。[n]面会ありがとうございました。",
-  "en": "",
+  "en": "It's a relief to hear you say that, Captain. Thank you for coming to see me.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_32:030",
   "jp": "グレイ：[n]隊長に言ってもらえると救われます。[n]面会ありがとうございました。",
-  "en": "",
+  "en": "It's a relief to hear you say that, Captain. Thank you for coming to see me.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_32:029"
@@ -226,14 +226,14 @@
  {
   "id": "station_32:031",
   "jp": "グレイ：[n]任務了解。[n]もう大丈夫です。[n]すぐに出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'm fine now. I'll get ready to sortie right away.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_32:032",
   "jp": "汗かきのスレッシュ：[n]戦争が始まるんだよ。[n]そしたら、俺もピーターみたいに、[n]跡形も無くなるのさ。",
-  "en": "",
+  "en": "There's going to be a war, I'm telling you. And then I'll be gone without a trace, just like Peter.",
   "box": "station",
   "speaker": "汗かきのスレッシュ",
   "dup": "station_29:026"
@@ -241,7 +241,7 @@
  {
   "id": "station_32:033",
   "jp": "太り気味のマット：[n]スレッシュ…[n]お前そんな思いつめるなよ。[n]本当のことになったら困るだろ？",
-  "en": "",
+  "en": "Thresh... Don't brood over it like that. What if it really comes true?",
   "box": "station",
   "speaker": "太り気味のマット",
   "dup": "station_29:027"
@@ -249,70 +249,70 @@
  {
   "id": "station_32:034",
   "jp": "陰気なガブリエル：[n]…最近…オッドアイ…[n]…ネットにあまり来ない……",
-  "en": "",
+  "en": "...Lately... Oddeye's... ...not online much...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_32:035",
   "jp": "ファルコン：[n]レイチェルはすぐに退院し、[n]大事には至らなかったそうだ。",
-  "en": "",
+  "en": "I am told that Rachel was soon discharged. It turned out to be nothing serious.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_32:036",
   "jp": "[v0]：[n]それは良かった。[n]入院中のグレイにも知らせてやろう。",
-  "en": "",
+  "en": "That is good news. I will let Gray know in the hospital as well.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:037",
   "jp": "ファルコン：[n]しかし、彼女には本国から[n]帰還命令が出ている。[n]本日中に空港にエスコートしろと、[n]上層部からの依頼だ。",
-  "en": "",
+  "en": "However, she has been ordered to return to her home country. The top brass request that we escort her to the airport before the day is out.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_32:038",
   "jp": "[v0]：[n]急な話だな。",
-  "en": "",
+  "en": "That is sudden.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:039",
   "jp": "ファルコン：[n]彼女に関する情報は極力伏せているが、[n]狙われる可能性は否定できない。[n]空港では十分に警戒した方が良いだろう。",
-  "en": "",
+  "en": "We are keeping information about her as quiet as possible, but we cannot rule out that she will be targeted. You had best be fully on guard at the airport.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_32:040",
   "jp": "[v0]：[n]確かに…。[n]奴らが相手だ。[n]狙撃した奴も再び現れるかもしれない。",
-  "en": "",
+  "en": "True... We are dealing with them, after all. The one who sniped at us may appear again.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:041",
   "jp": "ファルコン：[n]レイチェルの乗った装甲車輌を[n]無事脱出ポイントに向かわせれば、[n]後は空港の警備に引き継げるだろう。",
-  "en": "",
+  "en": "Once the armored vehicle carrying Rachel safely reaches the escape point, airport security should be able to take over from there.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_32:042",
   "jp": "[v0]：[n]了解だ。[n]準備が整い次第出撃する。",
-  "en": "",
+  "en": "Understood. We will sortie as soon as we are ready.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_32:043",
   "jp": "ファルコン：[n]今のところ敵戦力は確認されていない。[n]レイチェルの乗った装甲車輌を[n]無事脱出ポイントに向かわせれば、[n]後は空港の警備に引き継げるだろう。",
-  "en": "",
+  "en": "No enemy forces have been confirmed at this time. Once the armored vehicle carrying Rachel safely reaches the escape point, airport security should be able to take over from there.",
   "box": "station",
   "speaker": "ファルコン"
  }

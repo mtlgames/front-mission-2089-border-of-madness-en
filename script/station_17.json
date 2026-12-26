@@ -2,28 +2,28 @@
  {
   "id": "station_17:000",
   "jp": "[v0]：[n]（誰も居ないとは珍しいな。）",
-  "en": "",
+  "en": "(No one is here. That is unusual.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:001",
   "jp": "[v0]：[n]（ん？あれはアルケミストか。）",
-  "en": "",
+  "en": "(Hm? Is that Alchemist?)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:002",
   "jp": "[v0]：[n]（…隊員達は格納庫か？）",
-  "en": "",
+  "en": "(...Are the squad members in the Hangar?)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:003",
   "jp": "[v0]：[n]（…隊員達は格納庫か？）",
-  "en": "",
+  "en": "(...Are the squad members in the Hangar?)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_17:002"
@@ -31,161 +31,161 @@
  {
   "id": "station_17:004",
   "jp": "アルケミスト：[n]…以上だ。[n]通信を切る。",
-  "en": "",
+  "en": "...That is all. Ending transmission.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_17:005",
   "jp": "[v0]：[n]通信か。",
-  "en": "",
+  "en": "A transmission?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:006",
   "jp": "アルケミスト：[n]！！[n][v0]…隊長…。",
-  "en": "",
+  "en": "!! Captain... [v0]...",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_17:007",
   "jp": "[v0]：[n]感情を出さない君が、[n]えらく慌てているな。[n]…どこに連絡をしていた？",
-  "en": "",
+  "en": "You never show emotion, yet now you are badly flustered. ...Who were you contacting?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:008",
   "jp": "アルケミスト：[n]いや、なんでもありません。[n]…[n]…さすがにお見通しか。[n]下手な芝居もここまでのようだ。",
-  "en": "",
+  "en": "No, it is nothing at all. ... ...I see. No fooling you, of course. It seems this clumsy act of mine ends here.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_17:009",
   "jp": "[v0]：[n]無論察しは付く。[n]U.S.N.の者か？[n]こんな傭兵基地をスパイして、[n]何かメリットがあるのか？",
-  "en": "",
+  "en": "Naturally, I can guess. Are you with the U.S.N.? What is there to gain by spying on a mercenary base like this one?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:010",
   "jp": "アルケミスト：[n]さすがに推測できる範囲も[n]そこまでだろうな。[n]ふふっ。[n]答える必要は無い。[n]が、知られたからには…！",
-  "en": "",
+  "en": "So even you can guess no further than that. Heh heh. There is no need for me to answer. But now that you've found out...!",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_17:011",
   "jp": "[v0]：[n]無駄だ。",
-  "en": "",
+  "en": "It is useless.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:012",
   "jp": "アルケミスト：[n]ぐはっ…。[n]ファストドロウだとっ！！[n]ただのWAPパイロットじゃないのか…。",
-  "en": "",
+  "en": "Gah... A fast draw!! You're not just a WAP pilot, are you...?",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_17:013",
   "jp": "[v0]：[n]答える必要は無いが…[n]戦場で生きる術は、[n]―通り身につけている。[n]司令部に連行する。[n]抵抗はするな。",
-  "en": "",
+  "en": "There is no need for me to answer, but... I have learned every skill it takes to survive on the battlefield. I am taking you to Headquarters. Do not resist.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:014",
   "jp": "アルケミスト：[n]拘束具も持たず、連行だと？[n]笑わせる…。",
-  "en": "",
+  "en": "Taking me in, without so much as a pair of handcuffs? Don't make me laugh...",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_17:015",
   "jp": "[v0]：[n]爆弾が仕掛けられていたというのか。[n]逃がしてしまったようだな…。[n]急所は外したとは言え、[n]そう遠くへは逃げられまい…。[n]しかし、格納庫をやられたようだが…。[n]司令部は無事か？",
-  "en": "",
+  "en": "So he had a bomb planted here. It seems I have let him escape... I avoided his vitals, but he cannot have gone far... However, it appears the Hangar was hit... Is Headquarters all right?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:016",
   "jp": "ファルコン：[n][v0]隊長。[n]すまんが急いでWAPで出撃してくれ。",
-  "en": "",
+  "en": "Captain [v0]. I'm sorry, but I need you to sortie in a WAP at once.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_17:017",
   "jp": "[v0]：[n]格納庫の付近で爆発が起こったようだな。",
-  "en": "",
+  "en": "There seems to have been an explosion near the Hangar.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:018",
   "jp": "ファルコン：[n]どうやら潜んでいたスパイによる[n]破壊工作と推測される。[n]スパイは[v0]隊のWAPを奪い、[n]基地内を逃走中だ。[n]なんとしても取り押さえて欲しい。",
-  "en": "",
+  "en": "We believe it was sabotage, carried out by a spy hidden among us. The spy has stolen one of the [v0] squad's WAPs and is on the run inside the base. I want the spy captured at all costs.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_17:019",
   "jp": "[v0]：[n]…アルケミストだ。",
-  "en": "",
+  "en": "...It is Alchemist.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:020",
   "jp": "ファルコン：[n]なんだと？[n]いったい何の目的で…。",
-  "en": "",
+  "en": "What? What could he possibly be after...?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_17:021",
   "jp": "[v0]：[n]それはわからん。[n]基地の封鎖状況は？",
-  "en": "",
+  "en": "That, I do not know. Has the base been sealed off?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:022",
   "jp": "ファルコン：[n]東ゲートの―部がすでに[n]破壊されたようだ。[n]外に出られると追跡は困難だ。[n]可能なかぎり敷地内で対処してくれ。",
-  "en": "",
+  "en": "Part of the east gate appears to have been destroyed already. Once he is outside, he will be hard to track. Deal with this on the base grounds if at all possible.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_17:023",
   "jp": "[v0]：[n]了解だ。[n]状況は思わしく無いようだな。[n]逮捕できない場合は？",
-  "en": "",
+  "en": "Understood. The situation does not look good. What if I cannot arrest him?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:024",
   "jp": "ファルコン：[n]最悪、死亡もやむを得ない。[n]スパイがアルケミストなら、[n]かなりの腕前だ。[n]警戒を怠るな。",
-  "en": "",
+  "en": "If it comes to the worst, his death cannot be helped. If the spy is Alchemist, he is highly skilled. Do not let your guard down.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_17:025",
   "jp": "[v0]：[n]無論だ。[n]ただちに格納庫に向かう。",
-  "en": "",
+  "en": "Of course. I am heading to the Hangar at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_17:026",
   "jp": "ファルコン：[n]最悪、死亡もやむを得ない。[n]スパイがアルケミストなら、[n]かなりの腕前だ。[n]警戒を怠るな。",
-  "en": "",
+  "en": "If it comes to the worst, his death cannot be helped. If the spy is Alchemist, he is highly skilled. Do not let your guard down.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_17:024"

@@ -2,21 +2,21 @@
  {
   "id": "tactics_41:000",
   "jp": "[v0]：[n]Aチーム目標到達。[n]B︀チーム首尾はどうだ？",
-  "en": "",
+  "en": "Team A, target reached. Team B, what is your status?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:001",
   "jp": "レイン：[n]こちらB︀…チーム。[n]空挺…基地前に到着。",
-  "en": "",
+  "en": "This is... Team B. We have arrived... at the airborne base.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_41:002",
   "jp": "[v0]：[n]拠点同時攻撃を行う。[n]時刻合わせ良いな？",
-  "en": "",
+  "en": "We will attack both strongholds simultaneously. Ready to synchronize the time?",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_40:002"
@@ -24,35 +24,35 @@
  {
   "id": "tactics_41:003",
   "jp": "レイン：[n]3･2・・1…作戦開始ま…で3分。",
-  "en": "",
+  "en": "3, 2... 1... Three minutes... until the operation begins.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_41:004",
   "jp": "オッドアイ：[n]隊長、ダークナイトさんが[n]まだ到着していませんよ。",
-  "en": "",
+  "en": "Captain, Dark Knight-san isn't here yet.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:005",
   "jp": "[v0]：[n]時間にずれがあるようだな。",
-  "en": "",
+  "en": "There seems to be a discrepancy in the time.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:006",
   "jp": "ヘパイスト：[n]ここの敵戦力…なら、[n]B︀チー…ムは先に攻撃を[n]仕掛けても問題あるま…い。",
-  "en": "",
+  "en": "With the enemy strength... we've got here, there's no harm... in Team B attacking... first, eh?",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_41:007",
   "jp": "[v0]：[n]了解。[n]Aチームは1分待って、作戦を始める。[n]B︀チームは予定通り作戦を開始してくれ。",
-  "en": "",
+  "en": "Roger. Team A will wait one minute, then begin the operation. Team B, begin the operation as planned.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_40:007"
@@ -60,42 +60,42 @@
  {
   "id": "tactics_41:008",
   "jp": "チャンプ：[n]それ…じゃ、B︀チー…ム！[n]おっ始…めようぜ！",
-  "en": "",
+  "en": "Al...right, Team... B! Let's get this... party started!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_41:009",
   "jp": "レイン：[n]了解、作戦…を開始します。",
-  "en": "",
+  "en": "Roger, beginning... the operation.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_41:010",
   "jp": "[v0]：[n]健闘を祈る。",
-  "en": "",
+  "en": "Good luck.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:011",
   "jp": "オッドアイ：[n]ダークナイトさんはまだですね…。[n]そろそろ1分経過します。",
-  "en": "",
+  "en": "Still no Dark Knight-san, huh... It's been almost one minute.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:012",
   "jp": "[v0]：[n]仕方がない。[n]Aチームも作戦開始だ。",
-  "en": "",
+  "en": "It cannot be helped. Team A will begin the operation as well.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:013",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -103,7 +103,7 @@
  {
   "id": "tactics_41:014",
   "jp": "勝利条件：全てのコンテナの破壊。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Destroy all containers.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics"
  },
  {
@@ -116,210 +116,210 @@
  {
   "id": "tactics_41:016",
   "jp": "オッドアイ：[n]ナンバーズの反応です。[n]あ！　隊長、ダークナイトさんです。",
-  "en": "",
+  "en": "I'm picking up one of the Numbers. Oh! Captain, it's Dark Knight-san!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:017",
   "jp": "ダークナイト：[n]すまない。[n]約束の時間に遅れてしまった。[n]ほう、Aチームは[v0]隊長と[n]オッドアイのようだな。",
-  "en": "",
+  "en": "Forgive me. I am late for our appointed hour. Ah, I see that Team A is Captain [v0] and Oddeye.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:018",
   "jp": "[v0]：[n]B︀チームは既に作戦遂行中だ。",
-  "en": "",
+  "en": "Team B is already carrying out its operation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:019",
   "jp": "ダークナイト：[n]了解。[n]それでは要塞の攻略を簡単に説明する。[n]施設内にあるコンテナを全て[n]破壊してくれ。[n]全コンテナを破壊すると、1分後に[n]地下に仕掛けた爆弾が派手に[n]爆発する仕組みだ。[n]コンテナを破壊した後、爆破に[n]巻き込まれないように、迅速に[n]離脱してくれ。",
-  "en": "",
+  "en": "Understood. Then I shall explain briefly how we are to take the fortress. Destroy every container inside the facility. One minute after all the containers are destroyed, the bombs I have planted underground will go off in spectacular fashion. Once you have destroyed them, withdraw swiftly, lest you be caught in the blast.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:020",
   "jp": "オッドアイ：[n]意外と簡単そうですね。",
-  "en": "",
+  "en": "Hey, that sounds easier than I expected.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:021",
   "jp": "[v0]：[n]仮にナンバーズが出現したら？",
-  "en": "",
+  "en": "And if one of the Numbers should appear?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:022",
   "jp": "ダークナイト：[n]その心配は無い。[n]ここの守備担当はX︀ｰ03ダークナイト。[n]つまり私だ。",
-  "en": "",
+  "en": "You need not worry about that. The one in charge of defending this place is X-03, Dark Knight. In other words, myself.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:023",
   "jp": "[v0]：[n]自分の担当施設に爆弾を[n]仕掛けたという事か…。[n]了解だ。",
-  "en": "",
+  "en": "So you planted bombs in the very facility that you are in charge of... Roger.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:024",
   "jp": "ダークナイト：[n]手際よく行くぞ。",
-  "en": "",
+  "en": "Let us be quick and clean about it.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:025",
   "jp": "デーモン：[n]青二才が。[n]なめたまねを。",
-  "en": "",
+  "en": "You greenhorn. How dare you make fools of us.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_41:026",
   "jp": "オッドアイ：[n]敵増援。[n]…あれもナンバーズですか？",
-  "en": "",
+  "en": "Enemy reinforcements! ...Is that one of the Numbers, too?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:027",
   "jp": "ダークナイト：[n]何っ！[n]X︀ｰ19デーモンがここにいるだと！？",
-  "en": "",
+  "en": "What!? X-19, Demon, is here!?",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:028",
   "jp": "オッドアイ：[n]え？どうしたんです？",
-  "en": "",
+  "en": "Huh? What's the matter?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:029",
   "jp": "ダークナイト：[n]予定外だ。[n]ここは私だけで守るはずだった。[n]それにヴァンパイアズの中でも実力者だ。[n]私―人なら絶対勝負は挑まないが…。[n]なぜ奴にばれたのだ…。",
-  "en": "",
+  "en": "This is not as planned. I alone was to guard this place. What is more, that is one of the strongest of all the Vampires. Were I by myself, I would never offer battle... How was I found out...?",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:030",
   "jp": "[v0]：[n]コンテナの破壊を優先して良いのか？",
-  "en": "",
+  "en": "Do we still give priority to destroying the containers?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:031",
   "jp": "ダークナイト：[n]構わないが…。[n]デーモンとまともに戦うならば[n]無傷ではすまんぞ。[n][v0]隊長、―度退いて、[n]部隊員が揃っているときに[n]挑んだほうがいい…。",
-  "en": "",
+  "en": "I do not object, but... if you mean to fight Demon head-on, you will not come away unscathed. Captain [v0], it would be better to fall back for now and make your challenge when your whole squad is assembled...",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:032",
   "jp": "[v0]：[n]どんな敵が来たとしても、[n]被害が出ないということは無い。[n]だがいつも任務遂行を優先してきた。[n]それが傭兵だ。[n]オッドアイ、引き続きコンテナを[n]破壊する。",
-  "en": "",
+  "en": "Whatever enemy may come, there is no such thing as taking no losses. But we have always put carrying out the mission first. That is what a mercenary is. Oddeye, we will continue to destroy the containers.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:033",
   "jp": "オッドアイ：[n]了解です。[n]それにあの機体、いままでのナンバーズと[n]―緒です。[n]どんなにチューンアップしても、[n]それほどの性能ではなさそうですよ。",
-  "en": "",
+  "en": "Roger! And besides, that machine's the same as all the other Numbers so far. No matter how much they tune it up, it doesn't look like its performance is all that great.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:034",
   "jp": "ダークナイト：[n]そうか、君達はナンバーズを[n]倒してきた部隊だったな…。",
-  "en": "",
+  "en": "I see. You are the unit that has been defeating the Numbers, after all...",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:035",
   "jp": "オッドアイ：[n]はい、この手の戦闘は[n]慣れちゃってますから。",
-  "en": "",
+  "en": "Yep, we're totally used to this kind of fight.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:036",
   "jp": "ダークナイト：[n]…了解だ。[n]コンテナの破壊を優先しよう…。",
-  "en": "",
+  "en": "...Understood. Let us give priority to destroying the containers...",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:037",
   "jp": "デーモン：[n]この私が被弾しただと！？[n]ちっ…仕方がない、[n]リッチ、要塞を放棄する。[n]やはりダークナイトがスパイだ。[n]奴らと合流したようだ。",
-  "en": "",
+  "en": "I have taken a hit!? Tch... I have no choice. Lich, I am abandoning the fortress. Dark Knight is the spy, just as we thought. It seems he has joined up with them.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_41:038",
   "jp": "リッチ：[n]あー、やっぱそうだったか。[n]それならつじつまが合う。[n]仕方がない…。[n]ドラグーンと合流し、立て直してくれ。",
-  "en": "",
+  "en": "Ahh, so it was him after all. Then it all adds up. Oh well, can't be helped... Join up with Dragoon and regroup, will you?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_41:039",
   "jp": "デーモン：[n]そうさせて貰う。",
-  "en": "",
+  "en": "I shall do just that.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_41:040",
   "jp": "オッドアイ：[n]あの敵、逃げちゃいましたけど…。",
-  "en": "",
+  "en": "Um, that enemy ran away...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:041",
   "jp": "ダークナイト：[n]デーモン相手に、この程度の[n]ダメージですむとはな。",
-  "en": "",
+  "en": "To think that you could face Demon and come away with no more damage than this.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:042",
   "jp": "オッドアイ：[n]もしダークナイトさんの言ってることが[n]正しかったら、あのヴァンツァー[n]整備不良かもしれませんね。",
-  "en": "",
+  "en": "If what you're saying is right, Dark Knight-san, then maybe that wanzer just wasn't maintained properly.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:043",
   "jp": "ダークナイト：[n]いや…[n]君達をナメていたのだろう…。",
-  "en": "",
+  "en": "No... I suspect that you were simply underestimated...",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:044",
   "jp": "[v0]：[n]続けてコンテナを破壊する。",
-  "en": "",
+  "en": "We will continue to destroy the containers.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:045",
   "jp": "オッドアイ：[n]了解です。",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_04:009"
@@ -327,84 +327,84 @@
  {
   "id": "tactics_41:046",
   "jp": "ダークナイト：[n]了解だ。[n]なるほどヴァンパイアズが次々と[n]やられるわけだな。[n]―緒に戦って良くわかった。",
-  "en": "",
+  "en": "Understood. So this is why the Vampires fall one after another. Having fought alongside you, I see it well.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:047",
   "jp": "ダークナイト：[n]よし。[n]全コンテナ破壊だ。[n]まもなく起爆するぞ。[n]施設から撤退しよう。",
-  "en": "",
+  "en": "Good. All containers are destroyed. The bombs will go off shortly. Let us withdraw from the facility.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:048",
   "jp": "[v0]：[n]各機、全力で離脱。",
-  "en": "",
+  "en": "All units, break away at full speed.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:049",
   "jp": "オッドアイ：[n]各機、離脱ポイントに到着しました。",
-  "en": "",
+  "en": "All units have reached the escape point.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:050",
   "jp": "ダークナイト：[n]見事だ。",
-  "en": "",
+  "en": "Splendid.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:051",
   "jp": "レイン：[n]…管制塔…制圧…。",
-  "en": "",
+  "en": "...Control tower... captured...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_41:052",
   "jp": "[v0]：[n]了解。[n]こちらも作戦終了だ。",
-  "en": "",
+  "en": "Roger. Our operation is over, too.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:053",
   "jp": "レイン：[n]…ガガッ…ピー…。",
-  "en": "",
+  "en": "...Kssht... bzzzt...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_41:054",
   "jp": "オッドアイ：[n]電波が乱れてますね。",
-  "en": "",
+  "en": "The signal's all messed up.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_41:055",
   "jp": "[v0]：[n]B︀チームは管制塔を制圧できたようだな。[n]ダークナイト、次の作戦は？",
-  "en": "",
+  "en": "It seems that Team B was able to capture the control tower. Dark Knight, what is the next operation?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_41:056",
   "jp": "ダークナイト：[n]どうやら味方だと[n]信じてもらえたようだな。[n]とりあえず補給を行う。[n]我々本来の前線基地に移動しよう。[n]ファルコン司令もそこに来ているはずだ。",
-  "en": "",
+  "en": "It would seem that I have earned your trust as an ally. First, we shall resupply. Let us move to our true forward base. Commander Falcon should be there as well.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_41:057",
   "jp": "[v0]：[n]了解だ。[n]案内してくれ。",
-  "en": "",
+  "en": "Roger. Lead the way.",
   "box": "tactics",
   "speaker": "[v0]"
  }

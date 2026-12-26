@@ -2,91 +2,91 @@
  {
   "id": "tactics_01:000",
   "jp": "レイン：[n]私も演習に参加します。[n][v0]機を援護します。",
-  "en": "",
+  "en": "I'll be taking part in the exercise too. I will be covering you, [v0].",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:001",
   "jp": "[v0]：[n]了解だ。[n]それにしても、傭兵基地にしては[n]パーツの整ったWAPが揃っているな。",
-  "en": "",
+  "en": "Roger. Still, for a mercenary base, you have WAPs with a fine selection of parts.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:002",
   "jp": "レイン：[n]国境警備は重要な任務なので、[n]パーツの供給自体は迅速に行われます。[n]ただ、傭兵には支給されませんが…。",
-  "en": "",
+  "en": "Border security is a vital duty, so parts are delivered promptly. They just aren't issued to mercenaries for free...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:003",
   "jp": "[v0]：[n]なるほど。[n]パーツは売ってやるから、[n]しっかり国境を守れ、ということか。",
-  "en": "",
+  "en": "I see. \"We will sell you the parts, so guard the border well.\" Is that it?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:004",
   "jp": "レイン：[n]さて、実弾による演習開始です。[n]新規パーツは耐貫通属性です。[n]他属性の攻撃には注意してください。",
-  "en": "",
+  "en": "Now then, the live-ammo exercise is starting. Your new parts are Pierce-Resistant. Please watch out for attacks of other attributes.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:005",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:006",
   "jp": "ファルコン：[n]ふむ。[n]配置についたようだな。",
-  "en": "",
+  "en": "Hm. It seems you are in position.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_01:007",
   "jp": "ファルコン：[n][v0]。[n]それでは腕前を見せてもらうか。[n]仮想敵は4機だ。[n]健闘を祈る。",
-  "en": "",
+  "en": "[v0]. Let us see what you can do, then. There are four mock enemies. Good luck.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_01:008",
   "jp": "レイン：[n]待って下さい司令！[n]いきなり4機は無茶だと思います。[n]今回は実弾です。[n]もし直撃でもしたら…。",
-  "en": "",
+  "en": "Please wait, Commander! Four at once, right from the start, is reckless. This is live ammo. If he were to take a direct hit...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:009",
   "jp": "ファルコン：[n]いや、君は彼の能力を知らない。[n]報告の通りなら4機でも足りないはずだ。",
-  "en": "",
+  "en": "No, you do not know what he is capable of. If the report is right, even four should not be enough.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_01:010",
   "jp": "レイン：[n]え？",
-  "en": "",
+  "en": "What?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:011",
   "jp": "[v0]：[n]装備されているアイテムは[n]使って良いんだな？[n]なら問題は無い。[n]始めてくれ。",
-  "en": "",
+  "en": "I may use the items I have equipped, correct? Then there is no problem. Begin.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:012",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics"
  },
  {
@@ -98,119 +98,119 @@
  {
   "id": "tactics_01:014",
   "jp": "レイン：[n]まずは仮想敵の出現前に、[n]あの緑色のポイントに向かってください。[n]移動できる範囲は青く表示されます。",
-  "en": "",
+  "en": "First, before the mock enemies appear, please head for that green point. The area you can move to is shown in blue.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:015",
   "jp": "[v0]：[n]ああ、わかっている。[n]ポイント確認。[n]先に行く。",
-  "en": "",
+  "en": "Yes, I know. Point confirmed. I will go on ahead.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:016",
   "jp": "ファルコン：[n]すばやいな。[n]それでは仮想敵出撃。",
-  "en": "",
+  "en": "You are quick. Now then, mock enemies, sortie.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_01:017",
   "jp": "[v0]：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:018",
   "jp": "レイン：[n]攻撃を選択すると、[n]攻撃範囲が赤く表示されます。[n]攻撃可能な敵を選択して……",
-  "en": "",
+  "en": "When you select Attack, your attack range is shown in red. Select an enemy you can attack, and then......",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:019",
   "jp": "[v0]：[n]……そのあと、武器を決定する。[n]戦場の地形が命中率や、[n]移動コストに影響するから注意する。[n]WAPのマニュアルを読んでいるのか？",
-  "en": "",
+  "en": "......and then decide on a weapon. Terrain affects accuracy and movement cost, so watch it. Are you reading from the WAP manual?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:020",
   "jp": "レイン：[n]失礼しました。[n]つい、新人相手のつもりで…。",
-  "en": "",
+  "en": "Excuse me. I forgot I wasn't talking to a rookie...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:021",
   "jp": "[v0]：[n]攻撃を開始する。",
-  "en": "",
+  "en": "Commencing attack.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:022",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:023",
   "jp": "演習パイロット：[n]被弾しました！[n]離脱します！",
-  "en": "",
+  "en": "I'm hit! Pulling out!",
   "box": "tactics",
   "speaker": "演習パイロット"
  },
  {
   "id": "tactics_01:024",
   "jp": "ファルコン：[n]的確な攻撃だ。[n]さすがは熟練傭兵とでも言ったところか。",
-  "en": "",
+  "en": "A precise attack. Just what one would expect of a seasoned mercenary, I suppose.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_01:025",
   "jp": "[v0]：[n]この程度。[n]大したことは無い。",
-  "en": "",
+  "en": "This much is nothing special.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:026",
   "jp": "レイン：[n]…強い。[n]演習パイロットとはいえ、[n]十分に訓練を積んだパイロット…。[n]しかも、こんな装備で完勝できるとは…。",
-  "en": "",
+  "en": "...He's strong. They may be exercise pilots, but they've had more than enough training... And to beat them this completely with equipment like that...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_01:027",
   "jp": "[v0]：[n]いくら訓練を積んでも、実戦を[n]経験していなければ話にならない。[n]実戦では、敵の不整備な兵器を[n]扱う事も想定される。[n]この程度、易しいものだ。",
-  "en": "",
+  "en": "However much they train, pilots with no real combat experience are no match for me. In real combat, one may even have to use the enemy's poorly maintained weapons. This much is easy.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:028",
   "jp": "ファルコン：[n]なるほど、実力は本物という事か…。[n]今回は演習とはいえ報酬が出る。",
-  "en": "",
+  "en": "I see. So your skill is the real thing... This was only an exercise, but you will be paid for it.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_01:029",
   "jp": "[v0]：[n]ずいぶん気前が良いな。",
-  "en": "",
+  "en": "That is very generous.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_01:030",
   "jp": "ファルコン：[n]傭兵は、基本的にWAPの[n]セットアップは自費だ。[n]少しだが足しにしてくれ。",
-  "en": "",
+  "en": "Mercenaries, as a rule, pay for their own WAP setup. It is not much, but put it toward that.",
   "box": "tactics",
   "speaker": "ファルコン"
  }

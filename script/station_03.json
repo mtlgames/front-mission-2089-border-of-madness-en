@@ -2,119 +2,119 @@
  {
   "id": "station_03:000",
   "jp": "レイン：[n]どうかしました？",
-  "en": "",
+  "en": "Is something the matter?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_03:001",
   "jp": "[v0]：[n]この部隊のWAPパイロットは、[n]私と君しか居ないのか？",
-  "en": "",
+  "en": "Are you and I the only WAP pilots in this unit?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:002",
   "jp": "レイン：[n]ああ、その事ですね。[n]以前この基地には、私も含め[n]WAPパイロットが8人居ました。",
-  "en": "",
+  "en": "Oh, that. This base used to have eight WAP pilots, myself included.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_03:003",
   "jp": "[v0]：[n]結構な規模だな。",
-  "en": "",
+  "en": "That is a considerable number.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:004",
   "jp": "レイン：[n]数日前…。[n]帰還したのが私ともう―人…。",
-  "en": "",
+  "en": "A few days ago... The only ones who returned were myself and one other...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_03:005",
   "jp": "[v0]：[n]帰還者は2名か。",
-  "en": "",
+  "en": "Two returned.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:006",
   "jp": "レイン：[n]はい、バギーという傭兵です。[n]彼はその作戦で負傷してしまったため、[n]現在は医療施設で治療を受けています。[n]未帰還傭兵は、隊長以下、6名です…。",
-  "en": "",
+  "en": "Yes. The other is a mercenary named Buggy. He was wounded in that operation and is now being treated at a medical facility. Six have not returned, including the captain...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_03:007",
   "jp": "[v0]：[n]他の者は脱走か？",
-  "en": "",
+  "en": "Did the others desert?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:008",
   "jp": "レイン：[n]いえ、不明です。[n]捜索したのですが…[n]未だに足取りが掴めません。[n]脱走するような傭兵達では[n]無いはずなのですが…。",
-  "en": "",
+  "en": "No, we don't know what happened. We searched for them, but... we still haven't found any trace. They aren't the kind of mercenaries who would desert...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_03:009",
   "jp": "[v0]：[n]なるほど。[n]パイロットの補充の予定は？",
-  "en": "",
+  "en": "I see. Are there plans to replace the pilots?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:010",
   "jp": "レイン：[n]予定はあります。[n]今日も何名か演習で高成績者が[n]残ったようです。[n]詳しい話は司令に聞いてください。",
-  "en": "",
+  "en": "There are. It seems several more high scorers made it through the exercises today. Please ask the Commander for the details.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_03:011",
   "jp": "[v0]：[n]わかった。聞いてみよう。",
-  "en": "",
+  "en": "Understood. I will ask him.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:012",
   "jp": "レイン：[n]司令に補充傭兵の話を聞いてください。",
-  "en": "",
+  "en": "Please ask the Commander about the replacement mercenaries.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_03:013",
   "jp": "レイン：[n]今回の演習で、補充パイロットを[n]決めるようですね。",
-  "en": "",
+  "en": "It seems the replacement pilots will be decided in this exercise.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_03:014",
   "jp": "[v0]：[n](そろそろこの基地にも慣れてきたな。）︀",
-  "en": "",
+  "en": "(I am finally getting used to this base.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:015",
   "jp": "[v0]：[n](しかし、この部隊は演習が多いな…。）︀",
-  "en": "",
+  "en": "(Still, this unit holds a lot of exercises...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:016",
   "jp": "[v0]：[n](よし。出撃だ。）︀",
-  "en": "",
+  "en": "(Good. Time to sortie.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_02:021"
@@ -122,154 +122,154 @@
  {
   "id": "station_03:017",
   "jp": "サーナ：[n]任務ご苦労。",
-  "en": "",
+  "en": "Good work, soldier.",
   "box": "station",
   "speaker": "サーナ"
  },
  {
   "id": "station_03:018",
   "jp": "[v0]：[n][v0]だ。[n]隊の正式名はまだ無いが、[n]同じく傭兵部隊所属だ。[n]宜しく。",
-  "en": "",
+  "en": "I am [v0]. My squad has no official name yet, but I belong to a mercenary unit as well. Good to meet you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:019",
   "jp": "サーナ：[n]チャリオット隊のサーナだ。[n]補充傭兵の視察に来た。[n]アサルトを1名捜している。",
-  "en": "",
+  "en": "Sirna, Chariot Squad. I'm here to inspect the replacement mercenaries. I'm looking for one Assault.",
   "box": "station",
   "speaker": "サーナ"
  },
  {
   "id": "station_03:020",
   "jp": "[v0]：[n]チャリオット隊か。[n]たしか実戦経験の豊富な部隊と聞いている。",
-  "en": "",
+  "en": "Chariot Squad. I have heard it is a unit with ample combat experience.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:021",
   "jp": "サーナ：[n]中々筋の良さそうな人材がいるようだ。[n]貴様の隊と人材を取り合うことに[n]なるかもしれないな。",
-  "en": "",
+  "en": "There appear to be some promising recruits. Your squad and mine may end up competing for them.",
   "box": "station",
   "speaker": "サーナ"
  },
  {
   "id": "station_03:022",
   "jp": "[v0]：[n]アサルトなら、心配は無用だ。[n]既にポジションが埋まっている。",
-  "en": "",
+  "en": "If it is an Assault you want, there is no need for concern. That position is already filled.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:023",
   "jp": "サーナ：[n]そうか。[n]それでは遠慮なくスカウトさせてもらう。",
-  "en": "",
+  "en": "I see. Then I'll scout without holding back.",
   "box": "station",
   "speaker": "サーナ"
  },
  {
   "id": "station_03:024",
   "jp": "サーナ：[n]ふむ。[n]あの新人、なかなか筋が良いな。",
-  "en": "",
+  "en": "Hm. That rookie shows real promise.",
   "box": "station",
   "speaker": "サーナ"
  },
  {
   "id": "station_03:025",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]えばりくさった下士官の坊やに[n]ガツンとやったらしいな。[n]いい気味だ。[n]ところで、[v0]は[n]ちゃんと属性防御、考えてるか？[n]かなりダメージに違いが出るから[n]頭に入れておけよ。",
-  "en": "",
+  "en": "Hey, [v0]. I hear you gave those stuck-up officer boys a good pounding. Serves 'em right. By the way, [v0], are you giving your resistances proper thought? They make a big difference in the damage you take, so keep that in mind.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_03:026",
   "jp": "太り気味のマット：[n]お前が相手した少尉…。[n]どうやら本国に戻って再訓練らしいぜ。",
-  "en": "",
+  "en": "That second lieutenant you took on... Word is he got shipped back home for retraining.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_03:027",
   "jp": "陰気なガブリエル：[n]…サーナさん……来てる…",
-  "en": "",
+  "en": "...Sirna-san... is here...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_03:028",
   "jp": "ファルコン：[n]今回は、君にパイロット候補の腕前を[n]見てもらおうと思う。",
-  "en": "",
+  "en": "This time, I would like you to judge the skills of some pilot candidates.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_03:029",
   "jp": "[v0]：[n]補充傭兵か。",
-  "en": "",
+  "en": "The replacement mercenaries.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:030",
   "jp": "ファルコン：[n]そうだ。[n]君を部隊長とした、小隊を編成するために[n]新しく雇い入れた連中だ。[n]君は今回の候補者から自分の部下を[n]選ぶ事となるわけだ。",
-  "en": "",
+  "en": "Yes. They have been newly hired to form a squad with you as its leader. In other words, you will be choosing your own subordinates from among these candidates.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_03:031",
   "jp": "[v0]：[n]私を隊長に？",
-  "en": "",
+  "en": "You want me as captain?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:032",
   "jp": "ファルコン：[n]問題か？[n]君ほどの実力なら当然だと判断している。",
-  "en": "",
+  "en": "Is that a problem? I consider it only natural for a man of your ability.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_03:033",
   "jp": "[v0]：[n]…私には欠陥がある。[n]レインは前の隊の帰還者だ。[n]彼女を隊長にした方が良いと思うが。",
-  "en": "",
+  "en": "...I have a defect. Rain made it back from her previous unit. I think it would be better to make her captain.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:034",
   "jp": "ファルコン：[n]この基地には実戦経験で[n]君に勝るものはいない。[n]レインは君の副官とするつもりだ。[n]彼女は前の隊でも優秀な[n]副隊長だったからな。",
-  "en": "",
+  "en": "No one at this base surpasses you in combat experience. I intend to make Rain your second in command. She was an excellent vice-captain in her previous unit as well.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_03:035",
   "jp": "[v0]：[n]…司令の指示に従わせてもらおう。[n]それで、実地面接と言うわけか。[n]場所はいつものキルハウスか？",
-  "en": "",
+  "en": "...I will follow your orders, Commander. So this is an interview in the field. Is it in the usual kill house?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:036",
   "jp": "ファルコン：[n]そうだ。[n]候補者はすでに向かわせている。[n]今回は、目標をすべて戦闘不能にすれば[n]訓練終了だ。[n]その中で使えそうな候補者がいたら[n]後で報告してくれ。",
-  "en": "",
+  "en": "Yes. The candidates are already on their way. This time, the exercise ends when you have put every target out of action. If you find any candidates who look useful, report to me afterward.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_03:037",
   "jp": "[v0]：[n]了解。こちらも準備にかかろう。",
-  "en": "",
+  "en": "Understood. I will begin preparing as well.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_03:038",
   "jp": "ファルコン：[n]今回は、目標をすべて戦闘不能にすれば[n]訓練終了だ。[n]その中で使えそうな候補者がいたら[n]後で報告してくれ。",
-  "en": "",
+  "en": "This time, the exercise ends when you have put every target out of action. If you find any candidates who look useful, report to me afterward.",
   "box": "station",
   "speaker": "ファルコン"
  }

@@ -2,56 +2,56 @@
  {
   "id": "tactics_18:000",
   "jp": "レイン：[n]まもなく輸送ヘリの墜落地点です。",
-  "en": "",
+  "en": "We're almost at the transport helicopter's crash site.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_18:001",
   "jp": "グレイ：[n]随分静かだな。",
-  "en": "",
+  "en": "It's awfully quiet.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_18:002",
   "jp": "[v0]：[n]レイン、敵の反応は？",
-  "en": "",
+  "en": "Rain, any sign of the enemy?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_18:003",
   "jp": "レイン：[n]今の所反応ありません。",
-  "en": "",
+  "en": "No readings at the moment.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_18:004",
   "jp": "チャンプ：[n]どうやらウチの隊が先についたようだ。[n]さて、お宝を回収しようぜ！",
-  "en": "",
+  "en": "Looks like our squad got here first. Alright, let's go grab us some treasure!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_18:005",
   "jp": "オッドアイ：[n]今のうちに全部回収しちゃいましょう！",
-  "en": "",
+  "en": "Let's grab every last bit of it while we've got the chance!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_18:006",
   "jp": "[v0]：[n]よし、敵回収部隊が到着する前に、[n]行動を開始する。",
-  "en": "",
+  "en": "Very well. We begin before the enemy's recovery team arrives.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_18:007",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -59,7 +59,7 @@
  {
   "id": "tactics_18:008",
   "jp": "勝利条件：全敵の撃墜と[n]全コンテナの回収。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Down all enemies, recover all containers.[n]Defeat condition:[n][v0]'s machine is shot down.",
   "box": "tactics"
  },
  {
@@ -72,35 +72,35 @@
  {
   "id": "tactics_18:010",
   "jp": "レイン：[n]ローター音…敵機接近！",
-  "en": "",
+  "en": "Rotor noise... Enemy aircraft approaching!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_18:011",
   "jp": "オッドアイ：[n]ステルス仕様のようです。",
-  "en": "",
+  "en": "Looks like they're stealth models!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_18:012",
   "jp": "チャンプ：[n]やっぱり来たな。",
-  "en": "",
+  "en": "Knew they'd show up.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_18:013",
   "jp": "[v0]：[n]各機、迎撃態勢を取りつつ、[n]回収作業を急げ。",
-  "en": "",
+  "en": "All units, take up intercept positions and hurry with the recovery.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_18:014",
   "jp": "オッドアイ：[n]了解です。",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_04:009"
@@ -108,84 +108,84 @@
  {
   "id": "tactics_18:015",
   "jp": "レイン：[n]コンテナを全て回収しました。",
-  "en": "",
+  "en": "All containers have been recovered.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_18:016",
   "jp": "[v0]：[n]任務完了。[n]帰投するぞ。",
-  "en": "",
+  "en": "Mission complete. We return to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_18:017",
   "jp": "オッドアイ：[n]あら？…この積荷、[n]このエンブレムはたしか…？",
-  "en": "",
+  "en": "Huh? ...This cargo. Isn't this emblem from...?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_18:018",
   "jp": "チャンプ：[n]見たことのある医療メーカーの[n]エンブレムだな…。[n]あまりお宝って感じじゃねーな。",
-  "en": "",
+  "en": "That's the emblem of some medical maker. I've seen it before... Doesn't really feel like treasure to me.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_18:019",
   "jp": "レイン：[n]この積荷…。[n]これは…動物の脊髄？[n]なにかしら？[n]兵器では無いようね。",
-  "en": "",
+  "en": "This cargo... Are these... animal spinal cords? What could this be? It doesn't look like a weapon.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_18:020",
   "jp": "オッドアイ：[n]新兵器かと思ったのに…。[n]なんかグロいですねこれ…。",
-  "en": "",
+  "en": "And here I thought it'd be a new weapon... This stuff's kinda gross...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_18:021",
   "jp": "[v0]：[n]サカタ…製品か…。[n]機密事項だ。[n]それ以上は見ないほうがいい。[n]各員見たものは忘れておけ。",
-  "en": "",
+  "en": "Sakata... One of their products...? This is classified. It is better not to look any further. Everyone, forget what you have seen.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_18:022",
   "jp": "オッドアイ：[n]はい…。[n]了解です。",
-  "en": "",
+  "en": "Okay... Roger that.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_18:023",
   "jp": "レイン：[n]敵に奪われた物も含めて[n]全コンテナを回収しました。",
-  "en": "",
+  "en": "We've recovered all the containers, including the ones the enemy had taken.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_18:024",
   "jp": "チャンプ：[n]結局いくつかのコンテナは、[n]敵ごと吹っ飛ばしちまったけどな…。",
-  "en": "",
+  "en": "We did end up blowin' a few of those containers sky-high along with the enemy, though...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_18:025",
   "jp": "[v0]：[n]ある程度はやむを得まい。[n]敵に奪取されるよりはましだ。",
-  "en": "",
+  "en": "To some extent, that could not be helped. It is better than having the enemy seize them.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_18:026",
   "jp": "レイン：[n]この積荷…。[n]これは…動物の脊髄？[n]なにかしら？[n]兵器では無いようね。",
-  "en": "",
+  "en": "This cargo... Are these... animal spinal cords? What could this be? It doesn't look like a weapon.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_18:019"
@@ -193,14 +193,14 @@
  {
   "id": "tactics_18:027",
   "jp": "オッドアイ：[n]新兵器かと思ったのに…。[n]なんかグロいですねこれ。",
-  "en": "",
+  "en": "And here I thought it'd be a new weapon... This stuff's kinda gross.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_18:028",
   "jp": "[v0]：[n]サカタ…製品か…。[n]機密事項だ。[n]それ以上は見ないほうがいい。[n]各員見たものは忘れておけ。",
-  "en": "",
+  "en": "Sakata... One of their products...? This is classified. It is better not to look any further. Everyone, forget what you have seen.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_18:021"
@@ -208,7 +208,7 @@
  {
   "id": "tactics_18:029",
   "jp": "オッドアイ：[n]はい…。[n]了解です。",
-  "en": "",
+  "en": "Okay... Roger that.",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_18:022"

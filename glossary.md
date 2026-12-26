@@ -177,4 +177,15 @@ EN forms (separated by `/`), any case. Speaker labels are separate: `tbl/speaker
 - Stats: Defense, HP, Hit, Weight, Power, Move, Attack, Range, Ammo; skills by distance: Fight, Short, Long; Agility.
 - 格闘 in talk = melee / hand-to-hand; 近距離 = close range; 遠距離 = long range.
 
-## Decisions from earlier batches
+## Decisions from earlier batches (use these wordings; not enforced)
+- Menu names in talk: 所持品でセットアップ "Setup with Owned Parts", 購入してセットアップ "Buy and Setup", パーツの売却 "Sell Parts",
+  装備していないパーツの売却 "Sell Unequipped Parts", パーツコレクション "Parts Collection", 属性防御選択 "Resistances", 機体色選択 "WAP Colors",
+  基地を出る "Sortie", 作戦の記録 "Mission Log", アイテムの購入 "Buy Items", アイテムの売却 "Sell Items", アイテム交換 "Trade Items".
+- O.C.U.陸防軍 O.C.U. Ground Defense Force; 第18傭兵部隊基地 18th Mercenary Unit Base; 機械化師団 Mechanized Division.
+- 偵察部隊 recon unit; 補給部隊 supply unit; 輸送部隊 transport unit; 輸送車輌 transports; 指揮車 command car; 回収ヘリ pickup helicopter;
+  レコンヘリ / 偵察ヘリ recon helicopter; ミサイル装甲車輌 armored missile carrier; 緩衝地帯 buffer zone; 残党 remnants.
+- 演習 exercise; 実弾演習 live-ammo exercise; 模擬戦 mock battle; 仮想敵 mock enemy; 補佐 aide; 副官 second in command; 下士官 junior officers.
+- はぐれ狩り hunting down strays; エレクトロニカルタウン Electronical Town ([v0]'s mistake) / 電気街 Electric Town; 着ぐるみ character costume.
+- Weapons as the parts list writes them, in capitals: RAPTOR, GRAVE, DESTROYERS, K-SABER; kind in words: "RAPTOR machine gun".
+- 大型WAP / 大型機 heavy WAP / heavy machine; 大型機動兵器 heavy mobile weapon; 特殊機 special unit; 試作機 prototype.
+- 了解 closing a briefing: "Mission understood. Moving out." 健闘を祈る "Good luck."

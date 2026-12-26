@@ -2,160 +2,160 @@
  {
   "id": "station_48:000",
   "jp": "ストーム：[n]これは傭兵詰所用の[n]仮のメッセージだ。",
-  "en": "",
+  "en": "This is a placeholder message for the mercenary quarters.",
   "box": "station",
   "speaker": "ストーム"
  },
  {
   "id": "station_48:001",
   "jp": "ストーム：[n]何度も言わせるな。[n]これは傭兵詰所用の[n]仮のメッセージだ。",
-  "en": "",
+  "en": "Do not make me repeat myself. This is a placeholder message for the mercenary quarters.",
   "box": "station",
   "speaker": "ストーム"
  },
  {
   "id": "station_48:002",
   "jp": "ストーム：[n]司令部に行った後なのか…。",
-  "en": "",
+  "en": "So this is after the visit to Headquarters...",
   "box": "station",
   "speaker": "ストーム"
  },
  {
   "id": "station_48:003",
   "jp": "ファルコン：ストーム隊長。ロイ中佐の意識が回復したそうだ。",
-  "en": "",
+  "en": "Falcon: Captain Storm. I am told Lieutenant Colonel Roy has regained consciousness.",
   "box": "station"
  },
  {
   "id": "station_48:004",
   "jp": "ストーム：そうか。・・・復帰の見込みは？",
-  "en": "",
+  "en": "Storm: I see. ...What are the chances of his return to duty?",
   "box": "station"
  },
  {
   "id": "station_48:005",
   "jp": "ファルコン：１２箇所の骨折。数十針の傷。全身３０%︀を占める爆液による火傷。流石に中佐と言えど、現場復帰に何ヶ月かかる事やら・・・。",
-  "en": "",
+  "en": "Falcon: Twelve fractures. Dozens of stitches. Explosive fluid burns over 30% of his body. Even a man like him will need months to return to the field...",
   "box": "station"
  },
  {
   "id": "station_48:006",
   "jp": "ストーム：・・・中佐は奇跡的な生還だった。・・・デビットの様態は？",
-  "en": "",
+  "en": "Storm: ...It was a miracle that the Lieutenant Colonel survived. ...What is David's condition?",
   "box": "station"
  },
  {
   "id": "station_48:007",
   "jp": "ファルコン：・・・意識はあるそうだ。しかし・・・精神崩壊現象で、記憶の中をさまよい続けてるそうだ。",
-  "en": "",
+  "en": "Falcon: ...He is conscious, I hear. But... his mind has collapsed, and he keeps wandering through his memories.",
   "box": "station"
  },
  {
   "id": "station_48:008",
   "jp": "ストーム：あの時のまま・・・か。・・・オッドアイが戻ってくるそうだな。",
-  "en": "",
+  "en": "Storm: Just as he was that day... ...I hear that Oddeye is coming back.",
   "box": "station"
  },
  {
   "id": "station_48:009",
   "jp": "ファルコン：特殊な生命維持装置に繋がれ、面会、看病、全て遮断されている状態だ。側に居ても何もしてやれなかったのだろう。",
-  "en": "",
+  "en": "Falcon: He is on special life support. No visits, no nursing, nothing is allowed. Even at his side, there must have been nothing she could do for him.",
   "box": "station"
  },
  {
   "id": "station_48:010",
   "jp": "ストーム：気の毒にな。",
-  "en": "",
+  "en": "Storm: I feel sorry for her.",
   "box": "station"
  },
  {
   "id": "station_48:011",
   "jp": "ファルコン：ストーム隊長、任務がある。",
-  "en": "",
+  "en": "Falcon: Captain Storm, I have a mission for you.",
   "box": "station"
  },
  {
   "id": "station_48:012",
   "jp": "ストーム：しばらくは、―般の任務は他の隊に回してくれ。",
-  "en": "",
+  "en": "Storm: Give the ordinary missions to other squads for a while.",
   "box": "station"
  },
  {
   "id": "station_48:013",
   "jp": "ファルコン：そのつもりだが、しかし、お得意様からの依頼だぞ？",
-  "en": "",
+  "en": "Falcon: I intend to. But this request comes from a valued customer, you know.",
   "box": "station"
  },
  {
   "id": "station_48:014",
   "jp": "ストーム：・・・中佐か？",
-  "en": "",
+  "en": "Storm: ...The Lieutenant Colonel?",
   "box": "station"
  },
  {
   "id": "station_48:015",
   "jp": "ファルコン：そうだ。ロイ中佐の隊からの依頼だ。対ヴァンパイアズ作戦は終了した。しかし、その残党が不穏な動きを見せているそうだ。ストーム隊は、残党を排除し、事の真相究明に当たって欲しいとの依頼だ。これもキャンセルする気かね？",
-  "en": "",
+  "en": "Falcon: Yes, Roy's unit. The Vampires are beaten, but remnants are stirring. Storm's squad is to eliminate them and find the truth. Will you cancel this too?",
   "box": "station"
  },
  {
   "id": "station_48:016",
   "jp": "ストーム：・・・詳細を。",
-  "en": "",
+  "en": "Storm: ...Give me the details.",
   "box": "station"
  },
  {
   "id": "station_48:017",
   "jp": "ファルコン：知っての通り、軍はヴァンパイアズの処理に対する行動が極めて慎重だ。いや、むしろ動きたがらないと言っても過言では無い。",
-  "en": "",
+  "en": "Falcon: As you know, the military is extremely cautious about dealing with the Vampires. No, it is fair to say that it does not want to act at all.",
   "box": "station"
  },
  {
   "id": "station_48:018",
   "jp": "ストーム：・・・軍のトップが黒幕と言う情報が正しければ無理も無い。",
-  "en": "",
+  "en": "Storm: ...If the top of the military really is the mastermind, that is no surprise.",
   "box": "station"
  },
  {
   "id": "station_48:019",
   "jp": "ファルコン：うむ。中佐の隊以外はな。・・・しかし中佐の現場復帰を待っていては、第二、第三のヴァンパイアズが結成されてしまうだろう。そこで傭兵であるストーム隊に仕事が回ってきたと言うことだ。",
-  "en": "",
+  "en": "Falcon: Indeed, all but Roy's unit. ...But if we wait for his return, a second and third Vampires will form. So the job fell to you mercenaries, Storm's squad.",
   "box": "station"
  },
  {
   "id": "station_48:020",
   "jp": "ストーム：任務は敵拠点の制圧か？",
-  "en": "",
+  "en": "Storm: Is the mission to seize an enemy base?",
   "box": "station"
  },
  {
   "id": "station_48:021",
   "jp": "ファルコン：いや、大掛かりなものではない。まずは武装ケリラと化した各地のヴァンパイアズの残党を調査し、情報を集めて欲しい。",
-  "en": "",
+  "en": "Falcon: No, nothing on that scale. First, investigate the Vampires remnants in each region, now armed guerrillas, and gather information.",
   "box": "station"
  },
  {
   "id": "station_48:022",
   "jp": "ストーム：了解。準備かかる。目的地の地形情報をW︀ＡＰに転送しておいてくれ。",
-  "en": "",
+  "en": "Storm: Understood. I will begin preparations. Have the terrain data for our destination sent to the WAPs.",
   "box": "station"
  },
  {
   "id": "station_48:023",
   "jp": "ファルコン：了解だ。それから、ストーム隊長。オッドアイが現地にいるそうだ。迎えを頼む。",
-  "en": "",
+  "en": "Falcon: Understood. One more thing, Captain Storm. I hear Oddeye is at the site. Please go and pick her up.",
   "box": "station"
  },
  {
   "id": "station_48:024",
   "jp": "ストーム：・・・そういう事か。了解だ。",
-  "en": "",
+  "en": "Storm: ...So that is how it is. Understood.",
   "box": "station"
  },
  {
   "id": "station_48:025",
   "jp": "ファルコン：まずは武装ケリラと化した各地のヴァンパイアズ残党を調査し、情報を集めて欲しい。それから、ストーム隊長。オッドアイが現地にいるそうだ。迎えを頼む。",
-  "en": "",
+  "en": "Falcon: First, investigate the Vampires remnants, now armed guerrillas, and gather information. Also, Captain Storm, Oddeye is at the site. Please pick her up.",
   "box": "station"
  }
 ]

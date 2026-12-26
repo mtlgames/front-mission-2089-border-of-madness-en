@@ -119,6 +119,7 @@ class Font:
         self.count = struct.unpack_from("<H", self.data, 10)[0]
         self.ascii = struct.unpack_from("<128H", self.data, 12)
         self.offsets = struct.unpack_from(f"<{self.count}I", self.data, 0x10C)
+        self.advance = {}  # token -> px, filled by layout.line_width
 
     def width(self, glyph):
         return self.data[self.offsets[glyph]] if self.offsets[glyph] else 0

@@ -2,98 +2,98 @@
  {
   "id": "tactics_30:000",
   "jp": "レイチェル：[n]追っ手は？",
-  "en": "",
+  "en": "Are they still after us?",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_30:001",
   "jp": "ジョンストン：[n]後方にさっきの装甲車輌だ！[n]3台だ！",
-  "en": "",
+  "en": "Those armored cars from before, right behind us! Three of them!",
   "box": "tactics",
   "speaker": "ジョンストン"
  },
  {
   "id": "tactics_30:002",
   "jp": "レイチェル：[n]しつこいわね…。[n]どこの兵士なの…？　︀[n]車体の報道マークが見えないのかしら。",
-  "en": "",
+  "en": "They just don't give up... Whose soldiers are they, anyway...? Can't they see the press markings on the car?",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_30:003",
   "jp": "ジョンストン：[n]何っ！[n]今度は前方にヴァンツァーか…！？[n]まずい挟まれるぞ！",
-  "en": "",
+  "en": "What!? Now there are wanzers up ahead, too...!? This is bad, they'll have us boxed in!",
   "box": "tactics",
   "speaker": "ジョンストン"
  },
  {
   "id": "tactics_30:004",
   "jp": "レイン：[n]そこの民間車輌、聞こえますか？[n]軍の要請で、貴女方を保護します。",
-  "en": "",
+  "en": "Civilian vehicle, can you hear me? At the military's request, we are taking you under our protection.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_30:005",
   "jp": "レイチェル：[n]…味方？[n]わかりました、指示に従います。[n]何とか助かったみたいね…。",
-  "en": "",
+  "en": "...You're on our side? Understood, we'll follow your instructions. Looks like we just might make it...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_30:006",
   "jp": "グレイ：[n]あれ…？",
-  "en": "",
+  "en": "Huh...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_30:007",
   "jp": "オッドアイ：[n]ん？[n]どうしたんですか？",
-  "en": "",
+  "en": "Hm? What's the matter?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_30:008",
   "jp": "グレイ：[n]…あ、いや、なんでもない。[n]あの娘…知り合いに似ていたもので。",
-  "en": "",
+  "en": "...Ah, no, it's nothing. That woman... She just looks like someone I know.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_30:009",
   "jp": "レイン：[n]レイチェル･パーキンス…[n]有名なジャーナリストよ。[n]テレビで見たんじゃない？",
-  "en": "",
+  "en": "Rachel Perkins... She's a famous journalist. You've probably seen her on TV, haven't you?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_30:010",
   "jp": "[v0]：[n]これより援護する。[n]隙を見て脱出してくれ。",
-  "en": "",
+  "en": "We will now cover you. Watch for an opening and escape.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_30:011",
   "jp": "レイチェル：[n]わかりました、やってみます。",
-  "en": "",
+  "en": "Understood. We'll give it a try.",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_30:012",
   "jp": "[v0]：[n]各機、作戦開始。",
-  "en": "",
+  "en": "All units, begin the operation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_30:013",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -107,7 +107,7 @@
  {
   "id": "tactics_30:015",
   "jp": "レイン：[n]隊長、敵の増援です。",
-  "en": "",
+  "en": "Captain, enemy reinforcements.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_27:011"
@@ -115,189 +115,189 @@
  {
   "id": "tactics_30:016",
   "jp": "[v0]：[n]各機、車輌から目を離すな。",
-  "en": "",
+  "en": "All units, keep your eyes on that vehicle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_30:017",
   "jp": "グレイ：[n]直撃でもしたらひとたまりも無いぞ…。",
-  "en": "",
+  "en": "One direct hit and they won't stand a chance...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_30:018",
   "jp": "レイン：[n]え？直撃！？　︀[n]オッドアイ、生命反応は？",
-  "en": "",
+  "en": "What? A direct hit!? Oddeye, any life signs?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_30:019",
   "jp": "オッドアイ：[n]民間車輌にトレースマシンは[n]ついてません！[n]生死不明！[n]耐属性装甲、対WAP砲…。[n]コレってほんとにゲリラなんですか？",
-  "en": "",
+  "en": "Civilian cars don't come with trace machines! I can't tell if they're dead or alive! Resistant armor, anti-WAP guns... Are these guys seriously guerrillas?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_30:020",
   "jp": "[v0]：[n]装ってるだけのようだ。[n]あのチームワーク…[n]民間レベルのはずが無い。",
-  "en": "",
+  "en": "It appears they are only posing as guerrillas. That teamwork... It cannot be civilian level.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_30:021",
   "jp": "グレイ：[n]僕はまた守れなかったのか…。",
-  "en": "",
+  "en": "So I failed to protect someone again...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_30:022",
   "jp": "[v0]：[n]仕方がない。[n]破壊された車輌を調査し、[n]証拠品を持ち帰るぞ…。[n]戦闘は終了だ。",
-  "en": "",
+  "en": "It cannot be helped. We will search the destroyed vehicle and bring back any evidence... The battle is over.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_30:023",
   "jp": "グレイ：[n]奴らめ…。[n]ゆるせんっ！",
-  "en": "",
+  "en": "Those bastards... I won't let them get away with this!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_30:024",
   "jp": "チャンプ：[n]おい、グレイどうした？",
-  "en": "",
+  "en": "Hey, Gray, what's up with you?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_30:025",
   "jp": "レイン：[n]何？どうしたのグレイ？[n]戦闘は終了よ。[n]隊長、グレイ機が敵車輌に[n]向かっています！",
-  "en": "",
+  "en": "What? What's wrong, Gray? The battle is over. Captain, Gray's machine is heading for the enemy vehicles!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_30:026",
   "jp": "[v0]：[n]…このまま武装車輌を迎撃する。[n]後の事は気にするな。",
-  "en": "",
+  "en": "...We will engage the armed vehicles as well. Do not concern yourselves with what comes after.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_30:027",
   "jp": "チャンプ：[n]了解！[n]おい、待てよグレイ、何キレてんだよ！[n]俺らも行く、早まるんじゃねぇ！",
-  "en": "",
+  "en": "Roger! Hey, wait up, Gray, what're you snappin' for!? We're comin' too, so don't do anything stupid!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_30:028",
   "jp": "レイン：[n]敵車輌沈黙。[n]増援ありません。[n]…隊長、車輌の残骸に生存者が居ます！",
-  "en": "",
+  "en": "Enemy vehicles silenced. No reinforcements. ...Captain, there are survivors in the wreckage of the car!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_30:029",
   "jp": "グレイ：[n]あっ！？",
-  "en": "",
+  "en": "What!?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_30:030",
   "jp": "レイチェル：[n]ごほっ、ごほっ…。[n]まだ生きてるみたいね…。",
-  "en": "",
+  "en": "*cough* *cough*... Looks like I'm still alive...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_30:031",
   "jp": "ジョンストン：[n]ガハッ…。[n]レイ…チェル…。[n]無事か…。",
-  "en": "",
+  "en": "Gah... Ra...chel... Are you... all right...?",
   "box": "tactics",
   "speaker": "ジョンストン"
  },
  {
   "id": "tactics_30:032",
   "jp": "レイチェル：[n]ジョン？[n]ちょっと、大丈夫？[n]血が…。",
-  "en": "",
+  "en": "John? Hey, are you okay? You're bleeding...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_30:033",
   "jp": "ジョンストン：[n]肺をやられた…。[n]大丈夫だ…もう―つある…。",
-  "en": "",
+  "en": "They got me in the lung... Don't worry... I've got another one...",
   "box": "tactics",
   "speaker": "ジョンストン"
  },
  {
   "id": "tactics_30:034",
   "jp": "グレイ：[n]負傷者を確認…[n]他に生存者は！？",
-  "en": "",
+  "en": "Wounded confirmed... Are there any other survivors!?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_30:035",
   "jp": "レイチェル：[n]2名負傷、1名意識不明の重体です。[n]ドライバーがやられたわ…。",
-  "en": "",
+  "en": "Two injured, plus one unconscious, in critical condition. It's our driver...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_30:036",
   "jp": "グレイ：[n]それにしても対WAP砲が直撃したのに、[n]良くご無事だったなぁ。[n]こっちはてっきりダメかと…。",
-  "en": "",
+  "en": "Still, you took a direct hit from an anti-WAP gun. It's a wonder you made it out alive. I was sure you were done for...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_30:037",
   "jp": "レイチェル：[n]この車輌は耐貫通処理をしていたの…。",
-  "en": "",
+  "en": "We had this car treated to be pierce-resistant...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_30:038",
   "jp": "グレイ：[n]なるほど、用心深いんだ。",
-  "en": "",
+  "en": "I see. You're a careful one.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_30:039",
   "jp": "レイチェル：[n]―応、戦闘地域って聞いてたので。",
-  "en": "",
+  "en": "Well, we were told it was a combat zone.",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_30:040",
   "jp": "レイン：[n]救護班のスリングヘリ、[n]5分で到着します。",
-  "en": "",
+  "en": "The medical team's sling helicopter will be here in five minutes.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_30:041",
   "jp": "[v0]：[n]了解。[n]このままヘリ到着まで護衛を続ける。",
-  "en": "",
+  "en": "Roger. We will continue to guard them until the helicopter arrives.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_30:042",
   "jp": "レイチェル：[n]ありがとう。[n]これで助かったわ。",
-  "en": "",
+  "en": "Thank you. You're real lifesavers.",
   "box": "tactics",
   "speaker": "レイチェル"
  }

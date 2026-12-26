@@ -2,119 +2,119 @@
  {
   "id": "tactics_31:000",
   "jp": "レイチェル：[n]ここが目的地ね…。[n]（…この廃墟、資料のとおりだわ。）",
-  "en": "",
+  "en": "So this is the place... (...These ruins. They're just like in the documents.)",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:001",
   "jp": "グレイ：[n]ハフマン開拓当時に立てられた[n]施設跡か…。[n]こんな場所に取材するような[n]ものなんてあったかなぁ。",
-  "en": "",
+  "en": "Looks like the ruins of a facility from back when Huffman was first being settled... Is there really anything worth covering in a place like this?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:002",
   "jp": "チャンプ：[n]物珍しいんだろ。",
-  "en": "",
+  "en": "Guess it's a novelty to her.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_31:003",
   "jp": "レイチェル：[n]ふふふ。[n]確かに珍しいわね。[n]（あった、やっぱりここだ。）",
-  "en": "",
+  "en": "Hehehe. It's a novelty, all right. (There it is. I knew this was the place.)",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:004",
   "jp": "[v0]：[n]（この場所にやってくるとは…。）[n]ただの取材では無いようだな。[n]詮索はしないが、速やかに行ってくれ。",
-  "en": "",
+  "en": "(To think she would come to this place...) It appears this is not mere news coverage. I will not pry, but be quick about it.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_31:005",
   "jp": "レイチェル：[n]…あら、隊長にはバレてるみたいね。[n]大丈夫よ、10分かからないと思う。",
-  "en": "",
+  "en": "...Oh, looks like I can't fool the captain. Don't worry, I don't think it'll take ten minutes.",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:006",
   "jp": "オッドアイ：[n]え？取材じゃ無いんですか？[n]探しものなら手伝いますよ？",
-  "en": "",
+  "en": "Huh? You're not here for a story? If you're looking for something, I can totally help!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_31:007",
   "jp": "レイチェル：[n]大丈夫、みつかったわ！[n]（これで真実が公表できる…。）",
-  "en": "",
+  "en": "It's fine, I found it! (Now I can make the truth public...)",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:008",
   "jp": "[v0]：[n]目的が終わったのなら帰投する。",
-  "en": "",
+  "en": "If you have what you came for, we will return to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_31:009",
   "jp": "レイチェル：[n]ええ、良いわ。[n]戻りましょう。",
-  "en": "",
+  "en": "Yes, I'm all set. Let's head back.",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:010",
   "jp": "レイン：[n]隊長、敵です。[n]完全に包囲されています。",
-  "en": "",
+  "en": "Captain, enemies. We're completely surrounded.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_31:011",
   "jp": "オッドアイ：[n]また例の部隊です…。[n]あの黒色の機体…[n]見たことの無いバックパックをしています！",
-  "en": "",
+  "en": "It's that unit again... Those black machines... They've got a backpack I've never seen before!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_31:012",
   "jp": "レイチェル：[n]また、あいつらね…。[n]車輌に乗ったわ。[n]いつでも出せます。",
-  "en": "",
+  "en": "Them again... I'm in the vehicle. Ready to go anytime.",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:013",
   "jp": "デス：[n]ターゲット捕捉…。[n]例の傭兵部隊が護衛に付いているもよう。[n]しかし、ターゲットの排除を優先する。",
-  "en": "",
+  "en": "Target acquired... The mercenary unit in question appears to be escorting. Elimination of the target takes priority.",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_31:014",
   "jp": "グレイ：[n]レイチェル訳ありみたいだな…。",
-  "en": "",
+  "en": "Looks like there's more to Rachel than she's letting on...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:015",
   "jp": "[v0]：[n]各機、戦闘態勢を取りつつ、[n]レイチェルの車輌を守れ。",
-  "en": "",
+  "en": "All units, take up combat positions and protect Rachel's vehicle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_31:016",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -122,7 +122,7 @@
  {
   "id": "tactics_31:017",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]グレイ機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Gray is shot down.",
   "box": "tactics"
  },
  {
@@ -135,112 +135,112 @@
  {
   "id": "tactics_31:019",
   "jp": "デス：[n]こんなミッションでこれを使うとはな…。",
-  "en": "",
+  "en": "To think I would use this on such a mission...",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_31:020",
   "jp": "レイン：[n]黒色の機体が…。",
-  "en": "",
+  "en": "The black machine...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_31:021",
   "jp": "チャンプ：[n]何っ！？[n]消えやがっただと？",
-  "en": "",
+  "en": "What!? It friggin' vanished!?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_31:022",
   "jp": "オッドアイ：[n]ま、まさか…。[n]WAPサイズの物を開発したって[n]言うんですか！？",
-  "en": "",
+  "en": "N-No way... You're telling me they developed one big enough for a WAP!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_31:023",
   "jp": "[v0]：[n]オッドアイ、どういうことだ？　",
-  "en": "",
+  "en": "Oddeye, what do you mean?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_31:024",
   "jp": "オッドアイ：[n]軍の2n︀d︀ラウンドウォーリア構想から、[n]市街地狙撃戦用に開発された[n]光学迷彩の類だと思います。[n]そんな物をWAPに応用できるなんて…。",
-  "en": "",
+  "en": "I think it's a kind of optical camouflage. It was developed for urban sniping, out of the military's 2nd Round Warrior concept. But to make something like that work on a WAP...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_31:025",
   "jp": "[v0]：[n]なるほど、奴はまだ居るということか。[n]各機、注意を怠るな。",
-  "en": "",
+  "en": "I see. So the enemy is still here. All units, stay on your guard.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_31:026",
   "jp": "グレイ：[n]…了解！",
-  "en": "",
+  "en": "...Roger!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:027",
   "jp": "レイチェル：[n]っ！！",
-  "en": "",
+  "en": "Ah!!",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:028",
   "jp": "デス：[n]ターゲットの車輌は破壊した。[n]しかし死亡確認は取れていない。",
-  "en": "",
+  "en": "Target vehicle destroyed. Death of target not confirmed.",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_31:029",
   "jp": "グレイ：[n]レイチェル！",
-  "en": "",
+  "en": "Rachel!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:030",
   "jp": "チャンプ：[n]落ち着けグレイ！",
-  "en": "",
+  "en": "Gray, calm down!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_31:031",
   "jp": "[v0]：[n]グレイ、まずは敵の掃討が先決だ。[n]WAPを降りるな。[n]お前まで墜とされるぞ。",
-  "en": "",
+  "en": "Gray, mopping up the enemy comes first. Do not leave your WAP. You will be shot down as well.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_31:032",
   "jp": "グレイ：[n]くっ…。[n]了解。",
-  "en": "",
+  "en": "Ngh... Roger.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:033",
   "jp": "デス：[n]…[v0]隊か。",
-  "en": "",
+  "en": "...[v0]'s unit.",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_31:034",
   "jp": "デス：[n]こんなミッションでこれを使うとはな…。",
-  "en": "",
+  "en": "To think I would use this on such a mission...",
   "box": "tactics",
   "speaker": "デス",
   "dup": "tactics_31:019"
@@ -248,7 +248,7 @@
  {
   "id": "tactics_31:035",
   "jp": "レイン：[n]黒色の機体が…。",
-  "en": "",
+  "en": "The black machine...",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_31:020"
@@ -256,7 +256,7 @@
  {
   "id": "tactics_31:036",
   "jp": "チャンプ：[n]何っ！？[n]消えやがっただと？",
-  "en": "",
+  "en": "What!? It friggin' vanished!?",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_31:021"
@@ -264,7 +264,7 @@
  {
   "id": "tactics_31:037",
   "jp": "オッドアイ：[n]ま、まさか…。[n]WAPサイズの物を開発したって[n]言うんですか！？",
-  "en": "",
+  "en": "N-No way... You're telling me they developed one big enough for a WAP!?",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_31:022"
@@ -272,7 +272,7 @@
  {
   "id": "tactics_31:038",
   "jp": "[v0]：[n]オッドアイ、どういうことだ？　",
-  "en": "",
+  "en": "Oddeye, what do you mean?",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_31:023"
@@ -280,7 +280,7 @@
  {
   "id": "tactics_31:039",
   "jp": "オッドアイ：[n]軍の2n︀d︀ラウンドウォーリア構想から、[n]市街地狙撃戦用に開発された[n]光学迷彩の類だと思います。[n]そんな物をWAPに応用できるなんて…。",
-  "en": "",
+  "en": "I think it's a kind of optical camouflage. It was developed for urban sniping, out of the military's 2nd Round Warrior concept. But to make something like that work on a WAP...",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_31:024"
@@ -288,7 +288,7 @@
  {
   "id": "tactics_31:040",
   "jp": "[v0]：[n]なるほど、奴はまだ居るということか。[n]各機、注意を怠るな。",
-  "en": "",
+  "en": "I see. So the enemy is still here. All units, stay on your guard.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_31:025"
@@ -296,7 +296,7 @@
  {
   "id": "tactics_31:041",
   "jp": "グレイ：[n]…了解！",
-  "en": "",
+  "en": "...Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_31:026"
@@ -304,84 +304,84 @@
  {
   "id": "tactics_31:042",
   "jp": "レイン：[n]敵部隊の沈黙を確認。[n]消えた機体は…。[n]未確認のままです。",
-  "en": "",
+  "en": "Enemy unit confirmed silent. As for the machine that vanished... still no sign of it.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_31:043",
   "jp": "チャンプ：[n]あの機体はどこだ！？",
-  "en": "",
+  "en": "Where'd that thing go!?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_31:044",
   "jp": "レイチェル：[n]戦闘が終わったようね…。",
-  "en": "",
+  "en": "It sounds like the fighting's over...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:045",
   "jp": "グレイ：[n]だめだレイチェル、顔を出すな！[n]隠れてろ！！",
-  "en": "",
+  "en": "Rachel, no, don't show your face! Stay hidden!!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:046",
   "jp": "デス：[n]やはり生きていたか。[n]…任務は成し遂げてみせる。",
-  "en": "",
+  "en": "Still alive, as expected. ...The mission will be accomplished.",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_31:047",
   "jp": "オッドアイ：[n]敵姿を見せました！[n]レイチェルさんを狙ってます！[n]だめっ、射撃体勢に入っています！！",
-  "en": "",
+  "en": "The enemy's showing itself! It's aiming at Rachel-san! Oh no, it's about to fire!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_31:048",
   "jp": "グレイ：[n]させるか！！",
-  "en": "",
+  "en": "Not on my watch!!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:049",
   "jp": "レイチェル：[n]きゃっ！！",
-  "en": "",
+  "en": "Eek!!",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:050",
   "jp": "デス：[n]…ターゲットの生存を確認。[n]任務失敗。[n]デス機、B︀Pに異常発生…。[n]―時帰還する。",
-  "en": "",
+  "en": "...Target confirmed alive. Mission failed. Death's machine, backpack malfunction... Returning to base for now.",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_31:051",
   "jp": "レイン：[n]特殊機…撤退しました。",
-  "en": "",
+  "en": "The special unit... has withdrawn.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_31:052",
   "jp": "チャンプ：[n]おい、グレイ！生きてるか！？[n]しっかりしろ！",
-  "en": "",
+  "en": "Hey, Gray! You alive in there!? Hang on, man!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_31:053",
   "jp": "グレイ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_28:085"
@@ -389,84 +389,84 @@
  {
   "id": "tactics_31:054",
   "jp": "[v0]：[n]グレイ、意識があるなら[n]機体から脱出しろ。[n]…各機、グレイを救助する。",
-  "en": "",
+  "en": "Gray, if you are conscious, get out of your machine. ...All units, we are rescuing Gray.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_31:055",
   "jp": "チャンプ：[n]まってろグレイ！[n]外から開けてやる…。",
-  "en": "",
+  "en": "Hold on, Gray! I'm gonna get this thing open from the outside...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_31:056",
   "jp": "レイチェル：[n]ごめんなさい…。[n]私のせいで…。",
-  "en": "",
+  "en": "I'm so sorry... This is my fault...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:057",
   "jp": "グレイ：[n]…生きてる…のか。",
-  "en": "",
+  "en": "...I'm... alive?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:058",
   "jp": "レイン：[n]グレイ！[n]大丈夫？",
-  "en": "",
+  "en": "Gray! Are you all right?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_31:059",
   "jp": "グレイ：[n]なんとか…。",
-  "en": "",
+  "en": "More or less...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:060",
   "jp": "レイチェル：[n]グレイ…。[n]ホントにごめんなさい…。[n]戦闘で邪魔をしちゃったみたいで…。",
-  "en": "",
+  "en": "Gray... I'm really sorry... I think I got in the way of the fight...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:061",
   "jp": "グレイ：[n]気にするな…。[n]君を守るのが僕達の仕事さ…。",
-  "en": "",
+  "en": "Don't worry about it... Protecting you is our job...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:062",
   "jp": "レイチェル：[n]そんな…、命を張ってまでなんて…。",
-  "en": "",
+  "en": "But... to put your life on the line for me...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:063",
   "jp": "グレイ：[n]それに…、君は似てるんだ…。[n]声も、しぐさも…。[n]―つの事で周りが見えなくなる[n]ところなんかも…。[n]…うっ…。",
-  "en": "",
+  "en": "Besides... you're just like her... Your voice, the way you move... Even how you get so caught up in one thing, you stop seeing anything else... Ngh...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_31:064",
   "jp": "レイチェル：[n]グレイ…！！",
-  "en": "",
+  "en": "Gray...!!",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_31:065",
   "jp": "[v0]：[n]大丈夫だ。[n]グレイは意識を失っただけのようだ。[n]レイン、基地の医療スタッフを[n]待機させて貰ってくれ。[n]任務完了。[n]帰投する。",
-  "en": "",
+  "en": "He is all right. It seems Gray has only lost consciousness. Rain, have the base's medical staff stand by. Mission complete. Returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  }

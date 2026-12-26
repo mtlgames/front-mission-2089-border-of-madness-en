@@ -2,56 +2,56 @@
  {
   "id": "tactics_38:000",
   "jp": "レイン：[n]敵機影多数確認。[n]ナンバーズの存在は未確認です。",
-  "en": "",
+  "en": "Multiple enemy contacts confirmed. No sign of the Numbers yet.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_38:001",
   "jp": "チャンプ：[n]基地にしては何もねぇな。",
-  "en": "",
+  "en": "Pretty empty for a base.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_38:002",
   "jp": "ヘパイスト：[n]情報が正確なら、恐らく地下に[n]施設が隠されているのじゃろう。",
-  "en": "",
+  "en": "If the information's right, the facility's likely hidden underground, eh?",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_38:003",
   "jp": "[v0]：[n]情報提供者は確認できないか？",
-  "en": "",
+  "en": "Any sign of the informant?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:004",
   "jp": "レイン：[n]確認できません。",
-  "en": "",
+  "en": "No sign of anyone.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_38:005",
   "jp": "オッドアイ：[n]隊長、敵に気付かれそうですよ。",
-  "en": "",
+  "en": "Captain, I think the enemy's about to notice us.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_38:006",
   "jp": "[v0]：[n]よし、視界に入る敵を墜としつつ、[n]情報提供者を待つ。[n]各機、戦闘準備だ。",
-  "en": "",
+  "en": "All right, we will shoot down the enemies in sight while we wait for the informant. All units, prepare for battle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:007",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -59,7 +59,7 @@
  {
   "id": "tactics_38:008",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -73,28 +73,28 @@
  {
   "id": "tactics_38:010",
   "jp": "サラマンダー：[n]うはっ！　侵入者かっ？[n]敵襲だっ！！",
-  "en": "",
+  "en": "Whoa! Intruders? We're under attack!!",
   "box": "tactics",
   "speaker": "サラマンダー"
  },
  {
   "id": "tactics_38:011",
   "jp": "イフリート：[n]…なぜここが。[n]まあ良い。[n]まさに飛んで火に入るなんとやらだ。[n]イフリート隊、侵入者を焼き尽くすぞ！",
-  "en": "",
+  "en": "...How did they find this place? No matter. Like moths to the flame, as they say. Ifrit squad, burn the intruders to ashes!",
   "box": "tactics",
   "speaker": "イフリート"
  },
  {
   "id": "tactics_38:012",
   "jp": "アミー：[n]侵入者確認！[n]イフリート様っ！[n]何者かが基地を襲撃しています！",
-  "en": "",
+  "en": "Intruders confirmed! Ifrit-sama! Someone is raiding the base!",
   "box": "tactics",
   "speaker": "アミー"
  },
  {
   "id": "tactics_38:013",
   "jp": "イフリート：[n]…なぜここが。[n]まあ良い。[n]まさに飛んで火に入るなんとやらだ。[n]イフリート隊、侵入者を焼き尽くすぞ！",
-  "en": "",
+  "en": "...How did they find this place? No matter. Like moths to the flame, as they say. Ifrit squad, burn the intruders to ashes!",
   "box": "tactics",
   "speaker": "イフリート",
   "dup": "tactics_38:011"
@@ -102,14 +102,14 @@
  {
   "id": "tactics_38:014",
   "jp": "ウコバク：[n]貴様、何者だ！うおっ！？[n]敵襲っ！！",
-  "en": "",
+  "en": "Who the hell are you!? Whoa!? Enemy attack!!",
   "box": "tactics",
   "speaker": "ウコバク"
  },
  {
   "id": "tactics_38:015",
   "jp": "イフリート：[n]…なぜここが。[n]まあ良い。[n]まさに飛んで火に入るなんとやらだ。[n]イフリート隊、侵入者を焼き尽くすぞ！",
-  "en": "",
+  "en": "...How did they find this place? No matter. Like moths to the flame, as they say. Ifrit squad, burn the intruders to ashes!",
   "box": "tactics",
   "speaker": "イフリート",
   "dup": "tactics_38:011"
@@ -117,14 +117,14 @@
  {
   "id": "tactics_38:016",
   "jp": "シャイターン：[n]侵入者を確認。[n]当基地に進入していますっ！",
-  "en": "",
+  "en": "Intruders confirmed. They have entered the base!",
   "box": "tactics",
   "speaker": "シャイターン"
  },
  {
   "id": "tactics_38:017",
   "jp": "イフリート：[n]…なぜここが。[n]まあ良い。[n]まさに飛んで火に入るなんとやらだ。[n]イフリート隊、侵入者を焼き尽くすぞ！",
-  "en": "",
+  "en": "...How did they find this place? No matter. Like moths to the flame, as they say. Ifrit squad, burn the intruders to ashes!",
   "box": "tactics",
   "speaker": "イフリート",
   "dup": "tactics_38:011"
@@ -132,42 +132,42 @@
  {
   "id": "tactics_38:018",
   "jp": "オッドアイ：[n]特殊機を確認しました。[n]ナンバーズです！[n]防衛している機体と同じように[n]火炎系の武器を装備しています！",
-  "en": "",
+  "en": "I've spotted a special unit. It's one of the Numbers! It's packing fire weapons, same as the machines guarding the place!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_38:019",
   "jp": "[v0]：[n]確認。[n]レイン、情報提供者はまだか？",
-  "en": "",
+  "en": "Confirmed. Rain, is there still no sign of the informant?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:020",
   "jp": "レイン：[n]反応ありません。",
-  "en": "",
+  "en": "No response.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_38:021",
   "jp": "オッドアイ：[n]もしかすると敵に…。",
-  "en": "",
+  "en": "Maybe the enemy already got to them...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_38:022",
   "jp": "[v0]：[n]しかしナンバーズが出現した今、[n]奴の駆逐を優先とする。[n]各機、油断するな。",
-  "en": "",
+  "en": "Even so, now that one of the Numbers has appeared, destroying that machine takes priority. All units, stay on your guard.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:023",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -175,251 +175,251 @@
  {
   "id": "tactics_38:024",
   "jp": "オッドアイ：[n]隊長っ！[n]別のナンバーズです！[n]あ、以前遭遇したカタナ使いです！",
-  "en": "",
+  "en": "Captain! It's another one of the Numbers! Oh, it's that katana user we ran into before!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_38:025",
   "jp": "[v0]：[n]奴か…。[n]やむをえん、隊を二手に分け対応する。",
-  "en": "",
+  "en": "That one... We have no choice. We will split the unit in two and deal with both.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:026",
   "jp": "ダークナイト：[n][v0]隊、聞こえるか？[n]私はダークナイト、情報提供者だ。[n]黒いヴァンツァーでソードを[n]持っている機体だ。[n]これより援護行動に移る。",
-  "en": "",
+  "en": "[v0]'s unit, do you hear me? I am Dark Knight, your informant. Mine is the black wanzer that bears a sword. I shall now move to support you.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:027",
   "jp": "[v0]：[n]…どういうことだ？",
-  "en": "",
+  "en": "...What is the meaning of this?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:028",
   "jp": "イフリート：[n]ダークナイトか。[n]助かった。[n]援護してくれ。",
-  "en": "",
+  "en": "Dark Knight, is it? You have saved me. Lend me your support.",
   "box": "tactics",
   "speaker": "イフリート"
  },
  {
   "id": "tactics_38:029",
   "jp": "ダークナイト：[n]残念だったな。[n]イフリート。[n]貴様とは対戦してみたかったのでな。",
-  "en": "",
+  "en": "How unfortunate for you, Ifrit. I have long wished to face you in battle.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:030",
   "jp": "イフリート：[n]なんだと！？",
-  "en": "",
+  "en": "What did you say!?",
   "box": "tactics",
   "speaker": "イフリート"
  },
  {
   "id": "tactics_38:031",
   "jp": "ダークナイト：[n]ふっ、勝負だイフリート！",
-  "en": "",
+  "en": "Heh. Have at you, Ifrit!",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:032",
   "jp": "イフリート：[n]No︀.︀3の貴様が裏切ったと言うのか…。",
-  "en": "",
+  "en": "You, No. 3, have betrayed us...?",
   "box": "tactics",
   "speaker": "イフリート"
  },
  {
   "id": "tactics_38:033",
   "jp": "ダークナイト：[n]そちらから見れば、そういうことだな。",
-  "en": "",
+  "en": "From where you stand, I suppose that is so.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:034",
   "jp": "イフリート：[n]ちっ、スパイなのか…？[n]貴様も道連れだ！",
-  "en": "",
+  "en": "Tch, so you are a spy...? Then I shall take you down with me!",
   "box": "tactics",
   "speaker": "イフリート"
  },
  {
   "id": "tactics_38:035",
   "jp": "ダークナイト[n][v0]隊、詳しい話は後だ。[n]ひとまず、ここの部隊を殲滅するぞ。",
-  "en": "",
+  "en": "Dark Knight:[n][v0]'s unit, the details must wait. First, let us annihilate the forces here.",
   "box": "tactics"
  },
  {
   "id": "tactics_38:036",
   "jp": "[v0]：[n]すぐには信用はできない。[n]各機、ダークナイト機が我々に[n]銃を向けるようなら[n]敵対行動とみなし、攻撃する。[n]いいな。",
-  "en": "",
+  "en": "I cannot trust you right away. All units, if Dark Knight's machine points a gun at us, we will regard it as a hostile act and attack. Is that clear?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:037",
   "jp": "チャンプ：[n]おう、了解だ！",
-  "en": "",
+  "en": "Yeah, roger that!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_38:038",
   "jp": "ダークナイト：[n]それで良い。",
-  "en": "",
+  "en": "That will do.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:039",
   "jp": "イフリート：[n]くそっ、ダークナイトめ…。",
-  "en": "",
+  "en": "Curse you, Dark Knight...",
   "box": "tactics",
   "speaker": "イフリート"
  },
  {
   "id": "tactics_38:040",
   "jp": "ダークナイト：[n]良くぞ単機でここまでやれたな。[n]イフリート。[n]貴様の腕は確かだった。",
-  "en": "",
+  "en": "You did well to hold out this long with a single machine, Ifrit. Your skill was genuine.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:041",
   "jp": "レイン：[n]ナンバーズ沈黙！",
-  "en": "",
+  "en": "The Numbers machine has been silenced!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_38:042",
   "jp": "レイン：[n]敵部隊、ナンバーズも含めて[n]沈黙を確認。[n]ダークナイト機の敵対行動もありません。",
-  "en": "",
+  "en": "Enemy unit silenced, including the one from the Numbers. No hostile action from Dark Knight's machine, either.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_38:043",
   "jp": "ダークナイト：[n]ナンバーズをたやすく墜とすとは、[n]さすが[v0]隊だ。",
-  "en": "",
+  "en": "To shoot down one of the Numbers with such ease... I expected no less of [v0]'s unit.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:044",
   "jp": "オッドアイ：[n]自分もナンバーズなのに、[n]他人事のようですね。",
-  "en": "",
+  "en": "You're one of the Numbers yourself, but you make it sound like it's got nothing to do with you.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_38:045",
   "jp": "[v0]：[n]ダークナイト…貴様は―体？",
-  "en": "",
+  "en": "Dark Knight... What exactly are you?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:046",
   "jp": "ダークナイト：[n]まだやる事がある。[n]今は敵ではないとだけ言っておく。",
-  "en": "",
+  "en": "There is still something I must do. I will say only that, for now, I am not your enemy.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:047",
   "jp": "グレイ：[n]ヴァンパイアズをスパイしていると[n]言う事か…？",
-  "en": "",
+  "en": "So you're spying on the Vampires...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_38:048",
   "jp": "ダークナイト：[n]想像に任せる。[n]―つ忠告させてくれ。[n][v0]隊に前隊の生き残りが[n]居るはずだ。",
-  "en": "",
+  "en": "I leave that to your imagination. Allow me one word of warning. In [v0]'s unit there should be a survivor of a previous unit.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:049",
   "jp": "レイン：[n]え、私？",
-  "en": "",
+  "en": "Huh? Me?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_38:050",
   "jp": "ダークナイト：[n]君の隊の元隊長はナンバーズとして[n]行動している。",
-  "en": "",
+  "en": "The former captain of your unit is now acting as one of the Numbers.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:051",
   "jp": "レイン：[n]なんですって…！？[n]ランサー隊長がナンバーズ…。",
-  "en": "",
+  "en": "What did you say...!? Captain Lancer, one of the Numbers...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_38:052",
   "jp": "ダークナイト：[n]X︀ｰ24。ドラグーンと名乗っている。[n]彼が背後の組織に利用されているか、[n]契約金につられたのか、私にもわからん。[n]だがヴァンパイアズとて傭兵だ。[n]命令に従い、非人道的な作戦を[n]遂行している事は確かだ。",
-  "en": "",
+  "en": "X-24. He goes by the name of Dragoon. Whether the organization behind them is using him, or the contract money lured him, even I do not know. But the Vampires, too, are mercenaries. It is certain that he follows orders and carries out inhumane operations.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:053",
   "jp": "レイン：[n]そ、そんな…。",
-  "en": "",
+  "en": "N-No, that can't be...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_38:054",
   "jp": "[v0]：[n]ダークナイト…[n]何か味方だと証明できないのか？",
-  "en": "",
+  "en": "Dark Knight... Is there no way for you to prove that you are on our side?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:055",
   "jp": "オッドアイ：[n]ローター音確認。隊長、[n]機影接近しています！",
-  "en": "",
+  "en": "I hear rotors. Captain, aircraft closing in!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_38:056",
   "jp": "ダークナイト：[n]すまない、ここでは時間が[n]取れないようだ。[n]次の作戦は、2拠点の同時攻撃を[n]予定している。[n]恐らくドラグーンも出てくるだろう。[n]私は引き続き作戦の準備をする。[n]準備が整い次第、上層部を通して[n]君達に連絡をする事になる。",
-  "en": "",
+  "en": "Forgive me, it seems we have no more time here. The next operation is planned as a simultaneous attack on two bases. Dragoon will most likely appear as well. I shall go on preparing for the operation. Once all is ready, you will be contacted through the top brass.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:057",
   "jp": "[v0]：[n]司令部から命令が来るなら、[n]それには従う。",
-  "en": "",
+  "en": "If the order comes from Headquarters, I will obey it.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_38:058",
   "jp": "ダークナイト：[n]うむ。[n]簡単に私を信用しないところも[n]気に入った。[n]そろそろ長居は危険だ。[n]撤収してくれ。",
-  "en": "",
+  "en": "Good. I like that you do not trust me so easily, too. It is dangerous to linger here. Withdraw.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_38:059",
   "jp": "[v0]：[n]…。[n]任務完了。[n]帰投する。",
-  "en": "",
+  "en": "... Mission complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  }

@@ -2,7 +2,7 @@
  {
   "id": "common:000",
   "jp": "ここは傭兵基地です。",
-  "en": "",
+  "en": "This is a mercenary base.",
   "box": "common"
  },
  {
@@ -134,84 +134,84 @@
  {
   "id": "common:030",
   "jp": "ユウジ・キノシタ：[n]今日から配属された傭兵だな。[n]わからない事があったら聞いてくれ。",
-  "en": "",
+  "en": "You must be the mercenary assigned here today. If there's anything you don't understand, just ask me.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:031",
   "jp": "ユウジ・キノシタ：[n]君か。[n]わからない事があったら聞いてくれ。",
-  "en": "",
+  "en": "Oh, it's you. If there's anything you don't understand, just ask me.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:032",
   "jp": "ユウジ・キノシタ：[n]君か。[n]新システムが追加されたぞ。[n]わからない事があったら聞いてくれ。",
-  "en": "",
+  "en": "Oh, it's you. A new system has been added. If there's anything you don't understand, just ask me.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:033",
   "jp": "ユウジ・キノシタ：[n]大きく分けて3種類の施設がある、[n]どれについて知りたい？",
-  "en": "",
+  "en": "There are three main kinds of facilities. Which one do you want to know about?",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:034",
   "jp": "ユウジ・キノシタ：[n]戦闘は君の方が得意そうだが…[n]復習もかねて質問してくれ。",
-  "en": "",
+  "en": "You look like you know more about fighting than I do... But go ahead and ask. It'll be a good review.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:035",
   "jp": "ユウジ・キノシタ：[n]そうか。[n]ミッションが進むと項目が追加されるかも[n]しれないので、その時わからない事が[n]あったら聞いてくれ。",
-  "en": "",
+  "en": "I see. More topics may be added as the missions go on, so if there's something you don't understand then, just ask me.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:036",
   "jp": "ユウジ・キノシタ：[n]【司令部】は、[n]ミッションを請ける場所だ。[n]【傭兵詰所】では[n]傭兵達と会話が出来るぞ。[n]たまに珍しい人物もやってくるようだ。[n]あと、その時入れる施設で情報を[n]入手しないと、【司令部】に[n]入れない事がある。[n]こうなるとミッションを請けられない事に[n]なるので、話はまめに聞くと良い。",
-  "en": "",
+  "en": "\"Headquarters\" is where you accept missions. In the \"Mercenary Quarters\", you can talk with the other mercenaries. I hear someone unusual drops by now and then, too.[n]One more thing. Sometimes you can't enter \"Headquarters\" until you've picked up information in the facilities open to you at the time. When that happens, you can't accept any missions, so it pays to talk to people often.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:037",
   "jp": "ユウジ・キノシタ：[n]【格納庫】では[n]WAP（ヴァンツァー）の[n]【セットアップ】が行える。[n]【所持品でセットアップ】はもちろんの事、[n]【購入してセットアップ】を[n]行う事も出来る。[n]いらなくなったパーツは[n]【パーツの売却】や[n]【装備していないパーツの売却】で資金に[n]する事が可能だ。[n]つまり、ショップも兼ねているのさ。[n][n]あとは無料で【属性防御選択】や、[n]【機体色選択】でWAPの色を[n]変更する事も出来るぞ。",
-  "en": "",
+  "en": "In the \"Hangar\", you can do the \"Setup\" of your WAPs, that is, your wanzers. You can use \"Setup with Owned Parts\", of course, but you can also \"Buy and Setup\". Parts you no longer need can be turned into funds with \"Sell Parts\" or \"Sell Unequipped Parts\". In other words, it doubles as a shop.[n][n]You can also choose your \"Resistances\" and change the color of your WAP with \"WAP Colors\", both free of charge.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:038",
   "jp": "ユウジ・キノシタ：[n]その他には、司令部で請けたミッションに[n]出撃するために【基地を出る】や、[n]データのセーブロードを行える[n]【作戦の記録】がある。[n]もっともミッションを請けないと[n]【基地を出る】ことは出来ないがね。[n][n]ああ、それから、【闘技場】という[n]模擬戦闘システムがある。[n]バーチャルな戦闘で賭け金と[n]経験値を稼ぐことができる。[n]対戦相手は君達の実戦データからも[n]作られるから、強敵と再戦することも[n]可能だ。",
-  "en": "",
+  "en": "As for the rest, there's \"Sortie\", where you leave the base for the mission you accepted at Headquarters, and the \"Mission Log\", where you can save and load your data. Of course, you can't use \"Sortie\" until you've accepted a mission.[n][n]Oh, and there's also a mock battle system called the \"Colosseum\". You can earn wagers and experience in virtual battles. Some opponents are made from your own combat data, so you can even have a rematch with a tough enemy.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:039",
   "jp": "ユウジ・キノシタ：[n]WAPは【m︀o︀v︀e︀】の数値と[n]地形のコストによって、移動可能な[n]範囲が決まる。[n]脚部のパーツによって向き不向きが[n]あるという事だな。[n][n]攻撃は、装備している武器で、[n]攻撃したい敵にカーソルを[n]合わせるだけだ。[n]敵との距離や残弾数等によって、[n]使いたい武器の条件に満たない場合は[n]使用できない。[n]移動と密接な関係にあると言っても[n]過言ではない。[n][n]さらに、条件が合えば反撃できるぞ。[n]カウンターで敵を倒せる手段で、[n]かなり有効な戦術だな。[n]反撃は敵も条件が同じだ。[n]どの条件で反撃を行えるか、[n]どの条件で反撃されるか。[n]これがわかれば―人前の兵士と[n]言われている。",
-  "en": "",
+  "en": "How far a WAP can move is decided by its \"Move\" value and the cost of the terrain. So depending on the leg parts, there's ground it's good at and ground it isn't.[n][n]To attack, just move the cursor onto the enemy you want to hit with a weapon you have equipped. If the distance to the enemy, your remaining ammo and so on don't meet the weapon's conditions, you can't use it. It's no exaggeration to say that attacking is closely tied to movement.[n][n]What's more, if the conditions are right, you can counterattack. It lets you take down an enemy on their own attack, so it's a very effective tactic. The same conditions apply to the enemy. When can you counter, and when can you be countered? They say you're a full-fledged soldier once you know that.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:040",
   "jp": "ユウジ・キノシタ：[n]【アイテム】は1度使うと無くなってしまう。[n]いわゆる消耗品だ。[n]バックパックに搭載する事ができるので、[n]アイテム積載数が多いバックパックを[n]装備すると、戦場に沢山の消耗品を[n]持っていくことが出来る。[n][n]【リペア】はパーツのHPを回復する。[n]薬のようなものだな。[n]敵の命中性能を下げる効果のある[n]【チャフ】なんてものもある。[n]あとは実戦で使ってみてくれ。[n]アイテムにはそれぞれ種類があり、[n]値段の高い物ほど効果が大きい。",
-  "en": "",
+  "en": "\"Items\" are gone once you use them. They're what you call consumables. They're carried in the backpack, so if you equip one with a large item capacity, you can take plenty of them to the battlefield.[n][n]\"Repair\" restores the HP of a part. Think of it as medicine. There's also a thing called \"Chaff\", which lowers the enemy's accuracy. Try out the rest in real combat. There are several grades of each item, and the more expensive it is, the greater the effect.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:041",
   "jp": "ユウジ・キノシタ：[n]そうか。[n]ミッションが進むと項目が追加されるかも[n]しれないので、その時わからない事が[n]あったら聞いてくれ。",
-  "en": "",
+  "en": "I see. More topics may be added as the missions go on, so if there's something you don't understand then, just ask me.",
   "box": "common",
   "speaker": "ユウジ・キノシタ",
   "dup": "common:035"
@@ -219,21 +219,21 @@
  {
   "id": "common:042",
   "jp": "ユウジ・キノシタ：[n]機体の属性を変えることによって、[n]敵から受けるダメージを軽減する事が[n]できるぞ。[n]マシンガンなどには【耐貫通属性】、[n]格闘攻撃やショットガン等には[n]【耐衝撃属性】、[n]火炎放射器やミサイル等には[n]【耐炎熱属性】が[n]それぞれ有効となる。[n]中には複合属性の攻撃もあるので[n]注意が必要だ。",
-  "en": "",
+  "en": "By changing the resistance of your machine, you can reduce the damage you take from enemies. \"Pierce-Resistant\" works against machine guns and the like, \"Impact-Resistant\" against melee attacks, shotguns and so on, and \"Fire-Resistant\" against flamethrowers, missiles and such. Be careful, though: some attacks combine more than one attribute.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:043",
   "jp": "ユウジ・キノシタ：[n]機体カラーを好きなものに[n]変えることができる。[n]目立つ色だからといっても、当たりやすく[n]なるわけでも無い。[n]WAPを好きなカラーリングに設定してくれ。",
-  "en": "",
+  "en": "You can change the color of your machine to any you like. A flashy color won't make you any easier to hit, either. Go ahead and paint your WAP in whatever colors you want.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:044",
   "jp": "ユウジ・キノシタ：[n]そうか。[n]ミッションが進むと項目が追加されるかも[n]しれないので、その時わからない事が[n]あったら聞いてくれ。",
-  "en": "",
+  "en": "I see. More topics may be added as the missions go on, so if there's something you don't understand then, just ask me.",
   "box": "common",
   "speaker": "ユウジ・キノシタ",
   "dup": "common:035"
@@ -241,7 +241,7 @@
  {
   "id": "common:045",
   "jp": "ユウジ・キノシタ：[n]そうか。[n]ミッションが進むと項目が追加されるかも[n]しれないので、その時わからない事が[n]あったら聞いてくれ。",
-  "en": "",
+  "en": "I see. More topics may be added as the missions go on, so if there's something you don't understand then, just ask me.",
   "box": "common",
   "speaker": "ユウジ・キノシタ",
   "dup": "common:035"
@@ -249,7 +249,7 @@
  {
   "id": "common:046",
   "jp": "ユウジ・キノシタ：[n]大きく分けて3種類の施設がある、[n]どれについて知りたい？",
-  "en": "",
+  "en": "There are three main kinds of facilities. Which one do you want to know about?",
   "box": "common",
   "speaker": "ユウジ・キノシタ",
   "dup": "common:033"
@@ -257,7 +257,7 @@
  {
   "id": "common:047",
   "jp": "ユウジ・キノシタ：[n]戦闘は君の方が得意そうだが…[n]復習もかねて質問してくれ。",
-  "en": "",
+  "en": "You look like you know more about fighting than I do... But go ahead and ask. It'll be a good review.",
   "box": "common",
   "speaker": "ユウジ・キノシタ",
   "dup": "common:034"
@@ -265,126 +265,126 @@
  {
   "id": "common:048",
   "jp": "ユウジ・キノシタ：[n]リンク攻撃とは2機のWAPが[n]1体の目標に対し、同時攻撃を[n]仕掛けるというものだ。[n]大まかな流れを説明する。",
-  "en": "",
+  "en": "A Link Attack is when two WAPs attack a single target at the same time. I'll explain roughly how it goes.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:049",
   "jp": "ユウジ・キノシタ：[n]例えばこのAというWAPと…",
-  "en": "",
+  "en": "For example, say this WAP, A...",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:050",
   "jp": "ユウジ・キノシタ：[n]B︀というWAPが…",
-  "en": "",
+  "en": "...and this WAP, B...",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:051",
   "jp": "ユウジ・キノシタ：[n]この敵ユニットにリンク攻撃を[n]仕掛ける場合。",
-  "en": "",
+  "en": "...are going to launch a Link Attack on this enemy unit.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:052",
   "jp": "ユウジ・キノシタ：[n]まず、リンク攻撃のスキルを[n]習得しているキャラクターが[n]リンク攻撃を発動させる必要がある。[n]…Aがスキルを[n]覚えているようだな。",
-  "en": "",
+  "en": "First, the Link Attack has to be started by a character who has learned the Link Attack skill. ...Looks like A has learned it.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:053",
   "jp": "ユウジ・キノシタ：[n]だが、コマンドにリンク攻撃が[n]表示されていない。[n]リンク攻撃がコマンドに現れるのは[n]条件を満たした場合だけだ。",
-  "en": "",
+  "en": "But Link Attack isn't shown among the commands. It only appears there when the conditions are met.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:054",
   "jp": "ユウジ・キノシタ：[n]リンク攻撃の条件はこの通りだ。[n]条件1：Aの攻撃射程範囲内に敵が居る。[n]条件2：B︀の攻撃射程範囲内に敵が居る。[n]条件3：AもB︀も行動終了していない。[n]条件4：使う武器の組み合わせ。",
-  "en": "",
+  "en": "These are the conditions for a Link Attack.[n]1: An enemy is within A's attack range.[n]2: An enemy is within B's attack range.[n]3: Neither A nor B has ended their turn.[n]4: The combination of weapons used.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:055",
   "jp": "ユウジ・キノシタ：[n]条件4の内容だが、[n]同系統の武器同士では[n]リンク攻撃が発動しないぞ。[n]例えば、マシンガン＋︀マシンガン、[n]ミサイル＋︀ミサイルといった[n]組み合わせだな。[n]武器の選択は慎重に行うことだ。",
-  "en": "",
+  "en": "About condition 4: a Link Attack won't trigger with two weapons of the same type. Machine gun + machine gun, for example, or missile + missile. Choose your weapons carefully.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:056",
   "jp": "ユウジ・キノシタ：[n]B︀の攻撃射程内に敵が侵入したぞ。",
-  "en": "",
+  "en": "An enemy has entered B's attack range.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:057",
   "jp": "ユウジ・キノシタ：[n]これでAのコマンドにリンク攻撃が[n]表示されただろう。",
-  "en": "",
+  "en": "See? Now Link Attack is shown among A's commands.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:058",
   "jp": "ユウジ・キノシタ：[n]さっそくリンク攻撃を選択してみる。[n]リンク攻撃コマンドを選択すると、[n]続いて攻撃する敵を選択することになる。",
-  "en": "",
+  "en": "Let's go ahead and select Link Attack. Once you select the command, you'll be asked to choose the enemy to attack.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:059",
   "jp": "ユウジ・キノシタ：[n]とりあえず、この敵に対して[n]リンク攻撃を狙ってみよう。",
-  "en": "",
+  "en": "For now, let's try a Link Attack on this enemy.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:060",
   "jp": "ユウジ・キノシタ：[n]次に、Aの攻撃武器を選択させる。",
-  "en": "",
+  "en": "Next, choose the weapon A will attack with.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:061",
   "jp": "ユウジ・キノシタ：[n]続いて、リンク攻撃に参加させる[n]B︀の選択だ。",
-  "en": "",
+  "en": "After that, choose B to join in the Link Attack.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:062",
   "jp": "ユウジ・キノシタ：[n]最後にB︀の攻撃武器を選択させる。[n]…よし、これでリンク攻撃完成だ。",
-  "en": "",
+  "en": "Last, choose the weapon B will attack with. ...There, that completes the Link Attack.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:063",
   "jp": "ユウジ・キノシタ：[n]あとは、実戦で試してみることだな。",
-  "en": "",
+  "en": "All that's left is to try it out in real combat.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:064",
   "jp": "ユウジ・キノシタ：[n]そうか、そうだろうな。[n]さすがはベテラン傭兵だ。",
-  "en": "",
+  "en": "I see. Well, of course. That's a veteran mercenary for you.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:065",
   "jp": "ユウジ・キノシタ：[n]そうか。[n]ミッションが進むと項目が追加されるかも[n]しれないので、その時わからない事が[n]あったら聞いてくれ。",
-  "en": "",
+  "en": "I see. More topics may be added as the missions go on, so if there's something you don't understand then, just ask me.",
   "box": "common",
   "speaker": "ユウジ・キノシタ",
   "dup": "common:035"
@@ -392,105 +392,105 @@
  {
   "id": "common:066",
   "jp": "ユウジ・キノシタ：[n]格納庫に入ると、まず下画面のように[n]メニューが表示される。[n]［セットアップ］では、[n]WAPの装備変更や、[n]パーツやアイテムの売買ができる。[n]［装備していないパーツの売却］は、[n]メンバーの誰も装備していないパーツを[n]売ることができる。[n]［パーツコレクション］では、[n]―度入手したパーツを閲覧することが[n]可能だ。",
-  "en": "",
+  "en": "When you enter the Hangar, you'll first see a menu like the one on the lower screen.[n]\"Setup\" lets you change the equipment of your WAPs and buy or sell parts and items.[n]\"Sell Unequipped Parts\" lets you sell parts that nobody on the team has equipped.[n]\"Parts Collection\" lets you look over every part you've ever obtained.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:067",
   "jp": "ユウジ・キノシタ：[n]特別に［セットアップ］を選んだときの[n]手順を説明しよう。[n]まず装備を変更したい[n]ヴァンツァーを選択する。",
-  "en": "",
+  "en": "Just for you, I'll explain the steps when you choose \"Setup\". First, select the wanzer whose equipment you want to change.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:068",
   "jp": "ユウジ・キノシタ：[n]次に装備を変更したい部位を選択する。[n]［機体色］と［属性防御］の変更は[n]この画面からしか選択できないので、[n]注意してくれ。",
-  "en": "",
+  "en": "Next, select the slot you want to change. Note that \"WAP Colors\" and \"Resistances\" can only be changed from this screen.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:069",
   "jp": "ユウジ・キノシタ：[n]部位を選択すると[n]まず[n]【所持品でセットアップ】状態になる。[n]持っているもので装備を変えるなら[n]この状態で可能だ。",
-  "en": "",
+  "en": "When you select a slot, you start out in \"Setup with Owned Parts\". If you're changing equipment with things you already have, you can do it right here.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:070",
   "jp": "ユウジ・キノシタ：[n]次は、パーツを買いながら[n]セットアップする方法だ。[n]［SH〇P］というパネルを選択すると…",
-  "en": "",
+  "en": "Next is how to set up while buying parts. If you select the panel marked \"SHOP\"...",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:071",
   "jp": "ユウジ・キノシタ：[n]【購入してセットアップ】状態になる。[n]買ったパーツがすぐに装備されるぞ。",
-  "en": "",
+  "en": "...you switch to \"Buy and Setup\". Any part you buy is equipped right away.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:072",
   "jp": "ユウジ・キノシタ：[n]この画面で［SELL］というパネルを[n]選択すると、持っているパーツを[n]売却することができる。",
-  "en": "",
+  "en": "If you select the panel marked \"SELL\" on this screen, you can sell the parts you have.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:073",
   "jp": "ユウジ・キノシタ：[n]格納庫に入ったときの、[n]［装備していないパーツの売却］と[n]違って、装備したときの様子を[n]確認しながら、売却することができる。[n][n]［ST〇CK︀］パネルを選択すれば[n]【所持品でセットアップ】状態に戻る。",
-  "en": "",
+  "en": "Unlike the \"Sell Unequipped Parts\" you see when you enter the Hangar, here you can check how a part looks when equipped as you sell.[n][n]Select the \"STOCK\" panel to go back to \"Setup with Owned Parts\".",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:074",
   "jp": "ユウジ・キノシタ：[n]アイテムの装備だけ、他のパーツとは[n]違うので要注意だ。[n]アイテムは部位を選択すると、[n]さらに装備する場所の選択になる。[n]装備する場所を決めると…",
-  "en": "",
+  "en": "Watch out for items: equipping them works differently from other parts. When you select the item slot, you then have to choose the position to equip it in. Once you decide on a position...",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:075",
   "jp": "ユウジ・キノシタ：[n]装備できるアイテムが表示されるので[n]目的のアイテムを選択してくれ。",
-  "en": "",
+  "en": "...the items you can equip are displayed, so select the one you want.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:076",
   "jp": "ユウジ・キノシタ：[n]画面の通り、装備されるというわけだ。[n]さらにアイテムの装備だけに[n]［TRAD︀E］パネルが表示される。[n]自分の装備アイテムと[n]他メンバーの装備アイテムを[n]交換することができる。[n]手順は画面に従ってくれ。",
-  "en": "",
+  "en": "And as you can see on the screen, it's equipped. Also, only when equipping items, a \"TRADE\" panel is displayed. It lets you swap your own equipped items with those of another member. Just follow the steps on the screen.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:077",
   "jp": "ユウジ・キノシタ：[n]それから、便利な機能があるので[n]説明しよう。[n]画面のL、Rアイコンをタッチするか[n]L、Rボタンでセットアップする部位を[n]変更できる。",
-  "en": "",
+  "en": "There are also some handy functions, so let me explain. Touch the L and R icons on the screen, or press the L and R Buttons, to change the slot for the setup.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:078",
   "jp": "ユウジ・キノシタ：[n]下画面のX︀、Y︀アイコンをタッチするか[n]X︀、Y︀ボタンでセットアップする[n]ヴァンツァーを変更できる。",
-  "en": "",
+  "en": "Touch the X and Y icons on the lower screen, or press the X and Y Buttons, to change the wanzer to set up.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:079",
   "jp": "ユウジ・キノシタ：[n]右上の［So︀r︀t︀］パネルをタッチするか[n]スタートボタンを押すことで[n]今、装備を選んでいる部位の[n]パーツの並べ替えができる。",
-  "en": "",
+  "en": "Touch the \"Sort\" panel at the top right, or press START, to sort the parts for the slot you're choosing equipment for.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  },
  {
   "id": "common:080",
   "jp": "ユウジ・キノシタ：[n]並べ替えの条件は、[n]画面のL、Rアイコンをタッチするか、[n]L、Rボタンで名前順や、価格順など[n]並べ替えが可能だ。[n][n]以上で、説明は終わりだ。[n]―度使ってみれば簡単だと思うが、[n]わからなくなったら、[n]また聞きに来てくれ。",
-  "en": "",
+  "en": "To change the sorting order, touch the L and R icons on the screen or press the L and R Buttons. You can sort by name, by price and so on.[n][n]That's the end of my explanation. I think you'll find it easy once you've tried it, but if you get lost, come and ask me again.",
   "box": "common",
   "speaker": "ユウジ・キノシタ"
  }

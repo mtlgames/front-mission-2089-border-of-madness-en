@@ -2,28 +2,28 @@
  {
   "id": "tactics_02:000",
   "jp": "ファルコン：[n][v0]機がポイントB︀に到着するか、[n]3機とも戦闘不能になった時点で[n]少尉達の負けだ。[n]今後の配属にも影響する重要な演習だ。[n]心してかかってくれ。",
-  "en": "",
+  "en": "If [v0] reaches Point B, or once all three of you are out of action, you second lieutenants lose. This is an important exercise that will also affect your postings. Give it everything you have.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_02:001",
   "jp": "リック少尉：[n]こちらリック少尉。[n]十分にセットアップをさせてもらった。[n]指示を待つ。",
-  "en": "",
+  "en": "This is Second Lieutenant Rick. We were given ample time for our setup. Awaiting orders.",
   "box": "tactics",
   "speaker": "リック少尉"
  },
  {
   "id": "tactics_02:002",
   "jp": "ファルコン：[n][v0]、ポイントB︀はここだ。",
-  "en": "",
+  "en": "[v0], this is Point B.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_02:003",
   "jp": "[v0]：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_01:017"
@@ -31,7 +31,7 @@
  {
   "id": "tactics_02:004",
   "jp": "リック少尉：[n]傭兵風情に、エリート兵士の我々が[n]やられるわけはないが…。[n]この配属が出世にも関わるのでな、[n]遠慮なく撃たせてもらうぞ。",
-  "en": "",
+  "en": "As if elite soldiers like us could lose to a mere mercenary... But this posting has a bearing on my promotion, so I shall fire on you without mercy.",
   "box": "tactics",
   "speaker": "リック少尉"
  },
@@ -45,14 +45,14 @@
  {
   "id": "tactics_02:006",
   "jp": "ファルコン：[n]訓練を開始してくれ。",
-  "en": "",
+  "en": "Begin the exercise.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_02:007",
   "jp": "勝利条件：全敵の撃墜か[n]ポイントB︀へ到達。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies or reach Point B.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics"
  },
  {
@@ -65,112 +65,112 @@
  {
   "id": "tactics_02:009",
   "jp": "アサルトパイロット：[n]…！",
-  "en": "",
+  "en": "...!",
   "box": "tactics",
   "speaker": "アサルトパイロット"
  },
  {
   "id": "tactics_02:010",
   "jp": "[v0]：[n]…セットアップがなってない。[n]アサルト、近距離戦闘なら各火器の[n]特性を理解しろ。[n]無数の銃弾をばら撒き、[n]その衝撃で装甲を削るショットガン。[n]そして単発の威力は小さいが、[n]多弾を撃ちこめるマシンガン。[n]装甲を物理的に燃焼させ、[n]内部機能を破壊する火炎放射器。[n]基本はこの3種類だ。[n]それぞれの装甲の属性にも気を配れ。",
-  "en": "",
+  "en": "...Your setup is poor. You are an Assault. If you fight at close range, understand the traits of each weapon. The shotgun scatters countless pellets and strips away armor with the impact. The machine gun has little power per shot, but can pour in many rounds. The flamethrower burns the armor itself and destroys the systems inside. These three are the basics. Pay attention to the resistance of each armor as well.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_02:011",
   "jp": "アサルトパイロット：[n]むぅ…。",
-  "en": "",
+  "en": "Urgh...",
   "box": "tactics",
   "speaker": "アサルトパイロット"
  },
  {
   "id": "tactics_02:012",
   "jp": "[v0]：[n]機体の仕様に合わせ、[n]性能を向上させるC〇Mの特性にも[n]注意しろ。",
-  "en": "",
+  "en": "Watch the traits of your computer as well. It improves performance to match the machine's specifications.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_02:013",
   "jp": "ランチャーパイロット：[n]うわっ！[n]やられた！",
-  "en": "",
+  "en": "Whoa! I'm hit!",
   "box": "tactics",
   "speaker": "ランチャーパイロット"
  },
  {
   "id": "tactics_02:014",
   "jp": "[v0]：[n]遠距離攻撃可能な火器は、[n]威力はあるが重く、弾速が遅いので[n]命中精度が低い。[n]パワー重視のボディと[n]命中率の高いアームを選べ。",
-  "en": "",
+  "en": "Weapons that can attack from long range are powerful, but they are heavy, and their slow projectiles make them inaccurate. Choose a body with high power and arms with a high hit rate.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_02:015",
   "jp": "ランチャーパイロット：[n]く…。",
-  "en": "",
+  "en": "Kh...",
   "box": "tactics",
   "speaker": "ランチャーパイロット"
  },
  {
   "id": "tactics_02:016",
   "jp": "[v0]：[n]それに、肩に装備するランチャーは[n]射程も長く使い勝手は良い。[n]しかし弾数には制限がある。[n]補給不可能な戦闘では、[n]見極めて使用しろ。",
-  "en": "",
+  "en": "Launchers mounted on the shoulder also have a long range and are easy to use. But their ammo is limited. In a battle where you cannot resupply, judge carefully when to use them.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_02:017",
   "jp": "リック少尉：[n]そ…そんな！",
-  "en": "",
+  "en": "N-No way!",
   "box": "tactics",
   "speaker": "リック少尉"
  },
  {
   "id": "tactics_02:018",
   "jp": "[v0]：[n]軽装備によるストライカー本来の[n]機動力を生かせていないな。",
-  "en": "",
+  "en": "You are wasting the mobility that light equipment gives a Striker.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_02:019",
   "jp": "リック少尉：[n]パイロットの腕だけでは[n]無いと言う事か…。",
-  "en": "",
+  "en": "So it isn't only a matter of the pilot's skill...",
   "box": "tactics",
   "speaker": "リック少尉"
  },
  {
   "id": "tactics_02:020",
   "jp": "[v0]：[n]ストライカーは格闘戦闘がメインだ。[n]当然敵からの攻撃にもさらされる。[n]各パーツの耐久力を重視しろ。[n]機動力があっても、耐久力が無ければ[n]ただの的だ。",
-  "en": "",
+  "en": "A Striker mainly fights in melee. Naturally, you are also exposed to enemy attacks. Give priority to the durability of each part. Mobility without durability only makes you a target.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_02:021",
   "jp": "[v0]：[n]任務完了。",
-  "en": "",
+  "en": "Mission complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_02:022",
   "jp": "リック少尉：[n]これが実戦…。[n]シミュレーションとは違うじゃないか！",
-  "en": "",
+  "en": "So this is real combat... It's nothing like the simulations!",
   "box": "tactics",
   "speaker": "リック少尉"
  },
  {
   "id": "tactics_02:023",
   "jp": "ファルコン：[n]ふむ。リック少尉？[n]後で司令部に出頭するように。[n]内容はわかっているな？",
-  "en": "",
+  "en": "Hm. Second Lieutenant Rick? Report to Headquarters afterward. You know what this is about, I trust?",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_02:024",
   "jp": "リック少尉：[n]りょ、了解…。",
-  "en": "",
+  "en": "R-Roger...",
   "box": "tactics",
   "speaker": "リック少尉"
  }

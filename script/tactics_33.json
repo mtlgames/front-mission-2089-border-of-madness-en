@@ -2,70 +2,70 @@
  {
   "id": "tactics_33:000",
   "jp": "レイン：[n]この付近が輸送部隊が[n]襲われた現場です。",
-  "en": "",
+  "en": "This is the area where the transport unit was attacked.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_33:001",
   "jp": "[v0]：[n]了解。[n]各機周囲の警戒を怠るな。",
-  "en": "",
+  "en": "Roger. All units, stay alert to your surroundings.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:002",
   "jp": "チャンプ：[n]しかし、何も無い所だな…。",
-  "en": "",
+  "en": "There's a whole lotta nothin' out here, though...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_33:003",
   "jp": "グレイ：[n]確かに地形的には絶好の[n]スナイピングポイントだ。",
-  "en": "",
+  "en": "True, but terrain-wise, it's a perfect sniping point.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_33:004",
   "jp": "オッドアイ：[n]輸送部隊、沢山いますね。[n]守りきれますかね…。",
-  "en": "",
+  "en": "That's a whole bunch of transports. I wonder if we can protect them all...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_33:005",
   "jp": "[v0]：[n]そういう任務だ。[n]立ち止まっていては、良い的になる。[n]輸送部隊を移動させる。",
-  "en": "",
+  "en": "That is our mission. If they stay where they are, they will make fine targets. We will get the transport unit moving.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:006",
   "jp": "レイン：[n]0808ポイントに熱源。",
-  "en": "",
+  "en": "Heat source at point 0808.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_33:007",
   "jp": "グレイ：[n]やはり狙撃部隊か…。",
-  "en": "",
+  "en": "So it is a sniper unit...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_33:008",
   "jp": "[v0]：[n]敵機確認。[n]これより輸送部隊を護衛する。",
-  "en": "",
+  "en": "Enemy machines confirmed. We will now escort the transport unit.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:009",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]オッドアイ機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Oddeye is shot down.",
   "box": "tactics"
  },
  {
@@ -78,112 +78,112 @@
  {
   "id": "tactics_33:011",
   "jp": "ナイトメア：[n]ビンゴ！[n]さすがリッチ。[n]正確な情報だ。[n]これが噂の傭兵部隊か。[n]なら、遠慮なく狩らせてもらうぜっ！！",
-  "en": "",
+  "en": "Bingo! That's Lich for ya. Dead-on intel. So this is the mercenary outfit I keep hearing about? Then I'm gonna hunt you down, no holding back!!",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_33:012",
   "jp": "レイン：[n]隊長、さらに敵です…[n]黒色のWAPです。",
-  "en": "",
+  "en": "Captain, more enemies... It's a black WAP.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_33:013",
   "jp": "グレイ：[n]…奴もスナイパータイプか。",
-  "en": "",
+  "en": "...Another sniper type, huh.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_33:014",
   "jp": "チャンプ：[n]ちっ、こんな時に…。",
-  "en": "",
+  "en": "Tch, of all the times...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_33:015",
   "jp": "[v0]：[n]状況は悪化したが、なんとしても[n]輸送部隊を死守する。",
-  "en": "",
+  "en": "The situation has worsened, but we will defend the transport unit at any cost.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:016",
   "jp": "フェイスレス：[n]…こちら特殊部隊デルタ。[n][v0]隊、聞こえるか？",
-  "en": "",
+  "en": "...This is special forces unit Delta. [v0]'s unit, do you read?",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:017",
   "jp": "レイン：[n]隊長、軍の特殊部隊から通信です。",
-  "en": "",
+  "en": "Captain, we have a transmission from the military's special forces.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_33:018",
   "jp": "[v0]：[n]こちら[v0]隊。[n]デルタ1、久しぶりだな。",
-  "en": "",
+  "en": "This is [v0]'s unit. It has been a while, Delta 1.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:019",
   "jp": "オッドアイ：[n]（あ、あの人…。）",
-  "en": "",
+  "en": "(Oh, that's him...)",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_33:020",
   "jp": "フェイスレス：[n]輸送部隊の護衛、ならびに[v0]隊の[n]援護をする任務だ。[n]これより任務を開始する。",
-  "en": "",
+  "en": "Our mission is to escort the transport unit and to support [v0]'s unit. We will now begin.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:021",
   "jp": "[v0]：[n]聞いていない話だが、デルタ1なら[n]信用できる。[n]よろしく頼む。",
-  "en": "",
+  "en": "I was not told of this, but I can trust Delta 1. We are counting on you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:022",
   "jp": "ナイトメア：[n]はぁ？[n]特殊部隊が参戦しているのか。[n]しかし、的が増えただけだ！",
-  "en": "",
+  "en": "Huh? Special forces are joining the party? Well, that just means more targets for me!",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_33:023",
   "jp": "フェイスレス：[n][v0]隊、あの機体は…。[n]君達はいったい何と戦っている…？",
-  "en": "",
+  "en": "[v0]'s unit, that machine... What in the world are you people fighting...?",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:024",
   "jp": "オッドアイ：[n]えーと…。[n]謎の組織ですよ。",
-  "en": "",
+  "en": "Ummm... It's a mystery organization!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_33:025",
   "jp": "フェイスレス：[n]（…その声、話し方、…まさか。）[n]謎の組織…後で話を聞こう。",
-  "en": "",
+  "en": "(...That voice, that way of speaking... It cannot be.) A mystery organization... I will hear about it later.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:026",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -191,140 +191,140 @@
  {
   "id": "tactics_33:027",
   "jp": "ナイトメア：[n]くそっ…。[n]ったく特殊部隊め…。[n]狩りはお預けだ。",
-  "en": "",
+  "en": "Damn it... Friggin' special forces... The hunt'll have to wait.",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_33:028",
   "jp": "レイン：[n]スナイパー撤退します。",
-  "en": "",
+  "en": "The sniper is withdrawing.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_33:029",
   "jp": "[v0]：[n]引き続き残存戦力を掃討する。",
-  "en": "",
+  "en": "We will continue to mop up the remaining forces.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:030",
   "jp": "フェイスレス：[n]こちらデルタ1、了解。",
-  "en": "",
+  "en": "This is Delta 1, roger.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:031",
   "jp": "レイン：[n]全敵の沈黙を確認。[n]援軍もありません。",
-  "en": "",
+  "en": "All enemies confirmed silent. No reinforcements, either.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_33:032",
   "jp": "[v0]：[n]輸送部隊もここまで来れば[n]離脱できるだろう。",
-  "en": "",
+  "en": "Having come this far, the transport unit should be able to get away.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:033",
   "jp": "フェイスレス：[n][v0]隊、護衛任務ご苦労。[n]そのまま帰投してくれてかまわない。[n]後処理はデルタが行う。",
-  "en": "",
+  "en": "[v0]'s unit, good work on the escort mission. You may return to base as you are. Delta will handle the rest.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:034",
   "jp": "[v0]：[n]了解。任務完了。[n]援護は助かった。ありがとう。",
-  "en": "",
+  "en": "Roger. Mission complete. Your support was a great help. Thank you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:035",
   "jp": "フェイスレス：[n]それにしても、また―段と[n]強くなったようだな。",
-  "en": "",
+  "en": "Even so, it appears you have grown stronger yet again.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:036",
   "jp": "オッドアイ：[n]それはもう、苦労の連続ですから…。",
-  "en": "",
+  "en": "Well, of course! It's been one hardship after another...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_33:037",
   "jp": "レイン：[n]ちょっと、オッドアイ…。[n]特殊部隊の人と世間話なんて…。",
-  "en": "",
+  "en": "Hey, Oddeye... You can't just make small talk with someone from special forces...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_33:038",
   "jp": "フェイスレス：[n]オッドアイ…コードネームか。",
-  "en": "",
+  "en": "Oddeye... A codename?",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:039",
   "jp": "オッドアイ：[n]はい、眼がオッドアイで、[n]ブルーとシルバーなのです。",
-  "en": "",
+  "en": "Yes, Oddeye! 'Cause my eyes are odd, you see. One's blue and one's silver!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_33:040",
   "jp": "フェイスレス：[n]やはり…。[n]君は昔から初対面の人には[n]そう言っていた…。",
-  "en": "",
+  "en": "I knew it... You have always said that to people you meet for the first time...",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:041",
   "jp": "オッドアイ：[n]…やっぱりデビット。[n]声でなんとなくそうかなぁと[n]思っていました。",
-  "en": "",
+  "en": "...It really is you, David. Something about your voice made me think it might be.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_33:042",
   "jp": "フェイスレス：[n]すまないケイト…。[n]デルタはまだ任務中だ。[n]今は時間も無い。[n]後で君達の基地に補給に寄らせてもらう。",
-  "en": "",
+  "en": "I am sorry, Kate... Delta is still on a mission. There is no time now. We will stop at your base later to resupply.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_33:043",
   "jp": "オッドアイ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_33:044",
   "jp": "[v0]：[n]了解だ。[n]先に帰投する。",
-  "en": "",
+  "en": "Understood. We will return to base first.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_33:045",
   "jp": "レイン：[n]オッドアイ…[n]特殊部隊の隊長と知り合いだったようね。",
-  "en": "",
+  "en": "Oddeye... So she knew the captain of that special forces unit.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_33:046",
   "jp": "グレイ：[n]ああ、驚いたな…。",
-  "en": "",
+  "en": "Yeah, that was a surprise...",
   "box": "tactics",
   "speaker": "グレイ"
  }

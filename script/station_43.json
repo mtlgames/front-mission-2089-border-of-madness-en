@@ -2,49 +2,49 @@
  {
   "id": "station_43:000",
   "jp": "レイン：[n]ドラグーン機、また撤退しましたね。",
-  "en": "",
+  "en": "Dragoon's machine withdrew again, didn't it?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_43:001",
   "jp": "[v0]：[n]ロイの言うとおり[n]我々に対する作戦だろう。[n]しかし、あの２機のナンバーズ、[n]かなり戦いなれているな。",
-  "en": "",
+  "en": "As Roy says, it is probably a stratagem against us. Still, those two Numbers are highly experienced in combat.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:002",
   "jp": "レイン：[n]ランサー元隊長は、隊の中でも[n]WAPを―番理解していました。[n]ハフマンに来る前も別の戦地で[n]傭兵をやっていたらしいです。",
-  "en": "",
+  "en": "My former captain, Lancer, understood WAPs better than anyone else in the unit. I hear he was a mercenary in another war zone before he came to Huffman, too.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_43:003",
   "jp": "[v0]：[n]なるほどな。",
-  "en": "",
+  "en": "I see.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:004",
   "jp": "レイン：[n]次こそは、決着をつけたいと思います。",
-  "en": "",
+  "en": "Next time, I intend to settle things with him.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_43:005",
   "jp": "[v0]：[n]ああ。[n]無理はするなよ。",
-  "en": "",
+  "en": "Yes. Do not push yourself too hard.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:006",
   "jp": "レイン：[n]次こそは、決着をつけたいと思います。",
-  "en": "",
+  "en": "Next time, I intend to settle things with him.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_43:004"
@@ -52,7 +52,7 @@
  {
   "id": "station_43:007",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -60,91 +60,91 @@
  {
   "id": "station_43:008",
   "jp": "チャンプ：[n]別働隊かぁ。[n]どんな奴らだろうな？",
-  "en": "",
+  "en": "So there's another team out there, huh? Wonder what kinda guys they are.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_43:009",
   "jp": "グレイ：[n]正式な傭兵でもないらしいな。[n]スポンサーはいるらしいけど。",
-  "en": "",
+  "en": "I hear they're not even official mercenaries. They do have a sponsor, though, apparently.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_43:010",
   "jp": "[v0]：[n]何にせよ、別働隊の活躍のおかげもあって[n]ここまで来れたという事だ。[n]会う機会があったら話をしてみたいものだ。",
-  "en": "",
+  "en": "In any case, it is partly thanks to that other team's efforts that we have come this far. If we have the chance to meet them, I would like to talk with them.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:011",
   "jp": "グレイ：[n]きっと優秀な部隊でしょうね。",
-  "en": "",
+  "en": "I'm sure they're an excellent unit.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_43:012",
   "jp": "チャンプ：[n]俺らと同程度か、それに近いくらいの[n]実力があるんだろうな。",
-  "en": "",
+  "en": "I bet they're about as good as us, or pretty damn close.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_43:013",
   "jp": "ヘパイスト：[n]その部隊にも可愛い娘が居るのかのう。",
-  "en": "",
+  "en": "I wonder if that unit's got any cute lasses in it, eh?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_43:014",
   "jp": "チャンプ：[n]爺さんの女好きは、際限無いな…。",
-  "en": "",
+  "en": "Gramps, there's just no end to your skirt-chasin', is there...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_43:015",
   "jp": "グレイ：[n]そのおかげで、この前散々な目に[n]あわされたしなぁ。[n]僕達まで巻き込まないでくれよ。",
-  "en": "",
+  "en": "And thanks to that, I had a terrible time of it the other day. Don't go dragging us into it, too.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_43:016",
   "jp": "[v0]：[n]長生きの秘訣か。[n]しかし、誤解を招くような事は[n]控えた方が良い。",
-  "en": "",
+  "en": "The secret to a long life, is it? However, you had better refrain from doing things that invite misunderstanding.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:017",
   "jp": "ヘパイスト：[n]わかっておる。[n]やっぱり隊長だけじゃの。[n]わしの理解者は。",
-  "en": "",
+  "en": "I know, I know. The captain's the only one, eh? The only one who understands me.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_43:018",
   "jp": "チャンプ：[n]なんか違うような気がするんだが…。[n]まぁいいか。[n]さて次の戦闘の準備でもしておくか。",
-  "en": "",
+  "en": "I got a feelin' that ain't quite what's goin' on here... Ah, whatever. Well, guess I'll go get ready for the next fight.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_43:019",
   "jp": "チャンプ：[n]さて次の戦闘の準備でもしておくか。",
-  "en": "",
+  "en": "Well, guess I'll go get ready for the next fight.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_43:020",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -152,14 +152,14 @@
  {
   "id": "station_43:021",
   "jp": "グレイ：[n]僕も補給を終わらせておきます。",
-  "en": "",
+  "en": "I'll go finish resupplying, too.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_43:022",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -167,216 +167,216 @@
  {
   "id": "station_43:023",
   "jp": "オッドアイ：[n]あ、隊長。[n]あの人がダークナイトさんですよね？",
-  "en": "",
+  "en": "Oh, Captain. That guy over there is Dark Knight-san, right?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_43:024",
   "jp": "[v0]：[n]そうだ。",
-  "en": "",
+  "en": "Yes.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:025",
   "jp": "ロイ：[n]みんな出撃準備は順調か。",
-  "en": "",
+  "en": "Are the sortie preparations going well, everyone?",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:026",
   "jp": "[v0]：[n]こんな所に現れるとは珍しいな。",
-  "en": "",
+  "en": "It is unusual to see you in a place like this.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:027",
   "jp": "ロイ：[n]君がオッドアイか。",
-  "en": "",
+  "en": "So you're Oddeye.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:028",
   "jp": "オッドアイ：[n]はい、そうですが。",
-  "en": "",
+  "en": "Yes, that's me.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_43:029",
   "jp": "ロイ：[n]君に謝らなくてはいけない。",
-  "en": "",
+  "en": "I owe you an apology.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:030",
   "jp": "オッドアイ：[n]はい？どうしたんですか？",
-  "en": "",
+  "en": "Huh? What for?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_43:031",
   "jp": "ロイ：[n]フェイスレスの事はすまなかった。",
-  "en": "",
+  "en": "I'm sorry about what happened to Faceless.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:032",
   "jp": "オッドアイ：[n]え！？",
-  "en": "",
+  "en": "What!?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_43:033",
   "jp": "ロイ：[n]彼は私の友人だった。[n]そしてデルタは我々に協力していた。",
-  "en": "",
+  "en": "He was a friend of mine. And Delta was cooperating with us.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:034",
   "jp": "[v0]：[n]そうだったのか。",
-  "en": "",
+  "en": "So that is how it was.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:035",
   "jp": "オッドアイ：[n]親友のロイ…。あなたでしたか…。",
-  "en": "",
+  "en": "His best friend, Roy... So that was you...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_43:036",
   "jp": "ロイ：[n]もう少し早く君達に協力できれば[n]よかったのだが……[n]私はヴァンパイアズの[n]内部調査をしていたため[n]身動きが取れなかった。[n]だから時折、軍を通じて、[n]君達に情報を提供させてもらったのだ。",
-  "en": "",
+  "en": "If only I could have worked with you all a little sooner... But I was investigating the Vampires from the inside, and I couldn't make a move. That's why, from time to time, I had information passed to you through the military.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:037",
   "jp": "ロイ：[n]デルタに作戦を指示したのも私だ。",
-  "en": "",
+  "en": "I was also the one who gave Delta the order for that operation.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:038",
   "jp": "オッドアイ：[n]そうですか……。",
-  "en": "",
+  "en": "I see......",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_43:039",
   "jp": "ロイ：[n]君の事は彼からよく聞いたものだ。[n]君の話になると、[n]とても幸せそうな顔をしていた。",
-  "en": "",
+  "en": "He often told me about you. Whenever he talked about you, he looked very happy.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:040",
   "jp": "オッドアイ：[n]デビット…。[n]ロイさん、[n]デビットは生きているんでしょうか？",
-  "en": "",
+  "en": "David... Roy-san, do you think David's alive?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_43:041",
   "jp": "ロイ：[n]あの現場には死体が無かった。[n]そうなると、すでに施設に[n]送られた可能性がある。",
-  "en": "",
+  "en": "There was no body at the scene. If so, it's possible that he has already been sent to the facility.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:042",
   "jp": "[v0]：[n]施設だと？",
-  "en": "",
+  "en": "A facility?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:043",
   "jp": "ロイ：[n]そこで何かの実験をしているらしい。[n]ヴァンパイアズが捕獲した傭兵は、[n]施設の人間が連れて行く。[n]施設に入れる人間は限られていて、[n]中で何が行われているかはわからなかった。[n]施設に居るとしたら、デビットは[n]生きている可能性もある。",
-  "en": "",
+  "en": "They seem to be conducting some kind of experiment there. The mercenaries the Vampires capture are taken away by people from the facility. Only a limited few are allowed inside, so I couldn't find out what goes on in there. If that's where he is, there's a possibility that David is still alive.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:044",
   "jp": "オッドアイ：[n]…可能性があるなら、よかったです。[n]さて、わたしは格納庫で[n]戦闘の準備をしておきます！",
-  "en": "",
+  "en": "...If there's a possibility, then I'm glad. Okay, I'm gonna go get ready for battle in the hangar!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_43:045",
   "jp": "[v0]：[n]わかった。私もすぐに行く。[n]ロイ、伝えておきたい情報がある。[n]デビットからだ…。",
-  "en": "",
+  "en": "Understood. I will be there soon. Roy, I have information that I want to pass on to you. It is from David...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:046",
   "jp": "ロイ：[n]聞かせてくれ。",
-  "en": "",
+  "en": "Let me hear it.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:047",
   "jp": "サカタインダストリィ私設傭兵部隊[n]ヴァンパイアズ。[n]部隊の目的は優秀なWAPパイロットを[n]集める事。[n]主にWAP傭兵を敵前逃亡と[n]見せかけ捕獲する。[n]部隊の背後では、捕獲した傭兵に[n]なんらかの生体実験を施し、それを元に[n]次世代兵器の開発を行っている疑いがある。[n]もっとも傭兵達は、それ以上の話は[n]知らされていないようだ。[n][n]しかし、我々の情報でさえ漏洩していたと[n]言う事は、軍上層部からの力添えが[n]あると思う。[n]証拠は無いが、我々の想像以上に[n]強力な組織と言える。",
-  "en": "",
+  "en": "The Vampires, a private mercenary unit of Sakata Industries. Its purpose is to collect skilled WAP pilots. Its main method is to capture WAP mercenaries and make it look as if they deserted in the face of the enemy. Behind the unit, someone is suspected of performing biological experiments of some kind on the captured mercenaries and using the results to develop next-generation weapons. The unit's own mercenaries, however, do not seem to have been told any more than that.[n]But if even our information was being leaked, I believe they have help from the military's top brass. I have no proof, but this organization is more powerful than we imagined.",
   "box": "station"
  },
  {
   "id": "station_43:048",
   "jp": "ロイ：[n]…そうかデビット。[n]奴らは軍上層部とも[n]つながっていたのか…。[n]デルタへの指示は軍を通して行っていた。[n]彼らの行動は全てバレていたわけだ…。[n]しかし私の潜入も知られていたとなると…[n]なぜ私を泳がせていたのだ？",
-  "en": "",
+  "en": "...I see, David. So they were connected to the military's top brass, too... My orders to Delta went through the military. Every move they made was known to the enemy... But if they also knew that I had infiltrated them... then why did they let me roam free?",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:049",
   "jp": "[v0]：[n]何か思惑があるようだな。",
-  "en": "",
+  "en": "It seems they have something in mind.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:050",
   "jp": "ロイ：[n]そうだな。[n]調査を進めよう。[n]では[v0]隊長、[n]私は先に司令部に行く。[n]後でな。",
-  "en": "",
+  "en": "So it seems. I'll carry on with the investigation. Well then, Captain [v0], I'll go on ahead to headquarters. See you later.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:051",
   "jp": "[v0]：[n]わかった。[n]すぐに行く。",
-  "en": "",
+  "en": "Understood. I will be there shortly.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:052",
   "jp": "オッドアイ：[n]さて、わたしは格納庫で[n]戦闘の準備をしておきます！",
-  "en": "",
+  "en": "Okay, I'm gonna go get ready for battle in the hangar!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_43:053",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -384,14 +384,14 @@
  {
   "id": "station_43:054",
   "jp": "ヘパイスト：[n]隊長だけじゃ。[n]わしの理解者は。",
-  "en": "",
+  "en": "The captain's the only one, eh? The only one who understands me.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_43:055",
   "jp": "ヘパイスト：[n]了解じゃ。[n]修理と補給はまかせてくれ。",
-  "en": "",
+  "en": "Understood. Leave the repairs and supplies to me.",
   "box": "station",
   "speaker": "ヘパイスト",
   "dup": "station_37:042"
@@ -399,97 +399,97 @@
  {
   "id": "station_43:056",
   "jp": "ロイ：[n]では[v0]隊長、[n]私は先に司令部に行く。[n]後でな。",
-  "en": "",
+  "en": "Well then, Captain [v0], I'll go on ahead to headquarters. See you later.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:057",
   "jp": "堅物のサム：[n]C.Ⅰ.S.U.は知っての通り、[n]〇.C.U.の首相府が抱える情報機関だ。[n]俺達は、武力を持った敵に対抗するとき[n]出動する「実行部隊」なんだ。",
-  "en": "",
+  "en": "As you know, the C.I.S.U. is the intelligence agency under the O.C.U. Prime Minister's Office. We are its \"action unit\", sent out when it has to face an armed enemy.",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_43:058",
   "jp": "賭け事好きのディーン：[n]C.Ⅰ.S.U.は、省庁や軍部の内偵を[n]行うことが多いから、ぶっちゃけ、[n]あんまり好かれてないみたいなんだ。",
-  "en": "",
+  "en": "The C.I.S.U. does a lot of secret probes into the ministries and the military, so, to lay my cards on the table, looks like we're not all that popular.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_43:059",
   "jp": "ロイ：[n]ファルコン司令、進軍作戦中だが、[n]予定を変更する。[n]奴らめ思ったより早く、切り札を[n]準備していたようだ…。[n]補給作業を急いで欲しい。",
-  "en": "",
+  "en": "Commander Falcon, I know the advance is under way, but there's a change of plan. It seems they had their trump card ready sooner than I expected... I want you to hurry the resupply work.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:060",
   "jp": "ファルコン：[n]了解。[n]補給を急がせます。",
-  "en": "",
+  "en": "Understood. I will have them speed it up.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_43:061",
   "jp": "ロイ：[n][v0]隊長、[n]今回の敵は予想通りならば、[n]最強最悪だ。[n]いままでのナンバーズとは桁外れにな…。",
-  "en": "",
+  "en": "Captain [v0], if this enemy is what I expect, it's the strongest and the worst there is. On an entirely different scale from the Numbers so far...",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:062",
   "jp": "[v0]：[n]よほどの相手らしい。",
-  "en": "",
+  "en": "It must be quite an opponent.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:063",
   "jp": "ロイ：[n]恐らく撤退したナンバーズ2機も[n]合流してくるに違いない。[n]今回はとにかく試作機を追い払う事を[n]優先した方が良い。",
-  "en": "",
+  "en": "The two Numbers that withdrew are bound to join up with it as well. This time, you'd do best to put driving the prototype away first.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:064",
   "jp": "[v0]：[n]追い払う？[n]撃墜では無いのか。",
-  "en": "",
+  "en": "Drive it away? Not shoot it down?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:065",
   "jp": "ファルコン：　[n]ロイ調査官…。[n]いったい何と戦おうとしてるのです…？",
-  "en": "",
+  "en": "Falcon:[n]Investigator Roy... What in the world are you about to fight...?",
   "box": "station"
  },
  {
   "id": "station_43:066",
   "jp": "ロイ：[n]あれはWAPでは無い…。[n]人の生み出した悪魔といったところか…。[n]B︀1試作機は暴走し、数秒で研究施設を[n]灰にしたという。[n]B︀2は改良型だ。[n]さらに強力になっているだろう。[n][n]試作機の可動時間はまだ短いと聞いている。[n]可能ならば破壊しても良いが、[n]無理は禁物だ。[n]",
-  "en": "",
+  "en": "That thing is no WAP... A demon created by human hands, you might call it... They say the B1 prototype ran out of control and reduced a research facility to ashes in seconds. B2 is the improved model. It will be more powerful still.[n][n]I hear the prototype's operating time is still short. You may destroy it if you can, but don't attempt the impossible.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_43:067",
   "jp": "[v0]：[n]了解。[n]期待通りに追い払ってみせよう。",
-  "en": "",
+  "en": "Understood. We will drive it away, just as you expect of us.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_43:068",
   "jp": "ファルコン：[n]…健闘を祈る。",
-  "en": "",
+  "en": "...Good luck.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_43:069",
   "jp": "ファルコン：[n]ナンバーズ2機に注意しつつ、[n]試作機を追い払う作戦だ。[n]補給作業を急いでくれ。",
-  "en": "",
+  "en": "The operation is to drive away the prototype while watching out for the two Numbers. Hurry with your resupply work.",
   "box": "station",
   "speaker": "ファルコン"
  }

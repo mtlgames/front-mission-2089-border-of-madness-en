@@ -2,56 +2,56 @@
  {
   "id": "tactics_55:000",
   "jp": "レイン：[n]これが旧医療施設でしょうか。[n]今のところB︀組織の戦力は[n]感知できません。",
-  "en": "",
+  "en": "Is this the old medical facility? I can't detect any B Organization forces so far.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_55:001",
   "jp": "チャンプ：[n]やけに簡素だな。[n]…ん？この傷跡…。[n]ここでも戦闘があったんだろうか？",
-  "en": "",
+  "en": "Awful bare, ain't it? ...Hm? These marks... You think there was a fight here too?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_55:002",
   "jp": "オッドアイ：[n]ずいぶん激しい戦闘痕です。[n]…それにしてもこんな場所で…[n]陰でコソコソ暗い実験をするには[n]最適って事ですね。",
-  "en": "",
+  "en": "Those marks are from some seriously heavy fighting. ...But I guess a place like this... is perfect for sneaking around doing shady experiments in the dark.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_55:003",
   "jp": "グレイ：[n]WAPを降りて調べますか？",
-  "en": "",
+  "en": "Should we get out of the WAPs and look around?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_55:004",
   "jp": "[v0]：[n]いや、危険だ。[n]搭乗したままで良い。[n]各機、映像を撮影。[n]物的証拠になるようなものがあったら、[n]採取せよ。",
-  "en": "",
+  "en": "No, that is dangerous. Remain on board. All units, record video. If you find anything that could serve as physical evidence, collect it.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_55:005",
   "jp": "レイン：[n]了解。[n]施設内部が目視できる、[n]あのポイントまで向かいましょう。",
-  "en": "",
+  "en": "Roger. Let's head for that point over there, where we can see inside the facility.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_55:006",
   "jp": "[v0]：[n]各機、ポイントへ移動する。",
-  "en": "",
+  "en": "All units, move to that point.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_55:007",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -65,112 +65,112 @@
  {
   "id": "tactics_55:009",
   "jp": "チャンプ：[n]怪しい物は見当たらんな。[n]既に引越しは終わったようだぜ。",
-  "en": "",
+  "en": "Don't see anything suspicious. Looks like they've already moved house.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_55:010",
   "jp": "レイン：[n]やはり敵の反応はありません。[n]撮影は継続中。",
-  "en": "",
+  "en": "Still no sign of the enemy. Continuing to record.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_55:011",
   "jp": "グレイ：[n]しかし、なんと言うか、[n]嫌なところだなぁ…[n]WAPを降りなくて良かった。",
-  "en": "",
+  "en": "But, how do I put it, this place gives me the creeps... I'm glad we didn't get out of our WAPs.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_55:012",
   "jp": "チャンプ：[n]そうか？[n]危なそうなところでは無いが。[n]まぁ、別のモノがでそうだが…。",
-  "en": "",
+  "en": "Yeah? Doesn't look dangerous to me. Well, maybe there's somethin' ELSE lurkin' around here...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_55:013",
   "jp": "オッドアイ：[n]ゾンビとか亡霊とか？[n]霊感ある人なら見えちゃいそうですね。[n]後で記録映像とか観たくない感じです…。",
-  "en": "",
+  "en": "Like zombies and ghosts? I bet people with a sixth sense could totally see them. I kinda don't wanna watch the recordings later...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_55:014",
   "jp": "レイン：[n]霊感はともかく、なんとなく[n]寒気がするわね。",
-  "en": "",
+  "en": "Sixth sense or not, something about this place sends a chill down my spine.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_55:015",
   "jp": "グレイ：[n]施設に入ったわけではないのに、[n]消毒液の混ざったような悪臭が[n]匂ってきそうだ…。",
-  "en": "",
+  "en": "We haven't even gone inside, but I feel like I can smell the stench from here, all mixed up with disinfectant...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_55:016",
   "jp": "[v0]：[n]この建物…。[n]構造が医療施設というより工場に近い。[n]この無数にある小さな培養ケース…。[n]何か展示してあったような造りだな。",
-  "en": "",
+  "en": "This building... Its structure is closer to a factory than a medical facility. And these countless small culture cases... It is laid out as if something had been on display.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_55:017",
   "jp": "オッドアイ：[n]あ、これは…RD︀X︀！？[n]…隊長、トラップです！[n]遠隔起爆式の爆弾が設置してあります！",
-  "en": "",
+  "en": "Oh, this is... RDX!? ...Captain, it's a trap! There are remote-detonated bombs in here!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_55:018",
   "jp": "[v0]：[n]遠隔起爆式ということは、[n]周辺に潜伏しているかもしれん。[n]各機、臨戦態勢をとりつつ、[n]施設を離脱。",
-  "en": "",
+  "en": "If they are remote-detonated, someone may be hiding nearby. All units, stay ready for combat and get clear of the facility.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_55:019",
   "jp": "掃除屋リーダー：[n]こちら掃除屋。[n]…侵入者のWAP5機健在。",
-  "en": "",
+  "en": "This is the Sweepers. ...Five intruder WAPs, still intact.",
   "box": "tactics",
   "speaker": "掃除屋リーダー"
  },
  {
   "id": "tactics_55:020",
   "jp": "レイブン：[n]消せ。",
-  "en": "",
+  "en": "Erase them.",
   "box": "tactics",
   "speaker": "レイブン"
  },
  {
   "id": "tactics_55:021",
   "jp": "掃除屋リーダー：[n]了解。[n]撤退班は、首尾通り被弾したら、[n]合流ポイントへ向かえ。[n]本体は奴らの足止めに専念する。",
-  "en": "",
+  "en": "Roger. Withdrawal team, once you have taken your hits as planned, head for the rendezvous point. The main force will concentrate on holding them here.",
   "box": "tactics",
   "speaker": "掃除屋リーダー"
  },
  {
   "id": "tactics_55:022",
   "jp": "レイン：[n]敵機影を確認。",
-  "en": "",
+  "en": "Enemy machines confirmed.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_55:023",
   "jp": "[v0]：[n]規模は少ないようだ。[n]このまま迎撃する。",
-  "en": "",
+  "en": "They appear to be few in number. We will intercept them here.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_55:024",
   "jp": "チャンプ：[n]了解だ！",
-  "en": "",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_09:012"
@@ -178,49 +178,49 @@
  {
   "id": "tactics_55:025",
   "jp": "掃除屋：[n]予定通り、合流ポイントへ急行します。",
-  "en": "",
+  "en": "Proceeding to the rendezvous point at full speed, as planned.",
   "box": "tactics",
   "speaker": "掃除屋"
  },
  {
   "id": "tactics_55:026",
   "jp": "掃除屋リーダー：[n]こちら掃除屋…。[n]…敵は想像以上に強力な部隊です。[n]本体は全滅…。[n]他は予定通り、合流ポイントへ[n]急行させました。",
-  "en": "",
+  "en": "This is the Sweepers... ...The enemy unit is stronger than we imagined. The main force is wiped out... I have sent the others to the rendezvous point, as planned.",
   "box": "tactics",
   "speaker": "掃除屋リーダー"
  },
  {
   "id": "tactics_55:027",
   "jp": "レイブン：[n]…後はわかっているな。",
-  "en": "",
+  "en": "...You know what comes next.",
   "box": "tactics",
   "speaker": "レイブン"
  },
  {
   "id": "tactics_55:028",
   "jp": "掃除屋リーダー：[n]…もちろんです…。[n]起爆装置を作動させます…。",
-  "en": "",
+  "en": "...Of course... Activating the detonator...",
   "box": "tactics",
   "speaker": "掃除屋リーダー"
  },
  {
   "id": "tactics_55:029",
   "jp": "レイブン：[n]それで良い。",
-  "en": "",
+  "en": "Good.",
   "box": "tactics",
   "speaker": "レイブン"
  },
  {
   "id": "tactics_55:030",
   "jp": "レイン：[n]何機か撤退したもよう。[n]あれは…隊長機でしょうか？[n]え…？[n]隊長、地中から熱源…。[n]これは…。[n]あの時の…。[n]リッチ戦の時と同じ仕掛けです！",
-  "en": "",
+  "en": "Several machines seem to have withdrawn. Is that one... their leader's? Huh...? Captain, heat source underground... This is... It's like that time... It's the same trick as in the battle with Lich!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_55:031",
   "jp": "[v0]：[n]なんて奴らだ…。[n]各機、この区域から離脱する。",
-  "en": "",
+  "en": "What kind of people are they...? All units, get clear of this area.",
   "box": "tactics",
   "speaker": "[v0]"
  }

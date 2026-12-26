@@ -2,14 +2,14 @@
  {
   "id": "station_56:000",
   "jp": "レイン：[n]隊長。各機の映像データは[n]調査官の解析班に回しました。[n]おって連絡が来ると思います。",
-  "en": "",
+  "en": "Captain. I've passed the video data from each machine to the Investigator's analysis team. I expect they'll be in touch.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_56:001",
   "jp": "[v0]：[n]ご苦労。",
-  "en": "",
+  "en": "Good work.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_54:001"
@@ -17,28 +17,28 @@
  {
   "id": "station_56:002",
   "jp": "グレイ：[n]それにしても施設ごとの自爆。[n]リッチとの戦闘を思い出させますね…。",
-  "en": "",
+  "en": "Still, blowing themselves up, facility and all. It reminds me of the battle with Lich...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_56:003",
   "jp": "チャンプ：[n]全く、奴らは薄気味悪ぃぜ…。",
-  "en": "",
+  "en": "Man, those guys give me the creeps...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_56:004",
   "jp": "[v0]：[n]手□からすると、残党部隊が[n]施設を調査する者を消す段取りに[n]なっていたようだな。[n]…逃亡した部隊の行方も気になる。[n]調査官に情報が無いか聞いてこよう。",
-  "en": "",
+  "en": "Judging by the method, the remnants had arrangements in place to erase anyone who came to investigate the facility. ...I am also concerned about where the unit that fled has gone. I will go and ask the Investigator if he has any information.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:005",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Understood.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_40:081"
@@ -46,392 +46,392 @@
  {
   "id": "station_56:006",
   "jp": "レイン：[n]逃亡した部隊はどこに行ったんでしょう…。",
-  "en": "",
+  "en": "I wonder where the unit that fled has gone...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_56:007",
   "jp": "レイン：[n]了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Understood. I'll get ready to move out.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_56:008",
   "jp": "チャンプ：[n]全く薄気味悪い奴らだ…。",
-  "en": "",
+  "en": "Man, those guys are creepy...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_56:009",
   "jp": "チャンプ：[n]了解だ。[n]WAPの準備をしとくぜ！",
-  "en": "",
+  "en": "Got it. I'll go get the WAPs ready!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_56:010",
   "jp": "グレイ：[n]今尚ヴァンパイアズの影が[n]残っているとは…。",
-  "en": "",
+  "en": "To think the shadow of the Vampires is still hanging over us...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_56:011",
   "jp": "グレイ：[n]了解。[n]出撃に備えます。",
-  "en": "",
+  "en": "Understood. I'll get set to move out.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_56:012",
   "jp": "アイシャ：[n]この前みんなの行った場所は[n]旧研究施設ですね。",
-  "en": "",
+  "en": "The place you all went to the other day was the old research facility, right?",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:013",
   "jp": "[v0]：[n]アイシャもそこに居たのか？",
-  "en": "",
+  "en": "Were you there as well, Aisha?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:014",
   "jp": "アイシャ：[n]いえ、普段は別の施設でした。[n]旧施設には―度だけ、B︀1の起動実験中、[n]制御装置のトラブル対応で[n]呼ばれたのですが、実験機が[n]暴走したので、すぐに別の施設に[n]避難しました。",
-  "en": "",
+  "en": "No, I was normally at another facility. I was called to the old one just once, during the activation test of B1, to deal with trouble in the control unit. But the experimental machine went out of control, so I was evacuated to another facility right away.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:015",
   "jp": "オッドアイ：[n]…ヴァンパイア？",
-  "en": "",
+  "en": "...Vampire?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:016",
   "jp": "アイシャ：[n]ううん。[n]ヴァンパイアはB︀2実験機よ。[n]B︀1実験機はコードに変更があって、[n]確かゴーストと呼ばれていたわ。",
-  "en": "",
+  "en": "Uh-uh. Vampire is the B2 experimental machine. The B1 had its code changed. I think they called it Ghost.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:017",
   "jp": "オッドアイ：[n]…アイシャがやってた制御装置の[n]研究って？",
-  "en": "",
+  "en": "...Aisha, what was the control unit research you were doing?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:018",
   "jp": "アイシャ：[n]脳死状態の人間の外部神経接続による[n]短時間蘇生の研究よ。",
-  "en": "",
+  "en": "Short-term revival of people in a state of brain death, by means of external neural connection.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:019",
   "jp": "オッドアイ：[n]…脳死の蘇生…ですか？",
-  "en": "",
+  "en": "...Reviving... the brain-dead?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:020",
   "jp": "アイシャ：[n]蘇生というより、生死の淵から[n]―瞬呼び戻す感じに近いわ。[n]強力な脳波コントロールだから、[n]患者には負担が大きいの。[n]だから―瞬が限度だと思ってます。[n]国によっては法律に触れる事ですが、[n]死者の証言は、いろんな事件を[n]解決するために役立つと思って[n]研究してたの…。",
-  "en": "",
+  "en": "It's less like reviving them and more like calling them back from the brink of death, just for a moment. The brain wave control is so powerful that it's a heavy burden on the patient. That's why I believe a moment is the limit. In some countries it's against the law, but I thought the testimony of the dead could help solve all kinds of cases. That's why I was researching it...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:021",
   "jp": "[v0]：[n]研究が兵器開発に利用されている事は[n]知っていたのか？",
-  "en": "",
+  "en": "Did you know that your research was being used to develop weapons?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:022",
   "jp": "アイシャ：[n]いえ、もちろん知っていたら[n]研究に参加してなかったです…。[n]いえ、[n]最も拒否なんか出来なかったでしょうね…。[n]…最初は医療目的だと聞かされて、[n]この島に連れて来られました。",
-  "en": "",
+  "en": "No. If I'd known, of course I wouldn't have taken part... Well, not that I could have refused, I suppose... ...At first they told me it was for medical purposes, and brought me to this island.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:023",
   "jp": "[v0]：[n]しかし、あの試作機の運用は、[n]―瞬では無かったな…。",
-  "en": "",
+  "en": "But that prototype was in operation for far more than a moment...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:024",
   "jp": "アイシャ：[n]はい…。[n]まさか研究を複合させ、[n]WAPを動かすなんて…。",
-  "en": "",
+  "en": "Yes... I never imagined they would combine our research and use it to move a WAP...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:025",
   "jp": "オッドアイ：[n]そのパイロットって、脳死から[n]戻った状態でなければダメなんですか？",
-  "en": "",
+  "en": "Does the pilot have to be someone who's been brought back from brain death?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:026",
   "jp": "アイシャ：[n]うん、そのはずだけど。[n]正常な人間があの脳波コントロールを[n]受けると、…[v0]隊長のように[n]激しい頭痛や、記憶障害、酷い時には[n]精神崩壊を引き起こします。",
-  "en": "",
+  "en": "Yeah, that should be the case. If a healthy person is subjected to that brain wave control... it causes severe headaches, like Captain [v0]'s, memory loss, and at worst, mental collapse.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:027",
   "jp": "オッドアイ：[n]そっか…。[n]アイシャは恩人なんですね。",
-  "en": "",
+  "en": "I see... Then you're the one I have to thank, Aisha.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:028",
   "jp": "アイシャ：[n]え？[n]オッドアイ、どういうこと？",
-  "en": "",
+  "en": "Huh? Oddeye, what do you mean?",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:029",
   "jp": "オッドアイ：[n]X︀ｰ00B︀2ヴァンパイアは、デビット…。[n]わたしの大切な人でした。",
-  "en": "",
+  "en": "The X-00B2, Vampire... That was David... He was someone very dear to me.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:030",
   "jp": "アイシャ：[n]そんな…。",
-  "en": "",
+  "en": "Oh, no...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:031",
   "jp": "[v0]：[n]ヴァンパイアズは元々、その機体に[n]適合するパイロットを捜していたようだ。[n]そして奴らとの戦闘で負傷したデビットを、[n]わざわざ脳死に追い込んだのも奴らの[n]仕業だ…。",
-  "en": "",
+  "en": "It seems the Vampires had been searching from the start for a pilot compatible with that machine. And when David was wounded in battle against them, it was they who deliberately drove him to brain death...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:032",
   "jp": "オッドアイ：[n]…ヴァンパイアズから救出した時、[n]デビットは精神崩壊を起こしてました。[n]でも、最後はちゃんと記憶を取り戻して、[n]本国で安らかに眠ったんです。",
-  "en": "",
+  "en": "...When we rescued David from the Vampires, his mind had collapsed. But at the very end he got his memories back, and he passed away peacefully in his home country.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:033",
   "jp": "アイシャ：[n]そんな…。[n]そんな事って…。[n]ごめんなさいオッドアイ、[n]私の研究のせいで…。",
-  "en": "",
+  "en": "No... That can't be... I'm sorry, Oddeye. It's because of my research...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:034",
   "jp": "オッドアイ：[n]ううん、アイシャは悪くないです。[n]本来なら、居なくなってしまったあの人の[n]言葉を聞けずに、―生会う事も[n]なかったかもしれません。[n]それに、脳死だったはずのあの人から[n]お別れの言葉も聞けたんですよ！[n]ありがとう、アイシャのおかげです！",
-  "en": "",
+  "en": "No, it's not your fault, Aisha. He was already gone. I might've lived my whole life without ever seeing him or hearing his voice again. And he was supposed to be brain-dead, but I even got to hear him say goodbye! Thank you. It's all because of you, Aisha!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:035",
   "jp": "アイシャ：[n]…でも…。[n]あの機体が無ければ、プロジェクトが[n]進行しなければ…。[n]みんなもこんな戦いに巻き込まれる事は[n]無かったはずです…。",
-  "en": "",
+  "en": "...But... If it weren't for that machine, if the project hadn't moved forward... none of you would have been dragged into this fighting...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:036",
   "jp": "[v0]：[n]ヴァンパイアズが崩壊しても、[n]B︀組織が台頭してきた。[n]アイシャで無くとも、他の人間が[n]やっていたはずだ。[n]―人で背負い込む事は無い。",
-  "en": "",
+  "en": "Even with the Vampires destroyed, B Organization rose in their place. If it had not been you, Aisha, someone else would have done it. You do not have to carry this alone.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:037",
   "jp": "オッドアイ：[n]そうですよ。[n]アイシャは気にしちゃダメです。",
-  "en": "",
+  "en": "That's right. You mustn't let it get to you, Aisha.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:038",
   "jp": "アイシャ：[n]本当にごめんなさい…。[n]…。[n]…小さい頃、私の祖父の死が[n]きっかけだったの。[n]祖父は何も言い残せないままそれっきり。[n]遺言問題にも発展して―族はバラバラに。[n]…やがて研究は成功したわ。[n]でも人は神にはなれないの。[n]いいえ、神になってはいけないの。",
-  "en": "",
+  "en": "I'm truly sorry... ... ...It started when I was little, when my grandfather died. He was gone before he could leave us a single word. It turned into a fight over his will, and the family fell apart. ...In time, my research succeeded. But people can't become gods. No... People must not become gods.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:039",
   "jp": "[v0]：[n]…後悔する気持ちもわかる。[n]しかし、それを繰り返さないためにも、[n]精―杯自分達の力で今出来る事をする。[n]それが真実を知っている人間の責任[n]だと思う。",
-  "en": "",
+  "en": "...I understand your regret. But so that it is never repeated, we do what we can now, with all the strength we have. I believe that is the responsibility of those who know the truth.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:040",
   "jp": "アイシャ：[n]そうですね…。[n]私の力…[n]何かお役に立てないでしょうか…。",
-  "en": "",
+  "en": "You're right... My own strength... Is there any way I can be of use...?",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:041",
   "jp": "オッドアイ：[n]アイシャがここに居るだけで、[n]B︀組織の研究は止まるんですよね？[n]だったら、ここに居るだけで十分に[n]役立ってますよ！",
-  "en": "",
+  "en": "Just by you being here, Aisha, B Organization's research stops, right? Then being here is already plenty of help!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:042",
   "jp": "アイシャ：[n]でも…みんなは命を懸けて[n]戦闘しているっていうのに、[n]私だけお留守番なんて…。",
-  "en": "",
+  "en": "But... all of you are risking your lives out there, and I'm the only one who stays behind...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:043",
   "jp": "オッドアイ：[n]だって、わたし達は傭兵ですよ。[n]戦うことが今できる事なんです。[n]それに、「おかえりなさい」って[n]言ってくれる人がいると、[n]絶対戻ってくるぞって気持ちになります！",
-  "en": "",
+  "en": "Well, we're mercenaries. Fighting is what we can do right now. And besides, when there's someone here to tell us \"Welcome back,\" it makes us feel like we'll make it home no matter what!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:044",
   "jp": "アイシャ：[n]オッドアイ…。",
-  "en": "",
+  "en": "Oddeye...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:045",
   "jp": "[v0]：[n]アイシャ、B︀組織の活動が停止したら[n]国に帰れる。[n]後の事はその時考えれば良い。",
-  "en": "",
+  "en": "Aisha, once B Organization's activities have been stopped, you can go home to your country. You can think about the rest then.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:046",
   "jp": "アイシャ：[n]…はい。",
-  "en": "",
+  "en": "...Okay.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:047",
   "jp": "オッドアイ：[n]アイシャ、気にしちゃいましたね…。[n]やっぱり隠しておけばよかったのかなぁ…。[n]でも、お礼が言いたかったんです…。",
-  "en": "",
+  "en": "Aisha took it pretty hard after all... Maybe I should've kept it to myself... But I really wanted to thank her...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:048",
   "jp": "オッドアイ：[n]出撃ですか？[n]準備してきます！",
-  "en": "",
+  "en": "We're moving out? I'll go get ready!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_56:049",
   "jp": "アイシャ：[n]何かお手伝いできる事…。",
-  "en": "",
+  "en": "Something I could do to help...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:050",
   "jp": "アイシャ：[n]出撃ですね。[n]みなさんお気をつけて。[n]…私は調査官に言って、映像解析を[n]手伝っておきます。",
-  "en": "",
+  "en": "You're moving out, then. Please be careful, everyone. ...I'll ask the Investigator to let me help with the video analysis.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_56:051",
   "jp": "堅物のサム：[n]アイシャと話をしたんだが…[n]脳神経の話を切り出したら、[n]急に講義□調になってさ…[n]それから3時間ぐらい解放されなくて[n]大変だったよ。",
-  "en": "",
+  "en": "I was talking with Aisha, and the moment I brought up neurology, she went straight into lecture mode... She didn't let me go for about three hours after that. It was an ordeal.",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_56:052",
   "jp": "賭け事好きのディーン：[n]今度の敵はB︀組織って名前で[n]呼ぶことにしたんだってな。[n]ヴァンパイアズに比べると、[n]随分適当な感じだが。",
-  "en": "",
+  "en": "So you guys decided to call the new enemy B Organization, huh? Compared to the Vampires, sounds like nobody put much thought into it.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_56:053",
   "jp": "物知り顔のジョン：[n]未確認情報なんだが、[n]〇.C.U.領からU.S.N.領へ、[n]国境を越えた医療機関があるみたいだ。[n]ちゃんと大使館の許可を得て[n]いるようだが…[n]この時期に怪しいな…[n]ロイに伝えておくか。",
-  "en": "",
+  "en": "This is unconfirmed, but it seems there's a medical institution that crossed the border from O.C.U. territory into U.S.N. territory. They apparently have proper permission from the embassy... But at a time like this, it's fishy... Maybe I should let Roy know.",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
  {
   "id": "station_56:054",
   "jp": "ロイ：[n]WAPで撮影した記録映像を確認中だが、[n]証拠らしい証拠は撮られていないようだ。",
-  "en": "",
+  "en": "We are going through the video your WAPs recorded, but there appears to be nothing in it worthy of the name evidence.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_56:055",
   "jp": "[v0]：[n]仕掛け爆弾と地中の爆破装置。[n]手□からすると、ヴァンパイアズの[n]残党である可能性は高いが…。",
-  "en": "",
+  "en": "Planted bombs, and an explosive device underground. Judging by the method, it is very likely the remnants of the Vampires...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:056",
   "jp": "ロイ：[n]…やはり、それだけでは[n]背後関係を洗う事は難しい。",
-  "en": "",
+  "en": "...As I thought, that alone will make it difficult to trace who is behind them.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_56:057",
   "jp": "[v0]：[n]敵の数機が撤退したが、[n]撤退先は掴めそうか？",
-  "en": "",
+  "en": "Several of the enemy machines withdrew. Do you have any idea where they went?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:058",
   "jp": "ロイ：[n]所属不明機が砂漠地帯の廃墟に[n]集結しているという情報はある。[n]しかし、B︀組織との関連性は定かではない。",
-  "en": "",
+  "en": "There is a report of unidentified machines gathering at some ruins in the desert. However, whether they are connected to B Organization is uncertain.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_56:059",
   "jp": "[v0]：[n]砂漠…[n]そこもヴァンパイアズとの共通点だな。[n]必要ならば我々が調査しよう。",
-  "en": "",
+  "en": "The desert... That is another thing they have in common with the Vampires. If need be, we will investigate.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_56:060",
   "jp": "ロイ：[n]…そうだな。[n]よろしく頼む。[n]こちらは映像の確認を継続しておく。",
-  "en": "",
+  "en": "...Yes. I am counting on you. We will keep going through the video here.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_56:061",
   "jp": "ロイ：[n]所属不明機が砂漠地帯の廃墟に[n]集結しているという情報はある。[n]しかし、B︀組織との関連性は定かではない。",
-  "en": "",
+  "en": "There is a report of unidentified machines gathering at some ruins in the desert. However, whether they are connected to B Organization is uncertain.",
   "box": "station",
   "speaker": "ロイ",
   "dup": "station_56:058"

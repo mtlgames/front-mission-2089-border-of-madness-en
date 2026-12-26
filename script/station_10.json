@@ -2,56 +2,56 @@
  {
   "id": "station_10:000",
   "jp": "レイン：[n]隊長、どうかしました？",
-  "en": "",
+  "en": "Is something the matter, Captain?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_10:001",
   "jp": "[v0]：[n]レイン、はぐれ狩り任務についてだが、[n]ここではよくあるのか？",
-  "en": "",
+  "en": "Rain, about that mission to hunt down strays. Is that common here?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:002",
   "jp": "レイン：[n]この基地ではあまり無かったですね。[n]他の基地では、入隊2週目くらいの傭兵が、[n]よく抜け出すそうです。[n]最近は気軽に傭兵志願する[n]人間がいますからね…。",
-  "en": "",
+  "en": "It hasn't happened much at this base. At other bases, I hear mercenaries often slip away around their second week. These days, some people sign up as mercenaries without giving it much thought...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_10:003",
   "jp": "[v0]：[n]戦地に向いていない人間が傭兵を[n]名乗るとこうなるのだろう。[n]そういえば、バギーを見かけないが？",
-  "en": "",
+  "en": "I suppose this is what happens when people unfit for war call themselves mercenaries. By the way, I have not seen Buggy around.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:004",
   "jp": "レイン：[n]昨夜WAPのリハビリをかねて、[n]比較的に楽なシングルミッションに[n]出かけたようです。[n]でも遅いですね。[n]もう帰還していてもおかしくないのに…。",
-  "en": "",
+  "en": "It seems he went out on a fairly easy solo mission last night, partly as WAP rehab. He's late, though. He should have been back by now...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_10:005",
   "jp": "[v0]：[n]彼の事だ、すぐに戻ってくるだろう。",
-  "en": "",
+  "en": "Knowing him, he will be back soon.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:006",
   "jp": "レイン：[n]そうですね。[n]早く戦場に戻りたがっていたので、[n]無茶をしていないか心配です。[n]彼はムードメーカーで、人当たりの良い、[n]戦場では貴重なタイプです。",
-  "en": "",
+  "en": "That's true. He was so eager to get back to the battlefield, I'm worried he's doing something reckless. He keeps everyone's spirits up and gets along with people. That's a rare type to have on the battlefield.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_10:007",
   "jp": "[v0]：[n]そうだな。",
-  "en": "",
+  "en": "So it is.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_08:025"
@@ -59,35 +59,35 @@
  {
   "id": "station_10:008",
   "jp": "レイン：[n]バギー、定時連絡も[n]無いのはおかしいですね…。",
-  "en": "",
+  "en": "It's strange that Buggy hasn't even made his regular check-in...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_10:009",
   "jp": "レイン：[n]任務ですか？[n]…バギーが…。[n]わかりました、すぐに出撃準備します。",
-  "en": "",
+  "en": "A mission? ...Buggy is...? Understood. I'll prepare to sortie at once.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_10:010",
   "jp": "チャンプ：[n]ぐごぉ…。",
-  "en": "",
+  "en": "Gnrrrgh...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_10:011",
   "jp": "[v0]：[n]またここで寝ているのか…。[n]何か自室に問題があるのかもしれんな…。",
-  "en": "",
+  "en": "Asleep here again... Perhaps there is some problem with his own room...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:012",
   "jp": "チャンプ：[n]ぐごぉ…。",
-  "en": "",
+  "en": "Gnrrrgh...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_10:010"
@@ -95,231 +95,231 @@
  {
   "id": "station_10:013",
   "jp": "チャンプ：[n]バギーが…？[n]ったく、眠気も吹っ飛んじまったぜ。",
-  "en": "",
+  "en": "Buggy's...? Damn, well, that sure woke me up.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_10:014",
   "jp": "オッドアイ：[n]あ、隊長…。",
-  "en": "",
+  "en": "Oh, Captain...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_10:015",
   "jp": "[v0]：[n]浮かない顔だなオッドアイ。",
-  "en": "",
+  "en": "You look troubled, Oddeye.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:016",
   "jp": "オッドアイ：[n]はぐれ狩り…嫌な感じでしたね。",
-  "en": "",
+  "en": "Hunting down strays... It left a nasty taste, didn't it?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_10:017",
   "jp": "[v0]：[n]最近の傭兵部隊ではよくある事のようだ。[n]傭兵とはいえ、軍に関する機密を[n]扱っている。[n]仕方がないのだろう。",
-  "en": "",
+  "en": "It seems to be common in mercenary units these days. Even mercenaries handle military secrets. I suppose it cannot be helped.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:018",
   "jp": "オッドアイ：[n]たしかに傭兵に志願するとき、[n]契約書類に書いてありましたけど…。[n]ミッションで戦死する前に、[n]味方に討たれるなんて…。[n]どうせなら戦って死んだ方が良いです…。",
-  "en": "",
+  "en": "I mean, it was in the contract when I volunteered as a mercenary... But getting shot by your own side before you can even die on a mission... If I've gotta go, I'd rather go down fighting...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_10:019",
   "jp": "[v0]：[n]オッドアイ、傭兵とは死に方を[n]選べる職業ではない。[n]死に方を気にする奴は戦場では[n]生き残れないと思ったほうが良い。",
-  "en": "",
+  "en": "Oddeye, a mercenary does not get to choose how to die. You had better assume that anyone who worries about it will not survive on the battlefield.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:020",
   "jp": "オッドアイ：[n]そうですよね…。[n]あ、それにわたしまだ死ねないです…。[n]まだ観たい映画も始まってないし！",
-  "en": "",
+  "en": "Yeah, you're right... Oh, and besides, I can't die yet... The movie I wanna see isn't even out!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_10:021",
   "jp": "[v0]：[n]そういった生へのモチベーションこそ[n]生き残れる力になるかもしれないな。",
-  "en": "",
+  "en": "That kind of motivation to live may be the very thing that gives you the strength to survive.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:022",
   "jp": "オッドアイ：[n]生へのモチベーション…。[n]うんうん、そうですよね！[n]なんだか、お話ししてすっきりしました。[n]ありがとうございました！",
-  "en": "",
+  "en": "Motivation to live... Yeah, yeah, you're so right! I feel way better after talking to you. Thank you, sir!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_10:023",
   "jp": "オッドアイ：[n]あれも観たいし、[n]あれもまだ買ってないし…。",
-  "en": "",
+  "en": "I wanna see that one, and I still haven't bought that other thing...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_10:024",
   "jp": "オッドアイ：[n]え？バギーさんがですか…？[n]すぐに準備します。",
-  "en": "",
+  "en": "Huh? Buggy-san is...? I'll get ready right away.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_10:025",
   "jp": "[v0]：[n]（またアルケミストがいないな…。）",
-  "en": "",
+  "en": "(Alchemist is missing again...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:026",
   "jp": "[v0]：[n]（もうこんな時間か。）",
-  "en": "",
+  "en": "(Is it this late already?)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:027",
   "jp": "[v0]：[n]（…仲間を信じたいものだ。）",
-  "en": "",
+  "en": "(...I would like to trust my comrades.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:028",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]あれ？　︀[n]バギーはまだ戻ってないのか？[n]すぐ終わるミッションだから[n]戻ったら、今日入荷したライフル[n]装備してくれって言われてるんだけど。",
-  "en": "",
+  "en": "Hey, [v0]. Huh? Buggy's not back yet? He said it'd be a quick mission, and asked me to fit him with the rifle that came in today once he got back.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_10:029",
   "jp": "太り気味のマット：[n]出撃したバギーから定時連絡が無い。[n]あいつ、もしかしたら…",
-  "en": "",
+  "en": "Buggy went out and hasn't made his regular check-in. You don't think he's...",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_10:030",
   "jp": "陰気なガブリエル：[n]…バギーに……借りがある…",
-  "en": "",
+  "en": "...Buggy... ...I owe him one...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_10:031",
   "jp": "ファルコン：[n]当基地から、WAP機の未帰還機が[n]出てしまった。[n]撃墜された様子は今のところ[n]見られないため、これ以上消息が[n]掴めないようなら、正式に脱走及び、[n]スパイの容疑がかかってしまう。",
-  "en": "",
+  "en": "One of this base's WAPs has failed to return. So far there is no sign that it was shot down, so if we cannot learn anything more of its whereabouts, the pilot will formally be suspected of desertion and spying.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_10:032",
   "jp": "[v0]：[n]1機か。[n]消息を絶った場所は判明しているのか？",
-  "en": "",
+  "en": "One machine. Do we know where contact was lost?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:033",
   "jp": "ファルコン：[n]場所は特定している。[n]公になる前に、彼を連れ戻して欲しい…。",
-  "en": "",
+  "en": "We have pinpointed the location. I want you to bring him back before this becomes official...",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_10:034",
   "jp": "[v0]：[n]その言い方、ターゲットは知り合いか？",
-  "en": "",
+  "en": "The way you say that... Is the target someone we know?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:035",
   "jp": "ファルコン：[n]バギーだ。",
-  "en": "",
+  "en": "It's Buggy.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_10:036",
   "jp": "[v0]：[n]…彼はWAPのリハビリで、[n]単機での簡単な任務に行ったのでは？",
-  "en": "",
+  "en": "...Was he not out alone on a simple mission, as part of his WAP rehabilitation?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:037",
   "jp": "ファルコン：[n]確かに簡単なシングルミッションだった。[n]しかし任務完了後、連絡が―切ないのだ。[n]さらにその後、付近では敵らしき機影が[n]確認されている。[n]もし敵と通じているようなら[n]撃墜もやむを得まい。",
-  "en": "",
+  "en": "It was indeed a simple solo mission. But since he completed it, we have not heard a word from him. What's more, what appear to be enemy machines were later sighted nearby. If he is in league with the enemy, shooting him down may be unavoidable.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_10:038",
   "jp": "[v0]：[n]そんな素振りは―切なかったが。[n]…任務は了解だ。",
-  "en": "",
+  "en": "He never showed any sign of that. ...I accept the mission.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:039",
   "jp": "ファルコン：[n]敵との偶発的戦闘に注意してくれ。[n]そのエリアには7ターンで敵が[n]到着する事がわかっている。",
-  "en": "",
+  "en": "Watch out for chance encounters with the enemy. We know that enemy forces will reach that area in 7 turns.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_10:040",
   "jp": "[v0]：[n]時間をかけすぎると、[n]敵の増援が来るということか。",
-  "en": "",
+  "en": "So if we take too long, enemy reinforcements will arrive.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:041",
   "jp": "ファルコン：[n]恐らく先鋒としてヘリ部隊を[n]派遣してくるだろう。[n]その場合はレコンヘリを墜とせば[n]時間稼ぎができるだろう。",
-  "en": "",
+  "en": "They will most likely send a helicopter unit in as the vanguard. If they do, shooting down the recon helicopter should buy you some time.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_10:042",
   "jp": "[v0]：[n]任務は了解だ。[n]人捜しとなると、人手が要るな…。[n]アルケミストにも協力を頼みたいのだが。",
-  "en": "",
+  "en": "Understood. If we are searching for someone, we will need more hands... I would like to ask Alchemist to help as well.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:043",
   "jp": "ファルコン：[n]残念ながら彼はすでに別の[n]シングルミッションに出撃している。[n]どうやら彼はあまり人付き合いが[n]良くないようだな。[n]できるだけシングルミッションを[n]回して欲しいそうだ。",
-  "en": "",
+  "en": "Unfortunately, he has already left on another solo mission. It seems he is not very fond of company. He has asked me to give him as many solo missions as possible.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_10:044",
   "jp": "[v0]：[n]傭兵は人付き合いで金が貰えるわけでは[n]無いからな。[n]そういう人間なんだろう。[n]では我々は出撃する。",
-  "en": "",
+  "en": "Mercenaries are not paid to be sociable. I suppose that is the kind of man he is. We will move out, then.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_10:045",
   "jp": "ファルコン：[n]先鋒のレコンヘリを墜とせば[n]時間稼ぎができるだろう。",
-  "en": "",
+  "en": "Shooting down the recon helicopter in the vanguard should buy you some time.",
   "box": "station",
   "speaker": "ファルコン"
  }

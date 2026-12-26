@@ -2,203 +2,203 @@
  {
   "id": "tactics_47:000",
   "jp": "ヘパイスト：[n]今なら手薄のようじゃな。",
-  "en": "",
+  "en": "Looks like there's hardly anyone on guard now, eh?",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_47:001",
   "jp": "オッドアイ：[n]脱出できそうですよ。",
-  "en": "",
+  "en": "I think we can get out of here.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:002",
   "jp": "ヘパイスト：[n]よし、この車輌は動くわい。",
-  "en": "",
+  "en": "Right, this vehicle still runs.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_47:003",
   "jp": "オッドアイ：[n]あ、おじいさん待って、[n]さっき集めた材料で…。",
-  "en": "",
+  "en": "Oh, wait, Grandpa. With the stuff I gathered up earlier, I can...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:004",
   "jp": "ヘパイスト：[n]うほー、手製の爆薬か…[n]器用なモンじゃな。[n]おじょうちゃん、WAP乗りにしとくのが[n]勿体無いのぅ。[n]手先が器用だし、可愛いし、[n]わしの助手にならないか？",
-  "en": "",
+  "en": "Oho, homemade explosives... You're a handy one, eh? It's a waste to keep you as a WAP pilot, lass. You're clever with your hands, and cute, too. How about becoming my assistant?",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_47:005",
   "jp": "オッドアイ：[n]あはは、お断りします！[n]さてと、発進良いですよ。",
-  "en": "",
+  "en": "Ahaha, no, thank you! Okay then, we're good to go.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:006",
   "jp": "リッチ：[n]おや？[n]素材がこんなところに。[n]大人しくしていなくちゃダメじゃないか？",
-  "en": "",
+  "en": "Well, well. What's our material doing in a place like this? You've gotta sit tight and behave, y'know?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:007",
   "jp": "オッドアイ：[n]まずい、見つかっちゃいました…。",
-  "en": "",
+  "en": "Uh-oh, he found us...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:008",
   "jp": "リッチ：[n]おい、ヴァンパイア。",
-  "en": "",
+  "en": "Hey, Vampire.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:009",
   "jp": "ヴァンパイア：[n]…命令を…。",
-  "en": "",
+  "en": "...Orders... give me...",
   "box": "tactics",
   "speaker": "ヴァンパイア"
  },
  {
   "id": "tactics_47:010",
   "jp": "リッチ：[n]殺さずに奴らの動きを封じろ。",
-  "en": "",
+  "en": "Stop those two from moving. Don't kill 'em.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:011",
   "jp": "ヴァンパイア：[n]…了解…。",
-  "en": "",
+  "en": "...Roger...",
   "box": "tactics",
   "speaker": "ヴァンパイア"
  },
  {
   "id": "tactics_47:012",
   "jp": "リッチ：[n]脳は傷つけるなよ？[n]大切な素材だ。",
-  "en": "",
+  "en": "And don't damage the brains, okay? That's precious material.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:013",
   "jp": "ヴァンパイア：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "ヴァンパイア"
  },
  {
   "id": "tactics_47:014",
   "jp": "ロイ：[n]（くそっ…[n][v0]たちを[n]待つのも限界だ。）[n]（命に代えても、二人を…）[n][n]リッチ！！",
-  "en": "",
+  "en": "(Damn it... I can't wait for [v0] and the others any longer.) (Even if it costs me my life, those two will...)[n]Lich!!",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:015",
   "jp": "リッチ：[n]久しぶりじゃないか？[n]ダークナイト。[n]いや、連合中央情報局実行部隊の[n]ロイ調査官。",
-  "en": "",
+  "en": "Long time no see, huh, Dark Knight? Or should I say, Investigator Roy, of the O.C.U. Central Intelligence Service's action unit.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:016",
   "jp": "ロイ：[n]やはり知られていたようだな。",
-  "en": "",
+  "en": "So you did know. I thought as much.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:017",
   "jp": "リッチ：[n]逆に利用させてもらったけどな。[n]お前を泳がせて軍の情報を[n]かなりもらったよ。",
-  "en": "",
+  "en": "Yeah, well, I put you to good use instead. Let you swim around free, and got a whole lot of military intel out of it.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:018",
   "jp": "ロイ：[n]ちっ…。",
-  "en": "",
+  "en": "Tch...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:019",
   "jp": "リッチ：[n]調査官のがんばりのおかげで、[n]ヴァンパイアズはもう終わりだ。[n]クライアントからの保護も無くなって、[n]このざまだ。",
-  "en": "",
+  "en": "Thanks to all your hard work, Mr. Investigator, the Vampires are finished. The client's not protecting us anymore, either, and, well, just look at the state of us.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:020",
   "jp": "ロイ：[n]残念だったな。",
-  "en": "",
+  "en": "What a shame.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:021",
   "jp": "リッチ：[n]あーでも、クライアントは別の[n]プロジェクトにシフトするってさ。[n]まぁ、俺はそのプロジェクトに、[n]X︀ｰ00と、そこの素材を土産に[n]身を売るつもりだがね。",
-  "en": "",
+  "en": "Ahh, but the client says they're shifting over to another project. Well, I plan on selling myself to that project, with X-00 and that material over there as a little gift.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:022",
   "jp": "ロイ：[n]で、そのクライアントは[n]何処の金持ちだ？",
-  "en": "",
+  "en": "So, this client of yours. What sort of rich man is he?",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:023",
   "jp": "リッチ：[n]あー、教えてやっても良いが、[n]その前に実戦データが欲しいんだ。[n]どうだい？[n]戦友と戦ってみろよ？",
-  "en": "",
+  "en": "Ahh, I don't mind telling you, but I want some live combat data first. How about it? Why don't you try fighting your old war buddy?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:024",
   "jp": "ロイ：[n]戦友だと…！？[n]まさか…。",
-  "en": "",
+  "en": "My war buddy...!? It can't be...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:025",
   "jp": "リッチ：[n]行け、フェイスレス。[n]裏切り者を討て。",
-  "en": "",
+  "en": "Go, Faceless. Take out the traitor.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:026",
   "jp": "オッドアイ：[n]え！？",
-  "en": "",
+  "en": "Huh!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:027",
   "jp": "ロイ：[n]…リッチ、貴様！！",
-  "en": "",
+  "en": "...Lich, you bastard!!",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:028",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -212,91 +212,91 @@
  {
   "id": "tactics_47:030",
   "jp": "ロイ：[n]…うぐっ、脱出は…[n]無理か…。",
-  "en": "",
+  "en": "...Ngh. Ejecting is... out of the question, is it...?",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:031",
   "jp": "リッチ：[n]哀れだな、おい。[n]機体から煙が出てきたぞ。[n]ナンバーズの機体には爆液を[n]仕込んであるのは知ってるな？[n]素材にならない奴は死んでも[n]惜しくないんでな。",
-  "en": "",
+  "en": "Man, you're pitiful. You've got smoke coming out of your machine. You know the Numbers' machines are rigged with explosive fluid, right? If a guy's no good as material, it's no loss to me if he dies.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:032",
   "jp": "ロイ：[n]くっ…。",
-  "en": "",
+  "en": "Kh...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:033",
   "jp": "リッチ：[n]操縦技術だけってアナログな兵は、[n]この先不必要なんだよ。",
-  "en": "",
+  "en": "Analog soldiers who've got nothing but piloting skill aren't needed from here on out.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:034",
   "jp": "ロイ：[n]貴様…。",
-  "en": "",
+  "en": "Why, you...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:035",
   "jp": "リッチ：[n]冥土の土産にクライアントの件、[n]教えてやるよ。[n]サカタまでは掴んでるんだよな？[n]あと軍上層部ってのは聞いてるか？[n]ただな、上は上でもトップってのは[n]知らないだろう？",
-  "en": "",
+  "en": "Here's a little something to take to your grave. I'll tell you about the client. You've traced it as far as Sakata, right? And have you heard the military's top brass is in on it, too? Only, I bet you didn't know that by top, I mean the very top.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:036",
   "jp": "ロイ：[n]な、なんだと！？",
-  "en": "",
+  "en": "Wh-What!?",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:037",
   "jp": "リッチ：[n]それにな、〇.C.U.だけでも[n]ないんだ、これが。[n]両軍こぞってアナログな兵士は[n]要らんとさ。",
-  "en": "",
+  "en": "And get this, it's not even just the O.C.U. Both armies are saying the same thing. They've got no use for analog soldiers.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:038",
   "jp": "ロイ：[n]そんな…ばかな…。",
-  "en": "",
+  "en": "No... That's absurd...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:039",
   "jp": "リッチ：[n]あれ？[n]煙が止まりやがったか。[n]さて、フェイスレス。[n]奴にとどめをさしてやれ。",
-  "en": "",
+  "en": "Huh? The smoke went and stopped. All right, Faceless. Finish him off.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:040",
   "jp": "ロイ：[n]…ふっ。[n]この会話、[n]既に[v0]に送信している。",
-  "en": "",
+  "en": "...Heh. This conversation has already been transmitted to [v0].",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:041",
   "jp": "リッチ：[n]相変わらず抜け目の無い奴だ。[n]構わん、撃て。",
-  "en": "",
+  "en": "Sharp as ever, aren't you? I don't care. Shoot him.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:042",
   "jp": "ヴァンパイア：[n]…了解…。",
-  "en": "",
+  "en": "...Roger...",
   "box": "tactics",
   "speaker": "ヴァンパイア",
   "dup": "tactics_47:011"
@@ -304,371 +304,371 @@
  {
   "id": "tactics_47:043",
   "jp": "ロイ：[n]…[v0]、後は任せたぞ！",
-  "en": "",
+  "en": "...[v0], I leave the rest to you!",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_47:044",
   "jp": "オッドアイ：[n]デビットだめーーーー！",
-  "en": "",
+  "en": "David, noooooooo!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:045",
   "jp": "ヘパイスト：[n]いかん！[n]…おじょうちゃん、車輌を出るんじゃ！[n]…わしが意識をそらす！[n]逃げるのじゃ！！",
-  "en": "",
+  "en": "This is bad! ...Lass, get out of the vehicle! ...I'll draw their attention! You run for it!!",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_47:046",
   "jp": "オッドアイ：[n]きゃっ、おじいさん、何を…。[n]おじいさん！？",
-  "en": "",
+  "en": "Eek! Grandpa, what are you...? Grandpa!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:047",
   "jp": "ヘパイスト：[n]…爆薬も満載じゃ！！[n]オッドアイ、久々に楽しい部隊じゃった！[n]隊長に…！！！",
-  "en": "",
+  "en": "...And I've got a full load of explosives!! Oddeye, it's been years since I had this much fun in a unit! Tell the Captain...!!!",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_47:048",
   "jp": "オッドアイ：[n]なんで…！？[n]いやーーーーーーーー！！",
-  "en": "",
+  "en": "Why...!? Noooooooooooo!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:049",
   "jp": "リッチ：[n]しまった…素材が…。[n]爺のほうか？[n]ちっ、フェイスレス、[n]娘の方を捕らえろ。[n]どうした？動けよ？",
-  "en": "",
+  "en": "Damn... My material... Was that the old geezer? Tch. Faceless, catch the girl. What's wrong? Move, will you?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:050",
   "jp": "ヴァンパイア：[n]…オッド…ア…",
-  "en": "",
+  "en": "...Odd... e...",
   "box": "tactics",
   "speaker": "ヴァンパイア"
  },
  {
   "id": "tactics_47:051",
   "jp": "オッドアイ：[n]目がオッドアイなんですよ。[n]ほら…。[n]…。[n]わたしね、小さい頃、[n]よくいじめられてたんです。[n]ほら、目がオッドアイでしょ？[n]周りの人と違うから…。[n]だから、最初に会う人には、[n]まず目を見せるんです…。[n]それで友達になれたら、[n]ずっとずっと大切にしようかなぁって。[n]そしたらクセになっちゃったみたい。",
-  "en": "",
+  "en": "'Cause my eyes are odd, you see. Oddeye. Look... ...You know, when I was little, I used to get bullied a lot. 'Cause, look, my eyes are odd, right? I'm different from the people around me... So when I meet somebody for the first time, I show them my eyes before anything else... And if we get to be friends after that, I figure I'll treasure them forever and ever. And I guess it just turned into a habit.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:052",
   "jp": "リッチ：[n]命令だ。[n]女を捕らえろよ！",
-  "en": "",
+  "en": "That's an order. Catch the woman!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:053",
   "jp": "ヴァンパイア：[n]…拒…絶…。",
-  "en": "",
+  "en": "...Re...fuse...",
   "box": "tactics",
   "speaker": "ヴァンパイア"
  },
  {
   "id": "tactics_47:054",
   "jp": "リッチ：[n]なんだと？[n]このポンコツが…動けよ！",
-  "en": "",
+  "en": "What? You piece of junk... Move!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:055",
   "jp": "オッドアイ：[n]あ、また笑った…。[n]しゃべり方…そんなにおかしいですか？[n]んー、なんででしょ。[n]…。[n]小さい時、ずっと―人で遊んでました。[n]アニメを観たり、機械をいじったり…。[n]色んな国の言葉を覚えたり…。[n]あ、そしたら文法が色々[n]混ざっちゃったのかな？[n]デビットぉ？[n]もう、そんなに笑わないでください！",
-  "en": "",
+  "en": "Oh, you laughed again... Is the way I talk really that funny? Hmm, I wonder why that is. ...When I was little, I always played all by myself. I'd watch anime, and tinker with machines... And learn the languages of all kinds of countries... Oh, maybe that's how my grammar got all mixed up? David? Come on, stop laughing at me so much!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:056",
   "jp": "オッドアイ：[n]デビットーーーー！！！",
-  "en": "",
+  "en": "Daviiiiiiid!!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:057",
   "jp": "ヴァンパイア：[n]…命令は拒絶する。[n]ア、アガァァァァァァア！！！",
-  "en": "",
+  "en": "...Orders... refused. A-AGAAAAAAAAAH!!!",
   "box": "tactics",
   "speaker": "ヴァンパイア"
  },
  {
   "id": "tactics_47:058",
   "jp": "リッチ：[n]くそっ！[n]精神崩壊しやがったか…。[n]しょうがねぇ。[n]俺が行く…。",
-  "en": "",
+  "en": "Damn it! Its mind's gone and collapsed... Guess there's no helping it. I'll go myself...",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:059",
   "jp": "オッドアイ：[n]おじいさん…。[n]ロイさん…。[n]デビット…。[n]なんなの…これ…。[n]おかしいですよ…。[n]なんでこうなるんですか！？",
-  "en": "",
+  "en": "Grandpa... Roy-san... David... What is... all this...? This is so wrong... Why did it have to turn out like this!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:060",
   "jp": "レイン：[n]オッドアイ！！",
-  "en": "",
+  "en": "Oddeye!!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:061",
   "jp": "オッドアイ：[n]レイン…さん…。[n]なんだか、みんな…[n]みんな死んじゃいました！！",
-  "en": "",
+  "en": "Rain...-san... It's like, everybody's... Everybody's dead!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:062",
   "jp": "レイン：[n]オッドアイ…ごめんね…。[n]辛かったよね…。",
-  "en": "",
+  "en": "Oddeye... I'm so sorry... It must have been so hard for you...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:063",
   "jp": "グレイ：[n]炎上中の車輌と調査官の機体を確認…。[n]白い機体も沈黙してます。",
-  "en": "",
+  "en": "I've got visual on a burning vehicle and the Investigator's machine... The white machine's gone silent, too.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_47:064",
   "jp": "チャンプ：[n]くそっ、遅かったか…。",
-  "en": "",
+  "en": "Damn it, we're too late...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_47:065",
   "jp": "[v0]：[n]オッドアイ、無事か…。",
-  "en": "",
+  "en": "Oddeye, are you unharmed...?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:066",
   "jp": "オッドアイ：[n]…隊長ぉ…。[n]遅いですよぉ…。",
-  "en": "",
+  "en": "...Captaaain... You're laaate...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:067",
   "jp": "[v0]：[n]すまなかったオッドアイ…。[n]WAPを運んできた。[n]乗り込めるか？",
-  "en": "",
+  "en": "I am sorry, Oddeye... I have brought your WAP. Can you get in?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:068",
   "jp": "オッドアイ：[n]わたしの…ヴァンツァー…。",
-  "en": "",
+  "en": "My... wanzer...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:069",
   "jp": "[v0]：[n]ロイとの会話は聞かせてもらった。[n]こいつらを粉砕する。[n]各機、行くぞ！！",
-  "en": "",
+  "en": "I heard your conversation with Roy. We will crush them. All units, let's go!!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:070",
   "jp": "リッチ：[n][v0]の奴…来やがったか…。[n]おいポンコツ、動けるか？",
-  "en": "",
+  "en": "So [v0] went and showed up, huh...? Hey, piece of junk, can you move?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:071",
   "jp": "ヴァンパイア：[n]…ケイト…。",
-  "en": "",
+  "en": "...Kate...",
   "box": "tactics",
   "speaker": "ヴァンパイア"
  },
  {
   "id": "tactics_47:072",
   "jp": "リッチ：[n]ダメだこりゃ…[n]記憶の欠片が表層化してやがる…。[n]とんだ誤算だったな…。[n]女が絡んでたとは。[n]おい！[n]防衛隊、全機出撃させろ。[n]技術班はテスト機も出せ！[n]こうなりゃ、ありったけの戦力を[n]ぶつけるしかない！",
-  "en": "",
+  "en": "Yeah, this one's no good... It's got fragments of memory coming to the surface... Talk about a miscalculation... Who'd have figured there was a woman involved? Hey! Defense team, send out every machine you've got. Tech team, get the test machines out there, too! At this point, all we can do is hit them with everything we have!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:073",
   "jp": "リッチ：[n]所詮テスト機では、この状況を[n]理解できるはずも無いか…。[n]さて、残ったのは、ポンコツと、[n]俺だけのようだな。",
-  "en": "",
+  "en": "Guess it was too much to hope a test machine could grasp a situation like this... So. Looks like all that's left is this piece of junk and me.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:074",
   "jp": "[v0]：[n]リッチ、お前、初対面では無いな？",
-  "en": "",
+  "en": "Lich. This is not the first time we have met, is it?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:075",
   "jp": "リッチ：[n]へぇ、気づいたのか。[n]バレット[v0]隊長。",
-  "en": "",
+  "en": "Heh, so you noticed. Captain Bullet [v0].",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:076",
   "jp": "[v0]：[n]バレット…[v0]…。",
-  "en": "",
+  "en": "Bullet... [v0]...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:077",
   "jp": "リッチ：[n]あー、頭痛は続いてるのか？[n]負け戦の夢もまだみてるか？[n]ハーッハハ！",
-  "en": "",
+  "en": "Ahh, still getting those headaches? Still dreaming about that battle you lost? Haahaha!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:078",
   "jp": "[v0]：[n]…お前…グレッグか。",
-  "en": "",
+  "en": "...You... You are Greg.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:079",
   "jp": "リッチ：[n]久しぶりだな。[n]あんなに厳重に洗脳したのに[n]解けやがったか。[n]せっかく俺が敗北感を[n]植えつけてやったのに。[n]また戦場に戻った上に、ここまで来るとは[n]想定外ってやつだ…。[n]…。[n]芸術的だったろ？[n]嘘の記憶。[n]バイオジャマーの試作実験中、[n]あんたは意識不明になってな。[n]…最強の兵士だったあんたが[n]邪魔だったのさ。[n]だからついでに洗脳してやった。[n]感謝しろよ。[n]あんたが不適合なのも、[n]その洗脳のせいなんだからな！",
-  "en": "",
+  "en": "Long time no see. All the trouble I took brainwashing you good and tight, and you went and shook it off. I even planted that sense of defeat in you, special. And then you go back to the battlefield and make it all the way here. Now that, I didn't plan for... ...A work of art, wasn't it? That false memory. During the Bio-Jammer prototype test, you fell unconscious. ...And you, the strongest soldier there was, were in my way. So I brainwashed you while I was at it. You should thank me. That brainwashing's the whole reason you're incompatible!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:080",
   "jp": "[v0]：[n]お前が私の…。[n]B︀ATS壊滅は嘘の記憶だったと[n]言うことか…。",
-  "en": "",
+  "en": "You did this to me... Then the destruction of BATS was a false memory...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:081",
   "jp": "リッチ：[n]すっきりしたか？[n]B︀ATSを潰したのは俺だ。[n]ほら、ヤバイ実験色々してたろ？[n]内務調査の奴らがウザくてさ、[n]軍では扱いきれなくなって、[n]俺がサカタに売ったのさ。[n]あんたは最後まで反対してたがな。",
-  "en": "",
+  "en": "Feel better now? I'm the one who took BATS apart. Come on, you remember all those nasty experiments we ran. The internal investigation guys were getting on my nerves, and it got too hot for the military to handle, so I sold it to Sakata. You were against it to the very end, though.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:082",
   "jp": "[v0]：[n]それが…ヴァンパイアズの起源か…。",
-  "en": "",
+  "en": "And that... is where the Vampires came from...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:083",
   "jp": "リッチ：[n]コウモリから吸血鬼へと成長したわけだ。[n]なかなかしゃれてるだろ？",
-  "en": "",
+  "en": "The bat grew up into a vampire, see. Pretty neat, don't you think?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:084",
   "jp": "[v0]：[n]お前が全ての元凶だとは言わない。[n]しかし…感情がお前の行動を[n]理解できない…。",
-  "en": "",
+  "en": "I will not say that you are the root of all of this. But... my emotions cannot make sense of what you did...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:085",
   "jp": "リッチ：[n]へぇ、驚いたな。[n]あんた怒ってんのか？[n]感情の起伏も無い、世俗も知らない、[n]ただの戦闘マシーンだったのにな！",
-  "en": "",
+  "en": "Heh, now there's a surprise. Are you angry? You had no ups and downs, you knew nothing about the world. You were just a fighting machine!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:086",
   "jp": "[v0]：[n]お前を粉砕する。",
-  "en": "",
+  "en": "I am going to crush you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:087",
   "jp": "リッチ：[n]俺は抵抗するがね。",
-  "en": "",
+  "en": "Well, I'm going to resist.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:088",
   "jp": "レイン：[n]隊長！！[n]周囲に爆薬の反応が…。[n]時限式です！",
-  "en": "",
+  "en": "Captain!! I'm reading explosives all around us... They're on a timer!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:089",
   "jp": "リッチ：[n]ちっ、気づいたか…。[n]証拠を残すわけにはいかないんでな。[n]このあたりは消し飛ぶぜ？",
-  "en": "",
+  "en": "Tch, you noticed... Can't go leaving any evidence behind. This whole area's about to be blown off the map, you know?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:090",
   "jp": "[v0]：[n]俺は残って後始末をする。[n]…全機撤収。",
-  "en": "",
+  "en": "I'll stay and finish this. ...All units, withdraw.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:091",
   "jp": "レイン：[n]ダメです！[n]隊長も―緒に！！",
-  "en": "",
+  "en": "No! You're coming with us, Captain!!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:092",
   "jp": "[v0]：[n]…レイン頼む、こいつと決着を[n]つけさせてくれ。[n]こいつは俺の問題でもある！",
-  "en": "",
+  "en": "...Rain, please. Let me settle this with him. He's my problem, too!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:093",
   "jp": "チャンプ：[n]レイン…。[n]行くぞ。",
-  "en": "",
+  "en": "Rain... Let's go.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_47:094",
   "jp": "レイン：[n]…[v0]隊長。[n]…了解しました。[n]チャンプとグレイはロイ機を[n]回収して退避を！",
-  "en": "",
+  "en": "...Captain [v0]. ...Understood. Champ, Gray, recover Roy's machine and get clear!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:095",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -676,301 +676,301 @@
  {
   "id": "tactics_47:096",
   "jp": "レイン：[n]オッドアイ、手を貸して。[n]私と―緒にフェイスレス機を[n]退避させます。",
-  "en": "",
+  "en": "Oddeye, lend me a hand. You and I are going to get Faceless's machine out of here.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:097",
   "jp": "オッドアイ：[n]え？[n]は、はい！！",
-  "en": "",
+  "en": "Huh? Y-yes, ma'am!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:098",
   "jp": "[v0]：[n]すまない。[n]レイン。[n]…必ず勝ってみせる。",
-  "en": "",
+  "en": "I am sorry, Rain. ...I will win. I promise you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:099",
   "jp": "レイン：[n]…はい。[n]御武運を！",
-  "en": "",
+  "en": "...Yes, sir. May fortune be with you!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:100",
   "jp": "リッチ：[n]へぇ。[n]―対―をご所望か。[n]何処までも生真面目な奴！[n]だから邪魔だったんだよ！",
-  "en": "",
+  "en": "Heh. One on one, is that what you want? Dead serious to the bitter end! That's exactly why you were in my way!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:101",
   "jp": "[v0]：[n]行くぞ！",
-  "en": "",
+  "en": "Here I come!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:102",
   "jp": "リッチ：[n]…ここで終わるのか…。[n]…バレット[v0]？何をする！",
-  "en": "",
+  "en": "...So this is where it ends... ...Bullet [v0]? What are you doing!?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:103",
   "jp": "[v0]：[n]爆発に巻き込まれて証拠を[n]消すわけにはいかんのでな。",
-  "en": "",
+  "en": "I cannot have you go up in an explosion and take the evidence with you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:104",
   "jp": "リッチ：[n]…やはり…お前には勝てないのか。",
-  "en": "",
+  "en": "...So I really... can't beat you, huh.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:105",
   "jp": "レイン：[n]この証拠を、全て本国に[n]届けさせてもらうわ。",
-  "en": "",
+  "en": "We'll be delivering every last bit of this evidence to the home country.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:106",
   "jp": "リッチ：[n]…お前らじゃ…無理だろうな。",
-  "en": "",
+  "en": "...You lot? ...Not a chance.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:107",
   "jp": "グレイ：[n]やってみないとな。",
-  "en": "",
+  "en": "We won't know until we try.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_47:108",
   "jp": "リッチ：[n]…消されるぞ。",
-  "en": "",
+  "en": "...You'll be erased.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:109",
   "jp": "チャンプ：[n]全力で抵抗するぜ。",
-  "en": "",
+  "en": "Then we'll resist with everything we got.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_47:110",
   "jp": "リッチ：[n]お前ら…強いな。",
-  "en": "",
+  "en": "You people... are strong.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:111",
   "jp": "オッドアイ：[n]そうさせたのは…あなた達です。",
-  "en": "",
+  "en": "You're the ones... who made us that way.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:112",
   "jp": "[v0]：[n]多くの悲しみと怒り…感情が[n]人を強くすると知った。[n]お前達との戦いでな。",
-  "en": "",
+  "en": "So much grief, so much anger... I have learned that emotions make people strong. I learned it from fighting you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:113",
   "jp": "リッチ：[n]…ハーハッハッハ！[n]そうか…！[n]…逆に鍛えてしまったのか。[n]…俺は間接的に最強の兵士を[n]作ったってのか！[n]ハーハッハッ！[n]傑作じゃないか！[n]あの戦闘マシーンだったバレットを[n]更に強化しちまったって事か！！",
-  "en": "",
+  "en": "...Haahahaha! So that's it...! ...All we did was toughen you up. ...You're telling me I helped make the strongest soldier of them all!? Haahahaha! Oh, that's a masterpiece! Bullet was already a fighting machine, and I went and made him even stronger!!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:114",
   "jp": "[v0]：[n]機体の爆破は止まったようだな。[n]…グレッグ、なぜ私を殺さなかった？[n]邪魔ならば消せばよかっただろう？",
-  "en": "",
+  "en": "It seems your machine is no longer going to explode. ...Greg, why did you not kill me? If I was in your way, you could have erased me.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:115",
   "jp": "リッチ：[n]お前は目障りだったが…兵士としては[n]俺の理想だった…だから…。[n]…もう離れろ。爆発に巻き込まれるぞ！",
-  "en": "",
+  "en": "You were an eyesore, but... as a soldier, you were my ideal... So... ...Get away from me, now. You'll be caught in the blast!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:116",
   "jp": "[v0]：[n]何っ！？",
-  "en": "",
+  "en": "What!?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:117",
   "jp": "リッチ：[n]もうお前は俺の理想じゃない…[n]だが、やっと理解できた。[n]最後にはアナログのほうが[n]強いって事をな。[n]…こりゃ、次のプロジェクトも失敗だわ。[n]…聞こえるか、レイブン。[n]俺は先に行くぜ…。",
-  "en": "",
+  "en": "You're not my ideal anymore... But I finally get it. In the end, it's analog that's stronger. ...Man, the next project's gonna be a flop, too. ...You hear me, Raven? I'm going on ahead...",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:118",
   "jp": "レイン：[n]全敵…沈黙。",
-  "en": "",
+  "en": "All enemies... silenced.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:119",
   "jp": "グレイ：[n]…隊長！[n]調査官が！！[n]チャンプ、人工呼吸器と止血剤を！",
-  "en": "",
+  "en": "...Captain! The investigator's hurt!! Champ, get me a respirator and something to stop the bleeding!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_47:120",
   "jp": "チャンプ：[n]これか？[n]輸送車輌にあった奴だが…。",
-  "en": "",
+  "en": "This stuff? I found it in the transport...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_47:121",
   "jp": "グレイ：[n]上等！[n]…出血しているが大丈夫、[n]調査官は気を失ってるだけだ。[n]・・・これでなんとか。[n]・・・。[n]…フェイスレスは…。[n]くそっ、このケーブル…[n]どうなってんだ…。[n]…だめだ…僕ではさっぱりわからん。",
-  "en": "",
+  "en": "Perfect! ...He's bleeding, but he'll be fine. The investigator's only passed out. ...That should do it. ... ...Now, Faceless... Damn it, these cables... How does any of this work...? ...It's no good... I can't make heads or tails of it.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_47:122",
   "jp": "レイン：[n]…既に救助隊は呼んであるわ。",
-  "en": "",
+  "en": "...I've already called for a rescue team.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:123",
   "jp": "オッドアイ：[n]ロイさん…デビット…。",
-  "en": "",
+  "en": "Roy-san... David...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:124",
   "jp": "[v0]：[n]オッドアイ。[n]伝えたい言葉があったはずだ。",
-  "en": "",
+  "en": "Oddeye. There were words you wanted to say to him.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:125",
   "jp": "オッドアイ：[n]…おかえりなさい…。[n]デビット。",
-  "en": "",
+  "en": "...Welcome back... David.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:126",
   "jp": "グレイ：[n]まさか…心音を確認！[n]デビットも生きてるぞ！！",
-  "en": "",
+  "en": "It can't be... I've got a heartbeat! David's alive, too!!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_47:127",
   "jp": "オッドアイ：[n]…！！",
-  "en": "",
+  "en": "...!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:128",
   "jp": "[v0]：[n]救助隊が到着したようだな。[n]後は彼らに任せよう。[n]オッドアイ、付き添ってやれ。",
-  "en": "",
+  "en": "It seems the rescue team is here. Let us leave the rest to them. Oddeye, stay by his side.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:129",
   "jp": "オッドアイ：[n]…はい！",
-  "en": "",
+  "en": "...Yes, sir!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_47:130",
   "jp": "[v0]：[n]対ヴァンパイアズ作戦[v0]隊、[n]作戦完了…。[n]ロイ機ならびにフェイスレス機を回収。[n]これより帰投する！",
-  "en": "",
+  "en": "Anti-Vampires operation, [v0]'s squad. Mission complete... Roy's machine and Faceless's machine have been recovered. We are returning to base!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:131",
   "jp": "リッチ：[n]バレット[v0]！！[n]―緒に行こうぜ！",
-  "en": "",
+  "en": "Bullet [v0]!! Come along with me!",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_47:132",
   "jp": "[v0]：[n]…すまない…[n]約束を果たせなかったようだ。",
-  "en": "",
+  "en": "...I am sorry... It seems I could not keep my promise.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_47:133",
   "jp": "レイン：[n]隊長ーーーーーー！！！",
-  "en": "",
+  "en": "CAPTAAAAAIN!!!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_47:134",
   "jp": "施設爆破まで残り1ターン。",
-  "en": "",
+  "en": "1 turn left until the facility explodes.",
   "box": "tactics",
   "dup": "tactics_27:030"
  },
  {
   "id": "tactics_47:135",
   "jp": "施設爆破まで残り2ターン。",
-  "en": "",
+  "en": "2 turns left until the facility explodes.",
   "box": "tactics",
   "dup": "tactics_27:031"
  },
  {
   "id": "tactics_47:136",
   "jp": "施設爆破まで残り3ターン。",
-  "en": "",
+  "en": "3 turns left until the facility explodes.",
   "box": "tactics",
   "dup": "tactics_27:032"
  },
  {
   "id": "tactics_47:137",
   "jp": "施設爆破まで残り4ターン。",
-  "en": "",
+  "en": "4 turns left until the facility explodes.",
   "box": "tactics",
   "dup": "tactics_27:033"
  },
  {
   "id": "tactics_47:138",
   "jp": "施設爆破まで残り5ターン。",
-  "en": "",
+  "en": "5 turns left until the facility explodes.",
   "box": "tactics",
   "dup": "tactics_27:034"
  }

@@ -2,112 +2,112 @@
  {
   "id": "tactics_32:000",
   "jp": "レイン：[n]空港に到着しました。[n]ここまでは敵の襲撃は[n]ありませんでしたね。",
-  "en": "",
+  "en": "We've arrived at the airport. No enemy attacks up to this point, at least.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_32:001",
   "jp": "[v0]：[n]奴らが現れるとしたら、[n]見晴らしの良い空港の可能性が高い。",
-  "en": "",
+  "en": "If they are going to appear, it will most likely be here at the airport, where the view is clear.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_32:002",
   "jp": "グレイ：[n]確かに、あの機体は狙撃仕様でしたね。",
-  "en": "",
+  "en": "That's true. That machine was set up for sniping.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:003",
   "jp": "チャンプ：[n]グレイ、体は平気なのか？[n]お前まだ退院してねぇんだろ？",
-  "en": "",
+  "en": "Gray, you sure you're up to this? You ain't even been discharged yet, right?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_32:004",
   "jp": "グレイ：[n]や、もう大丈夫だ。[n]医者の許可ももらってある。",
-  "en": "",
+  "en": "Nah, I'm fine now. I've got the doctor's permission, too.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:005",
   "jp": "オッドアイ：[n]敵の反応は…[n]航空機や整備車輌が多くて[n]索敵難しいですね…。",
-  "en": "",
+  "en": "Enemy readings... There are so many planes and service vehicles, it's super hard to scan for them...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_32:006",
   "jp": "レイチェル：[n]ここまで来れば、後は大丈夫そうね。[n]みんなありがとう。",
-  "en": "",
+  "en": "Now that we've made it this far, I should be fine. Thank you, everyone.",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:007",
   "jp": "グレイ：[n]別れの挨拶は後だ、[n]急いで行った方が良い。",
-  "en": "",
+  "en": "Save the goodbyes for later. You'd better hurry.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:008",
   "jp": "レイチェル：[n]うん…。[n]行きます。[n]グレイもありがとう。",
-  "en": "",
+  "en": "Yeah... I'm going. Thank you too, Gray.",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:009",
   "jp": "レイン：[n]3時の方向熱源！",
-  "en": "",
+  "en": "Heat source at three o'clock!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_32:010",
   "jp": "オッドアイ：[n]ヴァンツァーです！　︀[n]ランチャータイプ確認！",
-  "en": "",
+  "en": "It's a wanzer! Launcher type, confirmed!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_32:011",
   "jp": "[v0]：[n]やはりな。[n]各機、レイチェルの車輌を死守する。",
-  "en": "",
+  "en": "As I thought. All units, defend Rachel's vehicle at all costs.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_32:012",
   "jp": "グレイ：[n]レイチェル、ポイントに向かうんだ！[n]急げ！",
-  "en": "",
+  "en": "Rachel, head for the point! Hurry!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:013",
   "jp": "レイチェル：[n]はい…！",
-  "en": "",
+  "en": "Okay...!",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:014",
   "jp": "[v0]：[n]遠距離から車輌が狙われては[n]ひとたまりも無い。[n]ランチャータイプは優先して撃墜する。[n]各機、作戦開始だ。",
-  "en": "",
+  "en": "If the vehicle is targeted from long range, it will not stand a chance. The Launcher type is to be shot down first. All units, begin the operation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_32:015",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]レイチェル機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Rachel is shot down.",
   "box": "tactics"
  },
  {
@@ -120,56 +120,56 @@
  {
   "id": "tactics_32:017",
   "jp": "デス：[n]ターゲット確認。[n]任務を開始する。[n]バックパックは使用不可能だが[n]問題ない…。[n]あの車輌を墜とすまでだ。",
-  "en": "",
+  "en": "Target confirmed. Commencing mission. Backpack unusable. Not a problem... I need only bring down that vehicle.",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_32:018",
   "jp": "グレイ：[n]奴か…。",
-  "en": "",
+  "en": "So it's that one...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:019",
   "jp": "チャンプ：[n]グレイ、こないだの借りを返そうぜ？",
-  "en": "",
+  "en": "Gray, whaddya say we pay 'em back for the other day?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_32:020",
   "jp": "グレイ：[n]もちろんだ。[n]今度こそ守り抜いてやる！",
-  "en": "",
+  "en": "You bet. This time, I'll protect her to the end!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:021",
   "jp": "デス：[n]死を司る…[n]この機体が墜ちるのか…。[n]任務…失敗…。",
-  "en": "",
+  "en": "Master of death... This machine, going down...? Mission... failed...",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_32:022",
   "jp": "レイン：[n]特殊機の沈黙を確認。",
-  "en": "",
+  "en": "Special unit confirmed silent.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_32:023",
   "jp": "[v0]：[n]まだだ。[n]残存戦力を掃討する。",
-  "en": "",
+  "en": "Not yet. We will mop up the remaining forces.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_32:024",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -177,28 +177,28 @@
  {
   "id": "tactics_32:025",
   "jp": "レイチェル：[n]ここまで来れば…。",
-  "en": "",
+  "en": "If I've made it this far...",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:026",
   "jp": "グレイ：[n]ふぅ…。[n]たどり着けたのか。",
-  "en": "",
+  "en": "Phew... Did she make it there?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:027",
   "jp": "[v0]：[n]レイチェル、そのまま施設に退避しろ。[n]我々はこのまま残存戦力を掃討する。",
-  "en": "",
+  "en": "Rachel, take shelter inside the facility. We will stay here and mop up the remaining forces.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_32:028",
   "jp": "レイチェル：[n]はい…！",
-  "en": "",
+  "en": "Okay...!",
   "box": "tactics",
   "speaker": "レイチェル",
   "dup": "tactics_32:013"
@@ -206,202 +206,202 @@
  {
   "id": "tactics_32:029",
   "jp": "チャンプ：[n]これで、思う存分戦えるってわけだ。",
-  "en": "",
+  "en": "So now we can fight all we want, huh?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_32:030",
   "jp": "デス：[n]ターゲット捕捉不能…。[n]戦線を離脱してしまったようだな。[n]任務は失敗だが、傭兵部隊には[n]死を与えなくてはならない…。",
-  "en": "",
+  "en": "Unable to acquire target... It appears to have left the front. Mission failed. The mercenary unit, however, must be given death...",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_32:031",
   "jp": "デス：[n]ターゲットの破壊を確認。[n]任務達成。[n]これで全ては闇の中に。",
-  "en": "",
+  "en": "Target confirmed destroyed. Mission accomplished. With this, all is buried in darkness.",
   "box": "tactics",
   "speaker": "デス"
  },
  {
   "id": "tactics_32:032",
   "jp": "グレイ：[n]レイチェル！！",
-  "en": "",
+  "en": "Rachel!!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:033",
   "jp": "[v0]：[n]護衛対象の撃墜を確認…。[n]任務は失敗だ…。",
-  "en": "",
+  "en": "Escort target confirmed shot down... The mission is a failure...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_32:034",
   "jp": "レイン：[n]全敵の沈黙を確認。",
-  "en": "",
+  "en": "All enemies confirmed silent.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_32:035",
   "jp": "チャンプ：[n]ふぅ…。[n]なんとか片付いたな。",
-  "en": "",
+  "en": "Phew... Guess we cleaned that up somehow.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_32:036",
   "jp": "[v0]：[n]任務完了。[n]各機、レイチェルの見送りを許可する。",
-  "en": "",
+  "en": "Mission complete. All units, you have permission to see Rachel off.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_32:037",
   "jp": "グレイ：[n]え？はい！",
-  "en": "",
+  "en": "Huh? Yes, sir!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:038",
   "jp": "オッドアイ：[n]空港ですね。[n]いきましょう。",
-  "en": "",
+  "en": "To the airport, right? Let's go!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_32:039",
   "jp": "1時間後…。",
-  "en": "",
+  "en": "One hour later...",
   "box": "tactics"
  },
  {
   "id": "tactics_32:040",
   "jp": "オッドアイ：[n]お名残惜しいですけど。[n]そろそろ時間ですね。",
-  "en": "",
+  "en": "I really hate to say goodbye, but it's almost time, isn't it?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_32:041",
   "jp": "レイチェル：[n]うん、みんなホントにありがとう。[n]何と言ったらいいのか…。[n]お仕事とは言っても命の恩人です。",
-  "en": "",
+  "en": "Yeah. Thank you all, really. I don't know what to say... I know it was your job, but you saved my life.",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:042",
   "jp": "グレイ：[n]はは、そんな大げさな。",
-  "en": "",
+  "en": "Haha, no need to make such a big deal of it.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:043",
   "jp": "チャンプ：[n]グレイなんか、いつもの仕事以上に[n]体張ったもんな！",
-  "en": "",
+  "en": "Gray here put his body on the line way more than he does on any normal job, y'know!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_32:044",
   "jp": "グレイ：[n]おいおい、それじゃ僕がいつも[n]何もしてないみたいじゃないか！",
-  "en": "",
+  "en": "Hey, come on, you're making it sound like I never do anything!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:045",
   "jp": "レイチェル：[n]ふふふ。[n]私もがんばらなくちゃ！",
-  "en": "",
+  "en": "Hehehe. I'll have to do my best, too!",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:046",
   "jp": "オッドアイ：[n]あ、レイチェルさん。[n]休暇に帰国した時にでも、流行の[n]美味しいお店とか紹介してください！",
-  "en": "",
+  "en": "Oh, Rachel-san! When I go home on leave or something, tell me about all the yummy places everyone's into!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_32:047",
   "jp": "レイチェル：[n]ふふ、喜んで。[n]オッドアイは何がお好きかしら？",
-  "en": "",
+  "en": "Hehe, I'd love to. What do you like, Oddeye?",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:048",
   "jp": "オッドアイ：[n]んー…トンコツラーメン？",
-  "en": "",
+  "en": "Hmm... Tonkotsu ramen?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_32:049",
   "jp": "レイチェル：[n]へぇ、今流行ってるわね。[n]すんごく美味しい店しってるから、[n]紹介するわね。",
-  "en": "",
+  "en": "Ooh, that's all the rage right now. I know a place that's crazy good, so I'll take you there.",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:050",
   "jp": "オッドアイ：[n]おー、楽しみです！",
-  "en": "",
+  "en": "Ooh, I can't wait!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_32:051",
   "jp": "レイチェル：[n]あ、グレイ、[n]そういえば私に似てる人って、彼女かな？[n]国に奥さんとかいたりして？",
-  "en": "",
+  "en": "Oh, Gray, that reminds me. This person who looks like me, is she your girlfriend? Or maybe you've got a wife back home?",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:052",
   "jp": "グレイ：[n]あ、その話か…。[n]妹さ。[n]事故でいまだに意識不明でね。",
-  "en": "",
+  "en": "Ah, that... She's my little sister. She was in an accident, and she still hasn't woken up.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:053",
   "jp": "レイチェル：[n]あら、可哀想に…。[n]何か協力できる事無いかしら…[n]良い病院とかも紹介できるし、[n]遠慮なく言ってね。",
-  "en": "",
+  "en": "Oh, the poor thing... I wonder if there's anything I can do... I could put you in touch with a good hospital, so don't be shy about asking, okay?",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:054",
   "jp": "グレイ：[n]へぇ、それはありがたい。[n]今度相談するかも。",
-  "en": "",
+  "en": "Really? I'd appreciate that. I might come to you for advice sometime.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_32:055",
   "jp": "レイチェル：[n]それでは、さようなら。[n]みんな無茶しないようにね。[n][v0]隊長、[n]ありがとうございました！[n]おかげで当初の目的以外にも、[n]スクープがいっぱいよ。[n]レインさんも、上手くいくよう祈ってるわね！",
-  "en": "",
+  "en": "Well then, goodbye. Don't do anything crazy, everyone. Captain [v0], thank you so much! Thanks to you, I've got loads of scoops on top of what I came for. And Rain-san, I'm praying it all works out for you, too!",
   "box": "tactics",
   "speaker": "レイチェル"
  },
  {
   "id": "tactics_32:056",
   "jp": "レイン：[n]もう…。[n]そんなんじゃ無いですってば！",
-  "en": "",
+  "en": "Honestly... I told you, it's nothing like that!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_32:057",
   "jp": "[v0]：[n]君がどんな目的でここに来たのかは知らん。[n]だが、今ハフマンで起きている事件を[n]取材した唯―の記者だ。[n]…命を大事にな。",
-  "en": "",
+  "en": "I do not know what purpose brought you here. But you are the only reporter who has covered the incidents now taking place in Huffman. ...Value your life.",
   "box": "tactics",
   "speaker": "[v0]"
  }

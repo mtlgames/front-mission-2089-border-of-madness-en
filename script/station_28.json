@@ -2,97 +2,97 @@
  {
   "id": "station_28:000",
   "jp": "レイン：[n]へぇ。[n]チャンプ、アリーナにエントリー出来たのね。",
-  "en": "",
+  "en": "Well, well. So Champ managed to enter the Arena.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_28:001",
   "jp": "グレイ：[n]チャンプなら大きな試合も慣れて[n]いるだろうし、意外と良い所まで[n]いくんじゃないかな？",
-  "en": "",
+  "en": "Champ's used to big matches, so he might go surprisingly far, don't you think?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_28:002",
   "jp": "オッドアイ：[n]たしかストライカー部門だったかな？[n]休暇がとれたんですね。",
-  "en": "",
+  "en": "The Striker division, wasn't it? I'm glad he got the time off.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_28:003",
   "jp": "グレイ：[n]試合の日程からすると、さすがに[n]まとまった時間が必要だから、ダメ元で[n]隊長と司令には休暇申請したらしい。[n]って、隊長…。",
-  "en": "",
+  "en": "Going by the match schedule, he needed a good stretch of time, so he asked the Captain and the Commander for leave, figuring he had nothing to lose. Oh, Captain...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_28:004",
   "jp": "[v0]：[n]チャンプの件か？",
-  "en": "",
+  "en": "Is this about Champ?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_28:005",
   "jp": "オッドアイ：[n]はい、仲間からチャンピオンが[n]出たら嬉しいです！",
-  "en": "",
+  "en": "Yes! I'd be so happy if one of our own became a champion!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_28:006",
   "jp": "グレイ：[n]おいおいオッドアイ、[n]チャンプは既に[n]格闘技のチャンプなんだが…。",
-  "en": "",
+  "en": "Hey, hey, Oddeye. Champ's already a martial arts champ, you know...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_28:007",
   "jp": "オッドアイ：[n]それは人類レベルですよね？[n]やっぱりヴァンツァーのチャンピオンの[n]方がかっこいいですよ。",
-  "en": "",
+  "en": "But that's only at the human level, right? Being the wanzer champion is way cooler.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_28:008",
   "jp": "レイン：[n]人類レベルって…。[n]チャンプの努力と栄光はいったい…。",
-  "en": "",
+  "en": "The human level... So much for all of Champ's hard work and glory...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_28:009",
   "jp": "[v0]：　[n]アリーナに出場してWAPでの戦闘技術の[n]向上にも繋がれば、隊にとってもメリットだ。[n]チャンプには許可してある。",
-  "en": "",
+  "en": "[v0]:[n]If fighting in the Arena improves his WAP combat skills, the squad benefits as well. I have given Champ permission.",
   "box": "station"
  },
  {
   "id": "station_28:010",
   "jp": "オッドアイ：[n]がんばれチャンプ！[n]優勝して真のチャンプになるのです！",
-  "en": "",
+  "en": "Go for it, Champ! Win it all and become the true champ!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_28:011",
   "jp": "レイン：[n]チャンプ、がんばってね。",
-  "en": "",
+  "en": "Good luck, Champ.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_28:012",
   "jp": "レイン：[n]え？チャンプが…？[n]わかりました。[n]出撃準備します…。",
-  "en": "",
+  "en": "What? Champ is...? Understood. I'll prepare to move out...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_28:013",
   "jp": "オッドアイ：[n]がんばれチャンプ！[n]優勝して真のチャンプになるのです！",
-  "en": "",
+  "en": "Go for it, Champ! Win it all and become the true champ!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_28:010"
@@ -100,112 +100,112 @@
  {
   "id": "station_28:014",
   "jp": "オッドアイ：[n]えぇ！チャンプがですか…！？[n]すぐに準備します！",
-  "en": "",
+  "en": "Whaaat! Champ did...!? I'll get ready right away!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_28:015",
   "jp": "グレイ：[n]チャンプなら、意外といい所まで[n]いけそうだ。",
-  "en": "",
+  "en": "If it's Champ, he might go surprisingly far.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_28:016",
   "jp": "グレイ：[n]チャンプ何があったんだろう…。[n]出撃準備をします。",
-  "en": "",
+  "en": "I wonder what happened to Champ... I'll get ready to move out.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_28:017",
   "jp": "汗かきのスレッシュ：[n]隊長ちょっと聞いてくれ。[n]今度の〇.C.U.海軍の演習は[n]カモフラージュだ。[n]演習に乗じて、さらにこの島に[n]物資を運ぶつもりなんだ。[n]バリンデンにいる知り合いが、[n]港が大騒ぎだって言ってたから[n]間違いないんだ。[n]これは、絶対、戦争が始まるのさ。",
-  "en": "",
+  "en": "Captain, listen to this. That O.C.U. Navy exercise coming up? It's camouflage. They're going to use it as cover to ship even more supplies to this island. A guy I know in Barinden says the port's in an uproar, so there's no mistake. I'm telling you, there's going to be a war.",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_28:018",
   "jp": "太り気味のマット：[n]スレッシュ、落ち着け…。[n]そんなにツバ飛ばすなよ。[n]お、今日はチャンプがいないな。[n]え？[n]あいつアリーナに出場してるのか。[n]知らなかったよ。[n]見たかったなあ、その試合。",
-  "en": "",
+  "en": "Thresh, calm down... And quit spraying spit everywhere. Oh, no Champ today, huh? What? He's fighting in the Arena? I had no idea. Man, I wish I could've seen that match.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_28:019",
   "jp": "陰気なガブリエル：[n]……さすがに俺も…スレッシュには…[n]つきあいきれない……[n]…格納庫に入った…キーンセイバーでも[n]…見に行くか…",
-  "en": "",
+  "en": "...Even I... can't put up with Thresh... anymore... ...Maybe I'll go look at... the K-SABER... that came into the hangar...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_28:020",
   "jp": "ファルコン：[n][v0]隊長か…。",
-  "en": "",
+  "en": "Captain [v0]...",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_28:021",
   "jp": "[v0]：[n]冴えないようだが何かあったのか？",
-  "en": "",
+  "en": "You look troubled. Has something happened?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_28:022",
   "jp": "ファルコン：[n]チャンプが休暇中にアリーナに[n]参加した話は聞いているかね？",
-  "en": "",
+  "en": "Have you heard that Champ entered the Arena during his leave?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_28:023",
   "jp": "[v0]：[n]チャンプに何かトラブルでも？",
-  "en": "",
+  "en": "Is Champ in some kind of trouble?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_28:024",
   "jp": "ファルコン：[n]彼はアリーナで戦闘した後、[n]WAPごと行方不明になっている。[n]彼は今や優秀な傭兵だ…。[n]例の未帰還機事件に巻き込まれたか、[n]あるいは脱走なのかハッキリさせたい。",
-  "en": "",
+  "en": "After fighting in the Arena, he went missing, WAP and all. He is an excellent mercenary now... I want to know for certain whether he was caught up in these cases of missing machines, or whether he deserted.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_28:025",
   "jp": "[v0]：[n]チャンプが…。[n]しかし、手がかりはあるのか？",
-  "en": "",
+  "en": "Champ has... But do we have any leads?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_28:026",
   "jp": "ファルコン：[n]うむ。[n]未帰還機事件の事もあり、[n]我が隊のヴァンツァーには特別な[n]識別信号を放つ発信機を取り付け[n]させているのは知っているな？[n]最後に信号を受信したこのエリアに[n]行ってみてくれ。[n]何らかの手がかりがあるかもしれん。",
-  "en": "",
+  "en": "Mm. You know that because of the missing machines, we have had our squads' wanzers fitted with transmitters that give off a special identification signal, yes? I want you to go to this area, where the signal was last received. There may be some kind of clue there.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_28:027",
   "jp": "[v0]：[n]ん？[n]この信号の移動速度…[n]あわてた様子は無い。[n]むしろ何かに合わせて[n]移動しているようだ…。[n]よし、とにかくそのエリアに行ってみよう。",
-  "en": "",
+  "en": "Hm? The speed this signal is moving at... There is no sign of haste. If anything, it seems to be moving in step with something... All right. We will go to that area and see.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_28:028",
   "jp": "ファルコン：[n]たのむぞ。",
-  "en": "",
+  "en": "I am counting on you.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_28:029",
   "jp": "ファルコン：[n]最後に信号を受信したエリアに[n]行ってみてくれ。[n]何らかの手がかりがあるかもしれん。",
-  "en": "",
+  "en": "I want you to go to the area where the signal was last received. There may be some kind of clue there.",
   "box": "station",
   "speaker": "ファルコン"
  }

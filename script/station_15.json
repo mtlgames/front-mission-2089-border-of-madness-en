@@ -2,7 +2,7 @@
  {
   "id": "station_15:000",
   "jp": "レイン：[n]隊長。[n]ミッション選択について、[n]伺っても宜しいですか？",
-  "en": "",
+  "en": "Captain. May I ask you something about choosing missions?",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:000"
@@ -10,7 +10,7 @@
  {
   "id": "station_15:001",
   "jp": "[v0]：[n]ああ。",
-  "en": "",
+  "en": "Yes.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:001"
@@ -18,7 +18,7 @@
  {
   "id": "station_15:002",
   "jp": "レイン：[n]選択したミッションは、[n]そのまま作戦を進められますが、[n]その時選ばなかったミッションは、[n]どうなってしまうんでしょう？[n]以前の隊ではなかったことなので…。",
-  "en": "",
+  "en": "We go ahead with the mission we choose, but what happens to the one we didn't choose at the time? We never had this in my previous unit, so...",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:002"
@@ -26,7 +26,7 @@
  {
   "id": "station_15:003",
   "jp": "[v0]：[n]急を要する作戦については、[n]他の基地の傭兵部隊が任務に当たるはずだ。",
-  "en": "",
+  "en": "If the operation is urgent, a mercenary unit from another base should be assigned to it.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:003"
@@ -34,7 +34,7 @@
  {
   "id": "station_15:004",
   "jp": "レイン：[n]なるほど。[n]命令にただ従うのが[n]傭兵部隊と思っていましたが、[n]時には作戦を選択できるんですね。",
-  "en": "",
+  "en": "I see. I thought a mercenary unit simply followed orders, but sometimes we can choose our operations.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:004"
@@ -42,14 +42,14 @@
  {
   "id": "station_15:005",
   "jp": "[v0]：[n]命を懸けて賃金をもらうわけだからな。[n]無駄に命を捨てるような作戦には[n]参加したくはないだろう。[n]ただし難しい任務を成功させ、[n]部隊の評価が上がれば、より高度で、[n]賃金も高い作戦も回ってくるようになる。[n]",
-  "en": "",
+  "en": "We are paid to risk our lives. No one wants to join an operation that throws those lives away for nothing. However, if we succeed at difficult missions and the squad's reputation rises, more advanced operations with higher pay will come our way.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_15:006",
   "jp": "レイン：[n]がんばりどころですね。",
-  "en": "",
+  "en": "Then this is where we should give it our all.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:006"
@@ -57,7 +57,7 @@
  {
   "id": "station_15:007",
   "jp": "[v0]：[n]しかし、正規軍と違って、[n]保障や兵器の支給は無い。[n]傭兵自ら装備に投資をしなければ[n]任務遂行も危ぶまれる。[n]これも傭兵ならではだな。",
-  "en": "",
+  "en": "However, unlike the regular army, we receive no benefits and are issued no weapons. Unless mercenaries invest in their own equipment, they may not be able to carry out their missions. That, too, is part of being a mercenary.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:007"
@@ -65,7 +65,7 @@
  {
   "id": "station_15:008",
   "jp": "レイン：[n]自由を守るための投資ですね。[n]それにしてもうちの隊員は[n]自由ですよね…。",
-  "en": "",
+  "en": "An investment to protect our freedom. That said, the members of our unit are certainly free spirits...",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:008"
@@ -73,7 +73,7 @@
  {
   "id": "station_15:009",
   "jp": "[v0]：[n]彼らは腕が立つが、まともな軍事訓練は[n]受けてはいない。[n]そんな彼らに軍的な束縛で[n]緊張感を強いるのは、任務遂行に[n]悪影響だと考えている。",
-  "en": "",
+  "en": "They are skilled, but they have had no proper military training. I believe that keeping such people tense with military restrictions would have a bad effect on our missions.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:009"
@@ -81,7 +81,7 @@
  {
   "id": "station_15:010",
   "jp": "レイン：[n]隊長がそれで宜しいのなら、私も従います。",
-  "en": "",
+  "en": "If you're fine with that, Captain, then I'll follow your lead.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:010"
@@ -89,7 +89,7 @@
  {
   "id": "station_15:011",
   "jp": "レイン：[n]でも、少し自由過ぎないですかね…。",
-  "en": "",
+  "en": "But aren't they a little too free...?",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:011"
@@ -97,7 +97,7 @@
  {
   "id": "station_15:012",
   "jp": "レイン：[n]任務ですね。出撃準備します。",
-  "en": "",
+  "en": "A mission, then. I'll get ready to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_04:005"
@@ -105,7 +105,7 @@
  {
   "id": "station_15:013",
   "jp": "チャンプ：[n]お、隊長も来たか！",
-  "en": "",
+  "en": "Hey, Captain, you came too!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_13:013"
@@ -113,7 +113,7 @@
  {
   "id": "station_15:014",
   "jp": "[v0]：[n]映像データか。[n]これは、コンサートか何かか？",
-  "en": "",
+  "en": "A video recording. Is this some kind of concert?",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:014"
@@ -121,7 +121,7 @@
  {
   "id": "station_15:015",
   "jp": "チャンプ：[n]コンサートって…。[n]いやいや…。[n]これは俺の現役時代に[n]三冠を獲った時の試合だ。",
-  "en": "",
+  "en": "A concert...? No, no, no... This is the match where I took the triple crown, back when I was still fightin'.",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_13:015"
@@ -129,7 +129,7 @@
  {
   "id": "station_15:016",
   "jp": "グレイ：[n]この時のチャンプはすごかったなぁ。",
-  "en": "",
+  "en": "Champ was incredible back then.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:016"
@@ -137,7 +137,7 @@
  {
   "id": "station_15:017",
   "jp": "チャンプ：[n]ほほう。[n]グレイもこの試合知ってるのか？",
-  "en": "",
+  "en": "Oho. You know this match too, Gray?",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_13:017"
@@ -145,7 +145,7 @@
  {
   "id": "station_15:018",
   "jp": "グレイ：[n]軍に入りたてのころ、何度かアリーナに[n]観に行ったよ。[n]対戦相手は確か、豪腕のオックス！[n]彼も人気あったなぁ。",
-  "en": "",
+  "en": "When I'd just joined the army, I went to the Arena to watch a few times. Your opponent was, let me think, Ox the Iron Arm! He was popular, too.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:018"
@@ -153,7 +153,7 @@
  {
   "id": "station_15:019",
   "jp": "チャンプ：[n]ああ、こいつとは腐れ縁でな。[n]―番のライバルだったぜ。[n]しかし、オックスのニーとエルボーの[n]コンビネーションは、いつ食らっても[n]強烈だったなぁ…。",
-  "en": "",
+  "en": "Yeah, him and me go way back, like it or not. He was my number one rival. Man, that knee-and-elbow combination of Ox's hit like a truck, no matter how many times I took it...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_13:019"
@@ -161,7 +161,7 @@
  {
   "id": "station_15:020",
   "jp": "レイン：[n]2年前の夏。[n]本国の湾岸特設アリーナで[n]行われた試合ね。[n]この時のチャンプはまさに英雄だったわね。",
-  "en": "",
+  "en": "Summer, two years ago. This is the match they held at the special bayside Arena back home. Champ really was a hero back then.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:020"
@@ -169,7 +169,7 @@
  {
   "id": "station_15:021",
   "jp": "チャンプ：[n]だろ？レイン。[n]やぁ。[n]君達のようなファンが居てこその[n]チャンプさ。[n]はっはっは！",
-  "en": "",
+  "en": "Right, Rain? Hey there. A champ's only a champ 'cause he's got fans like you. Hahaha!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_13:021"
@@ -177,14 +177,14 @@
  {
   "id": "station_15:022",
   "jp": "オッドアイ：[n]あ、ダウンした。[n]いけー！そこでＳＴF！[n]あーもう、ダウン攻撃ですよ！[n]この隙にポストに上って[n]ムーンサルトプレスです！！",
-  "en": "",
+  "en": "Ooh, he's down! Go! Now lock in the STF! Aw, come on, hit him while he's on the mat! This is your chance, climb the turnbuckle and finish him with a moonsault press!!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_15:023",
   "jp": "グレイ：[n]オッドアイ…。[n]だからプロレスじゃないって…。",
-  "en": "",
+  "en": "Oddeye... Like we told you, it's not pro wrestling...",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:023"
@@ -192,7 +192,7 @@
  {
   "id": "station_15:024",
   "jp": "チャンプ：[n]つーか、ムーンサルトってなんだよ！[n]全部反則だぞ！[n]あれ？　︀オッドアイ、[n]プロレス好きだったのか…？",
-  "en": "",
+  "en": "What the heck's a moonsault doin' in there!? All of that's against the rules! Huh? Oddeye, were you into pro wrestling...?",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_13:024"
@@ -200,7 +200,7 @@
  {
   "id": "station_15:025",
   "jp": "オッドアイ：[n]いいえ？[n]格闘ゲームで覚えただけです。",
-  "en": "",
+  "en": "Nope. I just learned it from fighting games.",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_13:025"
@@ -208,7 +208,7 @@
  {
   "id": "station_15:026",
   "jp": "チャンプ：[n]か、格闘ゲーム…！？[n]俺の試合とゲームを―緒にするなよ…。",
-  "en": "",
+  "en": "F-Fighting games...!? Don't go lumpin' my match in with a game...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_13:026"
@@ -216,7 +216,7 @@
  {
   "id": "station_15:027",
   "jp": "[v0]：[n]腕ひしぎ逆十字。",
-  "en": "",
+  "en": "Cross armbar.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:027"
@@ -224,7 +224,7 @@
  {
   "id": "station_15:028",
   "jp": "チャンプ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_13:028"
@@ -232,7 +232,7 @@
  {
   "id": "station_15:029",
   "jp": "レイン：[n]…隊長。[n]もしかして少し燃えてます？",
-  "en": "",
+  "en": "...Captain. Are you getting a little fired up, by any chance?",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:029"
@@ -240,7 +240,7 @@
  {
   "id": "station_15:030",
   "jp": "[v0]：[n]いや、冷静だ。[n]スポーツ鑑賞もたまには良いものだな。",
-  "en": "",
+  "en": "No, I am calm. Watching sports is not bad once in a while.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:030"
@@ -248,7 +248,7 @@
  {
   "id": "station_15:031",
   "jp": "レイン：[n]え？はい…。[n]隊長の意外な―面を見ました。",
-  "en": "",
+  "en": "Huh? Yes, sir... I've just seen an unexpected side of you, Captain.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_13:031"
@@ -256,7 +256,7 @@
  {
   "id": "station_15:032",
   "jp": "チャンプ：[n]だな…。",
-  "en": "",
+  "en": "You said it...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_13:032"
@@ -264,14 +264,14 @@
  {
   "id": "station_15:033",
   "jp": "チャンプ：[n]映像観てたら現役の頃を思い出しちまったな。[n]さぁて、トレーニングトレーニング！",
-  "en": "",
+  "en": "Watching that sure took me back to my fighting days. Alright, time to train, train, train!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_15:034",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -279,14 +279,14 @@
  {
   "id": "station_15:035",
   "jp": "オッドアイ：[n]あー隊長！[n]後で隊長の部屋のパソコン見ても良いですか？",
-  "en": "",
+  "en": "Ooh, Captain! Can I take a look at the computer in your room later?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_15:036",
   "jp": "[v0]：[n]構わんが、いきなりどうした？",
-  "en": "",
+  "en": "I do not mind, but why so suddenly?",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:036"
@@ -294,7 +294,7 @@
  {
   "id": "station_15:037",
   "jp": "オッドアイ：[n]えーと、レインさんのパソコンが[n]壊れちゃったらしく、隊長のパソコンと[n]仕様が同じらしいので、原因調査です。",
-  "en": "",
+  "en": "Ummm, Rain-san's computer broke down, and it sounds like yours has the same specs, so I'm investigating the cause.",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_13:037"
@@ -302,7 +302,7 @@
  {
   "id": "station_15:038",
   "jp": "[v0]：[n]ふむ。[n]そういう事は専門業者に手配しないのか？",
-  "en": "",
+  "en": "Hm. Do you not call in a specialist for that sort of thing?",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:038"
@@ -310,7 +310,7 @@
  {
   "id": "station_15:039",
   "jp": "オッドアイ：[n]あの会社はダメなんですよ！[n]メンテに来ても、マニュアル仕事しか[n]してくれないのです。[n]パーツの見積もりもあいまいです。",
-  "en": "",
+  "en": "That company's hopeless! Even when they come to do maintenance, they only do what's in the manual. Their estimates for parts are vague, too.",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_13:039"
@@ -318,7 +318,7 @@
  {
   "id": "station_15:040",
   "jp": "[v0]：[n]そうなのか。[n]詳しいなオッドアイ。",
-  "en": "",
+  "en": "Is that so? You know a lot about this, Oddeye.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:040"
@@ -326,7 +326,7 @@
  {
   "id": "station_15:041",
   "jp": "オッドアイ：[n]あ、でもここのWAPの[n]格納庫スタッフは優秀ですよ。[n]最新パーツまで手入れが行き届いてます。",
-  "en": "",
+  "en": "Oh, but the WAP hangar staff here are excellent. They take perfect care of everything, right down to the latest parts.",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_13:041"
@@ -334,7 +334,7 @@
  {
   "id": "station_15:042",
   "jp": "[v0]：[n]何処もデジタル化が進んでいる。[n]自動化しても行き着く所は制御する人間の[n]経験ということだな。",
-  "en": "",
+  "en": "Everything is going digital, everywhere. But no matter how much is automated, in the end it comes down to the experience of the person in control.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:042"
@@ -342,7 +342,7 @@
  {
   "id": "station_15:043",
   "jp": "オッドアイ：[n]ですよね。[n]完全無人化とかありえないと思います。",
-  "en": "",
+  "en": "I know, right? I don't think going completely unmanned could ever happen.",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_13:043"
@@ -350,7 +350,7 @@
  {
   "id": "station_15:044",
   "jp": "オッドアイ：[n]隊長あとでお部屋にお邪魔しますね。",
-  "en": "",
+  "en": "Captain, I'll drop by your room later, okay?",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_13:044"
@@ -358,7 +358,7 @@
  {
   "id": "station_15:045",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -366,7 +366,7 @@
  {
   "id": "station_15:046",
   "jp": "グレイ：[n]隊長、少し良いですか？",
-  "en": "",
+  "en": "Captain, do you have a moment?",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:046"
@@ -374,7 +374,7 @@
  {
   "id": "station_15:047",
   "jp": "[v0]：[n]構わないが。",
-  "en": "",
+  "en": "I do not mind.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:047"
@@ -382,7 +382,7 @@
  {
   "id": "station_15:048",
   "jp": "グレイ：[n]隊長は特殊部隊の出身ですよね？",
-  "en": "",
+  "en": "You come from the special forces, don't you, Captain?",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:048"
@@ -390,7 +390,7 @@
  {
   "id": "station_15:049",
   "jp": "[v0]：[n]なぜだ？",
-  "en": "",
+  "en": "What makes you say that?",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:049"
@@ -398,7 +398,7 @@
  {
   "id": "station_15:050",
   "jp": "グレイ：[n]隊長の右腕に部隊章が[n]残ってるじゃないですか。[n]剣と装飾。これは特殊部隊ならではの[n]デザインです。[n]僕も特殊部隊出身ですが、[n]そのエンブレムは見た事が無いので…。",
-  "en": "",
+  "en": "There's still a unit emblem on your right arm. A sword and an ornament. That kind of design is unique to the special forces. I'm from the special forces myself, but I've never seen that emblem before, so...",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:050"
@@ -406,7 +406,7 @@
  {
   "id": "station_15:051",
   "jp": "[v0]：[n]…消えない過去だ。",
-  "en": "",
+  "en": "...It is a past that will not fade.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:051"
@@ -414,7 +414,7 @@
  {
   "id": "station_15:052",
   "jp": "グレイ：[n]よほど機密性の高い[n]部隊だったんでしょうね。[n]特殊部隊員の僕らが認知できないほど…。[n]あ、すみません。[n]これ以上は詮索しません。[n]ルールに反しますもんね。",
-  "en": "",
+  "en": "It must have been a highly classified unit. So secret that even those of us in the special forces weren't aware of it... Oh, I'm sorry. I won't pry any further. That's against the rules, after all.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:052"
@@ -422,7 +422,7 @@
  {
   "id": "station_15:053",
   "jp": "[v0]：[n]いや、構わない。[n]特殊部隊経験があれば、その人物の[n]雰囲気でわかるし、仲間意識も[n]生まれるものだ。[n]この部隊章を知らないのも無理はない。[n]活動は比較的短期間で、[n]すでに無くなった部隊だからな。",
-  "en": "",
+  "en": "No, I do not mind. Those who have been in the special forces can tell by a person's air, and it creates a sense of fellowship. It is no wonder that you do not know this emblem. The unit was active for a fairly short time, and it no longer exists.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:053"
@@ -430,7 +430,7 @@
  {
   "id": "station_15:054",
   "jp": "グレイ：[n]無くなった？[n]…しかし、隊長クラスの腕があって、[n]なぜ傭兵部隊に？",
-  "en": "",
+  "en": "It no longer exists? ...But with skills good enough for a captain, why join a mercenary unit?",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:054"
@@ -438,7 +438,7 @@
  {
   "id": "station_15:055",
   "jp": "[v0]：[n]軍には戻りたくなかったが、[n]戦場で生きる術しか身につけていない事に[n]気づいた。[n]だから…[n]生きるために死と隣り合っている。[n]グレイはなぜ傭兵部隊に？",
-  "en": "",
+  "en": "I did not want to go back to the army, but I realized that the only skill I have ever learned is how to live on the battlefield. That is why... I live side by side with death in order to live. Why did you join a mercenary unit, Gray?",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:055"
@@ -446,7 +446,7 @@
  {
   "id": "station_15:056",
   "jp": "グレイ：[n]…わけがあって、金が必要なんです。",
-  "en": "",
+  "en": "...I have my reasons. I need money.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:056"
@@ -454,7 +454,7 @@
  {
   "id": "station_15:057",
   "jp": "[v0]：[n]そうか。同じ特殊部隊上がりでも、[n]志願動機は様々だな。",
-  "en": "",
+  "en": "I see. Even among former special forces, the motives for volunteering differ.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:057"
@@ -462,21 +462,21 @@
  {
   "id": "station_15:058",
   "jp": "グレイ：[n]…ですね。[n]しかし、傭兵の任務は正規軍に比べて過酷ですね。",
-  "en": "",
+  "en": "...I suppose so. Still, mercenary missions are brutal next to the regular army's.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_15:059",
   "jp": "グレイ：[n]しかし、傭兵の任務は正規軍に比べて過酷ですね。",
-  "en": "",
+  "en": "Still, mercenary missions are brutal next to the regular army's.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_15:060",
   "jp": "グレイ：[n]任務了解。出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_13:060"
@@ -484,7 +484,7 @@
  {
   "id": "station_15:061",
   "jp": "[v0]：[n](自由と自己責任。[n]様々な傭兵の事情か…。）︀",
-  "en": "",
+  "en": "(Freedom, and responsibility for oneself. Every mercenary has their own circumstances...)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:061"
@@ -492,7 +492,7 @@
  {
   "id": "station_15:062",
   "jp": "[v0]：[n](自由と自己責任。[n]様々な傭兵の事情か…。）︀",
-  "en": "",
+  "en": "(Freedom, and responsibility for oneself. Every mercenary has their own circumstances...)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:061"
@@ -500,7 +500,7 @@
  {
   "id": "station_15:063",
   "jp": "[v0]：[n](よし。出撃だ。）︀",
-  "en": "",
+  "en": "(Good. Time to sortie.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_02:021"
@@ -508,7 +508,7 @@
  {
   "id": "station_15:064",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]整備班のスレッシュから[n]聞いたんだけどさ、[n]国境付近で見たこと無いヴァンツァーが、[n]ウロウロしてるって噂なんだ。[n]見かけたら写真撮ってきてくれよ。",
-  "en": "",
+  "en": "Hey, [v0]. I heard this from Thresh on the maintenance crew. Rumor has it there's a wanzer nobody's ever seen before prowling around near the border. If you spot it, snap a picture for me.",
   "box": "station",
   "speaker": "きさくなピーター",
   "dup": "station_13:064"
@@ -516,7 +516,7 @@
  {
   "id": "station_15:065",
   "jp": "太り気味のマット：[n]お前、ピーターから[n]ヴァンツァーの話は聞いたか？[n]もしかしたらどっかのメーカーが、[n]極秘に稼動実験してるんじゃないかって、[n]ネットにも書かれてたぞ。",
-  "en": "",
+  "en": "Did Peter tell you about that wanzer? Folks on the net are saying it might be some manufacturer running secret field tests.",
   "box": "station",
   "speaker": "太り気味のマット",
   "dup": "station_13:065"
@@ -524,77 +524,77 @@
  {
   "id": "station_15:066",
   "jp": "ファルコン：[n]企業の工場にて敵補給物資が[n]偽装されて保管されているとの[n]情報を掴んだ。[n]かなりの量のようだ。[n]これを隠密行動の上破壊せよ。",
-  "en": "",
+  "en": "We have learned that enemy supplies are being stored under a false front at a company's factory. The quantity appears to be considerable. Destroy them in a covert operation.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_15:067",
   "jp": "[v0]：[n]隠密作戦か。[n]所属不明機としての偽装換装が必要か？",
-  "en": "",
+  "en": "A covert operation. Must we refit our machines to pass as unidentified ones?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_15:068",
   "jp": "[v0]：[n]本来ならばな。[n]しかし本作戦では凝ったものに[n]する必要は無い。[n]それより対応の迅速さを要求されている。[n]北側が比較的防備が薄いようだ。[n]ここから侵入してくれ。",
-  "en": "",
+  "en": "Normally, yes. But this operation calls for nothing so elaborate. What is being asked of us is a swift response. The north side appears to be comparatively lightly defended. Make your entry from there.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_15:069",
   "jp": "[v0]：[n]警備の戦力は？",
-  "en": "",
+  "en": "What is the strength of the guard force?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_15:070",
   "jp": "ファルコン：[n]表向きは民間工場となっている。[n]恐らく装甲車輌程度だろう。[n]とはいえ、敵の増援はあると[n]考えるのが妥当だろうな。",
-  "en": "",
+  "en": "Officially, it is a civilian factory. I expect nothing more than armored vehicles. Even so, it would be reasonable to assume enemy reinforcements will come.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_15:071",
   "jp": "ストｰム：[n]なるほど。[n]制限時間はあるのか？",
-  "en": "",
+  "en": "I see. Is there a time limit?",
   "box": "station",
   "speaker": "ストｰム"
  },
  {
   "id": "station_15:072",
   "jp": "ファルコン：[n]せいぜい5ターンといったところだ。",
-  "en": "",
+  "en": "Five turns or so, at the very most.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_15:073",
   "jp": "[v0]：[n]移動力を重視すべきだな。",
-  "en": "",
+  "en": "Then we should give priority to mobility.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_15:074",
   "jp": "ファルコン：[n]判断は任せよう。[n]5ターン以内に出来るだけ多くの[n]コンテナを破壊して欲しい。",
-  "en": "",
+  "en": "I leave that to your judgment. I want you to destroy as many containers as possible within 5 turns.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_15:075",
   "jp": "[v0]：[n]了解。[n]ただちに作戦準備に入る。",
-  "en": "",
+  "en": "Understood. We will begin preparing for the operation at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_15:076",
   "jp": "ファルコン：[n]判断は任せよう。[n]5ターン以内に出来るだけ多くの[n]コンテナを破壊して欲しい。",
-  "en": "",
+  "en": "I leave that to your judgment. I want you to destroy as many containers as possible within 5 turns.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_15:074"

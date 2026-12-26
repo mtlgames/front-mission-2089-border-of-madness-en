@@ -2,14 +2,14 @@
  {
   "id": "tactics_07:000",
   "jp": "[v0]：[n]セオリー通り、指揮車を[n]優先して撃破する。[n]続いて輸送車輌を叩く。",
-  "en": "",
+  "en": "We go by the book. Destroy the command car first, then hit the transports.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_07:001",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_01:022"
@@ -17,28 +17,28 @@
  {
   "id": "tactics_07:002",
   "jp": "オッドアイ：[n]WAP反応3機！[n]しかし、範囲が狭すぎて個別認識は[n]無理です。[n]どの輸送車輌のコンテナに[n]WAPが格納されているのでしょうか…。",
-  "en": "",
+  "en": "I'm reading three WAPs! But they're packed in too close for me to tell them apart. I wonder which transports have the WAPs in their containers...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_07:003",
   "jp": "チャンプ：[n]めんどくせえ！[n]こうなりゃ、全部叩き潰すだけだ！",
-  "en": "",
+  "en": "What a pain in the ass! Then we just gotta smash 'em all!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_07:004",
   "jp": "[v0]：[n]その通りだ。[n]作戦を開始する。",
-  "en": "",
+  "en": "Exactly. Begin the operation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_07:005",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_01:022"
@@ -46,7 +46,7 @@
  {
   "id": "tactics_07:006",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -60,49 +60,49 @@
  {
   "id": "tactics_07:008",
   "jp": "敵士官：[n]敵襲！[n]輸送車輌をやらせるな！[n]WAP隊、出撃準備を急げ！",
-  "en": "",
+  "en": "Enemy attack! Don't let them get the transports! WAP unit, hurry up and get ready to sortie!",
   "box": "tactics",
   "speaker": "敵士官"
  },
  {
   "id": "tactics_07:009",
   "jp": "敵兵：[n]こちらWAP隊、出撃準備完了。",
-  "en": "",
+  "en": "This is the WAP unit. Ready to sortie.",
   "box": "tactics",
   "speaker": "敵兵"
  },
  {
   "id": "tactics_07:010",
   "jp": "敵士官：[n]WAP隊出撃！[n]輸送車輌が離脱するまで時間をかせげ！",
-  "en": "",
+  "en": "WAP unit, move out! Buy time until the transports can get clear!",
   "box": "tactics",
   "speaker": "敵士官"
  },
  {
   "id": "tactics_07:011",
   "jp": "敵兵：[n]了解、出撃する。",
-  "en": "",
+  "en": "Roger, moving out.",
   "box": "tactics",
   "speaker": "敵兵"
  },
  {
   "id": "tactics_07:012",
   "jp": "レイン：[n]敵WAP起動しました。",
-  "en": "",
+  "en": "Enemy WAPs have activated.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_07:013",
   "jp": "[v0]：[n]コンテナが残っていたのか。[n]各機、敵WAPの殲滅だ。",
-  "en": "",
+  "en": "So there were containers left. All units, wipe out the enemy WAPs.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_07:014",
   "jp": "オッドアイ：[n]了解です。",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_04:009"
@@ -110,84 +110,84 @@
  {
   "id": "tactics_07:015",
   "jp": "レイン：[n]WAP反応が消えました！[n]WAPを格納した全ての[n]輸送車輌撃破を確認。",
-  "en": "",
+  "en": "The WAP signals are gone! All transports carrying WAPs are confirmed destroyed.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_07:016",
   "jp": "[v0]：[n]続いて残機の掃討に移る。",
-  "en": "",
+  "en": "Next, we mop up the remaining machines.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_07:017",
   "jp": "レイン：[n]敵部隊完全に沈黙しました。",
-  "en": "",
+  "en": "The enemy unit has been completely silenced.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_07:018",
   "jp": "チャンプ：[n]敵WAPはコンテナに[n]入ったままだったから良かったが、[n]今の車輌部隊の動きは良かったな。",
-  "en": "",
+  "en": "Good thing them WAPs never got outta their containers. But those vehicles just now had some pretty good moves.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_07:019",
   "jp": "オッドアイ：[n]敵も腕を上げてきていますね。",
-  "en": "",
+  "en": "The enemy's getting better too, huh?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_07:020",
   "jp": "[v0]：[n]車輌部隊といえど油断は禁物ということだ。[n]しかし大抵の部隊は、指揮系統を[n]叩いてしまえば烏合の衆と化す。",
-  "en": "",
+  "en": "It shows that we cannot let our guard down, even against vehicles. But strike the chain of command, and most units turn into a disorderly mob.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_07:021",
   "jp": "オッドアイ：[n]なるほど。[n]戦闘って、パズルみたいですね。",
-  "en": "",
+  "en": "Ohh, I get it. Fighting is kind of like a puzzle!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_07:022",
   "jp": "[v0]：[n]そうかもしれないな。[n]任務完了。[n]これより帰投する。",
-  "en": "",
+  "en": "Perhaps it is. Mission complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_07:023",
   "jp": "レイン：[n]隊長、レーダーに機影多数。[n]敵の増援部隊が近づいてきています。",
-  "en": "",
+  "en": "Captain, multiple contacts on the radar. Enemy reinforcements are closing in.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_07:024",
   "jp": "チャンプ：[n]かなり大規模だな…。[n]俺たちだけじゃ無理だぜ…。",
-  "en": "",
+  "en": "That's one hell of a force... No way we can take 'em on our own...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_07:025",
   "jp": "[v0]：[n]仕方ない、各機撤収だ。",
-  "en": "",
+  "en": "We have no choice. All units, withdraw.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_07:026",
   "jp": "オッドアイ：[n]はい。[n]了解です…。",
-  "en": "",
+  "en": "Yes, sir. Roger...",
   "box": "tactics",
   "speaker": "オッドアイ"
  }

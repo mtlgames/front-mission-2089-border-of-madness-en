@@ -2,130 +2,130 @@
  {
   "id": "tactics_11:000",
   "jp": "フェイスレス：[n]こちらデルタ。[n]配置完了。[n]陽動のタイミングに合わせて[n]ターゲットを強襲する。",
-  "en": "",
+  "en": "This is Delta. We are in position. We will storm the target in time with your diversion.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_11:001",
   "jp": "[v0]：[n][v0]隊、了解。[n]直ちに目標施設周辺の掃討を開始する。",
-  "en": "",
+  "en": "[v0]'s unit, roger. We will begin sweeping the area around the target facility immediately.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:002",
   "jp": "チャンプ：[n]陽動なら派手に行こうぜ！",
-  "en": "",
+  "en": "If we're the diversion, let's make it a big one!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_11:003",
   "jp": "オッドアイ：[n]特殊部隊…。",
-  "en": "",
+  "en": "Special forces...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_11:004",
   "jp": "[v0]：　[n]敵対の戦力が整う前に敵をあぶりだす。[n]ただし、こちらから先に手を出すな。[n]民間人か武装ゲリラかどうか[n]確認できるまではな。[n]オッドアイ、聞いているか？",
-  "en": "",
+  "en": "[v0]:[n]We will flush the enemy out before they can gather their forces. However, do not make the first move. Not until we can confirm whether they are civilians or armed guerrillas. Oddeye, are you listening?",
   "box": "tactics"
  },
  {
   "id": "tactics_11:005",
   "jp": "オッドアイ：　[n]あ、はい、すみません…。[n]えと、発砲されるまで[n]敵がわからないんですか？",
-  "en": "",
+  "en": "Oddeye:[n]Oh, yes, sorry... Um, so we won't know who the enemy is until they shoot at us?",
   "box": "tactics"
  },
  {
   "id": "tactics_11:006",
   "jp": "レイン：[n]敵対行動を取ったものが[n]武装ゲリラという事ね。",
-  "en": "",
+  "en": "It means anyone who takes hostile action is an armed guerrilla.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_11:007",
   "jp": "オッドアイ：[n]そういう事ですか。[n]了解です。",
-  "en": "",
+  "en": "Oh, so that's how it works. Roger that!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_11:008",
   "jp": "グレイ：[n]自ら的になるのか…。[n]正規軍では考えられない作戦だな…。",
-  "en": "",
+  "en": "So we make targets of ourselves... The regular army would never dream of an operation like this...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_11:009",
   "jp": "レイン：[n]心配する必要は無いわ。[n]この辺りのゲリラは、それほど[n]訓練を積める環境に無いし、[n]ほぼ威嚇射撃だと思って良いわね。",
-  "en": "",
+  "en": "There's no need to worry. The guerrillas around here aren't in a position to get much training. You can think of it as mostly warning shots.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_11:010",
   "jp": "[v0]：[n]しかし、その威嚇射撃と言えど、[n]実弾が飛び交う事には変わりない。[n]運が悪ければそれまでだ。",
-  "en": "",
+  "en": "Even so, warning shots or not, live rounds will still be flying. If your luck is bad, that is the end of it.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:011",
   "jp": "チャンプ：[n]だな。[n]グレイとか言ったな。[n]初出場でいきなりヘボ弾食らって[n]いきなり死ぬんじゃねぇぞ？",
-  "en": "",
+  "en": "You said it. Gray, was it? Don't go catchin' some lousy stray bullet and dyin' on us right in your debut match, ya hear?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_11:012",
   "jp": "グレイ：[n]…了解、気をつけよう。",
-  "en": "",
+  "en": "...Roger. I'll be careful.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_11:013",
   "jp": "オッドアイ：[n]それにしてもデルタ1の声…。[n]偶然かな…。",
-  "en": "",
+  "en": "Still, that voice, Delta 1's... Maybe it's just a coincidence...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_11:014",
   "jp": "レイン：[n]オッドアイ？[n]隊列が乱れているわよ？",
-  "en": "",
+  "en": "Oddeye? You're drifting out of formation, you know.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_11:015",
   "jp": "オッドアイ：　[n]あ、ごめんなさい…。",
-  "en": "",
+  "en": "Oddeye:[n]Oh, I'm sorry...",
   "box": "tactics"
  },
  {
   "id": "tactics_11:016",
   "jp": "[v0]：[n]各機、準備は良いようだな？[n]こちら傭兵部隊、作戦を始める。",
-  "en": "",
+  "en": "All units, you are ready, correct? This is the mercenary unit. We are beginning the operation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:017",
   "jp": "フェイスレス：[n]了解。[n]健闘を祈る。",
-  "en": "",
+  "en": "Roger. Good luck.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_11:018",
   "jp": "勝利条件：デルタの作戦終了。[n]敗北条件：[v0]機の撃墜か[n]デルタの全滅。",
-  "en": "",
+  "en": "Victory condition: Delta completes its operation.[n]Defeat condition: [v0]'s machine is shot down or Delta is wiped out.",
   "box": "tactics"
  },
  {
@@ -138,203 +138,203 @@
  {
   "id": "tactics_11:020",
   "jp": "レイン：[n]敵武装ゲリラ、[n]上手く乗ってきてくれました。",
-  "en": "",
+  "en": "The armed guerrillas have taken the bait nicely.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_11:021",
   "jp": "[v0]：[n]そのようだな。[n]各機、このまま敵部隊を引き付ける。",
-  "en": "",
+  "en": "So it seems. All units, keep drawing the enemy forces to us.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:022",
   "jp": "フェイスレス：[n]こちらデルタ1。[n]上手く敵を釣ってくれたようだな。[n]陽動に感謝する。[n]本隊はこれより作戦を開始する。",
-  "en": "",
+  "en": "This is Delta 1. It appears you have lured the enemy out. Thank you for the diversion. We will now begin our operation.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_11:023",
   "jp": "グレイ：[n]囮役がこんなに大変だとは…。",
-  "en": "",
+  "en": "I had no idea playing decoy was this much work...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_11:024",
   "jp": "オッドアイ：[n]隊長、あまり長引くと危険です！[n]レーダーに新たな機影も[n]映り始めていますよ！",
-  "en": "",
+  "en": "Captain, it's gonna get dangerous if this drags on! New machines are starting to show up on my radar, too!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_11:025",
   "jp": "フェイスレス：[n]こちらデルタ1。[n]目標の確保に成功した。[n]これより脱出ポイントAに向かう。",
-  "en": "",
+  "en": "This is Delta 1. We have successfully secured the target. We are now heading for Escape Point A.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_11:026",
   "jp": "[v0]：[n]了解。[n]増援が迫っているようだ。[n]急いでくれ。[n]本隊は引き続きデルタの脱出を支援する。",
-  "en": "",
+  "en": "Roger. Enemy reinforcements appear to be closing in. Please hurry. We will continue to support Delta's escape.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:027",
   "jp": "フェイスレス：[n]了解だ。[n]最善を尽くす。",
-  "en": "",
+  "en": "Roger. We will do our best.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_11:028",
   "jp": "フェイスレス：[n]こちらデルタ1。[n]脱出ポイントAに到着。[n][v0]隊、敵の増援を[n]こちらでもキャッチした。[n]かなりの数だ。[n]援護は必要か？",
-  "en": "",
+  "en": "This is Delta 1. We have reached Escape Point A. [v0]'s unit, we have also picked up the enemy reinforcements. There are a great many of them. Do you need cover?",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_11:029",
   "jp": "[v0]：[n]デルタ1、我々の事は気にするな。[n]撤収を急いでくれ。[n]我々も脱出ポイントに急行する。",
-  "en": "",
+  "en": "Delta 1, do not concern yourself with us. Withdraw as quickly as you can. We will also hurry to our escape point.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:030",
   "jp": "フェイスレス：[n]すまん、甘えさせてもらうぞ。[n]しかし、さすが戦争屋だな。[n]手際がいい。",
-  "en": "",
+  "en": "Sorry. We will take you up on that. Still, that is a professional soldier for you. Efficient work.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_11:031",
   "jp": "[v0]：[n]デルタも良い腕だ。[n]傭兵になれば今より稼げるぞ。",
-  "en": "",
+  "en": "Delta is skilled as well. You would earn more than you do now if you became mercenaries.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:032",
   "jp": "フェイスレス：[n]なかなか良い提案だな。[n]次の任務でも貴官らのような部隊に[n]支援されることを望む。",
-  "en": "",
+  "en": "That is quite a good offer. I hope a unit like yours will support us on our next mission, too.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_11:033",
   "jp": "[v0]：[n]またどこかの戦場でな。[n]各機、ポイントB︀に急行する。",
-  "en": "",
+  "en": "Until we meet again, on some other battlefield. All units, make for Point B at full speed.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:034",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_11:035",
   "jp": "ヘリパイロット：[n]敵襲！[n]まずい、[v0]隊はまだか！？",
-  "en": "",
+  "en": "Enemy attack! This is bad. Where's [v0]'s unit!?",
   "box": "tactics",
   "speaker": "ヘリパイロット"
  },
  {
   "id": "tactics_11:036",
   "jp": "レイン：[n]隊長、ポイントB︀付近に敵です。[n]ここからでは間に合いません！",
-  "en": "",
+  "en": "Captain, there are enemies near Point B. We can't make it in time from here!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_11:037",
   "jp": "ヘリパイロット：[n]被弾した！[n]だめだ、離陸できない…[n]うわぁぁ！！",
-  "en": "",
+  "en": "I'm hit! It's no good, I can't take off... Aaaagh!!",
   "box": "tactics",
   "speaker": "ヘリパイロット"
  },
  {
   "id": "tactics_11:038",
   "jp": "レイン：[n]脱出用ヘリ、沈黙しました…。[n]パイロットの生死は不明。",
-  "en": "",
+  "en": "The escape helicopter has gone silent... It's unknown whether the pilot is alive.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_11:039",
   "jp": "オッドアイ：[n]追っ手も迫ってます！[n]隊長どうします！？",
-  "en": "",
+  "en": "We've got enemies closing in behind us, too! What do we do, Captain!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_11:040",
   "jp": "[v0]：[n]残念ながら、パイロットは助からない。[n]…予定変更だ。[n]敵の包囲網が―番薄い[n]北のポイントをCとする。[n]そこから脱出しよう。",
-  "en": "",
+  "en": "Unfortunately, the pilot is beyond saving. ...Change of plan. The enemy's encirclement is thinnest to the north. We will call that spot Point C and escape from there.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:041",
   "jp": "レイン：[n]了解、それ以外、道が無いようです…。",
-  "en": "",
+  "en": "Roger. There doesn't seem to be any other way out...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_11:042",
   "jp": "チャンプ：[n]ゴールがちょっと遠のいただけだ。[n]ここまで稼いだんだ、いつも通り、[n]生きて帰るぜ！",
-  "en": "",
+  "en": "The goal just moved back a little, that's all. We've earned this much already, so let's make it home alive, same as always!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_11:043",
   "jp": "オッドアイ：[n]帰ったら新人歓迎会ですよ！",
-  "en": "",
+  "en": "When we get back, we're throwing a welcome party for the rookie!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_11:044",
   "jp": "グレイ：[n]え？[n]新人って僕！？",
-  "en": "",
+  "en": "Huh? By rookie, you mean me!?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_11:045",
   "jp": "チャンプ：[n]ああ、そうさ。[n]生きて帰れたら派手にな！",
-  "en": "",
+  "en": "Yeah, you got it. If we make it home alive, we're gonna go all out!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_11:046",
   "jp": "レイン：[n]オッドアイ、二日酔いは？[n]って、みんなこんな時に…。[n]隊長、なんとか言って下さい！",
-  "en": "",
+  "en": "Oddeye, what about your hangover? Honestly, all of you, at a time like this... Captain, please say something to them!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_11:047",
   "jp": "[v0]：[n]この状況で帰還後のイメージを[n]持つことは悪くない。[n]各機、ポイントCに急ぐぞ。",
-  "en": "",
+  "en": "In this situation, picturing what we will do after we return is not a bad thing. All units, hurry to Point C.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:048",
   "jp": "レイン：[n]…了解。",
-  "en": "",
+  "en": "...Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_10:049"
@@ -342,35 +342,35 @@
  {
   "id": "tactics_11:049",
   "jp": "レイン：[n]部隊各機の無事を確認。",
-  "en": "",
+  "en": "I've confirmed that every machine in the unit is safe.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_11:050",
   "jp": "チャンプ：[n]…ふぅ、やれやれだぜ。",
-  "en": "",
+  "en": "...Phew, man, what a day.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_11:051",
   "jp": "オッドアイ：[n]はぁはぁ、なんとかたどり着けました…。",
-  "en": "",
+  "en": "*pant* *pant* We made it here somehow...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_11:052",
   "jp": "[v0]：[n]ここから先は安全なはずだ。[n]任務は完了している。[n]これより帰投する。",
-  "en": "",
+  "en": "It should be safe from here on. Our mission is complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_11:053",
   "jp": "レイン：[n]了解です。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン"
  }

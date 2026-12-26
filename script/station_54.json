@@ -2,182 +2,182 @@
  {
   "id": "station_54:000",
   "jp": "レイン：[n]先日の潜入ミッションで得た情報を[n]ロイ調査官に報告しておきました。",
-  "en": "",
+  "en": "I've reported the information from our undercover mission the other day to Investigator Roy.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:001",
   "jp": "[v0]：[n]ご苦労。",
-  "en": "",
+  "en": "Good work.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:002",
   "jp": "オッドアイ：[n]あの時はホントドキドキしましたよ…。",
-  "en": "",
+  "en": "My heart was seriously pounding that time...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_54:003",
   "jp": "レイン：[n]オッドアイの機転で怪しまれずに[n]済んだみたいですね…。",
-  "en": "",
+  "en": "It sounds as if you got by without raising suspicion, thanks to Oddeye's quick thinking...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:004",
   "jp": "[v0]：[n]すまんな…。[n]私には演技の才能は無いようだ…。[n]次があるようなら、レインとオッドアイで[n]遂行してみてくれ…。",
-  "en": "",
+  "en": "My apologies... It seems I have no talent for acting... If there is a next time, I would like Rain and Oddeye to carry it out...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:005",
   "jp": "チャンプ：[n]女性二人じゃ心細かろう。[n]俺が変装でもして、行ってやるぜ。",
-  "en": "",
+  "en": "Two ladies on their own, that'd be kinda scary for 'em. I'll put on a disguise and go along!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_54:006",
   "jp": "グレイ：[n]や、チャンプ変装しても体格で[n]怪しまれると思うけど。",
-  "en": "",
+  "en": "Uh, Champ, even in disguise, I think that build of yours would look suspicious.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_54:007",
   "jp": "レイン：[n]そうね…そんな筋肉質な[n]―般人なかなか居ないものね。",
-  "en": "",
+  "en": "True... You don't see many civilians with that much muscle.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:008",
   "jp": "チャンプ：[n]くっ、ちょっと鍛えすぎたか…。[n]じゃグレイとオッドアイ辺りが適任なのか…。",
-  "en": "",
+  "en": "Damn, guess I trained a little too hard... So then it's gotta be Gray and Oddeye, huh...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_54:009",
   "jp": "グレイ：[n]でも隊長とオッドアイのコンビだからこそ、[n]情報を入手できたのかも。[n]僕がやって果たしてあそこまで[n]成功させられるかどうか…。",
-  "en": "",
+  "en": "But maybe we only got that information because it was the captain and Oddeye together. If it had been me, I'm not sure I could have pulled it off that well...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_54:010",
   "jp": "レイン：[n]確かにそういう見方もあるわね…。",
-  "en": "",
+  "en": "I suppose you could look at it that way...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:011",
   "jp": "オッドアイ：[n]ん～、じゃ隊長、[n]次もあったらまた行きましょう！",
-  "en": "",
+  "en": "Hmm, then Captain, if there's a next time, let's go together again!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_54:012",
   "jp": "[v0]：[n]そ、そうか…。[n]それでは演技の練習をしておかなくては…。",
-  "en": "",
+  "en": "I... I see... Then I must practice my acting...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:013",
   "jp": "レイン：[n]演技の練習…。",
-  "en": "",
+  "en": "Acting practice...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:014",
   "jp": "レイン：[n]隊長の演技練習って…。",
-  "en": "",
+  "en": "The captain, practicing his acting...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:015",
   "jp": "レイン：[n]アイシャの居場所が判明したんですね。[n]了解です。出撃の準備をします。",
-  "en": "",
+  "en": "So they've found out where Aisha is. Understood. I'll get ready to move out.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:016",
   "jp": "チャンプ：[n]潜入ミッションに参加するには、[n]ちょっと鍛えすぎたか…。",
-  "en": "",
+  "en": "Guess I trained a little too hard to go on undercover missions...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_54:017",
   "jp": "チャンプ：[n]ほう、あの時の別働隊と―緒か。[n]どんな奴らだろうな。[n]すぐに準備しておくぜ！",
-  "en": "",
+  "en": "Ho, so we're with that other team from back then? Wonder what kinda guys they are. I'll be ready in no time!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_54:018",
   "jp": "オッドアイ：[n]隊長、演技練習するなら、[n]お手伝いしますよ！",
-  "en": "",
+  "en": "Captain, if you're going to practice acting, I'll help you out!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_54:019",
   "jp": "オッドアイ：[n]アイシャの居場所がわかったんですね！[n]すぐに準備します！",
-  "en": "",
+  "en": "They found out where Aisha is! I'll get ready right away!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_54:020",
   "jp": "グレイ：[n]僕もそれほど演技とかは[n]得意じゃないんですよね。[n]隊長、次もあるようなら頑張ってください…。",
-  "en": "",
+  "en": "I'm not all that good at acting myself, you see. If there's a next time, Captain, please do your best...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_54:021",
   "jp": "グレイ：[n]ほっ…WAP戦ですね。[n]了解です。[n]こっちの方が楽ですよね。",
-  "en": "",
+  "en": "Phew... It's a WAP battle. Understood. That's so much easier, isn't it?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_54:022",
   "jp": "堅物のサム：[n]この間、ちょっと風邪気味だった時に[n]オッドアイが、ミルクたまご酒って[n]いうのを作ってくれたんだけど…[n]あれはヤバかったな…。",
-  "en": "",
+  "en": "The other day, when I had a bit of a cold, Oddeye made me this thing called milk-and-egg sake... That stuff was lethal...",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_54:023",
   "jp": "賭け事好きのディーン：[n]アイシャの救出頑張ってくれよ。[n]俺の2000H$がかかってるんだ。",
-  "en": "",
+  "en": "Do your best rescuing Aisha, will ya? I've got 2000 H$ riding on it.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_54:024",
   "jp": "物知り顔のジョン：[n]君以外の隊員の過去も調べたが、[n]これといって敵に狙われる要因は[n]無かった…。[n]ただ、君達は意図的に集められた[n]形跡があるな。[n]特に君とオッドアイ、チャンプは、[n]別な傭兵基地に送られるところを、[n]直前で変更されていたよ。",
-  "en": "",
+  "en": "I looked into the pasts of your team members too, but I found no particular reason for the enemy to target them... However, there are signs that you were all brought together on purpose. You, Oddeye and Champ in particular were about to be sent to other mercenary bases when it was changed at the last minute.",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
  {
   "id": "station_54:025",
   "jp": "レイン：[n]先日の潜入ミッションで得た情報を[n]ロイ調査官に報告しておきました。",
-  "en": "",
+  "en": "I've reported the information from our undercover mission the other day to Investigator Roy.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_54:000"
@@ -185,91 +185,91 @@
  {
   "id": "station_54:026",
   "jp": "[v0]：[n]ご苦労。[n]体調は大丈夫か？",
-  "en": "",
+  "en": "Good work. Are you feeling all right?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:027",
   "jp": "レイン：[n]え、あ、大丈夫です。[n]あの時は色々と緊張して…。",
-  "en": "",
+  "en": "Huh? Oh, I'm fine, sir. I was just nervous about all sorts of things back then...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:028",
   "jp": "オッドアイ：[n]音声が届かなかったんですけど、[n]警備詰所で何かあったんですか？",
-  "en": "",
+  "en": "We couldn't get any audio, but did something happen in that guard post?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_54:029",
   "jp": "[v0]：[n]ああ。[n]探索中に警備兵Aが接近してきて、[n]二人で息を潜めていた。",
-  "en": "",
+  "en": "Yes. Guard A came near while we were searching, and the two of us had to hold our breath.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:030",
   "jp": "レイン：[n]…あ、はい。[n]あの時見つかっていたら、[n]どうなっていた事やら…。",
-  "en": "",
+  "en": "...Oh, yes. If he'd found us then, I hate to think what would have happened...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:031",
   "jp": "オッドアイ：[n]せっかく腕を組んでカップルみたい[n]だったのに、警備詰所でこそこそ[n]調べちゃうからですよ！[n]そのシチュエーションなら、警備兵Aに[n]そのまま話しかければ安全だったかも[n]しれないですよ。",
-  "en": "",
+  "en": "You were all linked up arm in arm like a couple, and then you go sneaking around in a guard post! In that situation, it might've been safer to just walk up to Guard A and talk to him!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_54:032",
   "jp": "レイン：[n]はっ！[n]確かにそうかも…。",
-  "en": "",
+  "en": "Oh! You may have a point...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:033",
   "jp": "グレイ：[n]まぁ、隊長とレインさんなら、[n]それが必然だったかも。[n]二人とも任務に目が行って[n]演技どころじゃ無くなると思うな・・･。",
-  "en": "",
+  "en": "Well, with the captain and Rain-san, maybe it was bound to happen. You'd both be so focused on the mission, there'd be no room left for acting...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_54:034",
   "jp": "[v0]：[n]確かに、芝居をするという[n]選択肢は浮かばなかったな…。",
-  "en": "",
+  "en": "It is true that the option of putting on an act never occurred to me...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:035",
   "jp": "チャンプ：[n]でも結果大成功だったわけだろ？[n]次機会があったら、レインも隊長も、[n]演技の練習をした方がいいかもな。",
-  "en": "",
+  "en": "But it turned out a huge success, right? If there's a next time, maybe you and the captain both oughta practice your acting, Rain.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_54:036",
   "jp": "オッドアイ：[n]演技の練習…良いですね！[n]二人ともがんばってください！",
-  "en": "",
+  "en": "Acting practice... I love it! Good luck, you two!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_54:037",
   "jp": "[v0]：[n]そ、そうか…。",
-  "en": "",
+  "en": "I... I see...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:038",
   "jp": "レイン：[n]演技の練習…。",
-  "en": "",
+  "en": "Acting practice...",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_54:013"
@@ -277,28 +277,28 @@
  {
   "id": "station_54:039",
   "jp": "レイン：[n]隊長、今度演技練習しましょうか…。",
-  "en": "",
+  "en": "Captain, shall we practice our acting sometime...?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:040",
   "jp": "レイン：[n]アイシャの居場所が判明したんですね[n]。了解です。[n]出撃の準備をします。",
-  "en": "",
+  "en": "So they've found out where Aisha is. Understood. I'll get ready to move out.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_54:041",
   "jp": "チャンプ：[n]俺も演技は苦手だぜ…。",
-  "en": "",
+  "en": "I ain't much of an actor myself...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_54:042",
   "jp": "チャンプ：[n]ほう、あの時の別働隊と―緒か。[n]どんな奴らだろうな。[n]すぐに準備しておくぜ！",
-  "en": "",
+  "en": "Ho, so we're with that other team from back then? Wonder what kinda guys they are. I'll be ready in no time!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_54:017"
@@ -306,7 +306,7 @@
  {
   "id": "station_54:043",
   "jp": "オッドアイ：[n]隊長、演技練習するなら、[n]お手伝いしますよ！",
-  "en": "",
+  "en": "Captain, if you're going to practice acting, I'll help you out!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_54:018"
@@ -314,7 +314,7 @@
  {
   "id": "station_54:044",
   "jp": "オッドアイ：[n]アイシャの居場所がわかったんですね！[n]すぐに準備します！",
-  "en": "",
+  "en": "They found out where Aisha is! I'll get ready right away!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_54:019"
@@ -322,7 +322,7 @@
  {
   "id": "station_54:045",
   "jp": "グレイ：[n]僕もそれほど演技とかは[n]得意じゃないんですよね。[n]隊長、次もあるようなら頑張ってください…。",
-  "en": "",
+  "en": "I'm not all that good at acting myself, you see. If there's a next time, Captain, please do your best...",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_54:020"
@@ -330,7 +330,7 @@
  {
   "id": "station_54:046",
   "jp": "グレイ：[n]ほっ…WAP戦ですね。[n]了解です。[n]こっちの方が楽ですよね。",
-  "en": "",
+  "en": "Phew... It's a WAP battle. Understood. That's so much easier, isn't it?",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_54:021"
@@ -338,7 +338,7 @@
  {
   "id": "station_54:047",
   "jp": "堅物のサム：[n]この間、ちょっと風邪気味だった時に[n]オッドアイが、ミルクたまご酒って[n]いうのを作ってくれたんだけど…[n]あれはヤバかったな…。",
-  "en": "",
+  "en": "The other day, when I had a bit of a cold, Oddeye made me this thing called milk-and-egg sake... That stuff was lethal...",
   "box": "station",
   "speaker": "堅物のサム",
   "dup": "station_54:022"
@@ -346,14 +346,14 @@
  {
   "id": "station_54:048",
   "jp": "賭け事好きのディーン：[n]アイシャの救出頑張ってくれよ。[n]今度は豪華ホテルバイキングが[n]かかってるんだ。[n]え？　︀ああ、わかった。[n]勝ったら、君達の分は[n]絶対持ち帰ってくるよ。",
-  "en": "",
+  "en": "Do your best rescuing Aisha, will ya? This time I've got a luxury hotel buffet riding on it. Huh? Oh, yeah, sure. If I win, I'll bring some back for you guys. That's a promise.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_54:049",
   "jp": "物知り顔のジョン：[n]君以外の隊員の過去も調べたが、[n]これといって敵に狙われる要因は[n]無かった…。[n]ただ、君達は意図的に集められた[n]形跡があるな。[n]特に君とオッドアイ、チャンプは、[n]別な傭兵基地に送られるところを、[n]直前で変更されていたよ。",
-  "en": "",
+  "en": "I looked into the pasts of your team members too, but I found no particular reason for the enemy to target them... However, there are signs that you were all brought together on purpose. You, Oddeye and Champ in particular were about to be sent to other mercenary bases when it was changed at the last minute.",
   "box": "station",
   "speaker": "物知り顔のジョン",
   "dup": "station_54:024"
@@ -361,49 +361,49 @@
  {
   "id": "station_54:050",
   "jp": "ロイ：[n]君達のおかげでドクターアイシャの[n]居場所を特定できた。[n]先ほど部下に確認させたが、[n]間違いないようだ。",
-  "en": "",
+  "en": "Thanks to you, we have located Dr. Aisha. I had my people verify it a short while ago, and there appears to be no mistake.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_54:051",
   "jp": "[v0]：[n]しかしそれほどの施設なら、[n]例の部隊も配備されていると見て[n]間違いないだろうな。",
-  "en": "",
+  "en": "But if the facility is that important, we can safely assume that the unit in question has been deployed there as well.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:052",
   "jp": "ロイ：[n]敵対勢力は、先のグレイロックと[n]同規模か、それ以上の配備が[n]確認されている。[n]対応策として、君達と同等に[n]信用の置ける者を潜伏させてある。[n]彼らに強襲させ、その隙に[n][v0]隊はドクターアイシャの[n]保護を優先して欲しい。",
-  "en": "",
+  "en": "We have confirmed a hostile force equal to the one at Gray Rock, or larger. To counter it, I have people lying in wait whom I trust as much as I trust you. They will launch an assault, and while they do, I want [v0]'s squad to give priority to securing Dr. Aisha.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_54:053",
   "jp": "[v0]：[n]作戦内容は把握した。[n]強襲部隊を誤って撃墜したくはない。[n]詳細を教えてくれ。",
-  "en": "",
+  "en": "I understand the plan. I do not want to shoot down the assault unit by mistake. Give me the details.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:054",
   "jp": "ロイ：[n]以前、ヴァンパイアズの拠点を[n]墜とした部隊と言えば、[n]腕は信用してもらえるかな？[n]彼らの機体識別信号を君達の[n]WAPに転送させる。[n]同士討ちは無いはずだ。[n]何としてもドクターアイシャを[n]奪還して欲しい。",
-  "en": "",
+  "en": "If I tell you that this is the unit that once took down a Vampires base, will you trust their skill? I will have their identification signals transferred to your WAPs, so there should be no friendly fire. Whatever it takes, I want you to get Dr. Aisha back.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_54:055",
   "jp": "[v0]：[n]拠点を墜とした部隊…[n]対ヴァンパイアズ作戦の別働隊。[n]…なるほど。[n]出撃の準備をする。",
-  "en": "",
+  "en": "The unit that took down the base... The other team from the operation against the Vampires. ...I see. I will prepare to move out.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_54:056",
   "jp": "ロイ：[n]敵対勢力は、先のグレイロックと[n]同規模か、それ以上の配備が[n]確認されている。[n]対応策として、君達と同等に[n]信用の置ける者を潜伏させてある。[n]彼らに強襲させ、その隙に[n][v0]隊はドクターアイシャの[n]保護を優先して欲しい。",
-  "en": "",
+  "en": "We have confirmed a hostile force equal to the one at Gray Rock, or larger. To counter it, I have people lying in wait whom I trust as much as I trust you. They will launch an assault, and while they do, I want [v0]'s squad to give priority to securing Dr. Aisha.",
   "box": "station",
   "speaker": "ロイ",
   "dup": "station_54:052"

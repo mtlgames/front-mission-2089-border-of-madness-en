@@ -2,56 +2,56 @@
  {
   "id": "station_42:000",
   "jp": "レイン：[n]敵のドラグーンは、[n]やはりランサー元隊長でした。",
-  "en": "",
+  "en": "The enemy's Dragoon really was my former captain, Lancer.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_42:001",
   "jp": "[v0]：[n]そうか。[n]それでレイン、奴を撃てるのか？",
-  "en": "",
+  "en": "I see. Then, Rain, can you shoot him?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:002",
   "jp": "レイン：[n]彼も攻撃してきました。[n]撃つしかありません。",
-  "en": "",
+  "en": "He attacked us as well. I have no choice but to shoot.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_42:003",
   "jp": "[v0]：[n]わかった。[n]しかし、都合が悪くなったら言ってくれ。[n]その時は私が代わって撃とう。",
-  "en": "",
+  "en": "Understood. However, if it becomes too hard for you, tell me. When that happens, I will shoot in your place.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:004",
   "jp": "レイン：[n]お気遣いありがとうございます。[n]しかし、私もプロの傭兵。[n]敵対行動をする者を撃つだけです…。",
-  "en": "",
+  "en": "Thank you for your concern. But I'm a professional mercenary, too. I simply shoot whoever takes hostile action...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_42:005",
   "jp": "[v0]：[n]わかった。[n]信用しよう。",
-  "en": "",
+  "en": "Understood. I will trust you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:006",
   "jp": "レイン：[n]私もプロの傭兵。[n]敵対行動をする者を撃つだけです…。",
-  "en": "",
+  "en": "I'm a professional mercenary, too. I simply shoot whoever takes hostile action...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_42:007",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -59,14 +59,14 @@
  {
   "id": "station_42:008",
   "jp": "オッドアイ：[n]隊長、この仮設前線基地、[n]機能が充実していますね。",
-  "en": "",
+  "en": "Captain, this temporary forward base is really well equipped!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:009",
   "jp": "[v0]：[n]そうだな。",
-  "en": "",
+  "en": "So it is.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_08:025"
@@ -74,105 +74,105 @@
  {
   "id": "station_42:010",
   "jp": "チャンプ：[n]すごいぞ、シャワー室の脇に[n]温泉があったぞ！",
-  "en": "",
+  "en": "This is awesome! There's a hot spring right next to the shower room!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_42:011",
   "jp": "オッドアイ：[n]え？温泉！！[n]入ってみたいです！",
-  "en": "",
+  "en": "Huh? A hot spring!! I wanna go in!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:012",
   "jp": "[v0]：[n]確かこの辺は、初期に火山活動の[n]盛んだった場所だったな。",
-  "en": "",
+  "en": "If I recall correctly, there was a great deal of volcanic activity in this area in the island's early days.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:013",
   "jp": "チャンプ：[n]外は少々ほこりっぽいが、[n]湖もあったな。[n]なんでリゾート地にならなかったんだ？",
-  "en": "",
+  "en": "It's kinda dusty outside, but there was a lake, too. Why didn't they ever turn this place into a resort?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_42:014",
   "jp": "[v0]：[n]初期に国境争いに巻き込まれた土地だ。[n]そんな危険な場所でリゾートビジネスを[n]する企業など無いのだろう。",
-  "en": "",
+  "en": "This land was caught up in the border dispute early on. I doubt that any company would run a resort business in such a dangerous place.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:015",
   "jp": "オッドアイ：[n]温泉温泉～♪",
-  "en": "",
+  "en": "Hot spring, hot spring! La la laaa!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:016",
   "jp": "[v0]：[n]オッドアイは温泉が好きなのか？",
-  "en": "",
+  "en": "Do you like hot springs, Oddeye?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:017",
   "jp": "オッドアイ：[n]大好きですよ！[n]源泉の効能はなんでしょうね？[n]ハワイの温泉に近いかもしれませんね。[n]さっそく行ってみます！",
-  "en": "",
+  "en": "I love them! I wonder what this water's good for? Maybe it's kinda like the hot springs in Hawaii. I'm gonna go check it out right now!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:018",
   "jp": "チャンプ：[n]オッドアイ待った。[n]ここは軍の仮設基地だぞ？[n]囲いも貧弱だし混浴だぞ？",
-  "en": "",
+  "en": "Whoa, hold it, Oddeye. You know this is a temporary military base, right? The fence is flimsy, and it's mixed bathing!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_42:019",
   "jp": "オッドアイ：[n]大丈夫です。[n]この前レインさんと買った[n]水着を持っていきますから！",
-  "en": "",
+  "en": "It'll be fine! I'll take the swimsuit I bought with Rain-san the other day!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:020",
   "jp": "チャンプ：[n]楽しそうだな。[n]オッドアイ…。[n]隊長、水着持ってる…[n]わけねぇか…。",
-  "en": "",
+  "en": "Sounds like fun, Oddeye... Captain, you got a swimsuit on... Nah, 'course you don't...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_42:021",
   "jp": "[v0]：[n]さすがに持ち合わせてはいないな。",
-  "en": "",
+  "en": "I do not carry one with me, no.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:022",
   "jp": "チャンプ：[n]ちぇ…、[n]借りようと思ったのに…。",
-  "en": "",
+  "en": "Tch... And here I was gonna borrow it...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_42:023",
   "jp": "チャンプ：[n]こうなりゃ、男ならマッパで！[n]や、レインに撃たれるかもしれないな…。",
-  "en": "",
+  "en": "Then a real man's gotta go in buck naked! ...Nah, Rain might shoot me...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_42:024",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -180,216 +180,216 @@
  {
   "id": "station_42:025",
   "jp": "グレイ：[n]ふふふ～ん♪[n]ふう、ここのシャワー、前の基地と[n]お湯の成分が違うみたいだな。",
-  "en": "",
+  "en": "Hm hm hmmm... Phew. I think the water in these showers has different stuff in it than at the last base.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:026",
   "jp": "ヘパイスト：[n]侵入者を捕捉…。[n]ターゲット確認…[n]コードネーム：オッドアイ。",
-  "en": "",
+  "en": "Intruder acquired... Target confirmed... Codename: Oddeye.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_42:027",
   "jp": "グレイ：[n]ん？ヘパイスト、[n]何ぶつぶつ言ってるんだい？[n]…まさか…スパイか！？",
-  "en": "",
+  "en": "Hm? Hephaestus, what are you mumbling about? ...Don't tell me... you're a spy!?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:028",
   "jp": "ヘパイスト：[n]しーっ、グレイか。[n]おじょうちゃんに気付かれるじゃろ…[n]こっちへ来い。",
-  "en": "",
+  "en": "Shhh! Gray, is it? You'll have the lass noticing us... Get over here.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_42:029",
   "jp": "グレイ：[n]え？外に風呂があるのか。[n]って、オッドアイが入ってるじゃないか。",
-  "en": "",
+  "en": "Huh? There's a bath outside? Wait, Oddeye's in there!",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:030",
   "jp": "ヘパイスト：[n]むむ、おじょうちゃんめ[n]水着とは邪道な…。[n]これは温泉じゃ。ビタミンB︀系の[n]成分が多く含まれておる。[n]日焼け等にも効果があるな。[n]つまり美肌効果がある。[n]これは女性隊員にはうれしい限りじゃろ。",
-  "en": "",
+  "en": "Hmph, a swimsuit! That's cheating, lass... This here is a hot spring, see. Plenty of B vitamins in the water. Does wonders for sunburn and the like. In other words, it gives you beautiful skin. The ladies of the squad must be over the moon, eh?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_42:031",
   "jp": "グレイ：　[n]ヘパイスト、これじゃまるで覗きを[n]してるみたいじゃないか。",
-  "en": "",
+  "en": "Gray:[n]Hephaestus, this makes it look like we're peeping on her.",
   "box": "station"
  },
  {
   "id": "station_42:032",
   "jp": "ヘパイスト：[n]いや、断じて違う。[n]これはミッションのシミュレーションじゃ。[n]敵に見つからずして、いかに情報を[n]収集できるかのな。[n]む、隊長が来たようじゃな…。[n]グレイ、後は任せたぞ！",
-  "en": "",
+  "en": "Bah, it's nothing of the kind. This is a mission simulation. How much intelligence can you gather without the enemy spotting you, see? Hm, here comes the captain... Gray, I leave the rest to you!",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_42:033",
   "jp": "グレイ：[n]シミュレーションて…[n]ヘパイスト補給担当だろ？[n]って、任せたって…。[n]これじゃ僕だけが覗いている[n]みたいじゃないか…。",
-  "en": "",
+  "en": "A simulation...? Hephaestus, aren't you in charge of supplies? And what do you mean, leave it to me...? Now it looks like I'm the only one peeping...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:034",
   "jp": "[v0]：[n]グレイ、そこで何をしている？",
-  "en": "",
+  "en": "Gray, what are you doing there?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:035",
   "jp": "グレイ：[n]隊長…。[n]実はここでヘパイストが…[n]ってこれじゃ言い訳してるみたいだな…。",
-  "en": "",
+  "en": "Captain... Actually, Hephaestus was here, and... Great, now it sounds like I'm making excuses...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:036",
   "jp": "[v0]：[n]ん？これが温泉か。[n]オッドアイが入っているようだな。",
-  "en": "",
+  "en": "Hm? So this is the hot spring. It seems that Oddeye is bathing.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:037",
   "jp": "グレイ：[n]隊長、オッドアイに気づかれますよ。[n]や、覗いているわけではないけど、[n]なんでしょう、この罪悪感のような[n]感覚は…。",
-  "en": "",
+  "en": "Captain, Oddeye's going to notice us. I mean, it's not like we're peeping, but, how do I put it, I've got this feeling, kind of like guilt...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:038",
   "jp": "オッドアイ：[n]あら？[n]隊長とグレイ？[n]そこで何してるんですか？",
-  "en": "",
+  "en": "Oh? Captain? And Gray? What are you doing over there?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:039",
   "jp": "[v0]：[n]いや、グレイがここに居たので、[n]話をしていたのだ。",
-  "en": "",
+  "en": "Nothing. Gray was here, so I was talking with him.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:040",
   "jp": "グレイ：[n]隊長、それも言い訳みたいに[n]聞こえます…。[n]くそぅ、ヘパイストめ…。[n]随分ややこしいシチュエーションに[n]してくれたな…。[n]隊長まで巻き込んじゃって、[n]すみません…。",
-  "en": "",
+  "en": "Captain, that sounds like an excuse, too... Damn that Hephaestus... He's really landed me in an awkward situation here... I'm sorry for dragging you into this, too, Captain...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:041",
   "jp": "[v0]：[n]グレイ、何を慌てている？[n]この温泉は混浴だ。[n]別に外から見ていても[n]問題無いと思うが？",
-  "en": "",
+  "en": "Gray, why are you so flustered? This hot spring is for mixed bathing. I see no problem with looking at it from the outside. Do you?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:042",
   "jp": "グレイ：[n]え、じゃ女湯を覗いているわけじゃ[n]ないのか…。",
-  "en": "",
+  "en": "Huh? So we're not peeping into the women's bath...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:043",
   "jp": "オッドアイ：[n]二人ともぶつぶつ言ってないで[n]―緒に入りませんか？[n]気持ち良いですよ？",
-  "en": "",
+  "en": "Hey, you two, quit mumbling and come on in! It feels great, you know?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:044",
   "jp": "グレイ：[n]あ、オッドアイ、[n]水着も持ってないし後で入るよ。",
-  "en": "",
+  "en": "Oh, Oddeye, I don't have a swimsuit with me, so I'll go in later.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:045",
   "jp": "オッドアイ：[n]了解です。[n]でもちょっとわたしには[n]お湯の温度が高いです。[n]もう出ますね～。",
-  "en": "",
+  "en": "Roger! But the water's kinda too hot for me. I'm getting out nooow!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:046",
   "jp": "ヘパイスト：[n]混浴と聞いてやって来ましたぞ。",
-  "en": "",
+  "en": "I heard the words \"mixed bathing\", and here I am.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_42:047",
   "jp": "グレイ：[n]ヘパイスト、オッドアイもう出ちゃったよ。",
-  "en": "",
+  "en": "Hephaestus, Oddeye's already gotten out.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:048",
   "jp": "ヘパイスト：[n]何っ！[n]…そいつはつまらんのぅ。[n]しかも、男二人に覗かれて…。[n]わしはどうしたらよいのじゃ？",
-  "en": "",
+  "en": "What!? ...Well, that's no fun at all. And now I've got two men peeping at me, to boot... What's an old man to do?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_42:049",
   "jp": "グレイ：[n]ん、他の兵達が入ってきたようだ。[n]ヘパイスト、他の兵に迷惑をかけるなよ。",
-  "en": "",
+  "en": "Hm, looks like some other soldiers are coming in. Hephaestus, don't go causing them any trouble.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:050",
   "jp": "ヘパイスト：[n]ぬぉっ！[n]屈強な兵どもが集団で！！[n]わしは出る。[n]これ！貴様らどかんかっ！",
-  "en": "",
+  "en": "Gwah! A whole herd of strapping great soldiers!! I'm getting out. Hey! Out of my way, you lot!",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_42:051",
   "jp": "[v0]：[n]ヘパイスト、湯が熱いようだ。[n]ほどほどにな。",
-  "en": "",
+  "en": "Hephaestus, the water seems to be hot. Do not overdo it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:052",
   "jp": "オッドアイ：[n]温度は高めですけど、[n]良いお湯を頂きました。",
-  "en": "",
+  "en": "The water was a bit on the hot side, but that was one lovely bath!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:053",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！[n]あ、着替えてきます！",
-  "en": "",
+  "en": "Oh, we're sortieing, right? I'll get ready! Oh, and I'll go get changed!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_42:054",
   "jp": "グレイ：[n]ヘパイストには参ったな…。[n]今度から気をつけよう。",
-  "en": "",
+  "en": "Hephaestus really got me good... I'll be more careful from now on.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_42:055",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -397,203 +397,203 @@
  {
   "id": "station_42:056",
   "jp": "ヘパイスト：[n]ぬぉっ！[n]貴様らどけといっておろうが！[n]のぼせる、のぼせる…！！[n]へるぷみ～～っ！",
-  "en": "",
+  "en": "Gwah! I told you lot to get out of the way! I'm getting dizzy, I'm boiling...!! Heeelp meee!",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_42:057",
   "jp": "ヘパイスト：[n]屈強な兵士どもが…。[n]おっと、任務じゃな…。",
-  "en": "",
+  "en": "All those strapping great soldiers... Whoops, we've got a mission, eh...?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_42:058",
   "jp": "堅物のサム：[n]君達が対ヴァンパイアズ部隊か、[n]よろしくな。[n]オペレーターのサムだ。",
-  "en": "",
+  "en": "So you are the anti-Vampires unit. A pleasure to meet you. I am Sam, one of the operators.",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_42:059",
   "jp": "賭け事好きのディーン：[n]整備班のディーンだ。[n]よろしく頼む。[n]そういえば君達の司令官と―緒に、[n]ミスターキノシタもこの基地に来てるぜ。[n]それから、君らの基地には無かった[n]パーツもここにはあるはずだ。",
-  "en": "",
+  "en": "I'm Dean, from the maintenance crew. Glad to know you. By the way, Mr. Kinoshita came to this base along with your commander. Oh, and I'll bet we've got some parts here your old base never had.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_42:060",
   "jp": "ファルコン：[n]先の作戦、ご苦労だった。[n]紹介しよう、C.Ⅰ.S.U.のロイ調査官だ。[n]本作戦の中心人物だ。",
-  "en": "",
+  "en": "Well done on the last operation. Let me introduce you. This is Investigator Roy of the C.I.S.U., the central figure in this operation.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_42:061",
   "jp": "ロイ：[n]ダークナイトと名乗った方が[n]通じるかな。",
-  "en": "",
+  "en": "Perhaps you'd know me better by the name of Dark Knight.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:062",
   "jp": "[v0]：[n][v0]だ。[n]C.Ⅰ.S.U.…[n]連合中央情報局だったのか。",
-  "en": "",
+  "en": "I am [v0]. The C.I.S.U.... So you were with the O.C.U. Central Intelligence Service.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:063",
   "jp": "ロイ：[n]そういう事だ。[n]ファルコン司令、彼に作戦説明を頼む。",
-  "en": "",
+  "en": "That's about the size of it. Commander Falcon, please brief him on the operation.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:064",
   "jp": "ファルコン：[n]はい。[n]拠点同時攻撃の作戦成功により、[n]敵戦力を完全に分断できた。[n]調査官の情報によると、ここから[n]北に行ったところに[n]拠点に通じる橋がある。[n]直ちにこの橋に向かい、[n]橋を制圧して欲しい。",
-  "en": "",
+  "en": "Yes, sir. Thanks to the success of the simultaneous attack on the strongholds, we have completely divided the enemy forces. According to the investigator's information, north of here there is a bridge that leads to their stronghold. I want you to head for this bridge at once and capture it.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_42:065",
   "jp": "[v0]：[n]ついに本陣に仕掛けると言う事か。",
-  "en": "",
+  "en": "So we are finally going to strike at their headquarters.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:066",
   "jp": "ロイ：[n]うむ。[n]橋の制圧はその準備と言ったところだ。[n]本作戦には私も同行するが、[n]戦闘指揮は[v0]隊長の[n]指揮下に入らせてもらう。",
-  "en": "",
+  "en": "Yes. You could call capturing the bridge the preparation for that. I'll be coming along on this operation, too, but in combat I'll place myself under Captain [v0]'s command.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:067",
   "jp": "ファルコン：[n]調査官が傭兵の指揮下に？",
-  "en": "",
+  "en": "An investigator, under a mercenary's command?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_42:068",
   "jp": "ロイ：[n]それはそうだろう。[n]実力は彼の方が上だからな。",
-  "en": "",
+  "en": "Naturally. He's the more capable of the two of us.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:069",
   "jp": "ファルコン：[n]…そうですか…調査官が良いのでしたら…[n][v0]隊は橋を制圧し、[n]そのまま―気に進軍して欲しい。",
-  "en": "",
+  "en": "...I see... If you are fine with that, Investigator... I want [v0]'s squad to capture the bridge, then advance in one push.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_42:070",
   "jp": "[v0]：[n]この橋を制圧すれば、ヴァンパイアズは[n]完全に孤立し、逆に我々の補給作業も[n]楽に行えると言う事か。",
-  "en": "",
+  "en": "If we capture this bridge, then the Vampires will be completely isolated, while it will become easier for us to resupply. Is that correct?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:071",
   "jp": "ロイ：[n]その通りだ。",
-  "en": "",
+  "en": "Exactly.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:072",
   "jp": "[v0]：[n]ナンバーズの情報は？",
-  "en": "",
+  "en": "Is there any information on the Numbers?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:073",
   "jp": "ファルコン：[n]先の作戦で敗走した、2機の[n]ナンバーズが潜伏している可能性がある。[n]警戒してくれ。",
-  "en": "",
+  "en": "The two Numbers who fled in defeat in the last operation may be lying in wait there. Be on your guard.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_42:074",
   "jp": "ロイ：[n]前隊の隊長のドラグーン、そして[n]歴戦の傭兵デーモンだ。[n]いくら君達とはいえ、あの2機の[n]連携は計り知れない…。[n]細心の注意が必要だ。",
-  "en": "",
+  "en": "Dragoon, who was captain of Rain's previous unit, and Demon, a mercenary who's seen countless battles. Good as you people are, there's no telling what those two can do together... You'll need to be extremely careful.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:075",
   "jp": "[v0]：[n]任務は了解だ。[n]ロイ調査官、―ついいか？",
-  "en": "",
+  "en": "I understand the mission. Investigator Roy, may I ask you one thing?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:076",
   "jp": "ロイ：[n]ロイで良い。[n]なんだ？",
-  "en": "",
+  "en": "Just Roy is fine. What is it?",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:077",
   "jp": "[v0]：[n]いつからヴァンパイアズと[n]行動を共にしていた？[n]彼らの行動…[n]止めることはできなかったのか？",
-  "en": "",
+  "en": "Since when have you been operating with the Vampires? The things they did... Were you not able to stop them?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:078",
   "jp": "ファルコン：[n][v0]隊長、それは傭兵の[n]知る必要の無い情報だが。",
-  "en": "",
+  "en": "Captain [v0], that is not information a mercenary needs to know.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_42:079",
   "jp": "ロイ：[n]いや、ファルコン、構わない。[n]彼はもう、この事件に[n]深く関わっている人間だ。[n][n]…実は、2年前ぐらいから国境付近で[n]兵士や傭兵の失踪事件は始まっていた。[n]敵国に拉致された疑いもあったのに、[n]軍が調査をまともに行わなくてな。[n]私たちC.Ⅰ.S.U.が調べ始めたというわけだ。[n][n]私は、その兵士達を襲っている組織に[n]売り込みをかけて、潜入することに[n]成功した。[n]それから1年、ヴァンパイアズとして[n]生きていた。",
-  "en": "",
+  "en": "No, Falcon, I don't mind. He's already deeply involved in this affair.[n][n]...The truth is, soldiers and mercenaries started disappearing near the border about two years ago. There was a suspicion that the enemy nation had abducted them, and yet the military wouldn't investigate properly. So we at the C.I.S.U. began looking into it.[n][n]I offered my services to the organization that was attacking those soldiers, and managed to infiltrate it. For a year after that, I lived as one of the Vampires.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:080",
   "jp": "[v0]：[n]傭兵の誘拐にも加担したな。",
-  "en": "",
+  "en": "You also took part in abducting mercenaries.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:081",
   "jp": "ロイ：[n]敵の信用を得るためだ。[n]心苦しかったが仕方ない。",
-  "en": "",
+  "en": "It was to win the enemy's trust. It weighed on me, but there was no other way.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:082",
   "jp": "[v0]：[n]任務だからな。[n]それを責めるつもりは無い。[n]ただオッドアイに声を[n]かけてやってくれないか。",
-  "en": "",
+  "en": "It was your mission. I do not intend to blame you for it. But could you have a word with Oddeye?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_42:083",
   "jp": "ロイ：[n]…フェイスレスの件だな。[n]私も伝えたいことがある。",
-  "en": "",
+  "en": "...This is about Faceless, isn't it? There's something I want to tell her, too.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_42:084",
   "jp": "ファルコン：[n]ここから北に行ったところに[n]拠点に通じる橋がある。[n]直ちにこの橋に向かい、[n]橋を制圧して欲しい。",
-  "en": "",
+  "en": "North of here there is a bridge that leads to their stronghold. I want you to head for this bridge at once and capture it.",
   "box": "station",
   "speaker": "ファルコン"
  }

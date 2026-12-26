@@ -2,84 +2,84 @@
  {
   "id": "tactics_05:000",
   "jp": "レイン：[n]目的地に到着しました。",
-  "en": "",
+  "en": "We have arrived at the destination.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_05:001",
   "jp": "チャンプ：[n]今回も楽勝ムードだな。",
-  "en": "",
+  "en": "Looks like another easy win.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_05:002",
   "jp": "オッドアイ：[n]ここで待ち伏せですよね？",
-  "en": "",
+  "en": "So we ambush them here, right?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_05:003",
   "jp": "チャンプ：[n]そんな必要あるのか？[n]車輌の懐に入っちまえば[n]こっちのもんだぜ。",
-  "en": "",
+  "en": "Do we even need to? Once we get in close on those vehicles, we got 'em right where we want 'em.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_05:004",
   "jp": "[v0]：[n]WAPの任務としては簡単だが。[n]それだけでは無い気がする。",
-  "en": "",
+  "en": "For a WAP mission, it is simple. But I have a feeling there is more to it.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_05:005",
   "jp": "レイン：[n]実戦での勘…ですか?",
-  "en": "",
+  "en": "A hunch... from combat experience?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_05:006",
   "jp": "[v0]：[n]勘ではない。[n]状況判断だ。",
-  "en": "",
+  "en": "It is not a hunch. It is an assessment of the situation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_05:007",
   "jp": "オッドアイ：[n]隊長！[n]ターゲット接近を確認。[n]部隊構成も情報通りです！",
-  "en": "",
+  "en": "Captain! Targets approaching, confirmed! The unit's made up just like the intel said!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_05:008",
   "jp": "[v0]：[n]よし、各機持ち場につけ。",
-  "en": "",
+  "en": "Good. All units, take your positions.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_05:009",
   "jp": "チャンプ：[n]了解！[n]獲物はオレが全部頂くぜ。",
-  "en": "",
+  "en": "Roger! I'm baggin' every last one of 'em myself.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_05:010",
   "jp": "[v0]：[n]ターゲット確認。[n]各機、攻撃開始！",
-  "en": "",
+  "en": "Targets confirmed. All units, open fire!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_05:011",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -93,84 +93,84 @@
  {
   "id": "tactics_05:013",
   "jp": "オッドアイ：[n]ターゲットの隊列が乱れています。",
-  "en": "",
+  "en": "The targets are breaking formation, sir!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_05:014",
   "jp": "チャンプ：[n]―気にかたを付けてやる。",
-  "en": "",
+  "en": "I'm gonna finish this in one go.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_05:015",
   "jp": "レイン：[n]え、これは！？[n]隊長！[n]コンテナの中にWAPが潜んでいます！",
-  "en": "",
+  "en": "Wait, what's this!? Captain! There are WAPs hiding in the containers!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_05:016",
   "jp": "チャンプ：[n]隊長が言ってたのは[n]この事だったのか…。",
-  "en": "",
+  "en": "So this is what the captain was talkin' about...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_05:017",
   "jp": "[v0]：[n]作戦変更だ。[n]各機敵WAPを全力で墜とせ。",
-  "en": "",
+  "en": "Change of plan. All units, bring down the enemy WAPs with everything you have.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_05:018",
   "jp": "チャンプ：[n]あっけないな。",
-  "en": "",
+  "en": "Well, that was over quick.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_05:019",
   "jp": "レイン：[n]輸送車の残骸にWAPを確認しました。[n]やはりWAPが隠れていたようです。",
-  "en": "",
+  "en": "I've found WAPs in the wreckage of the transports. They were hiding some after all.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_05:020",
   "jp": "[v0]：[n]先に輸送車を叩いておいて[n]正解だったようだ。[n]任務完了。[n]これより帰投する。",
-  "en": "",
+  "en": "It seems we were right to hit the transports first. Mission complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_05:021",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_05:022",
   "jp": "レイン：[n]敵部隊、沈黙を確認。",
-  "en": "",
+  "en": "Enemy unit silenced. Confirmed.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_05:023",
   "jp": "チャンプ：[n]情報のおかげでえらい目にあったぜ…。",
-  "en": "",
+  "en": "We sure went through hell thanks to that intel...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_05:024",
   "jp": "[v0]：[n]任務完了。[n]これより帰投する。",
-  "en": "",
+  "en": "Mission complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  }

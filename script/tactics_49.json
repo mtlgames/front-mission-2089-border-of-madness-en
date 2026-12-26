@@ -2,84 +2,84 @@
  {
   "id": "tactics_49:000",
   "jp": "レイン：[n]やはり残党部隊は確認出来ません。",
-  "en": "",
+  "en": "Still no sign of any remnant forces, sir.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:001",
   "jp": "[v0]：[n]そのようだな。",
-  "en": "",
+  "en": "So it seems.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_49:002",
   "jp": "グレイ：[n]あれ？[n]あの装甲車輌、追われてるみたいだ。",
-  "en": "",
+  "en": "Huh? That armored vehicle... it looks like it's being chased.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_49:003",
   "jp": "チャンプ：[n]仲間割れか？",
-  "en": "",
+  "en": "They fightin' among themselves?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_49:004",
   "jp": "レイン：[n]隊長どうします？",
-  "en": "",
+  "en": "What should we do, Captain?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:005",
   "jp": "[v0]：[n]後ろにいるのはWAPだ。[n]軍以外でこのあたりにいるWAPは[n]残党の疑いが濃厚だ。[n]前方の装甲車輌を援護する。",
-  "en": "",
+  "en": "Those are WAPs behind it. Any WAPs around here that do not belong to the military are very likely remnants. We will cover the armored vehicle in front.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_49:006",
   "jp": "レイン：[n]ふふ、隊長、相変わらず冷静な観察です。[n]任務了解！[n]装甲車輌を援護します！",
-  "en": "",
+  "en": "Hehe, as cool an observer as ever, Captain. Mission understood! Covering the armored vehicle!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:007",
   "jp": "オッドアイ：[n]アイシャちゃん、大丈夫ですか？",
-  "en": "",
+  "en": "Are you all right, Aisha-chan?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:008",
   "jp": "アイシャ：[n]う、うん！[n]オッドアイ、まだ追っ手が！",
-  "en": "",
+  "en": "Y-yeah! Oddeye, they're still after us!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_49:009",
   "jp": "オッドアイ：[n]大丈夫です、こういうのは慣れてます！[n]掴まってて下さいね！",
-  "en": "",
+  "en": "It's okay, I'm totally used to this kind of thing! Hold on tight, please!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:010",
   "jp": "アイシャ：[n]うゎっ、目が…回る…。",
-  "en": "",
+  "en": "Whoa, my head's... spinning...",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_49:011",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]オッドアイ機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Oddeye is shot down.",
   "box": "tactics",
   "dup": "tactics_33:009"
  },
@@ -93,112 +93,112 @@
  {
   "id": "tactics_49:013",
   "jp": "アイシャ：[n]…このままでは。",
-  "en": "",
+  "en": "...At this rate, we'll...",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_49:014",
   "jp": "オッドアイ：[n]…くっ、しつこいヤツは嫌いです！",
-  "en": "",
+  "en": "...Ngh, I hate guys who can't take a hint!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:015",
   "jp": "チャンプ：[n]…あの車輌やばそうだな。",
-  "en": "",
+  "en": "...That vehicle's in trouble, looks like.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_49:016",
   "jp": "レイン：[n]直接通話で誘導してみます。[n]…そこの装甲車輌、援護します。",
-  "en": "",
+  "en": "I'll try guiding them over direct comms. ...Armored vehicle, we'll cover you.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:017",
   "jp": "オッドアイ：[n]あ、その声！[n]レインさんですか！？",
-  "en": "",
+  "en": "Ah, that voice! Is that you, Rain-san!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:018",
   "jp": "レイン：[n]オッドアイ！？",
-  "en": "",
+  "en": "Oddeye!?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:019",
   "jp": "アイシャ：[n]え？知り合い？",
-  "en": "",
+  "en": "Huh? You know them?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_49:020",
   "jp": "オッドアイ：[n]うん！[n]わたしの大切な仲間達なのです！[n]みんな来てくれたから、[n]もう大丈夫ですよ。",
-  "en": "",
+  "en": "Yep! These are my super precious friends! They all came for us, so everything's okay now.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:021",
   "jp": "[v0]：[n]オッドアイ、事情は後で聞く。[n]脱出ポイントを目指せ。[n]後は我々で追っ手を迎撃する。",
-  "en": "",
+  "en": "Oddeye, I will hear your story later. Head for the escape point. We will intercept your pursuers.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_49:022",
   "jp": "オッドアイ：[n]わぁ、隊長！[n]了解です！！",
-  "en": "",
+  "en": "Wow, Captain! Yes, sir!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:023",
   "jp": "チャンプ：[n]オッドアイ…[n]なんかテンション高ぇな…。[n]しかし、ほっとしたぜ。",
-  "en": "",
+  "en": "Oddeye... She's kinda wired, ain't she... Sure is a load off my mind, though.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_49:024",
   "jp": "グレイ：[n]だな。",
-  "en": "",
+  "en": "You said it.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_49:025",
   "jp": "[v0]：[n]各機、オッドアイの装甲車輌に[n]指―本触れさせるな。",
-  "en": "",
+  "en": "All units, do not let them lay a finger on Oddeye's armored vehicle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_49:026",
   "jp": "オッドアイ：[n]ゴーール！です。[n]隊長、お願いします！",
-  "en": "",
+  "en": "Gooooal, sir! The rest is all yours, Captain!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:027",
   "jp": "[v0]：[n]了解だ。[n]各機、敵対WAPを殲滅する。",
-  "en": "",
+  "en": "Roger. All units, wipe out the hostile WAPs.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_49:028",
   "jp": "レイン：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_16:015"
@@ -206,147 +206,147 @@
  {
   "id": "tactics_49:029",
   "jp": "レイン：[n]全敵機沈黙しました。",
-  "en": "",
+  "en": "All enemy machines have been silenced.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:030",
   "jp": "グレイ：[n]オッドアイの装甲車輌も無事です。",
-  "en": "",
+  "en": "Oddeye's armored vehicle is safe, too.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_49:031",
   "jp": "[v0]：[n]オッドアイ、よく戻ってきてくれた。[n]歓迎する。",
-  "en": "",
+  "en": "Oddeye, it is good to have you back. We welcome you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_49:032",
   "jp": "オッドアイ：[n]隊長、何かしこまってるんですか？[n]戻るのは当たり前ですよ！",
-  "en": "",
+  "en": "Captain, why so formal? Of course I came back!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:033",
   "jp": "レイン：[n]オッドアイ、そのコは…?",
-  "en": "",
+  "en": "Oddeye, who's that girl with you...?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:034",
   "jp": "オッドアイ：[n]アイシャです。[n]偶然街外れで変な人達に[n]捕まりそうだったので、[n]助けちゃいました。",
-  "en": "",
+  "en": "This is Aisha. I just happened to see some weirdos trying to grab her at the edge of town, so I went and saved her.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:035",
   "jp": "アイシャ：[n]はい、危ないところ、[n]オッドアイに助けてもらいました。",
-  "en": "",
+  "en": "Yes, I was in real danger, and Oddeye saved me.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_49:036",
   "jp": "チャンプ：[n]オッドアイの事だ、[n]捨て猫拾う感覚なんだろうな…。",
-  "en": "",
+  "en": "Knowin' Oddeye, it was like pickin' up a stray cat...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_49:037",
   "jp": "レイン：[n]オッドアイらしいわね。",
-  "en": "",
+  "en": "That's Oddeye for you.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:038",
   "jp": "オッドアイ：[n]最初はそんな感じだったんですけど、[n]話を聞いたらビックリですよ。[n]…アイシャ、ヴァンパイアズの研究施設で[n]研究員をやってたのです。",
-  "en": "",
+  "en": "It kinda started out like that, but then I heard her story, and what a shocker! ...Aisha was a researcher at a Vampires research facility.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:039",
   "jp": "[v0]：[n]…なるほど、事情があるようだな。[n]…詳しい話を聞きたいのだが、[n]基地に立ち寄ってもらえないか？",
-  "en": "",
+  "en": "...I see. There is a story behind this. ...I would like to hear it in detail. Would you be willing to stop by our base?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_49:040",
   "jp": "アイシャ：[n]はい、構いません。",
-  "en": "",
+  "en": "Yes, I don't mind.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_49:041",
   "jp": "レイン：[n]オッドアイ、それを知っていて[n]この辺りに…。[n]まさか、調査官から特命を？",
-  "en": "",
+  "en": "Oddeye, so you knew that, and that's why you were around here... Don't tell me the investigator gave you a secret order?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:042",
   "jp": "オッドアイ：[n]え？無いですよ。[n]そんなスパイ映画みたいな事…。[n]レインさん映画の観すぎです！",
-  "en": "",
+  "en": "Huh? Nope. That's like something out of a spy movie... Rain-san, you watch too many movies!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:043",
   "jp": "レイン：[n]うっ…。[n]このコに言われるとは…。",
-  "en": "",
+  "en": "Ugh... To hear that from her, of all people...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_49:044",
   "jp": "グレイ：[n]じゃ、ホントにただの偶然だったのか…。",
-  "en": "",
+  "en": "So it really was just a coincidence...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_49:045",
   "jp": "[v0]：[n]これで情報が得られる可能性が[n]出たわけだ。[n]帰投し事情を聞こう。",
-  "en": "",
+  "en": "Then we now have a chance of obtaining information. Let us return to base and hear what she has to say.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_49:046",
   "jp": "オッドアイ：[n]汚いところですが、我慢してくださいね。",
-  "en": "",
+  "en": "It's a grubby old place, but please put up with it, okay?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:047",
   "jp": "アイシャ：[n]うん、大丈夫。[n]慣れてます！",
-  "en": "",
+  "en": "Sure, no problem. I'm used to it!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_49:048",
   "jp": "オッドアイ：[n]…ああっ！　︀隊長！！",
-  "en": "",
+  "en": "...Aaah! Captain!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_49:049",
   "jp": "[v0]：[n]すまない…。[n]守りきれなかったか…。",
-  "en": "",
+  "en": "I am sorry... We could not protect them...",
   "box": "tactics",
   "speaker": "[v0]"
  }

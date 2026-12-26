@@ -2,98 +2,98 @@
  {
   "id": "station_52:000",
   "jp": "レイン：[n]隊長、アイシャの発信機を追う準備は[n]出来ています。[n]いつでも声をかけて下さい。",
-  "en": "",
+  "en": "Captain, we're ready to go after Aisha's transmitter. Just say the word, any time.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_52:001",
   "jp": "レイン：[n]出撃了解です！",
-  "en": "",
+  "en": "Sortie understood!",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_52:002",
   "jp": "チャンプ：[n]奴ら…。[n]相当規模がデカイな。[n]ひょっとすると、[n]ヴァンパイアズ以上かもしれん…。",
-  "en": "",
+  "en": "Those guys... They're a pretty damn big outfit. Could be even bigger than the Vampires...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_52:003",
   "jp": "チャンプ：[n]出撃か。[n]準備はいいぜ！",
-  "en": "",
+  "en": "We headin' out? I'm good to go!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_52:004",
   "jp": "オッドアイ：[n]あ、隊長、[n]受信装置の感度を上げてみました。[n]これで範囲が少し広がりますよ！",
-  "en": "",
+  "en": "Oh, Captain, I tried boosting the receiver's sensitivity. That should widen the range a little!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_52:005",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]いつでもいけます！",
-  "en": "",
+  "en": "Oh, we're sortieing? I'm ready whenever you are!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_52:006",
   "jp": "グレイ：[n]隊長、あの敵…[n]正規軍規模ですよね。",
-  "en": "",
+  "en": "Captain, that enemy... They're on the scale of a regular army, aren't they?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_52:007",
   "jp": "[v0]：[n]ハフマンには、両軍いつでも紛争を[n]起こせるほどの戦力を投入している。[n]ありえない話ではない。",
-  "en": "",
+  "en": "Both armies have committed enough strength to Huffman to start a conflict at any time. It is not out of the question.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_52:008",
   "jp": "グレイ：[n]部隊章も、陣営も[n]マーキングしていない機体…。[n]特殊部隊の類かと思ってたんですが、[n]あの練度からすると、[n]そうは思えないんですね。[n]しかし、あの数…。",
-  "en": "",
+  "en": "Machines with no unit insignia and no markings to show which side they're on... I figured they were some kind of special forces, but going by their level of training, I can't see it. And then there's the sheer number of them...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_52:009",
   "jp": "[v0]：[n]新型を支給され、[n]すぐに実戦投入される部隊…。[n]特殊部隊では無いとすると、[n]海兵もしくは海軍かもしれんな。[n]どちらにせよ、公式に[n]発表される事は無いだろう。",
-  "en": "",
+  "en": "A unit that is issued new models and sent straight into combat... If they are not special forces, they may be marines, or perhaps the navy. Either way, there will never be an official announcement.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_52:010",
   "jp": "グレイ：[n]規律、鍛練、命令…。[n]任務に忠実な正規軍だとすると、[n]ある意味傭兵部隊より[n]厄介かもしれないなぁ…。",
-  "en": "",
+  "en": "Discipline, drilling, orders... If they're regular army, loyal to the mission, then in a way they might be more trouble than any mercenary unit...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_52:011",
   "jp": "[v0]：[n]しかし、敵が何であろうと、[n]我々がなすべき事は―つだ。",
-  "en": "",
+  "en": "Still, no matter who the enemy is, there is only one thing for us to do.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_52:012",
   "jp": "グレイ：[n]ですね。アイシャを手がかりに、[n]あの非道な研究機関の再建を[n]止めないと…。",
-  "en": "",
+  "en": "Right. Aisha's our lead, and we've got to stop them from rebuilding that inhuman research institute...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_52:013",
   "jp": "グレイ：[n]規律、鍛練、命令…。[n]任務に忠実な正規軍だとすると、[n]ある意味傭兵部隊より[n]厄介かもしれないなぁ…。",
-  "en": "",
+  "en": "Discipline, drilling, orders... If they're regular army, loyal to the mission, then in a way they might be more trouble than any mercenary unit...",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_52:010"
@@ -101,7 +101,7 @@
  {
   "id": "station_52:014",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -109,84 +109,84 @@
  {
   "id": "station_52:015",
   "jp": "[v0]：[n](あの敵の規模…やはり…。）︀",
-  "en": "",
+  "en": "(An enemy on that scale... Just as I thought...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_52:016",
   "jp": "[v0]：[n](すぐに発信機を追おう。）︀",
-  "en": "",
+  "en": "(We should go after the transmitter at once.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_52:017",
   "jp": "堅物のサム：[n]次から次へと新しい部隊が[n]出てくるね。[n]本当は、U.S.N.軍が正体を[n]隠して襲撃して来てるんじゃ[n]ないだろうな？",
-  "en": "",
+  "en": "It's one new unit after another, isn't it? You don't suppose it's really the U.S.N. military attacking us and hiding its identity?",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_52:018",
   "jp": "賭け事好きのディーン：[n]ロイ調査官、本当は君らと[n]出撃したくてたまらないんだ。[n]現場で働きたくて実行部隊を[n]志願した人だからね。[n]また格納庫に新製品が入ったのも[n]調査官の発注なんだけど…[n]ときどきキルハウスで試し撃ちとか[n]してるらしいよ。",
-  "en": "",
+  "en": "Investigator Roy's actually itching to sortie with you guys. After all, he's the one who volunteered for the action unit because he wanted to work in the field. There's new merchandise in the Hangar again, and that was his order, too... I hear he even does some test firing in the kill house now and then.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_52:019",
   "jp": "物知り顔のジョン：[n][v0]隊長…。[n]気を悪くしたらすまんが、[n]君達の部隊員の過去を調べてるんだ。[n]敵に狙われているフシがあったんでね。[n]他の隊員には内緒にしておいてくれよな。",
-  "en": "",
+  "en": "Captain [v0]... Don't take this the wrong way, but I'm looking into the pasts of your squad members. There were signs that the enemy had been targeting you. Keep it a secret from the others, will you?",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
  {
   "id": "station_52:020",
   "jp": "ロイ：[n]オッドアイの発信機は離脱現場から[n]南下している模様。[n]現在索敵班が監視を続けている。[n][v0]隊は、これを追跡し、[n]ドクターアイシャを保護して欲しい。",
-  "en": "",
+  "en": "Oddeye's transmitter appears to be heading south from the point of withdrawal. A search team is keeping watch on it as we speak. I want [v0]'s squad to track it and bring Dr. Aisha to safety.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_52:021",
   "jp": "[v0]：[n]任務は了解だ。[n]その後、組織についての手がかりは？",
-  "en": "",
+  "en": "Mission understood. Have there been any leads on the organization since then?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_52:022",
   "jp": "ロイ：[n]この件は思った以上にガードが固い。[n]他の部署も情報を意図的に[n]遮断しているようにみえる。",
-  "en": "",
+  "en": "This matter is guarded more tightly than I expected. It looks to me as if other departments are deliberately blocking information, too.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_52:023",
   "jp": "[v0]：[n]相変わらずか…。",
-  "en": "",
+  "en": "The same as ever, then...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_52:024",
   "jp": "ロイ：[n]引き続き追跡任務を行ってくれ。[n]前回の戦闘で分かっていると思うが、[n]敵は神出鬼没だ。[n]十分に気をつけて任務にあたって欲しい。",
-  "en": "",
+  "en": "Continue with the pursuit. As you will know from the last battle, the enemy can appear anywhere, at any time. I want you to take every care on this mission.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_52:025",
   "jp": "[v0]：[n]了解。[n]出撃準備をする。",
-  "en": "",
+  "en": "Understood. We will prepare to sortie.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_52:026",
   "jp": "ロイ：[n]オッドアイの発信機は離脱現場から[n]南下している模様。[n]現在索敵班が監視を続けている。[n][v0]隊は、これを追跡し、[n]ドクターアイシャを保護して欲しい。",
-  "en": "",
+  "en": "Oddeye's transmitter appears to be heading south from the point of withdrawal. A search team is keeping watch on it as we speak. I want [v0]'s squad to track it and bring Dr. Aisha to safety.",
   "box": "station",
   "speaker": "ロイ",
   "dup": "station_52:020"

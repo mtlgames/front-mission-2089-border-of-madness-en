@@ -2,181 +2,181 @@
  {
   "id": "station_58:000",
   "jp": "レイン：[n]隊長…。[n]レイチェルさんが…。",
-  "en": "",
+  "en": "Captain... It's Rachel-san... She...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:001",
   "jp": "[v0]：[n]レイチェルがどうかしたのか？",
-  "en": "",
+  "en": "Has something happened to Rachel?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:002",
   "jp": "レイン：[n]これです…。",
-  "en": "",
+  "en": "Look at this...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:003",
   "jp": "レイチェル･パーキンス自殺！？[n][n]数週間前、著名ジャーナリストの[n]レイチェル･パーキンスは[n]取材旅行からの帰国直後、[n]薬物所持の疑いで逮捕された。[n]日後、証拠不十分で釈放されたが、[n]反戦と医療問題に取り組んでいた彼女は、[n]その騒動がきっかけとなり、[n]マスメディアから遠ざかっていったと[n]言われている。[n]今回彼女を自殺に追い込んだ理由は…。",
-  "en": "",
+  "en": "Rachel Perkins Kills Herself!?[n][n]A few weeks ago, noted journalist Rachel Perkins was arrested on suspicion of drug possession just after coming home from a reporting trip. She was released days later for lack of evidence, but the uproar is said to have driven Perkins, who had been working on antiwar and medical issues, away from the mass media. What drove her to take her own life now is...",
   "box": "station"
  },
  {
   "id": "station_58:004",
   "jp": "チャンプ：[n]あのレイチェルだぜ？[n]俺達の知ってるレイチェルなら、[n]薬なんてやらねぇだろ…。",
-  "en": "",
+  "en": "This is Rachel we're talkin' about, right? The Rachel we know wouldn't touch drugs...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_58:005",
   "jp": "グレイ：[n]まして自殺なんて…。",
-  "en": "",
+  "en": "Let alone kill herself...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_58:006",
   "jp": "[v0]：[n]また犠牲者が増えたと言うのか…。",
-  "en": "",
+  "en": "So there has been yet another victim...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:007",
   "jp": "グレイ：[n]…また？[n]…何かあったんですか？",
-  "en": "",
+  "en": "...Another? ...Did something happen?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_58:008",
   "jp": "[v0]：[n]すまない、前回のミッション前に[n]知らされたのだが、[n]支障をきたすと判断し、[n]報告が今となってしまった…。[n]…先日、ファルコンの遺体が発見された。",
-  "en": "",
+  "en": "I am sorry. I was informed before our last mission, but I judged that it would interfere, so I am only telling you now... ...The other day, Falcon's body was found.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:009",
   "jp": "レイン：[n]…え？",
-  "en": "",
+  "en": "...What?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:010",
   "jp": "チャンプ：[n]嘘だろ…？[n]なんでファルコンが…。",
-  "en": "",
+  "en": "You're kiddin', right...? Why would Falcon...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_58:011",
   "jp": "[v0]：[n]レイチェルと同じく数日間行方不明となり、[n]自殺をしたとされている…。[n]遺体からは、薬物反応もあったらしい。[n]…。[n]…レイチェルと言いファルコンと言い、[n]二人ともそのような事をする人間では[n]無いのは、誰より我々が理解している。[n]しかし、二人には共通点がある…。",
-  "en": "",
+  "en": "Like Rachel, he went missing for several days, and he is said to have killed himself... I hear drugs were found in his body as well. ... ...Rachel and Falcon both. We know better than anyone that neither of them would do such a thing. However, the two of them had something in common...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:012",
   "jp": "レイン：[n]共通点…。[n]はっ！まさか…。",
-  "en": "",
+  "en": "Something in common... Oh! You don't mean...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:013",
   "jp": "グレイ：[n]ヴァンパイアズの件に関わっていた…。",
-  "en": "",
+  "en": "They were both involved in the Vampires affair...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_58:014",
   "jp": "[v0]：[n]ああ。[n]二人の遺体発見地点も近い。[n]恐らく何者かに本国で捕らわれ、[n]自殺を装って殺害されたと見て間違いない。[n]あの時レイチェルはヴァンパイアズに[n]関する情報を入手した。[n]もしかしたら本来の取材目的すら、[n]背後の組織には邪魔だったのかも[n]しれない。[n]ファルコンは間接的ではあるが、[n]内務調査に手を貸していた―般軍人だ。",
-  "en": "",
+  "en": "Yes. The places where the two bodies were found are also close together. I have no doubt that someone captured them back in the home country, killed them, and made it look like suicide. Rachel obtained information about the Vampires back then. Perhaps even the story she was originally covering was in the way of the organization behind this. Falcon was an ordinary soldier who lent a hand to the internal investigation, if only indirectly.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:015",
   "jp": "レイン：[n]これもリッチの言っていた、[n]「消される」って事でしょうか…。",
-  "en": "",
+  "en": "Is this also what Lich meant when he talked about being \"erased\"...?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:016",
   "jp": "グレイ：[n]…これだけわかりやすい手□からすると、[n]調査官や、我々に対する警告でしょうか。[n]だとしたら…。",
-  "en": "",
+  "en": "...With a method this obvious, maybe it's a warning to the Investigator and to us. If that's the case...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_58:017",
   "jp": "[v0]：[n]これが奴らのやり方だ。[n]決して許されることでは無い。[n]しかし傭兵である以上、我々には[n]手がだせん…。",
-  "en": "",
+  "en": "This is how they do things. It can never be forgiven. However, as long as we are mercenaries, we cannot touch them...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:018",
   "jp": "チャンプ：[n]…くそっ、黒幕だかなんだか知らねぇが、[n]陰でこそこそ汚ねぇ事しやがって…。",
-  "en": "",
+  "en": "...Damn it. I dunno if they're masterminds or what, but sneakin' around in the shadows, pullin' dirty crap like this...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_58:019",
   "jp": "[v0]：[n]そろそろB︀組織の件も目処が立ちそうだ。[n]我々も身の振りを考えた方が[n]良いかも知れないな。",
-  "en": "",
+  "en": "The B Organization matter should be settled before long. Perhaps we, too, should think about what we do with ourselves afterward.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:020",
   "jp": "グレイ：[n]ファルコン司令…。[n]レイチェル…。",
-  "en": "",
+  "en": "Commander Falcon... Rachel...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_58:021",
   "jp": "グレイ：[n]…了解。[n]…今はB︀組織と決着をつけましょう。[n]出撃準備します！",
-  "en": "",
+  "en": "...Understood. ...For now, let's settle things with B Organization. I'll get ready to sortie!",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_58:022",
   "jp": "[v0]：[n]みんなに伝えなくてはならない…。",
-  "en": "",
+  "en": "There is something I must tell all of you...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:023",
   "jp": "グレイ：[n]…何かあったんですか？",
-  "en": "",
+  "en": "...Did something happen?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_58:024",
   "jp": "[v0]：[n]先日、ファルコンの遺体が発見された。",
-  "en": "",
+  "en": "The other day, Falcon's body was found.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:025",
   "jp": "レイン：[n]…え？",
-  "en": "",
+  "en": "...What?",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_58:009"
@@ -184,7 +184,7 @@
  {
   "id": "station_58:026",
   "jp": "チャンプ：[n]嘘だろ…？[n]なんでファルコンが…。",
-  "en": "",
+  "en": "You're kiddin', right...? Why would Falcon...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_58:010"
@@ -192,35 +192,35 @@
  {
   "id": "station_58:027",
   "jp": "[v0]：[n]ファルコンは軍を辞め、[n]数日間行方不明となり、[n]自殺をしたとされている…。[n]遺体からは、薬物反応もあったらしい。[n]…。[n]他にも、傭兵基地に居た何人かの[n]スタッフが消息を絶ったようだ…。[n]…彼らがそのような事をする人間では[n]無いのは、誰より我々が理解している。",
-  "en": "",
+  "en": "Falcon left the military, went missing for several days, and is said to have killed himself... I hear drugs were found in his body as well. ... It seems several others on the staff of the mercenary base have also disappeared... ...We know better than anyone that they are not people who would do such a thing.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:028",
   "jp": "レイン：[n]傭兵基地のスタッフまで…。[n]まさか…。",
-  "en": "",
+  "en": "Even the staff of the mercenary base... You don't mean...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:029",
   "jp": "グレイ：[n]ヴァンパイアズの件を知っていた軍人達…。",
-  "en": "",
+  "en": "Military people who knew about the Vampires affair...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_58:030",
   "jp": "[v0]：[n]ああ。[n]恐らく何者かに本国で捕らわれ、[n]自殺を装って殺害されたと見て間違いない。[n]ファルコンは間接的ではあるが、[n]内務調査に手を貸していた―般軍人だ。",
-  "en": "",
+  "en": "Yes. I have no doubt that someone captured them back in the home country, killed them, and made it look like suicide. Falcon was an ordinary soldier who lent a hand to the internal investigation, if only indirectly.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:031",
   "jp": "レイン：[n]これもリッチの言っていた、[n]「消される」って事でしょうか…。",
-  "en": "",
+  "en": "Is this also what Lich meant when he talked about being \"erased\"...?",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_58:015"
@@ -228,7 +228,7 @@
  {
   "id": "station_58:032",
   "jp": "グレイ：[n]…これだけわかりやすい手□からすると、[n]調査官や、我々に対する警告でしょうか。[n]だとしたら…。",
-  "en": "",
+  "en": "...With a method this obvious, maybe it's a warning to the Investigator and to us. If that's the case...",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_58:016"
@@ -236,7 +236,7 @@
  {
   "id": "station_58:033",
   "jp": "[v0]：[n]これが奴らのやり方だ。[n]決して許されることでは無い。[n]しかし傭兵である以上、我々には[n]手がだせん…。",
-  "en": "",
+  "en": "This is how they do things. It can never be forgiven. However, as long as we are mercenaries, we cannot touch them...",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_58:017"
@@ -244,7 +244,7 @@
  {
   "id": "station_58:034",
   "jp": "チャンプ：[n]…くそっ、黒幕だかなんだか知らねぇが、[n]陰でこそこそ汚ねぇ事しやがって…。",
-  "en": "",
+  "en": "...Damn it. I dunno if they're masterminds or what, but sneakin' around in the shadows, pullin' dirty crap like this...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_58:018"
@@ -252,7 +252,7 @@
  {
   "id": "station_58:035",
   "jp": "[v0]：[n]そろそろB︀組織の件も目処が立ちそうだ。[n]我々も身の振りを考えた方が[n]良いかも知れないな。",
-  "en": "",
+  "en": "The B Organization matter should be settled before long. Perhaps we, too, should think about what we do with ourselves afterward.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_58:019"
@@ -260,14 +260,14 @@
  {
   "id": "station_58:036",
   "jp": "グレイ：[n]ファルコン司令…。",
-  "en": "",
+  "en": "Commander Falcon...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_58:037",
   "jp": "グレイ：[n]…了解。[n]…今はB︀組織と決着をつけましょう。[n]出撃準備します！",
-  "en": "",
+  "en": "...Understood. ...For now, let's settle things with B Organization. I'll get ready to sortie!",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_58:021"
@@ -275,406 +275,406 @@
  {
   "id": "station_58:038",
   "jp": "レイン：[n]傭兵である以上…。[n]―体どうしたら…。",
-  "en": "",
+  "en": "As long as we're mercenaries... What on earth can we do...?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:039",
   "jp": "レイン：[n]ついにB︀組織の開発拠点が[n]見つかったんですね。[n]すぐに出撃の準備をします。",
-  "en": "",
+  "en": "So B Organization's development base has finally been found. I'll prepare to sortie right away.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:040",
   "jp": "チャンプ：[n]B︀組織壊滅の後か…。[n]俺達に出来る事って…。",
-  "en": "",
+  "en": "After B Organization's been smashed, huh... What's left for guys like us to do...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_58:041",
   "jp": "チャンプ：[n]考えてたって始まらん。[n]今出来る事をするまでだぜ！[n]よしっ、ファイナルラウンドだ！",
-  "en": "",
+  "en": "Sittin' around thinkin' won't get us anywhere. We just gotta do what we can do right now! Alright, it's the final round!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_58:042",
   "jp": "オッドアイ：[n]隊長…。",
-  "en": "",
+  "en": "Captain...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:043",
   "jp": "[v0]：[n]どうかしたのかオッドアイ？",
-  "en": "",
+  "en": "Is something wrong, Oddeye?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:044",
   "jp": "オッドアイ：[n]アイシャの事です。[n]やはり以前デビットの話をしてから、[n]思い詰めちゃったみたいです…。[n]あれから何度か話しかけたんですが、[n]いつもの元気が無いんです…。",
-  "en": "",
+  "en": "It's about Aisha. I think she's been really beating herself up ever since we had that talk about David... I've tried chatting with her a bunch of times since then, but she just doesn't have her usual spark...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:045",
   "jp": "[v0]：[n]…自分の研究が間接的にもオッドアイや、[n]大勢の人間を苦しめてしまったと知れば、[n]あのアイシャの事だ、責任を[n]感じてしまったのだろう。",
-  "en": "",
+  "en": "...She learned that her own research, even if indirectly, brought suffering to you, Oddeye, and to a great many others. Knowing Aisha, she must feel responsible.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:046",
   "jp": "オッドアイ：[n]アイシャが悪いわけじゃ無いのに…。",
-  "en": "",
+  "en": "But it's not Aisha's fault...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:047",
   "jp": "[v0]：[n]事情はどうあれ、アイシャには[n]割り切った理解の仕方ができないのだろう。",
-  "en": "",
+  "en": "Whatever the circumstances, I suppose Aisha cannot simply reason it away.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:048",
   "jp": "オッドアイ：[n]そうなんですよねぇ…。[n]アイシャ、まだ子供だし、[n]―般人なんですよ…。[n]わたし…どうしたら良いのか…。",
-  "en": "",
+  "en": "That's just it... Aisha's still a kid, and she's a civilian... I... I don't know what I should do...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:049",
   "jp": "[v0]：[n]オッドアイの思うままに、いつも通りに[n]彼女に接するべきかもしれない。[n]…いや、すまない。[n]…これではアドバイスになっていないな。",
-  "en": "",
+  "en": "Perhaps you should follow your heart, Oddeye, and treat her the same as always. ...No, I am sorry. ...That is hardly advice.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:050",
   "jp": "オッドアイ：[n]いえ、ありがとうございます。[n]良いアドバイスだと思います！",
-  "en": "",
+  "en": "No, thank you, sir. I think it's great advice!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:051",
   "jp": "[v0]：[n]君達を見ていると時折うらやましく思う…。[n]…コミュニケーションの術は、[n]私より君達の方が数倍も上だ。[n]むしろ私は君達に沢山教えられている身だ。",
-  "en": "",
+  "en": "Watching all of you, I sometimes feel envious... ...When it comes to the art of communication, you are many times better than I am. If anything, I am the one who is learning a great deal from you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:052",
   "jp": "オッドアイ：[n]そんな…。[n]隊長に話を聞いてもらうと、[n]なんていうか純粋な言葉が聞けて、[n]いつも助かってますよ！",
-  "en": "",
+  "en": "Aw, no way... Whenever you hear me out, Captain, what you say is so, like, pure. It always totally helps!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:053",
   "jp": "[v0]：[n]そうか…。",
-  "en": "",
+  "en": "I see...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:054",
   "jp": "オッドアイ：[n]そうですとも！[n]腹の探り合いは、敵だけで十分です。[n]仲間ってそういうものですよね！[n]あ、そうか…[n]きっとアイシャもそうなんですね。[n]やっぱり、隊長の言ってる事が[n]正しいですよ！",
-  "en": "",
+  "en": "It sure does! Trying to guess what the other person's really thinking? We get enough of that from the enemy. That's what being friends is all about, right!? Oh, I get it... I bet it's the same for Aisha. See, Captain, you were right after all!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:055",
   "jp": "[v0]：[n]そう言ってくれると、私も助かる。[n]コミュニケーション…。[n]オッドアイ、今度また色々話をしてくれ。",
-  "en": "",
+  "en": "It helps me to hear you say that, too. Communication... Oddeye, please talk with me again sometime, about all sorts of things.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:056",
   "jp": "オッドアイ：[n]はい！もちろんです！",
-  "en": "",
+  "en": "Yes, sir! You bet I will!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:057",
   "jp": "オッドアイ：[n]隊長、アドバイスありがとうございます！",
-  "en": "",
+  "en": "Captain, thanks so much for the advice!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:058",
   "jp": "オッドアイ：[n]出撃ですね！[n]え？アイシャも出るんですか…！？[n]わかりました。[n]アイシャはわたしが守ります。[n]さぁ、決着をつけに行きますよ！",
-  "en": "",
+  "en": "We're heading out, right!? Huh? Aisha's coming, too...!? Got it. I'll protect Aisha. Okay, let's go finish this thing!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_58:059",
   "jp": "エレン：[n]みんな、久しぶり。[n]傭兵の籍が無くなってたから、[n]捜すの大変だったわよ。",
-  "en": "",
+  "en": "Long time no see, everyone. You weren't on the mercenary rolls anymore, so I had quite a time tracking you down.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_58:060",
   "jp": "レイン：[n]エレンさん！[n]どうしたんですか、こんなところに？",
-  "en": "",
+  "en": "Ellen-san! What brings you to a place like this?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:061",
   "jp": "エレン：[n]ええ、実はね、[n]良い物を持ってきたのよ。",
-  "en": "",
+  "en": "Well, the thing is, I've brought you something good.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_58:062",
   "jp": "レイン：[n]これって…[n]どこから入手したんですか？[n]何か改造されているようですけど。",
-  "en": "",
+  "en": "Is this... Where did you get it? It looks like it's been modified somehow.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:063",
   "jp": "エレン：[n]第1軍の戦術研究所が作った試作品よ。[n]知り合いがいてね、[n]良かったら使ってくれって[n]支給品に紛れさせてくれたんだけど、[n]今戦っているあなた方が持っていたほうが[n]良いかなと思って。",
-  "en": "",
+  "en": "It's a prototype made by the 1st Army's tactical research lab. I've got a friend there who slipped it in with our supplies and said to use it if I liked. But you're the ones fighting right now, so I figured you'd better have it.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_58:064",
   "jp": "レイン：[n]あ、ありがとうございます！[n]あれ？[n]エレンさん、その荷物…[n]もしかして島を出るんですか？",
-  "en": "",
+  "en": "Th-Thank you so much! Hm? Ellen-san, those bags... Are you leaving the island?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:065",
   "jp": "エレン：[n]いいえ、休暇をもらったから、[n]実家に帰ろうとしているだけ。[n]この島のラークバレーという街にあるわ。",
-  "en": "",
+  "en": "No, I got some leave, so I'm just heading home to see my folks. They're here on the island, in a town called Lark Valley.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_58:066",
   "jp": "レイン：[n]そうでしたか。[n]もう会えなくなるのかと思いました。",
-  "en": "",
+  "en": "Oh, I see. I thought I might never see you again.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:067",
   "jp": "エレン：[n]ああ、でも…もしかしたら、[n]本当に島を出るかもしれないわね。[n]…たぶん…いいえ、[n]きっとこの島はまた戦争になるから。[n]正規軍はもう準備を始めているわ。",
-  "en": "",
+  "en": "Ah, but... I might really end up leaving the island, you know. ...Because maybe... no, for certain, there'll be another war here. The regular army's already started getting ready.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_58:068",
   "jp": "レイン：[n]そんな…戦争なんて…[n]本当ですか？",
-  "en": "",
+  "en": "No... A war...? Is that true?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:069",
   "jp": "エレン：[n]…実家に帰るのは、両親や友達に、[n]早く島を出るように伝えるためなの。[n]親に―緒に行こうって言われたら…[n]私も行くかもしれないわ。",
-  "en": "",
+  "en": "...The reason I'm going home is to tell my parents and my friends to get off the island soon. If my folks ask me to come along with them... I just might go, too.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_58:070",
   "jp": "レイン：[n]……",
-  "en": "",
+  "en": "......",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:071",
   "jp": "エレン：[n]あなた達がC.Ⅰ.S.U.を手伝ってるのは[n]知っているけど…[n]危険を感じたら、すぐに島から[n]逃げなさい。[n]良いわね？",
-  "en": "",
+  "en": "I know you're all helping out C.I.S.U., but... if you sense danger, get off this island right away. All right?",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_58:072",
   "jp": "レイン：[n]はい…。[n]ご忠告ありがとうございます。",
-  "en": "",
+  "en": "All right... Thank you for the warning.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_58:073",
   "jp": "エレン：[n]危険を感じたら、すぐに島から[n]逃げなさい。[n]良いわね？",
-  "en": "",
+  "en": "If you sense danger, get off this island right away. All right?",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_58:074",
   "jp": "堅物のサム：[n]U.S.N.領に行って来たって本当かよ…[n]ロイも危ない命令出すよなあ。",
-  "en": "",
+  "en": "Did you people really go into U.S.N. territory...? Roy does give some dangerous orders, I must say.",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_58:075",
   "jp": "賭け事好きのディーン：[n]お前らのヴァンツァーの整備、[n]普段より念入りにしろって、[n]調査官に言われたんだけど、[n]なんかヤバイ敵と戦うのか？",
-  "en": "",
+  "en": "The Investigator told me to go over your wanzers even more carefully than usual. What, you up against some real long odds this time?",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_58:076",
   "jp": "物知り顔のジョン：[n]…まさか…この情報が真実だとすると…[n]イカン、すぐにロイに伝えなければ……。",
-  "en": "",
+  "en": "...It can't be... If this information's true... This is bad. I've got to tell Roy right away......",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
  {
   "id": "station_58:077",
   "jp": "ロイ：[n][v0]隊長。[n]君達の集めてくれた情報の解析が完了した。[n]おかげで、ようやくB︀組織の[n]兵器開発拠点の目星がついた。",
-  "en": "",
+  "en": "Captain [v0]. We've finished analyzing the information you all gathered. Thanks to you, we finally have a good idea of where B Organization's weapons development base is.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_58:078",
   "jp": "[v0]：[n]そうか。[n]それでは仕上げにかかるとしよう。",
-  "en": "",
+  "en": "I see. Then let us set about finishing this.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:079",
   "jp": "アイシャ：[n]作戦中失礼します。[n][v0]隊の入手した映像を[n]確認しました。",
-  "en": "",
+  "en": "Excuse me for interrupting your operation. I've checked the footage that [v0]'s squad obtained.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_58:080",
   "jp": "ロイ：[n]ドクターアイシャ、隊長に説明を。",
-  "en": "",
+  "en": "Dr. Aisha, please explain it to the captain.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_58:081",
   "jp": "アイシャ：[n]コアシステムが量産段階に[n]入っているようですね…。",
-  "en": "",
+  "en": "It appears the Core System has entered the mass production stage...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_58:082",
   "jp": "[v0]：[n]コアシステム…？[n]あの施設では何の研究をしているのだ？",
-  "en": "",
+  "en": "Core System...? What are they researching at that facility?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:083",
   "jp": "アイシャ：[n]映像の物体は、人工的な脳と脊髄の[n]システムです。[n]組織ではそれをコアシステム、[n]すなわちパイロットの代わりとして、[n]運用する実験を行っています。",
-  "en": "",
+  "en": "The objects in the footage are a system made up of an artificial brain and spinal cord. The organization calls it the Core System, and it's running experiments to use it in place of a pilot.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_58:084",
   "jp": "[v0]：[n]…人工的なパイロットという事か。",
-  "en": "",
+  "en": "...An artificial pilot, in other words.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:085",
   "jp": "アイシャ：[n]…次世代WAP用の生体パーツです。[n]私達は制御システムの研究を[n]していましたので、詳細を知る術も[n]ありませんでしたが…。[n]あれが生産されているという事は、[n]PSプランで試作したX︀ｰ00タイプに[n]転用する計画が進行中と見て[n]間違い無いでしょう。",
-  "en": "",
+  "en": "...It's a biological part for next-generation WAPs. We were researching the control system, so we had no way of knowing the details... But if those are in production, there can be no doubt that a plan is underway to use them in the X-00 type that was prototyped under the PS Plan.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_58:086",
   "jp": "[v0]：[n]なんだと？[n]まだ、あの試作機が残っていたのか…。",
-  "en": "",
+  "en": "What? There were still some of those prototypes left...?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:087",
   "jp": "ロイ：[n]そうらしい…。[n]現時点ではドクターアイシャの[n]プロジェクトチームを欠き、[n]B︀組織ではX︀ｰ00の自力開発は[n]不可能だ。[n]恐らくPSプランの施設ごと[n]身売りした残党が居たのだろう。[n]しかし、あれから時間も経過している。[n]私達が戦った機体より[n]性能が上がっていると見て間違い無い。",
-  "en": "",
+  "en": "So it seems... As things stand, without Dr. Aisha's project team, B Organization can't develop the X-00 on its own. Most likely some of the remnants sold themselves off, PS Plan facilities and all. But time has passed since then. We can be certain that these perform better than the machine we fought.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_58:088",
   "jp": "[v0]：[n]X︀ｰ00改という事か。[n]あの機体は量産させるわけには[n]いかない…。",
-  "en": "",
+  "en": "An improved X-00, then. We cannot let that machine go into mass production...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:089",
   "jp": "アイシャ：[n]そうです。[n]あの機体を全て破壊しなくては…。[n][v0]隊長、私も[v0]隊に[n]同行させて下さい。",
-  "en": "",
+  "en": "That's right. We have to destroy every last one of them... Captain [v0], please let me come along with [v0]'s squad.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_58:090",
   "jp": "[v0]：[n]それは危険だ。[n]我々だけで任務を遂行してみせる。",
-  "en": "",
+  "en": "That is dangerous. We will carry out the mission by ourselves.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:091",
   "jp": "アイシャ：[n]…危険は承知しています。[n]しかし、あの機体が単独で[n]機動できるとは思えません。[n]何らかの弱点が存在するはずです。[n]私が現地に行って指示できるかも[n]しれません…。[n]それに…私の研究でこれ以上[n]誰かを傷つけたくありません…。",
-  "en": "",
+  "en": "...I'm aware of the danger. But I don't believe those machines can start up on their own. They must have some kind of weak point. If I'm there on site, I may be able to direct you... Besides... I don't want my research to hurt anyone else...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_58:092",
   "jp": "[v0]：[n]アイシャを護衛しつつ、[n]弱点を解析してもらうという事か…。[n]気持ちは察するが…。",
-  "en": "",
+  "en": "So we would escort Aisha while she analyzes them for a weak point... I understand how you feel, but...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:093",
   "jp": "ロイ：[n]X︀ｰ00改の性能･機体数ともに未知数だ。[n]しかし弱点となるものがあれば、[n]事を優位に進められるはずだ。[n]…私からも頼む。[n][v0]隊長。[n]現地で彼女のアドバイスに従ってくれ。[n]このまま事件が続けば、彼女はおろか、[n]研究員達全ての家族を巻き込む事になる。[n]彼女達はそんなことのために[n]研究してきたわけではないのだ。",
-  "en": "",
+  "en": "We don't know what the improved X-00s can do, or how many there are. But if they have a weak point, it should give us the upper hand. ...I'm asking you, too, Captain [v0]. Follow her advice when you're out there. If this affair drags on, it will pull in not only her but the families of every one of the researchers. That's not what they did their research for.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_58:094",
   "jp": "[v0]：[n]全てを巻き込む悲劇か…。[n]了解だ。[n]アイシャは大型起動兵器搭乗の準備を。[n]ロイ、ベテランパイロットを―人借りるぞ。[n]出撃準備をする。",
-  "en": "",
+  "en": "A tragedy that drags everyone in... Understood. Aisha, prepare to board the heavy mobile weapon. Roy, I am borrowing one of your veteran pilots. We will prepare to sortie.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_58:095",
   "jp": "ロイ：[n]X︀ｰ00改の性能･機体数ともに未知数だ。[n]しかし弱点となるものがあるかもしれない。[n]現地で彼女のアドバイスに従ってくれ。",
-  "en": "",
+  "en": "We don't know what the improved X-00s can do, or how many there are. But they may well have a weak point. Follow her advice when you're out there.",
   "box": "station",
   "speaker": "ロイ"
  }

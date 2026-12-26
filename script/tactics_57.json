@@ -2,105 +2,105 @@
  {
   "id": "tactics_57:000",
   "jp": "レイン：[n]ラーカスプラント地帯に到着。[n]どうやらあの施設がターゲットの[n]ようです。",
-  "en": "",
+  "en": "We've arrived at the Larcus plant zone. That facility appears to be our target.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:001",
   "jp": "チャンプ：[n]思ったより規模が小さいな。",
-  "en": "",
+  "en": "It's smaller than I figured.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_57:002",
   "jp": "[v0]：[n]周囲を警戒しつつ施設内を偵察する。",
-  "en": "",
+  "en": "We will scout the facility while keeping watch on our surroundings.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:003",
   "jp": "グレイ：[n]なんかまた消毒薬の匂いが[n]しそうな場所だな。",
-  "en": "",
+  "en": "This looks like another place that's going to reek of disinfectant.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_57:004",
   "jp": "オッドアイ：[n]そんなに消毒薬が嫌ですか？[n]もしかしてグレイってバイ菌？",
-  "en": "",
+  "en": "You hate disinfectant that much? Gray, are you maybe a germ? Like, a teeny pinhead one?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:005",
   "jp": "レイン：[n]脳筋の次はバイ菌なのね…。",
-  "en": "",
+  "en": "First we had a meathead, and now a pinhead...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:006",
   "jp": "グレイ：[n]ひどいよオッドアイ…。[n]あの匂いって病院とか思い出すだろ…？[n]あんまり良い思い出無いんだよな…。",
-  "en": "",
+  "en": "That's cruel, Oddeye... That smell makes you think of hospitals and stuff, right...? I don't have many good memories of those...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_57:007",
   "jp": "オッドアイ：[n]わたしは、あの匂いそれほど[n]嫌いじゃないけど…。",
-  "en": "",
+  "en": "I don't really mind that smell all that much, though...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:008",
   "jp": "レイン：[n]心配いらないわ、グレイ。[n]ヴァンツァーから降りなければね。",
-  "en": "",
+  "en": "There's nothing to worry about, Gray. As long as you don't get out of your wanzer, that is.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:009",
   "jp": "チャンプ：[n]はっはっはっ！[n]キン同士仲良くしようぜグレイ？[n]おっ、見ろよ。[n]ここの守備隊か？[n]WAP部隊だ。",
-  "en": "",
+  "en": "Hahaha! Us -heads gotta stick together, eh, Gray? Whoa, look at that. Those the guards here? It's a WAP unit.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_57:010",
   "jp": "オッドアイ：[n]あんなに堂々と配備されてるんですね。[n]…ってU.S.N.の正規軍です！",
-  "en": "",
+  "en": "They're just deployed right out in the open, huh? ...Wait, that's the U.S.N. regular army!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:011",
   "jp": "グレイ：[n]軍施設でもないのに、U.S.N.の[n]機体が守備するかな？[n]もしかしたらカムフラージュかも[n]しれない。",
-  "en": "",
+  "en": "Would U.S.N. machines be guarding a place that isn't even a military facility? It might be camouflage.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_57:012",
   "jp": "レイン：[n]でも、本物だとしたら…。[n]正規軍相手に交戦はまずいですね。[n]隊長、どうします？",
-  "en": "",
+  "en": "But if they're the real thing... Engaging the regular army would be a serious problem. What shall we do, Captain?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:013",
   "jp": "[v0]：[n]しかしあの施設については調査が必要だ。[n]レイン、各機に偵察ポイントの表示を。[n]守備隊との交戦は最小限に、[n]証拠を入手し離脱する。",
-  "en": "",
+  "en": "Even so, that facility must be investigated. Rain, mark the recon points for all units. Keep combat with the guards to a minimum. We obtain the evidence and withdraw.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:014",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_01:022"
@@ -108,7 +108,7 @@
  {
   "id": "tactics_57:015",
   "jp": "勝利条件：敵施設の調査。[n]敗北条件：[v0]機の撃墜か[n]オッドアイ機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Investigate the enemy facility.[n]Defeat condition:[n][v0] or Oddeye is shot down.",
   "box": "tactics"
  },
  {
@@ -121,343 +121,343 @@
  {
   "id": "tactics_57:017",
   "jp": "B︀組織守備隊：[n]侵入者です。[n]WAP5！[n]第4プラントに接近中！",
-  "en": "",
+  "en": "We have intruders. Five WAPs! They're approaching Plant 4!",
   "box": "tactics",
   "speaker": "B︀組織守備隊"
  },
  {
   "id": "tactics_57:018",
   "jp": "B︀組織仕官：[n]くそっ、どこの部隊だ…。[n]各機、迎撃態勢を取れ！[n]プラントに近づけさせるな！",
-  "en": "",
+  "en": "Damn it, whose unit is that...? All units, prepare to intercept! Don't let them near the plant!",
   "box": "tactics",
   "speaker": "B︀組織仕官"
  },
  {
   "id": "tactics_57:019",
   "jp": "レイン：[n]隊長、守備隊に気づかれました。",
-  "en": "",
+  "en": "Captain, the guards have noticed us.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:020",
   "jp": "[v0]：[n]偵察ポイントに急行せよ。",
-  "en": "",
+  "en": "Proceed to the recon point at once.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:021",
   "jp": "レイン：[n]ポイントに到達。[n]撮影を開始します。",
-  "en": "",
+  "en": "I've reached the point. Starting to film.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:022",
   "jp": "[v0]：[n]了解。[n]各機、レイン機を援護する。",
-  "en": "",
+  "en": "Roger. All units, cover Rain.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:023",
   "jp": "レイン：[n]画像にノイズ…。[n]ダメです。撮影できません。",
-  "en": "",
+  "en": "There's noise in the picture... It's no good. I can't film.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:024",
   "jp": "オッドアイ：[n]キャンセラーかな…？[n]レインさん、ここから遠隔で[n]プロテクトを解除します。",
-  "en": "",
+  "en": "Maybe it's a canceler...? Rain-san, I'll undo the protection by remote from here.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:025",
   "jp": "[v0]：[n]了解だオッドアイ。[n]レインはオッドアイのカバーにまわれ。",
-  "en": "",
+  "en": "Roger, Oddeye. Rain, move to cover Oddeye.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:026",
   "jp": "レイン：[n]了解、お願いね。",
-  "en": "",
+  "en": "Roger. It's all yours.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:027",
   "jp": "チャンプ：[n]ポイントに到達。[n]撮影を開始する！",
-  "en": "",
+  "en": "I'm at the point. Time to start filmin'!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_57:028",
   "jp": "[v0]：[n]了解。[n]各機、チャンプ機を援護する。",
-  "en": "",
+  "en": "Roger. All units, cover Champ.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:029",
   "jp": "チャンプ：[n]画像にノイズだと？[n]ダメだ…。[n]こんな時に故障かよ！",
-  "en": "",
+  "en": "Noise in the picture? It's no good... Of all the times for this thing to bust!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_57:030",
   "jp": "オッドアイ：[n]キャンセラーかな…？[n]チャンプ、わたしと交代しましょう。",
-  "en": "",
+  "en": "Maybe it's a canceler...? Champ, let's trade places.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:031",
   "jp": "[v0]：[n]了解だオッドアイ。[n]チャンプはオッドアイのカバーにまわれ。",
-  "en": "",
+  "en": "Roger, Oddeye. Champ, move to cover Oddeye.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:032",
   "jp": "チャンプ：[n]了解だ、[n]こういうのはオッドアイに任せるぜ…。",
-  "en": "",
+  "en": "Roger that. I'm leavin' this kinda stuff to Oddeye...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_57:033",
   "jp": "オッドアイ：[n]ポイントに到達しました。[n]撮影を始めます。",
-  "en": "",
+  "en": "I've reached the point. I'm gonna start filming.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:034",
   "jp": "[v0]：[n]了解。[n]各機、オッドアイ機を援護する。",
-  "en": "",
+  "en": "Roger. All units, cover Oddeye.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:035",
   "jp": "オッドアイ：[n]画像にノイズ…？[n]キャンセラーかな？[n]除去…。[n]わっ、何これ？[n]多重のプロテクトが…。",
-  "en": "",
+  "en": "Noise in the picture...? Maybe it's a canceler? Removing it... Whoa, what is this? There's layers and layers of protection...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:036",
   "jp": "[v0]：[n]どうしたオッドアイ？",
-  "en": "",
+  "en": "What is wrong, Oddeye?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:037",
   "jp": "オッドアイ：[n]隊長、プロテクト解除に[n]少し時間がかかります。",
-  "en": "",
+  "en": "Captain, it's gonna take me a little while to undo the protection.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:038",
   "jp": "[v0]：[n]了解だ。[n]各機、オッドアイ機を死守する。",
-  "en": "",
+  "en": "Roger. All units, defend Oddeye at all costs.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:039",
   "jp": "グレイ：[n]ポイントに到達。[n]撮影を開始します。",
-  "en": "",
+  "en": "I've reached the point. Starting to film.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_57:040",
   "jp": "[v0]：[n]了解。[n]各機、グレイ機を援護する。",
-  "en": "",
+  "en": "Roger. All units, cover Gray.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:041",
   "jp": "グレイ：[n]画像にノイズ…？[n]電波障害か…。[n]オッドアイ、このタイプの[n]プロテクトの解除方法は？",
-  "en": "",
+  "en": "Noise in the picture...? Some kind of radio interference... Oddeye, how do I undo this type of protection?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_57:042",
   "jp": "オッドアイ：[n]見てみない事には…。[n]グレイ、わたしと交代しましょう。",
-  "en": "",
+  "en": "I can't tell without seeing it... Gray, let's trade places.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:043",
   "jp": "[v0]：[n]了解だオッドアイ。[n]グレイはオッドアイのカバーにまわれ。",
-  "en": "",
+  "en": "Roger, Oddeye. Gray, move to cover Oddeye.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:044",
   "jp": "グレイ：[n]了解。[n]オッドアイ頼んだぞ。",
-  "en": "",
+  "en": "Roger. I'm counting on you, Oddeye.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_57:045",
   "jp": "[v0]：[n]ポイントに到達。[n]撮影を開始する。",
-  "en": "",
+  "en": "I have reached the point. Starting to film.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:046",
   "jp": "レイン：[n]了解。[n]各機、隊長を援護します。",
-  "en": "",
+  "en": "Roger. All units, cover the captain.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:047",
   "jp": "[v0]：[n]画像にノイズか…。[n]電波障害のようだ。[n]オッドアイ、このタイプのプロテクトの[n]解除方法を教えてくれ。",
-  "en": "",
+  "en": "Noise in the picture... It appears to be radio interference. Oddeye, tell me how to undo this type of protection.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:048",
   "jp": "オッドアイ：[n]見てみない事には…。[n]隊長、わたしと交代しましょう。",
-  "en": "",
+  "en": "I can't tell without seeing it... Captain, let's trade places.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:049",
   "jp": "[v0]：[n]了解だオッドアイ。[n]私はオッドアイのカバーにまわる。",
-  "en": "",
+  "en": "Roger, Oddeye. I will move to cover you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:050",
   "jp": "オッドアイ：[n]…ジャマーのノイズが多くて…。[n]う～ん、3層目除去…っと。[n]映像クリア…。[n]…えっ？ガラスケース？[n]壁―面に…。[n]なにこれ…どういうことですか！？",
-  "en": "",
+  "en": "...There's so much jammer noise... Hmmm, and that's layer three gone... Picture's clear... ...Huh? Glass cases? All over the wall... What is this... What's going on here!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:051",
   "jp": "チャンプ：[n]どうしたオッドアイ？[n]スクープでも撮れたのか？",
-  "en": "",
+  "en": "What's up, Oddeye? Ya get yourself a scoop or somethin'?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_57:052",
   "jp": "オッドアイ：[n]え、なんですかこれは！！[n]脳のようなモノが…。[n]ガラスケースにたくさん…。[n]気持ち悪いです！！[n]…映像、転送します…。",
-  "en": "",
+  "en": "Wh-What are these things!? They look like brains... Tons of them, in glass cases... This is so gross!! ...I'm sending you the picture...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:053",
   "jp": "レイン：[n]えっ…！？",
-  "en": "",
+  "en": "What...!?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:054",
   "jp": "チャンプ：[n]なんてこった…。[n]悪趣味にもほどがあるぜ…。",
-  "en": "",
+  "en": "Holy crap... That ain't just bad taste, that's downright sick...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_57:055",
   "jp": "[v0]：[n]…守備隊の相手は十分だ。[n]オッドアイもういい。[n]ご苦労だった。[n]各機、撤収ポイントに向かえ。",
-  "en": "",
+  "en": "...We have kept the guards busy long enough. Oddeye, that will do. Good work. All units, head for the withdrawal point.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_57:056",
   "jp": "オッドアイ：[n]は、はい…。",
-  "en": "",
+  "en": "O-Okay...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_57:057",
   "jp": "B︀組織守備隊：[n]司令、侵入者が撤退します！",
-  "en": "",
+  "en": "Commander, the intruders are withdrawing!",
   "box": "tactics",
   "speaker": "B︀組織守備隊"
  },
  {
   "id": "tactics_57:058",
   "jp": "B︀組織仕官：[n]プラント内を目撃されたのか？",
-  "en": "",
+  "en": "Did they see inside the plant?",
   "box": "tactics",
   "speaker": "B︀組織仕官"
  },
  {
   "id": "tactics_57:059",
   "jp": "B︀組織守備隊：[n]いえ、厳重にジャマーを[n]張り巡らせています。[n]並の技術者では解除は不可能かと。",
-  "en": "",
+  "en": "No, sir. We have jammers set up everywhere. No ordinary engineer could get past them.",
   "box": "tactics",
   "speaker": "B︀組織守備隊"
  },
  {
   "id": "tactics_57:060",
   "jp": "B︀組織仕官：[n]ふん。[n]尻尾を巻いて逃げ出したか。",
-  "en": "",
+  "en": "Hmph. So they turned tail and ran.",
   "box": "tactics",
   "speaker": "B︀組織仕官"
  },
  {
   "id": "tactics_57:061",
   "jp": "B︀組織守備隊：[n]侵入者を追跡しますか？",
-  "en": "",
+  "en": "Shall we pursue the intruders?",
   "box": "tactics",
   "speaker": "B︀組織守備隊"
  },
  {
   "id": "tactics_57:062",
   "jp": "B︀組織仕官：[n]その必要は無い。[n]1時間後にプロジェクトの主任が[n]到着する。[n]面倒は起こしたくない。",
-  "en": "",
+  "en": "No need. The project chief arrives in one hour. I don't want any trouble.",
   "box": "tactics",
   "speaker": "B︀組織仕官"
  },
  {
   "id": "tactics_57:063",
   "jp": "B︀組織守備隊：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "B︀組織守備隊"
  },
  {
   "id": "tactics_57:064",
   "jp": "レイン：[n]撤収ポイントに到達。[n]追尾する形跡はありません。",
-  "en": "",
+  "en": "We've reached the withdrawal point. There's no sign of anyone following us.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_57:065",
   "jp": "[v0]：[n]了解。[n]相手も深追いはしたくないらしい。[n]偵察任務完了だ。[n]後のことはロイ達に任せよう。",
-  "en": "",
+  "en": "Roger. It seems they do not want to chase us too far, either. Recon mission complete. Let us leave the rest to Roy and his people.",
   "box": "tactics",
   "speaker": "[v0]"
  }

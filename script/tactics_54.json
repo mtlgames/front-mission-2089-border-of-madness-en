@@ -2,70 +2,70 @@
  {
   "id": "tactics_54:000",
   "jp": "レイン：[n]隊長、強襲部隊から通信が入っています。",
-  "en": "",
+  "en": "Captain, incoming transmission from the assault unit.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_54:001",
   "jp": "トーネード：[n]こちらチャリオット1。[n][v0]隊長、お久しぶりです。",
-  "en": "",
+  "en": "This is Chariot 1. It's been a long time, Captain [v0].",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_54:002",
   "jp": "[v0]：[n]…チャリオット1。[n]また会えたな。[n]トーネード。",
-  "en": "",
+  "en": "...Chariot 1. So we meet again, Tornado.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:003",
   "jp": "オッドアイ：[n]トーネードクン！",
-  "en": "",
+  "en": "Tornado-kun!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_54:004",
   "jp": "トーネード：[n]オッドアイさんもお元気そうで。[n]すみません、つもる話もあるのですが、[n]早速作戦の説明をします。[n]我々が施設警備隊に強襲をかけ、[n]本体をおびき寄せます。[n][v0]隊は[n]ターゲットの確保を優先に。",
-  "en": "",
+  "en": "You sound well too, Oddeye-san. I'm sorry, there's a lot to catch up on, but let me go straight to the plan. We'll assault the facility's guards and draw out the main force. [v0]'s squad, your priority is to secure the target.",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_54:005",
   "jp": "[v0]：[n]作戦了解。[n]チャリオット1、[n]敵は新型で構成された部隊だ。",
-  "en": "",
+  "en": "Plan understood. Chariot 1, the enemy unit is made up of new models.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:006",
   "jp": "トーネード：[n]はい。[n][v0]隊の実戦データを[n]見せてもらいました。[n]敵の機体性能はナンバーズクラスですが、[n]パイロットのレベルはそれ以下[n]みたいですね。",
-  "en": "",
+  "en": "Yes, sir. I was shown the combat data from [v0]'s squad. The enemy machines perform on the level of the Numbers, but the pilots don't seem to be as good.",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_54:007",
   "jp": "[v0]：[n]なるほど。[n]それを理解しているなら問題ない。[n][v0]隊、準備完了だ。[n]タイミングはチャリオット隊に合わせる。",
-  "en": "",
+  "en": "I see. If you know that much, there is no problem. [v0]'s squad is ready. We will match our timing to Chariot.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:008",
   "jp": "トーネード：[n]了解。カウントを開始。[n]…5、4…3、2、1…。[n]作戦スタート。[n]ナパーム、砲撃開始だ！",
-  "en": "",
+  "en": "Roger. Starting countdown. ...5, 4... 3, 2, 1... Operation start. Napalm, open fire!",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_54:009",
   "jp": "勝利条件：アイシャの救助。[n]敗北条件：[v0]機の撃墜か[n]アイシャを乗せたWAPの撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Rescue Aisha.[n]Defeat condition:[n][v0] or Aisha's WAP is shot down.",
   "box": "tactics"
  },
  {
@@ -78,440 +78,440 @@
  {
   "id": "tactics_54:011",
   "jp": "B︀棟守備隊：[n]こちらB︀棟守備隊。[n]未確認の敵対勢力に攻撃を[n]受けています！",
-  "en": "",
+  "en": "This is the Building B garrison. We're under attack by an unidentified hostile force!",
   "box": "tactics",
   "speaker": "B︀棟守備隊"
  },
  {
   "id": "tactics_54:012",
   "jp": "仕官：[n]了解。[n]全施設防衛部隊の戦力を回す。[n]警備兵Aに告げる。[n]研究員をシェルターに誘導せよ。[n]繰り返す…。",
-  "en": "",
+  "en": "Roger. Diverting all of the facility's defense forces to you. Attention, Guard A. Escort the researcher to the shelter. I repeat...",
   "box": "tactics",
   "speaker": "仕官"
  },
  {
   "id": "tactics_54:013",
   "jp": "警備兵A：[n]B︀棟に配属されて、すぐに敵襲か…。[n]まったく…。[n]俺もついてないぜ…。",
-  "en": "",
+  "en": "I get assigned to Building B, and right away there's an enemy attack... Sheesh... Just my luck...",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_54:014",
   "jp": "トーネード：[n]施設の全戦力出現。[n]チャリオット隊各機、迎撃にあたれ。",
-  "en": "",
+  "en": "The facility's entire force has come out. All Chariot units, intercept them.",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_54:015",
   "jp": "チャンプ：[n]やはり、かなりの数だ。[n]トーネード、助けは要るかい？",
-  "en": "",
+  "en": "Thought so, that's a whole lot of 'em. Need a hand, Tornado?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_54:016",
   "jp": "トーネード：[n]チャンプか。[n]我々だけで何とかする。[n]そちらの首尾はどうだ？",
-  "en": "",
+  "en": "Is that you, Champ? We'll manage on our own. How's it going on your end?",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_54:017",
   "jp": "チャンプ：[n]捜してるが…。[n]すまん、もう少しかかりそうだ。",
-  "en": "",
+  "en": "We're lookin', but... Sorry, gonna take us a little longer.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_54:018",
   "jp": "トーネード：[n]了解。[n]チャリオット隊、なんとか時間を稼ぐぞ。",
-  "en": "",
+  "en": "Roger. Chariot, let's find a way to buy them some time.",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_54:019",
   "jp": "仕官：[n]警備兵Aに告げる。[n]研究員をシェルターに誘導せよ。[n]繰り返す…。",
-  "en": "",
+  "en": "Attention, Guard A. Escort the researcher to the shelter. I repeat...",
   "box": "tactics",
   "speaker": "仕官"
  },
  {
   "id": "tactics_54:020",
   "jp": "アイシャ：[n]…何事ですか？",
-  "en": "",
+  "en": "...What is going on?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:021",
   "jp": "警備兵A：[n]敵対するWAP部隊がここを[n]強襲してるようです。[n]私がドクターを護衛します。[n]まったく、こっちへ転属された初日に[n]事件か…。[n]あ、ちょっとドクター！[n]どこ行くんですか！？",
-  "en": "",
+  "en": "It looks like a hostile WAP unit is attacking the place. I'll be your escort, Doctor. Sheesh, it's my first day after the transfer, and already there's trouble... Oh, hey, Doctor! Where are you going!?",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_54:022",
   "jp": "アイシャ：[n]ヴァンツァー…。[n]あの機影は…。[n]（みんな、来てくれたんだ…。）",
-  "en": "",
+  "en": "Wanzers... And that silhouette... (You guys... You came for me...)",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:023",
   "jp": "警備兵A：　[n]ドクター！[n]外出ちゃまずいですよ！[n]シェルターはこっちです！",
-  "en": "",
+  "en": "Guard A:[n]Doctor! You can't go outside! The shelter's this way!",
   "box": "tactics"
  },
  {
   "id": "tactics_54:024",
   "jp": "アイシャ：[n]仲間がまだ施設に残っています。[n]彼らを置き去りには出来ません。[n]合流して避難します。",
-  "en": "",
+  "en": "Some of my colleagues are still inside the facility. I cannot leave them behind. I will join them, and we will evacuate together.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:025",
   "jp": "警備兵A：[n]え？[n]連絡ではドクターしか残っていなかったと[n]聞いてます。[n]シェルターに急ぎましょうよ。",
-  "en": "",
+  "en": "Huh? But they told me you were the only one left, Doctor. Come on, let's hurry to the shelter.",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_54:026",
   "jp": "アイシャ：[n]あなたは確認したんですか？[n]この混沌とした状況で、その情報が[n]正しいと断言できますか？[n]人命を保障できるんですか？",
-  "en": "",
+  "en": "Did you verify that yourself? In all this chaos, can you state with certainty that the information is correct? Can you guarantee their lives?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:027",
   "jp": "警備兵A：[n]あ、いや、命令なので…。[n]しかし、人命が…。",
-  "en": "",
+  "en": "Uh, well, those are my orders... But if there are lives at stake...",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_54:028",
   "jp": "アイシャ：[n]あなたの立場上、命令は[n]絶対かもしれません。[n]しかし、すべての情報が正しいとは[n]限りません。[n]現場の判断で、人命を救う事が正義だと[n]いう事もあります。[n]…5分時間をください。[n]私が施設を確認し、生存者が居たら[n]誘導します。[n]あなたはその間、司令部に状況報告を。[n]私が戻らないようなら人を[n]呼んでください。",
-  "en": "",
+  "en": "In your position, orders may well be absolute. However, not all information is necessarily correct. There are times when justice means saving lives by the judgment of those on the scene. ...Please give me five minutes. I will check the facility and guide out any survivors. In the meantime, please report the situation to Headquarters. If I do not come back, call for help.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:029",
   "jp": "警備兵A：[n]え？あ、はい！[n]…あ、でも、―人じゃ危ないですよ！",
-  "en": "",
+  "en": "Huh? Oh, yes, ma'am! ...Oh, but wait, it's dangerous on your own!",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_54:030",
   "jp": "アイシャ：[n]私は大丈夫です。[n]警備員さんまたね～。",
-  "en": "",
+  "en": "I'll be all right. Bye-bye, Mr. Guard!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:031",
   "jp": "警備兵A：[n]はい、お気をつけて！[n]そうだよなぁ。[n]ドクターの言う通りだ！[n]どうせ上の奴らなんか、現場の詳細なんか[n]わかっちゃいないしなぁ。[n]いやぁ、なんか良いことした気分だ！[n]さて、報告報告っと！",
-  "en": "",
+  "en": "Yes, ma'am, take care! She's right, y'know. The doctor's absolutely right! The higher-ups never have a clue what it's like on the scene anyway. Man, I feel like I just did a good deed! Now then, time to make that report!",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_54:032",
   "jp": "オッドアイ：[n]…発信機の反応？[n]隊長！アイシャからです！！",
-  "en": "",
+  "en": "...The transmitter's signal? Captain! It's from Aisha!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_54:033",
   "jp": "[v0]：[n]了解。[n]位置はわかるか？",
-  "en": "",
+  "en": "Roger. Can you tell where she is?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:034",
   "jp": "オッドアイ：[n]はい！[n]各WAPに発信機のポイントを[n]転送します。",
-  "en": "",
+  "en": "Yes, sir! Sending the transmitter's position to every WAP.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_54:035",
   "jp": "[v0]：[n]了解。[n]各機、そのポイントに向かえ。",
-  "en": "",
+  "en": "Roger. All units, head for that point.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:036",
   "jp": "レイン：[n]アイシャ！[n]早く乗ってください！",
-  "en": "",
+  "en": "Aisha! Hurry, get in!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_54:037",
   "jp": "アイシャ：[n]レインさん、ありがとう！",
-  "en": "",
+  "en": "Thank you, Rain-san!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:038",
   "jp": "レイン：[n]隊長、アイシャを保護しました。",
-  "en": "",
+  "en": "Captain, I have Aisha.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_54:039",
   "jp": "[v0]：[n]了解。[n]レイン機は脱出ポイントに向かえ。[n]各機、レイン機を援護する。",
-  "en": "",
+  "en": "Roger. Rain, make for the escape point. All units, cover Rain's machine.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:040",
   "jp": "チャンプ：[n]アイシャ！[n]さぁ乗ってくれ！",
-  "en": "",
+  "en": "Aisha! C'mon, climb in!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_54:041",
   "jp": "アイシャ：[n]チャンプ？[n]助かったわ！",
-  "en": "",
+  "en": "Champ? You're a lifesaver!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:042",
   "jp": "チャンプ：[n]隊長、アイシャを保護したぞ！",
-  "en": "",
+  "en": "Captain, I got Aisha!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_54:043",
   "jp": "[v0]：[n]了解。[n]チャンプ機は脱出ポイントに向かえ。[n]各機、チャンプ機を援護する。",
-  "en": "",
+  "en": "Roger. Champ, make for the escape point. All units, cover Champ's machine.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:044",
   "jp": "オッドアイ：[n]アイシャ！早く乗ってください！",
-  "en": "",
+  "en": "Aisha! Hurry up and get in!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_54:045",
   "jp": "アイシャ：[n]オッドアイ！！[n]ありがとう！助かったぁ！",
-  "en": "",
+  "en": "Oddeye!! Thank you! I'm saved!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:046",
   "jp": "オッドアイ：[n]隊長、アイシャを保護しました！",
-  "en": "",
+  "en": "Captain, I've got Aisha!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_54:047",
   "jp": "[v0]：[n]了解。[n]オッドアイ機は脱出ポイントに向かえ。[n]各機、オッドアイ機を援護する。",
-  "en": "",
+  "en": "Roger. Oddeye, make for the escape point. All units, cover Oddeye's machine.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:048",
   "jp": "グレイ：[n]アイシャ！[n]早く乗って！",
-  "en": "",
+  "en": "Aisha! Get in, quick!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_54:049",
   "jp": "アイシャ：[n]グレイね？[n]助かったわ！",
-  "en": "",
+  "en": "Gray, right? You're a lifesaver!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:050",
   "jp": "グレイ：[n]隊長、アイシャを保護しました。",
-  "en": "",
+  "en": "Captain, I've got Aisha on board.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_54:051",
   "jp": "[v0]：[n]了解。[n]グレイ機は脱出ポイントに向かえ。[n]各機、グレイ機を援護する。",
-  "en": "",
+  "en": "Roger. Gray, make for the escape point. All units, cover Gray's machine.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:052",
   "jp": "[v0]：[n]アイシャ、こっちだ。",
-  "en": "",
+  "en": "Aisha, over here.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:053",
   "jp": "アイシャ：[n][v0]隊長！[n]ありがとうございます！",
-  "en": "",
+  "en": "Captain [v0]! Thank you so much!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:054",
   "jp": "[v0]：[n]アイシャを保護した。[n]これより脱出ポイントに急行する。[n]各機、援護を頼む。",
-  "en": "",
+  "en": "I have Aisha. I will now make for the escape point at full speed. All units, cover me.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:055",
   "jp": "オッドアイ：[n]さすが隊長！[n]了解です！",
-  "en": "",
+  "en": "That's our captain! Roger!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_54:056",
   "jp": "トーネード：[n]さすが[v0]隊だ。[n]チャリオット隊、敵機をひきつける。[n]脱出まで時間を稼ぐんだ！",
-  "en": "",
+  "en": "That's [v0]'s squad for you. Chariot, we'll draw the enemy machines to us. Buy them time to escape!",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_54:057",
   "jp": "レイン：[n]アイシャ搭乗機、脱出成功です！",
-  "en": "",
+  "en": "The machine carrying Aisha has made it out!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_54:058",
   "jp": "[v0]：[n]了解、チャリオット隊、協力を感謝する。[n]全機撤収だ。",
-  "en": "",
+  "en": "Roger. Chariot, we thank you for your help. All units, withdraw.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:059",
   "jp": "トーネード：[n]了解、撤収します。[n][v0]隊長、今度基地に[n]寄らせてもらいます。[n]話はその時にでも。",
-  "en": "",
+  "en": "Roger, withdrawing. Captain [v0], I'll drop by your base sometime soon. We can talk then.",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_54:060",
   "jp": "オッドアイ：[n]アイシャ怪我は無い？",
-  "en": "",
+  "en": "Aisha, are you hurt?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_54:061",
   "jp": "アイシャ：[n]おかげさまで平気よ。",
-  "en": "",
+  "en": "I'm fine, thanks to all of you.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:062",
   "jp": "[v0]：[n]アイシャ、しばらく基地で身柄を[n]保護する。",
-  "en": "",
+  "en": "Aisha, we will keep you under our protection at the base for a while.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:063",
   "jp": "アイシャ：[n]はい、よろしくお願いします。",
-  "en": "",
+  "en": "Okay. I'll be in your care.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_54:064",
   "jp": "レイン：[n]直撃！？[n]隊長…！！[n]きゃぁぁぁぁ！！",
-  "en": "",
+  "en": "A direct hit!? Captain...!! Aaaaaah!!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_54:065",
   "jp": "[v0]：[n]しまった…。[n]アイシャ…レイン…。[n]守りきれなかったとは…。",
-  "en": "",
+  "en": "Damn it... Aisha... Rain... I could not protect them...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:066",
   "jp": "チャンプ：[n]ちっ、油断したってのか！！[n]しかし…アイシャだけでも！！[n]ぬわぁぁぁ！！",
-  "en": "",
+  "en": "Damn, did I let my guard down!? But... at least Aisha...!! Gwaaaah!!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_54:067",
   "jp": "[v0]：[n]しまった…。[n]アイシャ…チャンプ！！",
-  "en": "",
+  "en": "Damn it... Aisha... Champ!!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:068",
   "jp": "オッドアイ：[n]はっ！？[n]アイシャ、隊長…！！",
-  "en": "",
+  "en": "Ah!? Aisha, Captain...!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_54:069",
   "jp": "[v0]：[n]しまった…。[n]アイシャ…オッドアイ！！",
-  "en": "",
+  "en": "Damn it... Aisha... Oddeye!!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:070",
   "jp": "グレイ：[n]くっ、被弾した…。[n]アイシャ、急いで脱出を！！[n]うわぁぁぁぁ！！",
-  "en": "",
+  "en": "Ugh, I'm hit... Aisha, get out, hurry!! Uwaaaaah!!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_54:071",
   "jp": "[v0]：[n]しまった…。[n]アイシャ…グレイ！！",
-  "en": "",
+  "en": "Damn it... Aisha... Gray!!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:072",
   "jp": "[v0]：[n]被弾…。[n]被害甚大。[n]アイシャ、脱出してくれ。",
-  "en": "",
+  "en": "I am hit... Heavy damage. Aisha, get out.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_54:073",
   "jp": "オッドアイ：[n]ま、まさか…隊長！！[n]アイシャ！！[n]そんな事って…。[n]いやぁぁぁぁぁ！！",
-  "en": "",
+  "en": "N-No, it can't be... Captain!! Aisha!! This can't be happening... Nooooooo!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  }

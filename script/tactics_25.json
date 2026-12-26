@@ -2,56 +2,56 @@
  {
   "id": "tactics_25:000",
   "jp": "オッドアイ：[n]あそこが工場跡地みたいですね。",
-  "en": "",
+  "en": "Looks like that's the old factory site over there.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_25:001",
   "jp": "[v0]：[n]敵部隊の布陣は？",
-  "en": "",
+  "en": "How is the enemy unit deployed?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_25:002",
   "jp": "レイン：[n]やはり、地対空兵器中心の[n]部隊のようです。",
-  "en": "",
+  "en": "As expected, it appears to be a unit built around surface-to-air weapons.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_25:003",
   "jp": "グレイ：[n]本隊の割には数が少ないな。",
-  "en": "",
+  "en": "Pretty small numbers for a main force.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_25:004",
   "jp": "チャンプ：[n]前の戦闘で随分消耗したんだろうな。[n]何にしろ楽なミッションじゃないか。",
-  "en": "",
+  "en": "Guess they took a real beating in the last fight. Either way, this mission's gonna be a breeze.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_25:005",
   "jp": "オッドアイ：[n]地対空装備では、WAPに対して効果が[n]無いですね。",
-  "en": "",
+  "en": "Anti-air gear isn't any good against WAPs, is it?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_25:006",
   "jp": "[v0]：[n]各機、任務を開始する。",
-  "en": "",
+  "en": "All units, begin the mission.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_25:007",
   "jp": "オッドアイ：[n]了解です。",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_04:009"
@@ -59,7 +59,7 @@
  {
   "id": "tactics_25:008",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -73,140 +73,140 @@
  {
   "id": "tactics_25:010",
   "jp": "レイン：[n]所属不明機接近！[n]…あの機体は…。",
-  "en": "",
+  "en": "Unidentified machine approaching! ...Wait, that machine...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_25:011",
   "jp": "オッドアイ：[n]黒色のWAP？[n]…識別…。[n]間違い無いようです。[n]基地を襲った部隊の機体と[n]同じタイプです！[n]え？[n]あの機体、カタナを持っています！！",
-  "en": "",
+  "en": "A black WAP? ...Identifying... Yep, no mistake. It's the same type as the machines from the unit that attacked our base! Huh? That thing's got a katana!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_25:012",
   "jp": "[v0]：[n]単機行動のようだな。",
-  "en": "",
+  "en": "It appears to be operating alone.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_25:013",
   "jp": "グレイ：[n]どうします隊長？",
-  "en": "",
+  "en": "What do we do, Captain?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_25:014",
   "jp": "[v0]：[n]二つの敵を相手にするには厄介だ。[n]あの機体とは可能な限り交戦は[n]避けた方が良い。[n]任務に集中する。",
-  "en": "",
+  "en": "Taking on two enemies at once would be troublesome. We should avoid engaging that machine as far as possible. Concentrate on the mission.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_25:015",
   "jp": "グレイ：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_25:016",
   "jp": "ダークナイト：[n]…なるほど、素直な部隊だ。[n]お手並みを拝見させてもらおうか。",
-  "en": "",
+  "en": "...I see. A disciplined unit. Allow me to observe your skill.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_25:017",
   "jp": "レイン：[n]あの機体…。[n]我々と同じターゲットを目標に[n]しているようです。",
-  "en": "",
+  "en": "That machine... It appears to be going after the same targets we are.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_25:018",
   "jp": "グレイ：[n]へぇ、なら弾薬が節約できて良いかもな。",
-  "en": "",
+  "en": "Huh. Well, if it saves us some ammo, that might not be so bad.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_25:019",
   "jp": "レイン：[n]いえ。[n]結果的には作戦に支障は無いけど、[n]報酬は削られるわね。",
-  "en": "",
+  "en": "No. It won't hurt the operation in the end, but it will cut into our pay.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_25:020",
   "jp": "[v0]：[n]そうだな。",
-  "en": "",
+  "en": "That is true.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_25:021",
   "jp": "チャンプ：[n]野郎…獲物を横取りかよ！",
-  "en": "",
+  "en": "That bastard... He's stealin' our kills!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_25:022",
   "jp": "オッドアイ：[n]だったら勝負です！",
-  "en": "",
+  "en": "Then it's a contest!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_25:023",
   "jp": "チャンプ：[n]おうよ！",
-  "en": "",
+  "en": "You bet it is!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_25:024",
   "jp": "ダークナイト：[n]…この辺にしておくか。",
-  "en": "",
+  "en": "...That will suffice for now.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_25:025",
   "jp": "レイン：[n]黒色のWAP撤退します。",
-  "en": "",
+  "en": "The black WAP is withdrawing.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_25:026",
   "jp": "チャンプ：[n]ガチンコ勝負を避けてくれたのか…。",
-  "en": "",
+  "en": "So he did us a favor and skipped the no-holds-barred match, huh...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_25:027",
   "jp": "[v0]：[n]引き続き、任務に集中する。",
-  "en": "",
+  "en": "Continue to concentrate on the mission.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_25:028",
   "jp": "レイン：[n]敵、地対空部隊沈黙。",
-  "en": "",
+  "en": "Enemy anti-air unit silenced.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_25:029",
   "jp": "ダークナイト：[n]…この辺にしておくか。",
-  "en": "",
+  "en": "...That will suffice for now.",
   "box": "tactics",
   "speaker": "ダークナイト",
   "dup": "tactics_25:024"
@@ -214,35 +214,35 @@
  {
   "id": "tactics_25:030",
   "jp": "レイン：[n]黒色のWAPも撤退します。",
-  "en": "",
+  "en": "The black WAP is withdrawing as well.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_25:031",
   "jp": "チャンプ：[n]しかし、奴の火力…。[n]それに、カタナか…信じられん機体だ。",
-  "en": "",
+  "en": "Man, the firepower on that guy... And a katana, of all things... That's one unbelievable machine.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_25:032",
   "jp": "オッドアイ：[n]基地を襲ったタイプとは違う[n]チューニングが施されている[n]ようですね…。[n]それにしてもあのカタナ…[n]いや、ソードかしら…[n]カッコイイです…。",
-  "en": "",
+  "en": "It's been tuned differently from the type that attacked our base... But wow, that katana... No, maybe it's a sword... It's so cool...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_25:033",
   "jp": "[v0]：[n]我々と同じターゲットを狙っていた。[n]どういう事だ…。[n]任務完了。[n]これより帰投する。",
-  "en": "",
+  "en": "It was after the same targets as us. What does this mean...? Mission complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_25:034",
   "jp": "レイン：[n]敵、地対空部隊沈黙。",
-  "en": "",
+  "en": "Enemy anti-air unit silenced.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_25:028"
@@ -250,28 +250,28 @@
  {
   "id": "tactics_25:035",
   "jp": "[v0]：[n]了解。[n]黒色のWAPの反応は？",
-  "en": "",
+  "en": "Roger. Any reading on the black WAP?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_25:036",
   "jp": "レイン：[n]周囲に反応ありません。",
-  "en": "",
+  "en": "No readings in the vicinity.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_25:037",
   "jp": "チャンプ：[n]しかし、奴の火力…。[n]それに、カタナか…[n]信じられん機体だ。",
-  "en": "",
+  "en": "Man, the firepower on that guy... And a katana, of all things... That's one unbelievable machine.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_25:038",
   "jp": "オッドアイ：[n]基地を襲ったタイプとは違う[n]チューニングが施されている[n]ようですね…。[n]それにしてもあのカタナ…[n]いや、ソードかしら…[n]カッコイイです…。",
-  "en": "",
+  "en": "It's been tuned differently from the type that attacked our base... But wow, that katana... No, maybe it's a sword... It's so cool...",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_25:032"
@@ -279,7 +279,7 @@
  {
   "id": "tactics_25:039",
   "jp": "[v0]：[n]我々と同じターゲットを狙っていた。[n]どういう事だ…。[n]任務完了。これより帰投する。",
-  "en": "",
+  "en": "It was after the same targets as us. What does this mean...? Mission complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  }

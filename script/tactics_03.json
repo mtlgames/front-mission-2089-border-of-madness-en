@@ -2,63 +2,63 @@
  {
   "id": "tactics_03:000",
   "jp": "ファルコン：[n]この訓練は、君たちの腕前を[n]見るものだ。[n]目標を戦闘不能にした奴には入隊後、[n]ボーナスが出るぞ。",
-  "en": "",
+  "en": "This exercise is meant to test your skills. Whoever puts the target out of action will receive a bonus after joining.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_03:001",
   "jp": "チャンプ：[n]…はぁ？[n]たった1機で4機を相手に[n]するってのか？[n]なめられたもんだな。",
-  "en": "",
+  "en": "...Huh? One guy's gonna take on all four of us? Man, talk about not gettin' any respect.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_03:002",
   "jp": "オッドアイ：[n]…それだけの腕前と自信を持った[n]相手ということになりますね。",
-  "en": "",
+  "en": "...Which means we're up against somebody with the skills and the confidence to totally pull it off.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_03:003",
   "jp": "トーネード：[n]…ですね。[n]どんな修羅場をくぐってきたのか…[n]想像付きません。",
-  "en": "",
+  "en": "...True. I can't imagine what kind of hell he's been through...",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_03:004",
   "jp": "オッドアイ：[n]4号機はアサルトさんですね。[n]わたしと連携してみませんか？[n]わたしがけん制で遠距離から[n]攻撃します。[n]その隙に懐に入って、[n]かく乱してみてください。",
-  "en": "",
+  "en": "Unit 4, you're Assault-san, right? Wanna try teaming up with me? I'll keep him busy with attacks from way back here. While I do that, you slip in close and totally mess with him!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_03:005",
   "jp": "トーネード：[n]やってみます。",
-  "en": "",
+  "en": "I'll give it a try.",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_03:006",
   "jp": "[v0]：[n]各機、実戦のつもりで来い。",
-  "en": "",
+  "en": "All units, come at me as if this were real combat.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:007",
   "jp": "ファルコン：[n]それでは訓練を開始する。",
-  "en": "",
+  "en": "Now then, let the exercise begin.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_03:008",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -72,140 +72,140 @@
  {
   "id": "tactics_03:010",
   "jp": "トーネード：[n]くっ…。[n]うかつだったか…。",
-  "en": "",
+  "en": "Ugh... Was I careless...?",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_03:011",
   "jp": "[v0]：[n]操縦に迷いがある。[n]これは遊びではない。[n]WAPに乗り、敵と対峙した瞬間、[n]死と隣り合わせだという気構えが[n]足りないようだ。",
-  "en": "",
+  "en": "There is hesitation in your piloting. This is not a game. The moment you board a WAP and face an enemy, you are side by side with death. You do not seem ready for that.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:012",
   "jp": "トーネード：[n]今の―戦で、僕に迷いがある事を[n]見抜いたのか…。[n]了解です…。",
-  "en": "",
+  "en": "You could tell I was hesitating from just that one fight...? Roger that...",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_03:013",
   "jp": "[v0]：[n]しかしアサルトとしての筋が良い。[n]実戦経験をつみ、ハフマンで[n]生き抜くことができたら、[n]もう―度対戦してみたいものだ。",
-  "en": "",
+  "en": "But you show promise as an Assault. If you gain combat experience and manage to survive on Huffman, I would like to face you again.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:014",
   "jp": "トーネード：[n]ありがとうございます…。[n]（…これが傭兵…）",
-  "en": "",
+  "en": "Thank you very much... (...So this is a mercenary...)",
   "box": "tactics",
   "speaker": "トーネード"
  },
  {
   "id": "tactics_03:015",
   "jp": "チャンプ：[n]くそっ！[n]ダメだ動かん…。",
-  "en": "",
+  "en": "Damn it! It's no good, she ain't movin'...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_03:016",
   "jp": "[v0]：[n]格闘戦の筋は良いようだが、[n]まだまだだな。[n]回避は素人レベルか？",
-  "en": "",
+  "en": "You seem to have a talent for melee, but you still have far to go. Is your evasion at an amateur's level?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:017",
   "jp": "チャンプ：[n]くっ…。[n]実戦を経験すれば、すぐにでも[n]腕を上げて見せるぜ。",
-  "en": "",
+  "en": "Ngh... Gimme some real combat and I'll get better in no time. Just you watch!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_03:018",
   "jp": "[v0]：[n]ストライカー志望なら、格闘スキルの[n]「F︀ⅠGHT」を鍛練しろ。[n]敵の攻撃から身を守る「AGⅠLⅠTY︀」の[n]経験も積んでおく事だ。",
-  "en": "",
+  "en": "If you want to be a Striker, train your melee skill, \"Fight\". Also build up experience in \"Agility\", which protects you from enemy attacks.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:019",
   "jp": "オッドアイ：[n]わっ！",
-  "en": "",
+  "en": "Waah!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_03:020",
   "jp": "[v0]：[n]遠距離での命中精度は大したものだ。[n]だが、懐に飛び込まれた時には[n]何もできないようだな。",
-  "en": "",
+  "en": "Your accuracy at long range is impressive. But once an enemy gets in close, you seem unable to do anything.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:021",
   "jp": "オッドアイ：[n]…そのとおりですね。[n]反省してます…。",
-  "en": "",
+  "en": "...Yep, that's exactly it. I'm totally sorry, sir...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_03:022",
   "jp": "[v0]：[n]セッティングの際、重量に気を配り、[n]腕に武器を装備して「SH〇RT」か[n]「F︀ⅠGHT」も鍛練したほうが良い。",
-  "en": "",
+  "en": "When you set up your machine, mind the weight. You should also equip a weapon on your arms and train \"Short\" or \"Fight\".",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:023",
   "jp": "[v0]：[n]全機の機能停止を確認。[n]任務完了。",
-  "en": "",
+  "en": "All machines confirmed disabled. Mission complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:024",
   "jp": "ファルコン：[n]この短時間で、4機を[n]戦闘不能にしたのか。[n]さすがだな。",
-  "en": "",
+  "en": "You put four machines out of action in so short a time? Impressive.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_03:025",
   "jp": "[v0]：[n]統制が取れていない敵を、[n]個別に撃破しただけにすぎない。",
-  "en": "",
+  "en": "They had no coordination. I merely defeated them one by one.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:026",
   "jp": "ファルコン：[n]どうだ？[n]少しは使えそうな奴は見つかったか？",
-  "en": "",
+  "en": "Well? Did you find anyone who looks at all useful?",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_03:027",
   "jp": "[v0]：[n]ああ。[n]荒削りだが、筋の良い者が居る。",
-  "en": "",
+  "en": "Yes. They are rough around the edges, but some show promise.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_03:028",
   "jp": "ファルコン：[n]宜しい。[n]後で報告を受けよう。",
-  "en": "",
+  "en": "Very well. I will hear your report later.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_03:029",
   "jp": "[v0]：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_01:017"

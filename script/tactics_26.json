@@ -2,104 +2,104 @@
  {
   "id": "tactics_26:000",
   "jp": "レイン：[n]ここは建設中のアリーナの[n]資材置き場ですね。",
-  "en": "",
+  "en": "This is the materials yard for the Arena they're building.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_26:001",
   "jp": "グレイ：[n]ん？[n]あれはアリーナWAPか、何機か居るな。",
-  "en": "",
+  "en": "Hm? Are those Arena WAPs? There's a few of them here.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_26:002",
   "jp": "オッドアイ：[n]おぉー。[n]さすがアリーナに出場するWAPですね。[n]ハデハデです！",
-  "en": "",
+  "en": "Ooooh! Now that's what I call Arena WAPs. They're so flashy!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_26:003",
   "jp": "チャンプ：[n]ほう、まるで試合前の[n]格闘技選手じゃねーか。[n]今度俺も出場してみるか。",
-  "en": "",
+  "en": "Heh, they look just like fighters before a match. Maybe I oughta enter one of these days.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_26:004",
   "jp": "グレイ：[n]企業のエンブレムも機体に[n]書かれてるのか。[n]レーシングマシンのようなWAPだなぁ。",
-  "en": "",
+  "en": "They've even got company logos painted on them. It's like a WAP dressed up as a race car.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_26:005",
   "jp": "[v0]：[n]敵の反応は？",
-  "en": "",
+  "en": "Any reading on the enemy?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_26:006",
   "jp": "オッドアイ：[n]ん～。[n]今のは…って、あれ？[n]反応ありました！[n]黒色のWAPの反応です！",
-  "en": "",
+  "en": "Hmmm. That one just now was... Wait, huh? I've got a reading! It's a black WAP!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_26:007",
   "jp": "レイン：[n]え？…[n]アリーナWAPが襲われてます！",
-  "en": "",
+  "en": "What?... The Arena WAPs are under attack!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_26:008",
   "jp": "オーガ：[n]2機撃墜っと。[n]ん？[n]まだ警護WAPがいるのかよ…。",
-  "en": "",
+  "en": "And that's two down. Hm? Aw, there's still more guard WAPs...?",
   "box": "tactics",
   "speaker": "オーガ"
  },
  {
   "id": "tactics_26:009",
   "jp": "グレイ：　[n]早い…。",
-  "en": "",
+  "en": "Gray:[n]That was fast...",
   "box": "tactics"
  },
  {
   "id": "tactics_26:010",
   "jp": "オッドアイ：[n]アリーナWAPってチューニングされてる[n]はずですよね…。[n]それを簡単に撃破するなんて…。",
-  "en": "",
+  "en": "Arena WAPs are supposed to be all tuned up, right...? And they took them out just like that...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_26:011",
   "jp": "チャンプ：[n]くそっ。[n]敵は5機か…。[n]なんかむかついてきたぜ！",
-  "en": "",
+  "en": "Damn it. Five of 'em, huh... This is startin' to tick me off!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_26:012",
   "jp": "[v0]：[n]よし、これ以上アリーナWAPに[n]被害が出る前に奴らを墜とす。",
-  "en": "",
+  "en": "All right. We bring them down before the Arena WAPs suffer any more damage.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_26:013",
   "jp": "チャンプ：[n]もちろん了解だ！[n]行くぜ！",
-  "en": "",
+  "en": "Roger that, you bet! Let's go!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_26:014",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -113,119 +113,119 @@
  {
   "id": "tactics_26:016",
   "jp": "オーガ：[n]ちっ、この動き、警備WAPなんかじゃ[n]ねぇぞ！[n]傭兵部隊だ…ったく傭兵狩りは[n]俺の仕事じゃねぇのによ！[n]こちらオーガ隊…[n]ナンバーズの増援求む…。",
-  "en": "",
+  "en": "Tch, no way guard WAPs move like that! They're a mercenary unit... Damn it, huntin' mercenaries ain't my job! This is Ogre Squad... Requesting reinforcements from the Numbers...",
   "box": "tactics",
   "speaker": "オーガ"
  },
  {
   "id": "tactics_26:017",
   "jp": "ダークナイト：[n]オーガ、どうかしたのか？[n]貴様の位置には私の機体が[n]―番近いようだ。[n]すぐに向かう。",
-  "en": "",
+  "en": "Ogre, is something the matter? It appears that my machine is the closest to your position. I shall be there at once.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_26:018",
   "jp": "オーガ：[n]ダークナイトか…[n]す、すまん…。",
-  "en": "",
+  "en": "Dark Knight, huh... S-Sorry about this...",
   "box": "tactics",
   "speaker": "オーガ"
  },
  {
   "id": "tactics_26:019",
   "jp": "レイン：[n]敵の増援を確認。[n]同じく黒色のWAPです。",
-  "en": "",
+  "en": "Enemy reinforcements confirmed. It's another black WAP.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_26:020",
   "jp": "[v0]：[n]あのカタナ…[n]―度見た機体だ。",
-  "en": "",
+  "en": "That katana... We have seen that machine before.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_26:021",
   "jp": "ダークナイト：[n](…今回は偶然か。）︀[n]オーガ、貴様何をやっていた。",
-  "en": "",
+  "en": "(...Is it mere coincidence this time?) Ogre, what have you been doing?",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_26:022",
   "jp": "オーガ：[n]いや…[n]傭兵部隊が警護してるなんて[n]聞いてないぜ！[n]ウチの隊ではこれ以上はムリだ！！",
-  "en": "",
+  "en": "Look... Nobody told me there'd be a mercenary unit on guard! My squad can't take any more of this!!",
   "box": "tactics",
   "speaker": "オーガ"
  },
  {
   "id": "tactics_26:023",
   "jp": "ダークナイト：[n]もう良い。[n]お前は下がれ。",
-  "en": "",
+  "en": "Enough. Fall back.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_26:024",
   "jp": "オーガ：[n]…し、しかし、今日はまだ[n]アリーナパイロットを捕獲してないぞ！[n]ダークナイト機は傭兵部隊をやってくれ！[n]ウチの隊でアリーナ機を捕獲する！",
-  "en": "",
+  "en": "...B-But we haven't captured an Arena pilot yet today! You handle the mercenary unit, Dark Knight! My squad'll capture the Arena machines!",
   "box": "tactics",
   "speaker": "オーガ"
  },
  {
   "id": "tactics_26:025",
   "jp": "ダークナイト：[n]下がれと言っている。",
-  "en": "",
+  "en": "I told you to fall back.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_26:026",
   "jp": "オーガ：[n]…くっ。[n]手ぶらでは帰れん！",
-  "en": "",
+  "en": "...Ngh. I can't go home empty-handed!",
   "box": "tactics",
   "speaker": "オーガ"
  },
  {
   "id": "tactics_26:027",
   "jp": "ダークナイト：[n](オーガめ…。[n]帰還しないつもりか。[n]…まぁいい。[n]私もWAP乗りとして[n]腕を試させて貰おう。）︀",
-  "en": "",
+  "en": "(Ogre, you fool... Do you not intend to return? ...So be it. As a WAP pilot, I too shall take this chance to test my skill.)",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_26:028",
   "jp": "チャンプ：[n]な、なんだ？",
-  "en": "",
+  "en": "Wh-What the hell?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_26:029",
   "jp": "オッドアイ：[n]仲間われ？[n]とかですか…？",
-  "en": "",
+  "en": "Are they, like... fighting each other?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_26:030",
   "jp": "グレイ：[n]なんにしても、強敵が増えた事に[n]かわりはないな。",
-  "en": "",
+  "en": "Whatever it is, we've still got one more tough enemy on our hands.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_26:031",
   "jp": "[v0]：[n]奴と交戦しつつ、アリーナを襲った部隊を[n]叩く。[n]各機、敵を逃がすな。",
-  "en": "",
+  "en": "We engage that one while striking the unit that attacked the Arena. All units, do not let the enemy escape.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_26:032",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_01:022"
@@ -233,77 +233,77 @@
  {
   "id": "tactics_26:033",
   "jp": "オーガ：[n]そんな馬鹿なっ…！",
-  "en": "",
+  "en": "No way! This can't be...!",
   "box": "tactics",
   "speaker": "オーガ"
  },
  {
   "id": "tactics_26:034",
   "jp": "ダークナイト：[n]オーガ…[n]帰還命令を無視した結果がこれか…。[n]しかし、手ぶらで帰っても同じ事だったな。",
-  "en": "",
+  "en": "Ogre... So this is what comes of ignoring an order to return... Then again, had you gone back empty-handed, it would have ended no differently.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_26:035",
   "jp": "オーガ：[n]ダークナイト…たすけてくっ！[n]ぐわあぁぁぁぁ！！",
-  "en": "",
+  "en": "Dark Knight... help m--! Gwaaaaagh!!",
   "box": "tactics",
   "speaker": "オーガ"
  },
  {
   "id": "tactics_26:036",
   "jp": "ダークナイト：[n](…手応えは十分だ。[n]良い戦闘を経験させてもらえたようだ。）︀",
-  "en": "",
+  "en": "(...They put up a worthy fight. It seems I have been granted a fine battle.)",
   "box": "tactics",
   "speaker": "ダークナイト"
  },
  {
   "id": "tactics_26:037",
   "jp": "オッドアイ：[n]あ、あのカタナ使い撤退しちゃいますよ？",
-  "en": "",
+  "en": "Um, that katana guy's leaving. Is that okay?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_26:038",
   "jp": "レイン：[n]なんだったのかしら…。",
-  "en": "",
+  "en": "What was that all about, I wonder...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_26:039",
   "jp": "グレイ：[n]まるで武人のような機体だな…。",
-  "en": "",
+  "en": "That machine's like some kind of samurai...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_26:040",
   "jp": "チャンプ：[n]ふん。[n]いつでも相手になってやるぜ！",
-  "en": "",
+  "en": "Hmph. I'll take him on anytime!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_26:041",
   "jp": "レイン：[n]主犯格のWAP沈黙。[n]増援もありません。",
-  "en": "",
+  "en": "The ringleader's WAP has been silenced. No further reinforcements.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_26:042",
   "jp": "[v0]：[n]了解。[n]犯人排除に成功した。[n]任務完了のようだ。",
-  "en": "",
+  "en": "Roger. The culprits have been eliminated. It appears our mission is complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_26:043",
   "jp": "ダークナイト：[n](私の攻撃をかいくぐり、[n]オーガ隊を全滅させたか…。[n]この力…ふふふ。）︀",
-  "en": "",
+  "en": "(They slipped past my attacks and wiped out Ogre's entire squad... Such strength... Heh heh heh.)",
   "box": "tactics",
   "speaker": "ダークナイト"
  }

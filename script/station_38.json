@@ -2,56 +2,56 @@
  {
   "id": "station_38:000",
   "jp": "レイン：[n]隊長、頭痛の具合いかがですか？",
-  "en": "",
+  "en": "Captain, how is your headache?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_38:001",
   "jp": "[v0]：[n]迷惑をかけた。[n]もう大丈夫だ。",
-  "en": "",
+  "en": "I caused you trouble. I am all right now.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:002",
   "jp": "グレイ：[n]任務中に頭痛が出たのは初めてですね。",
-  "en": "",
+  "en": "That's the first time you've had a headache in the middle of a mission, isn't it?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_38:003",
   "jp": "[v0]：[n]ああ。[n]いつもは症状が出ないよう、[n]任務に意識を集中させていたのだが…。[n]これでは隊長失格だな。",
-  "en": "",
+  "en": "Yes. I always concentrate my mind on the mission so that the symptoms do not appear... I am not fit to be captain like this.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:004",
   "jp": "グレイ：[n]たまにはそういう事もありますよ。[n]気にしないで下さい。[n]僕達がフォローします。",
-  "en": "",
+  "en": "These things happen sometimes. Please don't let it bother you. We'll cover for you.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_38:005",
   "jp": "[v0]：[n]そうだな。[n]しかし…。",
-  "en": "",
+  "en": "I suppose so. But...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:006",
   "jp": "レイン：[n]任せてください。",
-  "en": "",
+  "en": "Please, leave it to us.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_38:007",
   "jp": "レイン：[n]任せてください。",
-  "en": "",
+  "en": "Please, leave it to us.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_38:006"
@@ -59,7 +59,7 @@
  {
   "id": "station_38:008",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -67,7 +67,7 @@
  {
   "id": "station_38:009",
   "jp": "グレイ：[n]たまにはそういう事もありますよ。[n]気にしないで下さい。[n]僕達がフォローします。",
-  "en": "",
+  "en": "These things happen sometimes. Please don't let it bother you. We'll cover for you.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_38:004"
@@ -75,7 +75,7 @@
  {
   "id": "station_38:010",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -83,14 +83,14 @@
  {
   "id": "station_38:011",
   "jp": "チャンプ：[n]隊長、寝てなくて良いのか？",
-  "en": "",
+  "en": "Captain, shouldn't you be in bed?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:012",
   "jp": "[v0]：[n]迷惑をかけた。[n]もう大丈夫だ。",
-  "en": "",
+  "en": "I caused you trouble. I am all right now.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_38:001"
@@ -98,168 +98,168 @@
  {
   "id": "station_38:013",
   "jp": "チャンプ：[n]隊長は考えすぎなんじゃねぇかな。[n]この俺のように、もうちょっと気楽に、[n]身体の動くままに戦えば良いのさ。",
-  "en": "",
+  "en": "I think you're thinkin' too much, Captain. Take it a little easier, like me, and just fight the way your body wants to move.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:014",
   "jp": "[v0]：[n]チャンプは反射的に戦闘しているのか。",
-  "en": "",
+  "en": "So you fight by reflex, Champ.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:015",
   "jp": "チャンプ：[n]ああ。[n]「敵だ！　殴れ！」基本はコレだ。",
-  "en": "",
+  "en": "Yeah. \"Enemy! Punch!\" That's all there is to it.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:016",
   "jp": "[v0]：[n]…まるで達人の域だ。[n]私はまだその域に達していない。",
-  "en": "",
+  "en": "...That is practically the realm of a master. I have not yet reached that realm.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:017",
   "jp": "オッドアイ：[n]隊長、脳筋男の台詞なんか[n]真に受けないほうが良いですよ？",
-  "en": "",
+  "en": "Captain, you really shouldn't take anything that meathead says seriously, okay?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:018",
   "jp": "チャンプ：[n]そうだ。[n]俺は難しい話をしているわけじゃ[n]ねぇぞ隊長？",
-  "en": "",
+  "en": "That's right. I ain't talkin' about anything complicated here, Captain.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:019",
   "jp": "オッドアイ：[n]そうですよ、脳筋男の言っている事なら、[n]わたしにだって出来ますよ。",
-  "en": "",
+  "en": "Yeah, if it's something that meathead says, then even I can do it.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:020",
   "jp": "チャンプ：[n]敵だ殴れ！",
-  "en": "",
+  "en": "Enemy, punch!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:021",
   "jp": "オッドアイ：[n]敵だ殴れ！",
-  "en": "",
+  "en": "Enemy, punch!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:022",
   "jp": "チャンプ：[n]オッドアイ、もっと何も考えるな。",
-  "en": "",
+  "en": "Oddeye, you gotta think even less.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:023",
   "jp": "オッドアイ：[n]てきだなぐれ！",
-  "en": "",
+  "en": "Enemypunch!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:024",
   "jp": "チャンプ：[n]なかなか良いぞ",
-  "en": "",
+  "en": "Hey, not bad.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:025",
   "jp": "オッドアイ：[n]みかたは？",
-  "en": "",
+  "en": "Andfriends?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:026",
   "jp": "チャンプ：[n]みかたはなぐれ…ない？[n]あれ？",
-  "en": "",
+  "en": "Friendspun... don't punch? Huh?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:027",
   "jp": "オッドアイ：[n]そういうのが脳筋って言うんです。",
-  "en": "",
+  "en": "That's what you call being a meathead.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:028",
   "jp": "チャンプ：[n]や、アドレナリンが出まくると、[n]たまにわからなくならねぇか？",
-  "en": "",
+  "en": "Hey, when the adrenaline's really pumpin', don't ya sometimes lose track?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:029",
   "jp": "オッドアイ：[n]ないです。[n]それは。",
-  "en": "",
+  "en": "Nope. Not that.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:030",
   "jp": "[v0]：[n]…それは太古の日本に居た[n]刀の達人が会得したという、[n]無我の境地と言うものかもしれない。",
-  "en": "",
+  "en": "...That may be what they call the \"state of no-self,\" which the master swordsmen of ancient Japan are said to have attained.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:031",
   "jp": "チャンプ：[n]え、なに…？[n]ムガのきょうち？",
-  "en": "",
+  "en": "Huh, what...? State of Noah's elf?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:032",
   "jp": "オッドアイ：[n]脳筋行動が…ですか？[n]何も考えてないだけですよ？",
-  "en": "",
+  "en": "You mean... acting like a meathead? He's just not thinking about anything, you know?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:033",
   "jp": "[v0]：[n]雑念を払い、―点に集中し、[n]思考より先に反射的に行動する。[n]…なかなか出来るものではない。",
-  "en": "",
+  "en": "Clear away all idle thoughts, focus on a single point, and act by reflex before thought. ...It is not something just anyone can do.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:034",
   "jp": "チャンプ：[n]俺ってそんなにスゴイのか…。[n]さすが俺様だって事か…。",
-  "en": "",
+  "en": "I'm really that amazing...? Guess that's the great Champ for ya...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_38:035",
   "jp": "オッドアイ：[n]わたしもオレ様ですか？[n]なんかイヤです…。",
-  "en": "",
+  "en": "So does that make me \"the great Oddeye\"? Ew, I don't think I like that...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:036",
   "jp": "チャンプ：[n]俺ってそんなにスゴイのか…。[n]さすが俺様だって事か…。",
-  "en": "",
+  "en": "I'm really that amazing...? Guess that's the great Champ for ya...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_38:034"
@@ -267,7 +267,7 @@
  {
   "id": "station_38:037",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -275,14 +275,14 @@
  {
   "id": "station_38:038",
   "jp": "オッドアイ：[n]隊長…本気なのか、[n]おだててるのかわからないです。",
-  "en": "",
+  "en": "Captain... I can't tell if you're serious or just buttering him up.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_38:039",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -290,89 +290,89 @@
  {
   "id": "station_38:040",
   "jp": "[v0]：[n]（この頭痛…やはり戦場では、[n]足手まといになりかねない…。）",
-  "en": "",
+  "en": "(This headache... On the battlefield, I could end up a burden to them after all...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:041",
   "jp": "[v0]：[n]（出撃だ。）",
-  "en": "",
+  "en": "(Time to sortie.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:042",
   "jp": "ヘパイスト：[n]隊長、もう良いようじゃな。",
-  "en": "",
+  "en": "You seem to be all right now, Captain.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_38:043",
   "jp": "[v0]：[n]すまなかったなヘパイスト。[n]あの症状が出るようなら、[n]隊長は失格だ。",
-  "en": "",
+  "en": "I am sorry for the trouble, Hephaestus. If those symptoms are going to appear, I am not fit to be captain.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:044",
   "jp": "ヘパイスト：[n]隊長には、それに勝る功績がある。[n]それに、部隊も強い。部隊を信じ、[n]たまには休憩すれば良いのじゃ。",
-  "en": "",
+  "en": "You've achievements enough to outweigh that, Captain. And your unit's strong, too. Trust in them and take a rest now and then, eh?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_38:045",
   "jp": "[v0]：[n]しかし、頼り切っていては…。",
-  "en": "",
+  "en": "But if I rely on them too much...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:046",
   "jp": "ヘパイスト：[n]気にすることは無い。[n]弱点があるだけ、隊長も[n]人間だという事じゃ。[n]その強さで弱点が無ければ、[n]ただの戦闘マシーンじゃて。",
-  "en": "",
+  "en": "Don't let it trouble you. Having a weakness just shows that you're human too, Captain. As strong as you are, without a weakness you'd be nothing but a fighting machine.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_38:047",
   "jp": "[v0]：[n]戦闘マシーンか…。[n]私は常々、そうありたいと思っている。[n]兵士の理想の姿だ。",
-  "en": "",
+  "en": "A fighting machine... That is what I have always wished to be. It is the ideal form of a soldier.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:048",
   "jp": "ヘパイスト：[n]まぁな。[n]しかし、もっと生を楽しめ。[n]わしのようにな！",
-  "en": "",
+  "en": "Well, I suppose. But you ought to enjoy life more. Like I do!",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_38:049",
   "jp": "[v0]：[n]なるほど、歴戦の勇士の[n]秘訣という事か。",
-  "en": "",
+  "en": "I see. So that is the secret of a battle-hardened veteran.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:050",
   "jp": "ヘパイスト：　[n]うむ。[n]長生きの秘訣じゃ。",
-  "en": "",
+  "en": "Hephaestus:[n]Aye. It's the secret to a long life.",
   "box": "station"
  },
  {
   "id": "station_38:051",
   "jp": "ヘパイスト：　[n]よし、今日も長生きの秘訣を[n]実践してみるかのぅ。",
-  "en": "",
+  "en": "Hephaestus:[n]Right, time to go and practice my secret to a long life again today, eh?",
   "box": "station"
  },
  {
   "id": "station_38:052",
   "jp": "ヘパイスト：[n]了解じゃ。[n]修理と補給はまかせてくれ。",
-  "en": "",
+  "en": "Understood. Leave the repairs and supplies to me.",
   "box": "station",
   "speaker": "ヘパイスト",
   "dup": "station_37:042"
@@ -380,126 +380,126 @@
  {
   "id": "station_38:053",
   "jp": "汗かきのスレッシュ：[n][v0]は頭痛持ちらしいな。[n]良かったら俺の漢方薬を分けてやろうか？",
-  "en": "",
+  "en": "I hear you get bad headaches, [v0]. Want me to share some of my Chinese herbal medicine with you?",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_38:054",
   "jp": "太り気味のマット：[n]ガブリエル…[n]オッドアイを慰めるだけのつもりが、[n]つい告白しちゃって…[n]タイミング悪いにも程がある……。",
-  "en": "",
+  "en": "Gabriel... He was only gonna comfort Oddeye, but he ended up blurting out that he loves her... Talk about lousy timing...",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_38:055",
   "jp": "陰気なガブリエル：[n]…オッドアイに……ふられた…[n]なんでだろう…",
-  "en": "",
+  "en": "...Oddeye... turned me down... Wonder why...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_38:056",
   "jp": "ファルコン：[n]話には聞いていたが、君の頭痛が[n]任務に支障をきたしたようだな。",
-  "en": "",
+  "en": "I had heard about your headaches, but it seems they have now interfered with a mission.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_38:057",
   "jp": "[v0]：[n]すまなかった。[n]これ以上再発するようなら[n]隊を辞めさせてもらうつもりだ。",
-  "en": "",
+  "en": "I am sorry. If it happens again, I intend to resign from the unit.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:058",
   "jp": "ファルコン：[n]いや、君と君の隊はそれ以上に[n]功績を残している。[n]頭痛の事は気にしなくて良い。[n]さて、上層部から[v0]隊に対し、[n]特別な依頼が来ている。",
-  "en": "",
+  "en": "No, the achievements of you and your unit far outweigh that. There is no need to worry about the headaches. Now then, a special request for [v0]'s unit has come in from the top brass.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_38:059",
   "jp": "[v0]：[n]特別な依頼？",
-  "en": "",
+  "en": "A special request?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:060",
   "jp": "ファルコン：[n]君たちの多数の報告と、デルタの被害で[n]上層部もようやく重い腰を上げたようだ。[n]軍は正式に「ヴァンパイアズ」の存在を[n]認識し、敵と判断した。[n]このヴァンパイアズと傭兵失踪事件の[n]関係を調査し、対応策にでるようだ。",
-  "en": "",
+  "en": "Your many reports and the losses to Delta seem to have moved the top brass at last. The military has officially recognized the \"Vampires\" and judged them an enemy. It will investigate their link to the mercenary disappearances and take countermeasures.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_38:061",
   "jp": "[v0]：[n]ようやくか…。[n]軍が直接動くのか？",
-  "en": "",
+  "en": "Finally... Will the military act directly?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:062",
   "jp": "ファルコン：[n]いや停戦協定があって、正規軍の介入は[n]厳しい。[n]そこで、[v0]隊は[n]「対ヴァンパイアズ作戦」に加入して[n]貰いたいという依頼だ。[n]今後、[v0]隊の主な任務は[n]ヴァンパイアズのエリート集団[n]「ナンバーズ」の撃破となる。[n]もちろん、契約金は弾むそうだ。",
-  "en": "",
+  "en": "No. Because of the ceasefire agreement, it is difficult for the regular army to intervene. So they are requesting that [v0]'s unit join the \"Anti-Vampires Operation.\" From now on, the main task of [v0]'s unit will be to defeat the \"Numbers,\" the elite group of the Vampires. Naturally, I am told the contract money will be generous.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_38:063",
   "jp": "[v0]：[n]大規模な掃討作戦のようだな。[n]あの特殊機体の連中は、[n]ナンバーズというのか。",
-  "en": "",
+  "en": "It sounds like a large-scale sweep. So those pilots in the special units are called the Numbers.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:064",
   "jp": "ファルコン：[n]そうだ。[n]なお、今回の作戦を立案しているのは、[n]軍ではなく、政府の組織だ。[n]当然機密性が高い。[n]どうやら上層部で何かが[n]起きているようだが…[n]我々に伝えられた内容はここまでだ。",
-  "en": "",
+  "en": "Correct. Also, this operation was planned not by the military, but by a government body. Naturally, it is highly classified. It seems that something is going on among the top brass... But this is all that we have been told.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_38:065",
   "jp": "[v0]：[n]傭兵にはそれ以上の作戦内容は不要だ。[n]…ヴァンパイアズも傭兵のようだし、[n]「傭兵対傭兵」ならば普段の任務と[n]変わらない。[n]よし、オファーを請けよう。",
-  "en": "",
+  "en": "A mercenary has no need to know more than that. ...The Vampires appear to be mercenaries as well. If it is \"mercenary against mercenary,\" it is no different from our usual missions. Very well, I accept the offer.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:066",
   "jp": "ファルコン：[n]そう言ってくれると思っていた。[n]さっそくだが、ヴァンパイアズの[n]前線基地を襲撃して欲しい。[n]ナンバーズがそこにいることは、[n]情報からすでにわかっている。[n]基地付近に情報提供者がいるはずだ。[n]現地でコンタクトしてくるらしいから、[n]詳細はその人物に聞いてくれ。",
-  "en": "",
+  "en": "I thought you would say that. Let us get right to it. I want you to raid a forward base of the Vampires. We already know from our information that the Numbers are there. There should be an informant near the base. I am told this person will make contact with you on site, so ask them for the details.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_38:067",
   "jp": "[v0]：[n]ずいぶん手はずがいいな。[n]了解だ。",
-  "en": "",
+  "en": "This has been very well arranged. Understood.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:068",
   "jp": "ファルコン：[n]敵の前線基地という事は戦力も[n]充実しているだろう。",
-  "en": "",
+  "en": "As it is an enemy forward base, it will be well stocked with forces.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_38:069",
   "jp": "[v0]：[n]しかし、普段の任務と特に変わりは無い。[n]準備次第出撃する。",
-  "en": "",
+  "en": "Even so, it is no different from our usual missions. We will sortie as soon as we are ready.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_38:070",
   "jp": "ファルコン：[n]さっそくだが、ヴァンパイアズの[n]前線基地を襲撃して欲しい。[n]ナンバーズがそこにいることは、[n]情報からすでにわかっている。[n]基地付近に情報提供者がいるはずだ。[n]現地でコンタクトしてくるらしいから、[n]詳細はその人物に聞いてくれ。",
-  "en": "",
+  "en": "Let us get right to it. I want you to raid a forward base of the Vampires. We already know from our information that the Numbers are there. There should be an informant near the base. I am told this person will make contact with you on site, so ask them for the details.",
   "box": "station",
   "speaker": "ファルコン"
  }

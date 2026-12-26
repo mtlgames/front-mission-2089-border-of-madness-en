@@ -2,77 +2,77 @@
  {
   "id": "station_59:000",
   "jp": "チャンプ：[n]またこの放送か…。",
-  "en": "",
+  "en": "This broadcast again...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_59:001",
   "jp": "グレイ：[n]医療施設の爆破…。[n]こんな事この島ではよくある事件なのに、[n]なぜラーカスだけクローズアップして[n]るんだろう…。",
-  "en": "",
+  "en": "A medical facility blown up... That kind of thing happens all the time on this island, so why are they only making a big deal out of Larcus...?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_59:002",
   "jp": "[v0]：[n]さっきから同じTV︀中継か…。[n]何か意図的なものを感じるな。",
-  "en": "",
+  "en": "It has been the same live TV coverage for some time now... I sense something deliberate in this.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:003",
   "jp": "レイン：[n]ありえます。[n]何者かがマスメディアを利用し、[n]大衆の意識を操作しているかも[n]しれませんね。[n]私達の報告はどうなったんでしょうか…。[n]調査官を通じて本国に[n]渡っているはずですが。",
-  "en": "",
+  "en": "It's possible. Someone may be using the mass media to manipulate public opinion. I wonder what became of our report... It should have reached the home country through the Investigator.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_59:004",
   "jp": "アイシャ：[n]私達が撮影した施設の内部映像は、[n]報道されていませんね…。[n]研究施設ではなく、軍の工場と[n]報道されているのも、[n]マインドコントロールの―つだと思います。",
-  "en": "",
+  "en": "They haven't shown any of the footage we took inside the facility... They're also calling it a military factory instead of a research facility. I think that's another form of mind control.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_59:005",
   "jp": "オッドアイ：[n]両軍から公式発表があるみたいです。",
-  "en": "",
+  "en": "It looks like both militaries are gonna make official announcements.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_59:006",
   "jp": "キャスター：[n]この放送は全世界同時中継です。[n]それでは、U.S.N.軍ウインガー准将の[n]発表をお聞きください。",
-  "en": "",
+  "en": "This broadcast is being carried live around the world. We now bring you a statement from Brigadier General Winger of the U.S.N. military.",
   "box": "station",
   "speaker": "キャスター"
  },
  {
   "id": "station_59:007",
   "jp": "ウインガー准将：[n]…U.S.N.領ラーカス地区の[n]軍需工場が、〇.C.U.所属の[n]ヴァンツァー4機の攻撃により破壊され、[n]62名の作業員の尊い命が失われました。[n]…今尚、緊張の絶えないこの[n]ハフマン島で、我々人類の福祉、[n]幸福すらも蹂躙したこの事件を、[n]〇.C.U.軍の宣戦布告と断定し、[n]…数年にわたる停戦条約、[n]我々はこれを破棄します。",
-  "en": "",
+  "en": "...A munitions factory in the Larcus district of U.S.N. territory has been destroyed in an attack by four O.C.U. wanzers, and the precious lives of 62 workers have been lost. ...Here on Huffman Island, where tensions persist to this day, this incident has trampled upon the welfare and the very happiness of mankind. We judge it to be a declaration of war by the O.C.U. military... and hereby renounce the ceasefire of these several years.",
   "box": "station",
   "speaker": "ウインガー准将"
  },
  {
   "id": "station_59:008",
   "jp": "レイン：[n]第2次ハフマン紛争…。",
-  "en": "",
+  "en": "The Second Huffman Conflict...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_59:009",
   "jp": "ウインガー准将：[n]…さらに、停戦条約にも関わらず、[n]我が軍の現地基地では、既に[n]〇.C.U.の傭兵や、反抗勢力により、[n]度重なる攻撃を受け、その戦闘により[n]多くの尊い将兵の命を失いました…。[n]…我々はこれに対し、本国から2万の兵、[n]及び物資の派遣を決定し、徹底抗戦に[n]備える意向とします。",
-  "en": "",
+  "en": "...Furthermore, despite the ceasefire, our bases on the island have already come under repeated attack by O.C.U. mercenaries and rebel forces, and many precious officers and men have lost their lives in the fighting... ...In response, we have decided to send 20,000 troops and supplies from the home country, and will prepare for all-out resistance.",
   "box": "station",
   "speaker": "ウインガー准将"
  },
  {
   "id": "station_59:010",
   "jp": "グレイ：[n]何言ってるんだ…。[n]すでに配備は整っているじゃないか…。",
-  "en": "",
+  "en": "What are they talking about...? They've already got everything deployed...",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -87,308 +87,308 @@
  {
   "id": "station_59:012",
   "jp": "キャスター：[n]続きまして、〇.C.U.軍の声明です。[n]…。",
-  "en": "",
+  "en": "Next, we bring you the statement from the O.C.U. military. ...",
   "box": "station",
   "speaker": "キャスター"
  },
  {
   "id": "station_59:013",
   "jp": "レイン：[n]隊長、どちらへ？[n]〇.C.U.側の発表がまだですが…。",
-  "en": "",
+  "en": "Captain, where are you going? The O.C.U. side hasn't made its announcement yet...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_59:014",
   "jp": "[v0]：[n]…紛争になるのは明らかだ。[n]観るまでも無い。[n]みんなはこの島を離れる支度を[n]した方が良いかもしれんな。",
-  "en": "",
+  "en": "...It is clear that there will be a conflict. There is no need to watch. All of you might do well to get ready to leave this island.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:015",
   "jp": "オッドアイ：[n]支度って…。[n]やっぱり傭兵廃業ですか？",
-  "en": "",
+  "en": "Get ready...? So we're, like, done being mercenaries after all?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_59:016",
   "jp": "[v0]：[n]これで傭兵が前線を維持する仕事は[n]無くなるだろう。[n]…もっとも、我々は既に軍の暗部に[n]触れてしまった身だ。[n]配属先で始末されかねない。",
-  "en": "",
+  "en": "With this, there will be no more work for mercenaries holding the front line. ...Then again, we have already touched the dark side of the military. We could well be disposed of wherever we are assigned.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:017",
   "jp": "チャンプ：[n]ファルコンのようにか…。",
-  "en": "",
+  "en": "Like Falcon, huh...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_59:018",
   "jp": "レイン：[n]…しかし、島を離れるのも危険です。",
-  "en": "",
+  "en": "...But leaving the island is dangerous, too.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_59:019",
   "jp": "[v0]：[n]そうだ。[n]C.Ⅰ.S.U.を通した情報すら[n]表に出ないのだからな。[n]何か手が無いか、司令部に掛け合ってくる。",
-  "en": "",
+  "en": "Yes. Even information sent through C.I.S.U. never comes to light, after all. I will go to Headquarters and ask whether there is anything that can be done.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:020",
   "jp": "グレイ：[n]了解…。",
-  "en": "",
+  "en": "Understood...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_59:021",
   "jp": "レイン：[n]戦争…。[n]父も兄も、みんな参戦するのかしら…。[n]でも私は…。",
-  "en": "",
+  "en": "War... Will Father and my brother both be going off to fight, I wonder...? But I...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_59:022",
   "jp": "レイン：[n]印象をつける作戦…。[n]了解です。[n]すぐに出撃の準備をします。",
-  "en": "",
+  "en": "An operation to make an impression... Understood. I'll prepare to sortie right away.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_59:023",
   "jp": "チャンプ：[n]後方支援か…[n]俺には向いてないぜ…。",
-  "en": "",
+  "en": "Rear support, huh... That ain't my kinda thing...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_59:024",
   "jp": "チャンプ：[n]ほう、印象を与える作戦か。[n]それなら簡単だ！[n]派手にやってやるぜ！",
-  "en": "",
+  "en": "Oh yeah? An operation to make an impression? That's easy! I'm gonna put on one heck of a show!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_59:025",
   "jp": "オッドアイ：[n]隊長どうしましょう・・･[n]私物が山ほど…。[n]こんな事なら国に倉庫を[n]借りておくんでした…。",
-  "en": "",
+  "en": "Captain, what am I gonna do...? I've got, like, a mountain of personal stuff... If I'd known this was coming, I would've rented a storage unit back home...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_59:026",
   "jp": "オッドアイ：[n]最後のミッションですか…？[n]わかりました、準備します！",
-  "en": "",
+  "en": "It's our last mission...? Got it, I'll go get ready!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_59:027",
   "jp": "グレイ：[n]このまま傭兵を続けていても、[n]我々は踊らされているだけって事ですね。",
-  "en": "",
+  "en": "So even if we go on being mercenaries like this, we're just dancing to someone else's tune.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_59:028",
   "jp": "グレイ：[n]ラストミッション…。[n]了解。[n]全力で印象付けてやりましょう。",
-  "en": "",
+  "en": "Our last mission... Understood. Let's give it everything we've got and make an impression.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_59:029",
   "jp": "アイシャ：[n]とうとう戦争になるんですね。[n]この島の楽園と言われている部分…。[n]結局知らないままでした。",
-  "en": "",
+  "en": "So it's finally going to be war. The part of this island they call a paradise... I never did get to know it.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_59:030",
   "jp": "アイシャ：[n]わかりました。[n]私がみなさんの支度、手伝っておきますね。[n]…みなさんの帰りを待ってます。[n]行ってらっしゃい！",
-  "en": "",
+  "en": "Okay. I'll help get everyone's things ready. ...I'll be waiting for you all to come back. Take care out there!",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_59:031",
   "jp": "堅物のサム：[n]やっぱり開戦かよ…[n]ついてないな…[n]これじゃ帰るに帰れないじゃないか。",
-  "en": "",
+  "en": "So it's war after all... Just my luck... Now I couldn't go home even if I wanted to.",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_59:032",
   "jp": "賭け事好きのディーン：[n]ビンゴ！　︀[n]絶対に開戦すると思ってたんだ！　︀[n]しかし金をゲットしても[n]使う機会があるかな？　︀[n]そこまで考えてなかったぞ。",
-  "en": "",
+  "en": "Bingo! I'd have bet anything there was gonna be a war! But now that I've got my winnings, will I ever get a chance to spend 'em? Didn't think that far ahead.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_59:033",
   "jp": "物知り顔のジョン：[n]やはり情報は正しかったか……[n]ロイド･クライブの部隊、[n]良いように使われたな……。[n]ん？　︀ああ、ロイドってのは、[n]前にも言った正規軍の優秀な兵士さ。[n]戦争のきっかけにされちまったらしい。[n]彼の部隊の処遇が気になるな…。",
-  "en": "",
+  "en": "So the information was right after all...... Royd Clive's unit got played but good...... Hm? Oh, Royd's that crack regular army soldier I told you about before. Just between us, they used him as the trigger for the war. Makes me wonder what'll happen to his unit...",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
  {
   "id": "station_59:034",
   "jp": "ロイ：[n]先の作戦により、B︀組織は[n]事実上解体する事が出来た。[n]結局、B︀組織の背後にはU.S.N.の[n]技術者が関与していたのだが、[n]残念ながら我々が追っていた[n]〇.C.U.上層部との繋がりは不明のままだ。",
-  "en": "",
+  "en": "With that last operation, we were able to break up B Organization for all practical purposes. In the end, U.S.N. engineers were involved behind the scenes. Unfortunately, though, the link we were after, the one to the O.C.U. top brass, remains unknown.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:035",
   "jp": "[v0]：[n]それと同時に[n]第2次ハフマン紛争の勃発…。[n]しかも、以前我々が偵察したラーカス地区[n]…あの施設の爆破事件が[n]きっかけだそうだな。",
-  "en": "",
+  "en": "And at the same time, the Second Huffman Conflict breaks out... What is more, I hear the cause was the bombing of that facility... the one we scouted in the Larcus district.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:036",
   "jp": "ロイ：[n][v0]隊長の言いたい事はわかる。[n]仕組まれた紛争だとしても、敵は[n]巨大すぎて、対する特効薬が無い状態だ。",
-  "en": "",
+  "en": "I know what you're getting at, Captain [v0]. But even if this conflict was staged, the enemy is far too big. We have no magic cure for it.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:037",
   "jp": "[v0]：[n]C.Ⅰ.S.U.すら手が出せないとはな。",
-  "en": "",
+  "en": "So not even C.I.S.U. can touch them.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:038",
   "jp": "ロイ：[n]耳が痛い。[n]今後、前線の維持は正規軍の[n]仕事になる。[n]本国からは戻って来いとのお達しが来た。",
-  "en": "",
+  "en": "That stings. From now on, holding the front line will be the regular army's job. I've received word from the home country that I'm to come back.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:039",
   "jp": "[v0]：[n]ヴァンパイアズとB︀組織の背後にいる[n]組織の証拠探しは終わっていないぞ。",
-  "en": "",
+  "en": "We have not finished searching for evidence on the organization behind the Vampires and B Organization.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:040",
   "jp": "ロイ：[n]…帰国命令はその組織の[n]力も働いているようだ。",
-  "en": "",
+  "en": "...It seems that organization also had a hand in the order to return home.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:041",
   "jp": "[v0]：[n]…それではみすみす殺されに[n]行くようなものだ。",
-  "en": "",
+  "en": "...Then you would be walking straight to your own death.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:042",
   "jp": "ロイ：[n]今のところC.Ⅰ.S.U.で[n]被害にあった者はいない。[n]つまり、ここでこの島から手を引けば、[n]何もしないということだろう。[n]ただ、ハフマンから離れることで、[n]君達との契約も切れることになる…。",
-  "en": "",
+  "en": "So far, no one in C.I.S.U. has been harmed. In other words, if we pull out of this island now, they won't do anything to us. But leaving Huffman also means that our contract with you comes to an end...",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:043",
   "jp": "[v0]：[n]なるほど…。[n]ロイ、頼みがある。[n]我々の隊の幾人かでも、引き続き[n]C.Ⅰ.S.U.で引き受けてもらえないだろうか？",
-  "en": "",
+  "en": "I see... Roy, I have a request. Could C.I.S.U. go on employing members of my squad, even if it is only a few of them?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:044",
   "jp": "ロイ：[n]…[v0]隊長、本気か？[n]傭兵としての自由を完全に[n]失う事になるぞ。",
-  "en": "",
+  "en": "...Captain [v0], are you serious? You'd be giving up your freedom as mercenaries entirely.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:045",
   "jp": "[v0]：[n]傭兵を続けていても、巨大な敵とは[n]戦えそうに無い。[n]派遣先で殺されるのがオチだろう。",
-  "en": "",
+  "en": "Even if we go on as mercenaries, I do not see us being able to fight an enemy that large. We would only end up killed wherever we were sent.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:046",
   "jp": "ロイ：[n]そうだな。[n]よし、皆が良ければ、[n]私直属の実行部隊として、全員を[n]雇うことにしよう。[n]共に本国に渡ることになる。",
-  "en": "",
+  "en": "True enough. Very well. If everyone is willing, I'll hire all of you as an action unit under my direct command. You'll be crossing over to the home country with me.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:047",
   "jp": "[v0]：[n]ありがとう。[n]この部隊に参加する意思があるかどうか、[n]各自に聞いておこう。",
-  "en": "",
+  "en": "Thank you. I will ask each of them whether they wish to join this unit.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:048",
   "jp": "ロイ：[n]わかった。[n]だがハフマンの傭兵として、[n]最後のミッションをこなしてもらいたい。[n]前線、つまりこの基地に近づく[n]U.S.N.海兵隊を―掃して欲しい。",
-  "en": "",
+  "en": "All right. But I'd like you to carry out one last mission as mercenaries of Huffman. I want you to clear out the U.S.N. Marines approaching the front line, which is to say, this base.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:049",
   "jp": "[v0]：[n]もう前線に到達する部隊が居るのか。[n]だが、U.S.N.との戦闘に意味は[n]あるのか？",
-  "en": "",
+  "en": "There are already units reaching the front line? But is there any point in fighting the U.S.N.?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:050",
   "jp": "ロイ：[n]マスコミだよ。[n]我々がU.S.N.の兵士を倒すシーンは[n]ワールドネットやテレビを通じて、[n]全世界に放送される。[n]初戦の手柄を立てた部隊として[n]本国に印象付ける。",
-  "en": "",
+  "en": "The media. The sight of us defeating U.S.N. soldiers will be broadcast to the entire world over the World Net and television. We'll impress ourselves on the home country as the unit that won glory in the first battle.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:051",
   "jp": "[v0]：[n]なるほど。[n]相変わらず抜け目が無いようだ。",
-  "en": "",
+  "en": "I see. You never miss a trick, as always.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:052",
   "jp": "ロイ：[n]私は各部署に手続きを申請しておく。[n][v0]隊の帰投後、すぐにハフマンを[n]発てるようにな。",
-  "en": "",
+  "en": "I'll file the paperwork with each department, so that we can leave Huffman as soon as [v0]'s squad returns.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:053",
   "jp": "[v0]：[n]了解だ。[n][v0]隊最後の出撃準備をする。",
-  "en": "",
+  "en": "Understood. [v0]'s squad will prepare for its final sortie.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_59:054",
   "jp": "ロイ：[n]ハフマンの傭兵として、[n]最後のミッションをこなしてもらいたい。[n]この基地に近づくU.S.N.海兵隊を[n]―掃して欲しい。[n]世界に我々を印象づける戦いだ。[n]存分に暴れてこい。",
-  "en": "",
+  "en": "I'd like you to carry out one last mission as mercenaries of Huffman. I want you to clear out the U.S.N. Marines approaching this base. This is the battle that will make the world remember us. Go and raise all the hell you like.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_59:055",
   "jp": "研究施設の爆破…。[n]これが後に言う、ラーカス事件である。",
-  "en": "",
+  "en": "The bombing of the research facility... This is what would later be known as the Larcus Incident.",
   "box": "station"
  }
 ]

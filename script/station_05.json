@@ -14,168 +14,168 @@
  {
   "id": "station_05:002",
   "jp": "レイン：[n]隊長、[n]出撃人数に制限があるミッションが[n]あるようです。",
-  "en": "",
+  "en": "Captain, it seems some missions have a limit on how many of us can sortie.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:003",
   "jp": "[v0]：[n]たしかに隠密任務などは、任務に適した[n]少数で行動した方が良い場合があるな。",
-  "en": "",
+  "en": "True. For covert missions and the like, it can be better to act with a small team suited to the job.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:004",
   "jp": "レイン：[n]ミッション内容を確認し、どのWAPを[n]連れて行くかを選ぶのも作戦のうち…[n]と言う事ですか？",
-  "en": "",
+  "en": "So checking the mission details and choosing which WAPs to bring is part of the strategy... Is that what you mean?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:005",
   "jp": "[v0]：[n]そうだな。[n]例えば2機限定の狙撃任務に、[n]格闘主体のストライカーは向いていない。[n]ランチャーかスナイパーを[n]同行させたほうが良いだろう。",
-  "en": "",
+  "en": "Yes. For example, a Striker built for melee is a poor fit for a sniping mission limited to two machines. It would be better to bring along a Launcher or a sniper.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:006",
   "jp": "レイン：[n]たしかに、向き不向きはありますね。",
-  "en": "",
+  "en": "Everyone does have their strengths and weaknesses.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:007",
   "jp": "レイン：[n]ミッションによっては参加人数に制限が[n]ある場合があります。[n]どのWAPを出撃させるかは、[n]ミッション内容をよく確認した方が[n]良いですね。",
-  "en": "",
+  "en": "Some missions limit the number of participants. It would be best to check the mission details carefully before deciding which WAPs to send out.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:008",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:009",
   "jp": "チャンプ：[n]お、隊長。",
-  "en": "",
+  "en": "Oh, hey, Captain.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_05:010",
   "jp": "[v0]：[n]チャンプ。[n]こんなところで筋力トレーニングか？",
-  "en": "",
+  "en": "Champ. You do your strength training here?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:011",
   "jp": "チャンプ：[n]現役時代からの習慣ってやつです。[n]体を動かしてないと、落ち着かないんでね。",
-  "en": "",
+  "en": "Old habit from my days in the ring, Captain. I get antsy if I ain't movin'.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_05:012",
   "jp": "[v0]：[n]確かに、運動神経や格闘センスが、[n]WAPの操縦に反映されるストライカーは、[n]筋力トレーニングも必要かもしれないな。",
-  "en": "",
+  "en": "I see. A Striker's reflexes and fighting sense carry over into how the WAP moves. Strength training may well be necessary.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:013",
   "jp": "チャンプ：[n]ほう、そういうもんなのか。[n]俺の筋トレも無駄では無いんだな！[n]あ、せっかくだし、隊長も―緒に[n]腹筋しねぇか？",
-  "en": "",
+  "en": "Huh, that how it works? So all my trainin' ain't for nothin'! Hey, since you're here, Captain, how 'bout doin' some sit-ups with me?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_05:014",
   "jp": "[v0]：[n]いや、遠慮しておく。[n]私は必要な時に自分のペースで[n]トレーニングしている。[n]構わず続けてくれ。",
-  "en": "",
+  "en": "No, thank you. I train when I need to, at my own pace. Carry on. Do not mind me.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:015",
   "jp": "チャンプ：[n]そうだよなぁ。[n]トレーニングは自分のペースってのが[n]重要だ！[n]ここで腹筋していて怒られるかと思ったぜ。[n]隊長がそう言ってくれるなら、[n]気にせず腹筋だ！[n]よーし！フンッ！フンッ！",
-  "en": "",
+  "en": "Yeah, that's right! Goin' at your own pace, that's what trainin's all about! Here I thought you'd chew me out for doin' sit-ups in here. But if you say so, Captain, I'm gonna sit-up all I want! Alright! Hngh! Hngh!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_05:016",
   "jp": "レイン：[n]自分のペースが重要でも…。[n]何も開き直ってこんなところで[n]腹筋しなくても…。",
-  "en": "",
+  "en": "His own pace may be important, but... that's no reason to brazenly do sit-ups in a place like this...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:017",
   "jp": "[v0]：[n]それがチャンプのペースなのだろう。[n]気にする事は無い。",
-  "en": "",
+  "en": "That must be Champ's pace. Do not let it bother you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:018",
   "jp": "レイン：[n]…はぁ。隊長が宜しいなら、[n]構いませんが…。",
-  "en": "",
+  "en": "...Oh, well. If it's all right with you, Captain, then I don't mind...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:019",
   "jp": "チャンプ：[n]トレーニングは自分のペースってのが[n]重要だ！[n]フンッ！フンッ！",
-  "en": "",
+  "en": "Goin' at your own pace, that's what trainin's all about! Hngh! Hngh!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_05:020",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_05:021",
   "jp": "オッドアイ：[n]あ、隊長。[n]後で隊長のWAP見せてもらって[n]いいですか？",
-  "en": "",
+  "en": "Oh, Captain! Could I have a look at your WAP later?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:022",
   "jp": "[v0]：[n]構わないが。[n]オッドアイはWAPが好きなようだな。",
-  "en": "",
+  "en": "I do not mind. You seem to be fond of WAPs, Oddeye.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:023",
   "jp": "オッドアイ：[n]大好きです！[n]新世代局地戦対応、多目的兵器ですよ？[n]それって、なんでもできるって事ですよね。",
-  "en": "",
+  "en": "I love them! They're multi-purpose weapons for a new generation of local warfare, you know? That means they can do anything!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:024",
   "jp": "[v0]：[n]たしかに。[n]様々な地形や作戦内容に対して、[n]情報と経験によってセットアップし、[n]実戦で運用する事で、多種多様な[n]ミッションで活躍できる兵器だ。",
-  "en": "",
+  "en": "True. Set up with good information and experience to suit the terrain and the operation, then used in live combat, it is a weapon that can excel in all kinds of missions.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:025",
   "jp": "オッドアイ：[n]そうですよね。[n]しかもWAP傭兵はロボを好みの[n]パーツで組み替えて、乗り回す仕事！[n]サイコーです！",
-  "en": "",
+  "en": "I know, right!? And WAP mercenaries get to rebuild their robots with whatever parts they like and ride around in them for a living! It's the best!",
   "box": "station",
   "speaker": "オッドアイ"
  },
@@ -189,168 +189,168 @@
  {
   "id": "station_05:027",
   "jp": "[v0]：[n]ロボットか？[n]どちらかと言うとWAPは歩兵の[n]強化ギアだな。",
-  "en": "",
+  "en": "A robot? If anything, a WAP is closer to powered gear for infantry.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:028",
   "jp": "オッドアイ：[n]歩兵強化ギア？[n]あ、じゃあ着ぐるみみたいなものですか？",
-  "en": "",
+  "en": "Powered gear for infantry? Oh, so it's kind of like a character costume?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:029",
   "jp": "[v0]：[n]着ぐるみ？",
-  "en": "",
+  "en": "A character costume?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:030",
   "jp": "オッドアイ：[n]はい。[n]アトラクションとかで出てくる[n]ヒーローとか、怪人とか。[n]あ、そうすると私と隊長は中の人ですね。",
-  "en": "",
+  "en": "Yep! Like the heroes and monsters you see in theme park shows. Oh, then that makes you and me the people inside the suits, Captain!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:031",
   "jp": "[v0]：[n]中の人？",
-  "en": "",
+  "en": "The people inside the suits?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:032",
   "jp": "レイン：[n]オッドアイ、隊長困ってるじゃない…。",
-  "en": "",
+  "en": "Oddeye, you're confusing the captain...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:033",
   "jp": "オッドアイ：[n]あ、隊長困っちゃいました？[n]ごめんなさい…。",
-  "en": "",
+  "en": "Oh, did I confuse you, Captain? I'm sorry...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:034",
   "jp": "[v0]：[n]いや、すまない。[n]オッドアイは気にしなくて良い。[n]私が情報にうといだけだ。",
-  "en": "",
+  "en": "No, I should apologize. It is nothing for you to worry about, Oddeye. I am simply poorly informed.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:035",
   "jp": "レイン：[n]いえ、情報って…。[n]戦場で役に立つような情報では[n]ありませんし…。",
-  "en": "",
+  "en": "Informed? Captain, it isn't exactly information that would be useful on the battlefield...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:036",
   "jp": "オッドアイ：[n]たしかに、役に立たないかも…。",
-  "en": "",
+  "en": "Yeah, I guess it isn't very useful...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:037",
   "jp": "[v0]：[n]オッドアイ、後で私のWAPを[n]好きなだけ見てくれ。",
-  "en": "",
+  "en": "Oddeye, come and look at my WAP later. For as long as you like.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:038",
   "jp": "オッドアイ：[n]わ、ありがとうございます！",
-  "en": "",
+  "en": "Wow, thank you so much!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:039",
   "jp": "[v0]：[n]そうは思わない。[n]WAPを兵器として用いたのは最近の話だ。[n]それが最高かどうかは私では[n]判断できないな。[n]後の歴史が判断してくれるだろう。",
-  "en": "",
+  "en": "I doubt it. WAPs have only been used as weapons in recent years. Whether they are the best is not for me to judge. History will decide that.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:040",
   "jp": "オッドアイ：[n]違いますよー。[n]兵器の話じゃなくて、WAPが[n]サイコーって事です。",
-  "en": "",
+  "en": "Nooo, that's not it! I'm not talking about weapons. I'm saying WAPs are the best!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:041",
   "jp": "[v0]：[n]それはつまり、兵器の話ではないのか？",
-  "en": "",
+  "en": "In other words, are you not talking about weapons?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:042",
   "jp": "オッドアイ：[n]えーと、確かにWAPは兵器ですが、[n]なんと言うか…。[n]二足歩行兵器って、旧世代の兵器に無い[n]ロマンがあるじゃないですか。",
-  "en": "",
+  "en": "Umm, okay, WAPs are weapons, but... how do I put this... A weapon that walks on two legs has a romance the old-generation ones just don't, you know?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:043",
   "jp": "レイン：[n]あらあら、[n]話がかみ合ってないみたいですね。",
-  "en": "",
+  "en": "Oh, my. You two don't seem to be having the same conversation.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:044",
   "jp": "[v0]：[n]すまんな。[n]オッドアイの話は、私には理解しがたいものが多いようだ。",
-  "en": "",
+  "en": "I am sorry. Much of what you say seems to be beyond my understanding, Oddeye.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:045",
   "jp": "オッドアイ：[n]私の方こそごめんなさい…。[n]がんばって、隊長に伝わるお話[n]考えておきます…。",
-  "en": "",
+  "en": "No, I'm the one who should be sorry... I'll try really hard to think of something you can understand, Captain...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:046",
   "jp": "オッドアイ：[n]後で隊長のWAP見せてください！",
-  "en": "",
+  "en": "Show me your WAP later, please, Captain!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:047",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_05:048",
   "jp": "[v0]：[n]（どうやらこの隊には人見知りなどは[n]居ないようだ。[n]…経験では、大抵―人は偏屈な奴が[n]いるのだが。）",
-  "en": "",
+  "en": "(It seems no one in this squad is shy around strangers. ...In my experience, there is usually at least one difficult character.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:049",
   "jp": "[v0]：[n]（隊を任されたとなれば、もっと隊員と[n]うちとけなければ…。）︀[n]（…これではまるで私が人見知りの[n]ようだな…。）︀",
-  "en": "",
+  "en": "(Now that I have been given a squad, I must open up to its members more...) (...That makes it sound as if I am the shy one...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:050",
   "jp": "[v0]：[n](よし。出撃だ。）︀",
-  "en": "",
+  "en": "(Good. Time to sortie.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_02:021"
@@ -358,217 +358,217 @@
  {
   "id": "station_05:051",
   "jp": "エレン：[n]こんにちは、レイン。[n]お久しぶり。",
-  "en": "",
+  "en": "Hello, Rain. It's been a while.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_05:052",
   "jp": "レイン：[n]あ、エレンさん。お久しぶりです。[n]隊長、こちら私達と同じ傭兵の、[n]エレン･タイラーさんです。",
-  "en": "",
+  "en": "Oh, Ellen-san! It has been a while. Captain, this is Ellen Tyler-san. She's a mercenary, like us.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:053",
   "jp": "[v0]：[n][v0]だ。[n]よろしく頼む。[n]ところで、その名前だが…。[n]コードネームではないのか？",
-  "en": "",
+  "en": "I am [v0]. Good to meet you. About that name, though... Is it not a codename?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:054",
   "jp": "エレン：[n]よろしく、[v0]。[n]私の基地では規則が違うの。[n]コードネームは作戦時にしか[n]使用しないのよ。",
-  "en": "",
+  "en": "Nice to meet you, [v0]. My base has different rules, you see. We only use codenames during operations.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_05:055",
   "jp": "レイン：[n]エレンさんは普段別な基地にいて、[n]主に正規軍と共同作戦をしている[n]方なんです。[n]同じ傭兵といっても、[n]私たちよりもずっと先輩です。[n]私がハフマン島に来たときに、[n]随分お世話になって…。",
-  "en": "",
+  "en": "Ellen-san is usually at another base, where she mostly works on joint operations with the regular army. She may be a mercenary like us, but she's been at it far longer than we have. She took such good care of me when I first came to Huffman Island...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:056",
   "jp": "エレン：[n]お世話したって言っても、[n]たまたま教習係だっただけよ。[n]レインは優秀だったから私の隊に[n]入れようと思ったら、あっさりランサーに[n]持って行かれたし。",
-  "en": "",
+  "en": "Good care? I just happened to be your instructor, that's all. You were so good, I was going to bring you into my squad, Rain. Then Lancer went and snapped you up.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_05:057",
   "jp": "レイン：[n]優秀だなんて、そんな…。[n]今日はどうしてこちらの基地に？",
-  "en": "",
+  "en": "Good? Oh, I was hardly... So, what brings you to our base today?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:058",
   "jp": "エレン：[n]国境付近の偵察任務…。[n]と言えば聞こえは良いけど、実際のところ、[n]あなた達のような国境警備にあたっている[n]基地の実地調査ね。",
-  "en": "",
+  "en": "A recon mission near the border... is the nice way to put it. The truth is, I'm inspecting the bases on border guard duty. Bases like yours.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_05:059",
   "jp": "[v0]：[n]我々が国境をちゃんと維持しているかの確認ということか。",
-  "en": "",
+  "en": "So you are here to confirm that we are holding the border properly.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:060",
   "jp": "エレン：[n]正直やりたくない任務なんだけど、[n]私達の調査を元にこの基地の…。[n]つまりファルコン司令の成績が[n]つくというわけ。",
-  "en": "",
+  "en": "Honestly, it's not a mission I want, but our findings will decide how this base... well, how Commander Falcon gets graded.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_05:061",
   "jp": "レイン：[n]私達が頑張らないと、司令に悪いですね。",
-  "en": "",
+  "en": "If we don't do our best, it'll reflect badly on the commander.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:062",
   "jp": "[v0]：[n]我々は与えられた任務をこなすだけだ。[n]それが司令の成績に繋がっていくだろう。",
-  "en": "",
+  "en": "We need only carry out the missions we are given. That will lead to good marks for the commander.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:063",
   "jp": "エレン：[n]その通りよ。[n]レイン。[n]司令のためなんて考えないで、[n]ミッションを成功させることに集中して。[n]無理すると命取りになるわよ。",
-  "en": "",
+  "en": "Exactly. Rain, don't go thinking you have to do it for the commander. Just focus on making the mission a success. Push too hard and it'll cost you your life, all right?",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_05:064",
   "jp": "レイン：[n]わかりました。[n]まだまだエレンさんには教わることが[n]多いですね。",
-  "en": "",
+  "en": "I understand. I still have so much to learn from you, Ellen-san.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_05:065",
   "jp": "エレン：[n]ふふふ。[n]当分国境付近の任務があるから、[n]ちょくちょく寄らせてもらうわ。",
-  "en": "",
+  "en": "Heheh. I'll have missions near the border for a while, so I'll be dropping by now and then.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_05:066",
   "jp": "エレン：[n]当分国境付近の任務があるから、[n]ちょくちょく寄らせてもらうわ。",
-  "en": "",
+  "en": "I'll have missions near the border for a while, so I'll be dropping by now and then.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_05:067",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]指示通りアクチュエーターの[n]調整しといたぞ。[n]これで関節の負担が減れば良いけどな。",
-  "en": "",
+  "en": "Hey, [v0]. I adjusted the actuators just like you asked. Hope that takes some of the load off the joints.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_05:068",
   "jp": "太り気味のマット：[n]隊長としての初陣は余裕だったみたいだな。[n]ところで…。[n]あそこで腹筋してる奴の鼻息が[n]うるさくてかなわん。[n]何とかしてくれんか？",
-  "en": "",
+  "en": "Hear your first battle as captain was a breeze. By the way... That guy doing sit-ups over there is huffing and puffing so loud I can't stand it. Can't you do something about him?",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_05:069",
   "jp": "陰気なガブリエル：[n]新しく入ったラプターMG…[n]…俺は好きなんだけど…オッドアイは…[n]グレイブMGだそうだ…かみあわない…",
-  "en": "",
+  "en": "New RAPTOR machine gun's in... ...I like it... but Oddeye... likes the GRAVE... We don't match...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_05:070",
   "jp": "ファルコン：[n]グレイロック東部を敵輸送部隊が[n]移動中だ。[n]ロクスタ砂漠にてこれを強襲し積荷を[n]焼き払って欲しい。",
-  "en": "",
+  "en": "An enemy transport unit is on the move through eastern Gray Rock. I want you to ambush it in the Roxta Desert and burn its cargo.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_05:071",
   "jp": "[v0]：[n]ハイウェイしかない場所だな。[n]確かに襲撃にはうってつけだ。",
-  "en": "",
+  "en": "There is nothing out there but the highway. It is indeed an ideal place for an attack.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:072",
   "jp": "ファルコン：[n]その通りだ。[n]あそこでは、敵車輌部隊には[n]逃げ場がない。[n]WAPが得意とするフィールドだろう？",
-  "en": "",
+  "en": "Precisely. Out there, a vehicle unit has nowhere to run. It is just the kind of field where WAPs excel, is it not?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_05:073",
   "jp": "[v0]：[n]と言うことは、敵の護衛は[n]装甲車輌のみとは考えにくいな。",
-  "en": "",
+  "en": "Which means the enemy is unlikely to rely on armored vehicles alone for its escort.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:074",
   "jp": "ファルコン：[n]今のところ他の戦力は確認されていない。[n]輸送車輌を含む敵全ての撃破を[n]目指してくれ。[n]3ターンもあれば足りるか？",
-  "en": "",
+  "en": "No other forces have been confirmed at present. Aim to destroy all enemies, including the transports. Will three turns be enough?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_05:075",
   "jp": "[v0]：[n]敵が車輌だけならばな。[n]任務了解だ。[n]出撃する。",
-  "en": "",
+  "en": "If vehicles are all they have, yes. Mission understood. Moving out.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_05:076",
   "jp": "ファルコン：[n]他の戦力は確認されていない。[n]輸送車輌を含む敵全ての撃破を[n]目指してくれ。",
-  "en": "",
+  "en": "No other forces have been confirmed. Aim to destroy all enemies, including the transports.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_05:077",
   "jp": "？？？：[n]例の傭兵隊の生き残りはどうなった？",
-  "en": "",
+  "en": "So, what happened to the survivors of that mercenary squad?",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_05:078",
   "jp": "？？？：[n]1名は負傷して医療施設かと思われますが、[n]もう1名は、まだ基地に居ると思われます。",
-  "en": "",
+  "en": "One was wounded and is believed to be in a medical facility. The other is believed to be still at the base.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_05:079",
   "jp": "？？？：[n]ナンバーズで潜入が得意な奴が居たよな？",
-  "en": "",
+  "en": "There's one of the Numbers who's good at infiltration, right?",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_05:080",
   "jp": "？？？：[n]はい。",
-  "en": "",
+  "en": "Yes, sir.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_05:081",
   "jp": "？？？：[n]なら、そういう事だ。[n]さっそく準備しておけよ。",
-  "en": "",
+  "en": "Well, there you go. Get things ready right away, will you?",
   "box": "station",
   "speaker": "？？？"
  }

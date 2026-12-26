@@ -2,91 +2,91 @@
  {
   "id": "tactics_37:000",
   "jp": "レイン：[n]目標の兵器工場です。[n]情報通り搬出作業をしているようです。",
-  "en": "",
+  "en": "That's the target, the weapons factory. They seem to be loading up for shipment, just as we were told.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:001",
   "jp": "[v0]：[n]了解…。[n]うっ…。[n]あ、あ…。",
-  "en": "",
+  "en": "Roger... Urgh... Ah, a...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_37:002",
   "jp": "レイン：[n]隊長？[n]どうかしました？",
-  "en": "",
+  "en": "Captain? Is something wrong?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:003",
   "jp": "[v0]：[n]す、すまない…。[n]頭痛が…。",
-  "en": "",
+  "en": "I, I am sorry... A headache...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_37:004",
   "jp": "オッドアイ：[n]まさか、例の頭痛？[n]大丈夫ですか？",
-  "en": "",
+  "en": "Wait, not one of those headaches? Are you okay?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:005",
   "jp": "グレイ：[n]連戦続きだし、疲労かも[n]しれないですね。",
-  "en": "",
+  "en": "It's been one battle after another. It could be fatigue.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_37:006",
   "jp": "[v0]：[n]大丈夫だ…。[n]ううっ…。",
-  "en": "",
+  "en": "I am fine... Urgh...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_37:007",
   "jp": "チャンプ：[n]隊長！[n]作戦どころじゃねぇよ…。",
-  "en": "",
+  "en": "Captain! You're in no shape for a mission...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_37:008",
   "jp": "レイン：[n]隊長は後方にまわって、[n]ここは私達に任せてください。",
-  "en": "",
+  "en": "Captain, please move to the rear and leave this to us.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:009",
   "jp": "ヘパイスト：[n]うむ。[n]司令にはわしからも言っておく。[n]無理せず離脱したほうが良いじゃろう。",
-  "en": "",
+  "en": "Aye. I'll put in a word with the commander, too. You'd best pull out before you overdo it, eh?",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_37:010",
   "jp": "[v0]：[n]す、すまない…。[n]―時戦線を離脱する。",
-  "en": "",
+  "en": "I, I am sorry... I am withdrawing from the front for now.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_37:011",
   "jp": "レイン：[n]わたしが隊長の代わりに指揮を執ります。[n]オッドアイ、索敵お願いね。[n]各機、輸送車輌ならびに搬出前のコンテナを[n]破壊する。[n]攻撃開始。",
-  "en": "",
+  "en": "I'll take command in the captain's place. Oddeye, handle the radar for me, please. All units, destroy the transports and the containers awaiting shipment. Commence attack.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:012",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -94,7 +94,7 @@
  {
   "id": "tactics_37:013",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]レイン機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Rain is shot down.",
   "box": "tactics"
  },
  {
@@ -107,189 +107,189 @@
  {
   "id": "tactics_37:015",
   "jp": "グレイ：[n]あの輸送車輌、逃げようとしているな。",
-  "en": "",
+  "en": "Those transports are trying to get away.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_37:016",
   "jp": "チャンプ：[n]逃亡前に…！",
-  "en": "",
+  "en": "Not before we get 'em...!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_37:017",
   "jp": "オッドアイ：[n]工場防衛用の大型機を確認しました。",
-  "en": "",
+  "en": "I've spotted heavy machines defending the factory.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:018",
   "jp": "ヘパイスト：[n]ふむ。[n]しかし、輸送車輌が先のようじゃな。",
-  "en": "",
+  "en": "Hmm. But the transports come first, I'd say.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_37:019",
   "jp": "レイン：[n]引き続き輸送車輌を追撃する。",
-  "en": "",
+  "en": "We'll keep after the transports.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:020",
   "jp": "チャンプ：[n]ちっ、取り逃がしちまったか。",
-  "en": "",
+  "en": "Tch, they got away from us, huh.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_37:021",
   "jp": "レイン：[n]仕方ないわね…。",
-  "en": "",
+  "en": "It can't be helped...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:022",
   "jp": "オッドアイ：[n]残念です。",
-  "en": "",
+  "en": "That's too bad.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:023",
   "jp": "オッドアイ：[n]全輸送車輌の撃墜を確認しました！",
-  "en": "",
+  "en": "All transports confirmed destroyed!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:024",
   "jp": "チャンプ：[n]よし、輸送車輌は破壊したぞ。",
-  "en": "",
+  "en": "Alright, that's the transports wrecked.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_37:025",
   "jp": "ヘパイスト：[n]よし、修復や補給が必要な機体は[n]わしの車に近寄れ。[n]最高のコンディションで[n]復帰させてやるぞ。",
-  "en": "",
+  "en": "Right, anyone who needs repairs or supplies, bring your machine up to my vehicle. I'll send you back out in tip-top condition!",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_37:026",
   "jp": "オッドアイ：[n]了解です、おじいさん！",
-  "en": "",
+  "en": "Roger that, Grandpa!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:027",
   "jp": "レイン：[n]おじいさんって…。",
-  "en": "",
+  "en": "Grandpa? Oddeye...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:028",
   "jp": "オッドアイ：[n]あ…。[n]ごめんなさい、つい…。",
-  "en": "",
+  "en": "Oh... I'm sorry, it just slipped out...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:029",
   "jp": "ヘパイスト：[n]はっはっはっ。[n]おじいさんで結構。[n]セクハラジジイ呼ばわりよりましじゃ！",
-  "en": "",
+  "en": "Hahaha. Grandpa will do just fine. It beats being called a dirty old man!",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_37:030",
   "jp": "オッドアイ：[n]あはは。",
-  "en": "",
+  "en": "Ahaha.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:031",
   "jp": "オッドアイ：[n]敵戦力全て沈黙しました。",
-  "en": "",
+  "en": "All enemy forces have been silenced.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:032",
   "jp": "グレイ：[n]いや、まだだ。[n]何か来る！",
-  "en": "",
+  "en": "No, not yet. Something's coming!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_37:033",
   "jp": "チャンプ：[n]また大型か…。",
-  "en": "",
+  "en": "Another big one...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_37:034",
   "jp": "オッドアイ：[n]マズイですね、まだこんな機体が[n]残っていたとは。",
-  "en": "",
+  "en": "This is bad. I didn't think they still had a machine like that left.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:035",
   "jp": "[v0]：[n]了解…大型機を確認。",
-  "en": "",
+  "en": "Roger... Heavy machine confirmed.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_37:036",
   "jp": "オッドアイ：[n]えっ？[n]隊長、大丈夫ですか？",
-  "en": "",
+  "en": "Huh? Captain, are you okay?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:037",
   "jp": "[v0]：[n]すまなかった。[n]頭痛は軽くなってきた。[n]奴で最後のようだな。",
-  "en": "",
+  "en": "I am sorry for the trouble. The headache is easing. That one appears to be the last.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_37:038",
   "jp": "チャンプ：[n]らしいな。[n]隊長、いけそうなのか？",
-  "en": "",
+  "en": "Looks like it. You up for this, Captain?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_37:039",
   "jp": "[v0]：[n]ああ、奴を撃墜する。[n]消耗の激しい機体は後衛に[n]まわって援護してくれ。",
-  "en": "",
+  "en": "Yes, we will shoot it down. Any machine that has taken heavy damage, move to the rear and give us support.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_37:040",
   "jp": "レイン：[n]了解！[n]指揮系統を[v0]隊長に戻します。",
-  "en": "",
+  "en": "Roger! Returning command to Captain [v0].",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:041",
   "jp": "[v0]：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_01:017"
@@ -297,56 +297,56 @@
  {
   "id": "tactics_37:042",
   "jp": "オッドアイ：[n]敵大型機完全に沈黙しました。[n]あ、レインさんごめんなさい…。[n]索敵レインさんに戻します。",
-  "en": "",
+  "en": "Enemy heavy machine completely silenced. Oh, I'm sorry, Rain-san... I'm giving the radar back to you.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:043",
   "jp": "レイン：[n]ふふ。[n]ありがとうオッドアイ。[n]おつかれさま。",
-  "en": "",
+  "en": "Hehe. Thank you, Oddeye. Good work out there.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_37:044",
   "jp": "[v0]：[n]…任務完了。",
-  "en": "",
+  "en": "...Mission complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_37:045",
   "jp": "オッドアイ：[n]さ、隊長！[n]さっさと帰って寝てくださいね！",
-  "en": "",
+  "en": "Okay, Captain! You're going straight home and straight to bed!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_37:046",
   "jp": "ヘパイスト：[n]うむ。[n]隊長も疲労がたまっとるんだろ。[n]基地でゆっくり休むと良い。",
-  "en": "",
+  "en": "Aye. You've got fatigue piled up too, Captain. Have yourself a good, long rest at the base.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_37:047",
   "jp": "チャンプ：[n]隊長は、いつも気を張ってるからなぁ。",
-  "en": "",
+  "en": "You're always wound up so tight, Captain.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_37:048",
   "jp": "グレイ：[n]たまには我々に任せてください。",
-  "en": "",
+  "en": "Leave things to us once in a while.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_37:049",
   "jp": "[v0]：[n]みんなすまないな。[n]ありがとう。",
-  "en": "",
+  "en": "I am sorry, everyone. Thank you.",
   "box": "tactics",
   "speaker": "[v0]"
  }

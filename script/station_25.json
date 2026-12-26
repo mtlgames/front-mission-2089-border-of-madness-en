@@ -2,42 +2,42 @@
  {
   "id": "station_25:000",
   "jp": "レイン：[n]隊長、休暇中トラブルは[n]発生しませんでした？",
-  "en": "",
+  "en": "Captain, was there any trouble while we were on leave?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_25:001",
   "jp": "[v0]：[n]特に問題は無かったな。",
-  "en": "",
+  "en": "There were no problems to speak of.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:002",
   "jp": "レイン：[n]そうでしたか。[n]あ、これ国のお土産です。[n]紅茶なので、後ほど淹れますね。",
-  "en": "",
+  "en": "I'm glad to hear it. Oh, this is a souvenir from home. It's tea, so I will make you some later.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_25:003",
   "jp": "[v0]：[n]そうか。[n]ありがとう。",
-  "en": "",
+  "en": "I see. Thank you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:004",
   "jp": "レイン：[n]そういえば注文したティーポットは[n]届いてるのかしら…？",
-  "en": "",
+  "en": "Come to think of it, I wonder if the teapot I ordered has arrived...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_25:005",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -45,70 +45,70 @@
  {
   "id": "station_25:006",
   "jp": "チャンプ：[n]基地改装したんだな。[n]新規というより、復元したって[n]言う感じか。",
-  "en": "",
+  "en": "So they've done up the base, huh. Looks less like a new place and more like they put the old one back together.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:007",
   "jp": "[v0]：[n]応急処置だが、ほぼ元に戻ったようだな。",
-  "en": "",
+  "en": "These are stopgap repairs, but it seems to be nearly back to what it was.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:008",
   "jp": "チャンプ：[n]3日間マレーシアのビーチで[n]のんびりさせてもらったぜ。[n]おかげで日焼けで身体中痛くって…。",
-  "en": "",
+  "en": "Got to kick back for three days on a beach in Malaysia. 'Course, now I'm sunburned and it hurts all over...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:009",
   "jp": "[v0]：[n]…見た目はさほど変わってないようだが。",
-  "en": "",
+  "en": "...You do not look very different to me.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:010",
   "jp": "チャンプ：[n]ほら、隊長見えるか？[n]うっすら皮が剥けて…。",
-  "en": "",
+  "en": "Look here, Captain, can you see it? The skin's peelin', just a little...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:011",
   "jp": "[v0]：[n]…微妙だな。",
-  "en": "",
+  "en": "...It is hard to say.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:012",
   "jp": "チャンプ：[n]そりゃ、日頃から鍛えてるしな。",
-  "en": "",
+  "en": "Well, that's 'cause I keep myself in shape.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:013",
   "jp": "[v0]：[n]そういうものなのか。",
-  "en": "",
+  "en": "Is that how it works?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:014",
   "jp": "チャンプ：[n]おわっ…。[n]座ると痛ぇ…。",
-  "en": "",
+  "en": "Whoa... Ow, it hurts to sit down...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:015",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -116,203 +116,203 @@
  {
   "id": "station_25:016",
   "jp": "オッドアイ：[n]隊長、前から気になっていたのですが、[n]その腕のタトゥは何ですか？[n]短剣がモチーフっていう事は、[n]特殊部隊っぽい感じですが。",
-  "en": "",
+  "en": "Captain, I've been wondering about this for a while. What's that tattoo on your arm? It's got a dagger motif, so it kinda feels like a special forces thing.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:017",
   "jp": "[v0]：[n]前隊の部隊章だ。",
-  "en": "",
+  "en": "It is the emblem of my previous unit.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:018",
   "jp": "オッドアイ：[n]へぇ。[n]コウモリみたいでカワイイですねぇ。",
-  "en": "",
+  "en": "Ooh. It looks like a bat. That's so cute!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:019",
   "jp": "グレイ：[n]B︀ATS…[n]でも聞かない部隊なんだよなぁ。",
-  "en": "",
+  "en": "BATS... I've never heard of that unit, though.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:020",
   "jp": "オッドアイ：[n]グレイも特殊部隊出身だったのに、[n]それでも知らない部隊なんですか？",
-  "en": "",
+  "en": "You were in the special forces too, Gray, and even you don't know it?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:021",
   "jp": "[v0]：[n]特殊部隊の―種だが、特務実験機関と[n]いった方が正解だ。[n]当時特殊部隊員や―般兵との接点も[n]特に無かった。[n]現在では廃止されているし、記録は[n]極秘扱いだろう。[n]この話はあまり他言しないほうが良いな。",
-  "en": "",
+  "en": "It was a kind of special forces unit, but it would be more accurate to call it a special-duty test organization. Even at the time, it had no real contact with special forces members or regular soldiers. It has since been abolished, and its records are most likely top secret. It would be best not to speak of this to others.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:022",
   "jp": "グレイ：[n]なるほど。",
-  "en": "",
+  "en": "I see.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:023",
   "jp": "オッドアイ：[n]特務実験機関…。[n]なかなかモエる響き…。[n]隊長□数少ないので、さらに存在が[n]ミステリアスです！",
-  "en": "",
+  "en": "A special-duty test organization... Ooh, just the sound of it gives me tingles... And you're a man of so few words, Captain, which makes you even MORE mysterious!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:024",
   "jp": "グレイ：[n]おいおいオッドアイ…。[n]その辺にしておこう。[n]隊長困るじゃないか。",
-  "en": "",
+  "en": "Hey, hey, Oddeye... Let's leave it at that. You're putting the Captain on the spot.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:025",
   "jp": "オッドアイ：[n]あ、ごめんなさい…。[n]つい特殊部隊と聞くと、[n]気になっちゃうんです…。[n]あ、あの…ついでに、わたしの経歴も[n]話しちゃいましょうか！",
-  "en": "",
+  "en": "Oh, I'm sorry... The second I hear \"special forces\", I just can't help getting curious... Um, uh... While we're at it, how about I tell you about MY past, too!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:026",
   "jp": "グレイ：[n]や、ついでって…。",
-  "en": "",
+  "en": "Uh, \"while we're at it\"...?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:027",
   "jp": "オッドアイ：[n]レインさんいないから、今のうちですよ。",
-  "en": "",
+  "en": "Rain-san's not here, so now's our chance.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:028",
   "jp": "グレイ：[n]なぜレインさん？　︀[n]あ、規則の問題か。",
-  "en": "",
+  "en": "Why Rain-san? Oh, because of the rules, right?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:029",
   "jp": "オッドアイ：[n]…実は、私、[n]日防軍のオペレータだったのです！",
-  "en": "",
+  "en": "...The truth is, I used to be an operator in the Japan Defense Force!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:030",
   "jp": "[v0]：[n]ほう。[n]どうりで戦場の観測が的確なわけだ。",
-  "en": "",
+  "en": "Oh. No wonder your battlefield observations are so accurate.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:031",
   "jp": "オッドアイ：[n]はい、とある島で[n]レーダー観測をしていました。[n]―度は日本警察に入ったんですけど…。",
-  "en": "",
+  "en": "Yep, I did radar observation on a certain island. I did join the Japanese police first, though...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:032",
   "jp": "グレイ：[n]へぇ。[n]警察ねえ。[n]ヴァンツァーとは無縁に思えるけど。",
-  "en": "",
+  "en": "Huh. The police. That doesn't seem to have much to do with wanzers.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:033",
   "jp": "オッドアイ：[n]刑事になれば拳銃撃てるし、犯人捕まえて[n]「確保ー！」って言いたかったんです…。[n]でも配属先が刑事課ではなくて、[n]交通課だったのです。[n]それで、やはりメカとか兵器に近い職場が[n]良かったので、日防軍に転職しました。",
-  "en": "",
+  "en": "If I made detective, I'd get to shoot a gun, and I wanted to catch a bad guy and yell \"Suspect secured!\"... But they didn't put me in Criminal Investigations, they put me in Traffic. So I figured I'd rather work closer to machines and weapons after all, and switched to the Japan Defense Force.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:034",
   "jp": "グレイ：[n]…ドラマの見すぎというか、動機が[n]不純というか…。[n]でも、どっちもそんなに簡単に[n]入れないだろう？",
-  "en": "",
+  "en": "...You've watched too many cop shows, or your motives are a bit impure, or... But neither of those is all that easy to get into, are they?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:035",
   "jp": "[v0]：[n]そうだな。[n]特に日防軍オペレータは他国よりも基準が[n]厳しいと聞いた。[n]コミュニケーションに必要な言語が[n]8ヶ国語以上…と聞いたことがある…。",
-  "en": "",
+  "en": "No, they are not. I have heard that the standards for Japan Defense Force operators are especially strict compared with other countries. The languages needed for communication number eight or more... or so I once heard...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:036",
   "jp": "オッドアイ：[n]あ、試験はそうでしたけど仕事は[n]英語メインで、時々韓国語、ロシア語、[n]フランス語、スペイン語が使えれば[n]問題ありません。[n]ちなみに私は16言語ぐらいは[n]理解できるので、重宝されましたよ。",
-  "en": "",
+  "en": "Oh, that's what the exam was like, but the job's mostly in English. As long as you can use some Korean, Russian, French and Spanish now and then, you're fine. By the way, I understand about 16 languages, so they were super happy to have me.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:037",
   "jp": "グレイ：[n]（…すごい人なんじゃないか？[n]この人…。）[n]なるほど。[n]それでさらにメカや兵器に近い傭兵を[n]選んだと…。",
-  "en": "",
+  "en": "(...Isn't she actually kind of amazing? This girl...) I see. And so then you picked mercenary work, to get even closer to machines and weapons...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:038",
   "jp": "オッドアイ：[n]んー。[n]まぁそういうことですね。",
-  "en": "",
+  "en": "Hmm. Yeah, I guess that's about it.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:039",
   "jp": "[v0]：[n]せっかくなので私も答えられる範囲ならば[n]答えたいのだが…。[n]以前に話したとは思うが、当時、[n]部隊を壊滅させた事がある。[n]しかし、その頃を思い出そうとすると、[n]激しい頭痛に襲われるのでな…。[n]その部隊では主にWAPの[n]テストパイロットをやっていた。",
-  "en": "",
+  "en": "Since we are on the subject, I would like to answer as well, as far as I am able... I believe I have told you this before, but at that time, I caused my unit to be wiped out. However, whenever I try to recall those days, I am struck by a violent headache... In that unit, I served mainly as a WAP test pilot.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:040",
   "jp": "グレイ：[n]…その頭痛、なんなんですかねぇ。",
-  "en": "",
+  "en": "...What ARE those headaches, I wonder...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:041",
   "jp": "オッドアイ：[n]テストパイロットですかぁ。[n]だからあんなにWAPの操縦が[n]上手なんですね…。[n]隊長ごめんなさい、後遺症はやく治ると[n]良いですね…。",
-  "en": "",
+  "en": "A test pilot, huh... So that's why you're so awesome at handling a WAP... I'm sorry, Captain. I hope those aftereffects clear up soon...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:042",
   "jp": "[v0]：[n]いや。[n]気にする事は無い。[n]逆に面白い話ができなくてすまんな。",
-  "en": "",
+  "en": "No. Do not let it trouble you. If anything, I am sorry that I have no amusing story to tell.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:043",
   "jp": "オッドアイ：[n]隊長の頭痛、[n]きっとすごいトラウマなんだろうなぁ…。",
-  "en": "",
+  "en": "The Captain's headaches... It must be some really awful trauma...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_25:044",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -320,14 +320,14 @@
  {
   "id": "station_25:045",
   "jp": "グレイ：[n]人に歴史あり。[n]だなぁ。",
-  "en": "",
+  "en": "Everyone's got a history, huh.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_25:046",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -335,21 +335,21 @@
  {
   "id": "station_25:047",
   "jp": "[v0]：[n]（―人でいると、あの部隊を思い出す。）[n]（頭痛が起きるくせに、忘れぬよう、[n]部隊章を肩に刻んだ。[n]頭と体が矛盾しているな。）",
-  "en": "",
+  "en": "(When I am alone, I remember that unit.) (It gives me headaches, and yet I carved its emblem into my shoulder so that I would not forget. My head and my body contradict each other.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:048",
   "jp": "[v0]：[n]（またあの過去を思い出してしまったか…。）[n]（だが皆がいるおかげで、気が紛れる。）",
-  "en": "",
+  "en": "(So I have recalled that past yet again...) (But thanks to everyone being here, it is taken off my mind.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:049",
   "jp": "[v0]：[n](出撃だ。）︀",
-  "en": "",
+  "en": "(Time to sortie.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_21:070"
@@ -357,147 +357,147 @@
  {
   "id": "station_25:050",
   "jp": "チャンプ：[n]おい、オッサン、何してる？",
-  "en": "",
+  "en": "Hey, old man, what're you doin'?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:051",
   "jp": "トマス：[n]ん？　︀[n]おう、この基地の傭兵か？[n]見ての通り、食料をもらおうと思ってな。",
-  "en": "",
+  "en": "Hm? Oh, you a mercenary from this base? As you can see, I'm just helping myself to some food.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_25:052",
   "jp": "チャンプ：[n]あーん？オッサン、[n]この基地じゃ見かけないツラだが、何者だ？[n]なんで勝手に、食糧庫あさってんだよ？[n]その上なんだその量？[n]カゴまで持って来やがって…[n]つーか、どうやってここのカギ開けた！？",
-  "en": "",
+  "en": "Huuuh? Listen, old man, I ain't never seen your mug around this base. Who are you? And why're you raidin' our food stores without askin'? And what's with that haul? You even brought a basket... Hell, how'd you even get the lock open!?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:053",
   "jp": "トマス：[n]あーまあ落ち着け。[n]俺はトマス･ノーランド[n]第1軍の中尉だ。",
-  "en": "",
+  "en": "Now, now, settle down. I'm Thomas Norland. First Lieutenant, 1st Army.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_25:054",
   "jp": "チャンプ：[n]……[n]……[n]ち、中尉！？[n]し、し、し、失礼しました！[n]あの、中尉殿は、なんで食糧を[n]必要としてるんで、ありますのでしょうか？",
-  "en": "",
+  "en": "...... ...... L-Lieutenant!? I-I-I beg your most humble pardon, sir! Um, might the Lieutenant, sir, be so kind as to why it is that you are requiring of the foodstuffs, sir?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:055",
   "jp": "トマス：[n]がはは！[n]そんなに固くなるな。[n]中尉ったって君ら傭兵の上司じゃない。[n]今、我々の部隊は〇.C.U.領に[n]入り込んだU.S.N.の偵察部隊を[n]追跡中でな。[n]この基地の近隣に潜んでいて、[n]仲間が見張っているんだが、食糧が[n]無くなってな。[n]―番近かったこの基地で、調達させて[n]もらってるというわけだ。[n]カギは司令に開けてもらった。",
-  "en": "",
+  "en": "Gahaha! No need to be so stiff. I may be a lieutenant, but I'm not the boss of you mercenaries. Right now, our unit's tracking a U.S.N. recon unit that's slipped into O.C.U. territory. They're lying low near this base, and my buddies are keeping an eye on them, but we've run out of food. This base was the closest, so I'm stocking up here, you see. I had your commander unlock the door for me.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_25:056",
   "jp": "チャンプ：[n]そうでしたか…。[n]あ、じゃあ、みんな呼んで、[n]運ぶのお手伝いしましょうか？",
-  "en": "",
+  "en": "Is that right, sir... Oh, then should I call everybody over to help you carry it?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:057",
   "jp": "トマス：[n]おう、いい心がけだが、それには及ばん。[n]このカゴぐらいのレーションで足りるさ。",
-  "en": "",
+  "en": "Ha, that's the spirit, but there's no need. As many rations as fit in this basket will do us fine.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_25:058",
   "jp": "チャンプ：[n]あ、そうですか…[n]あ、トイレに行く途中なんで、[n]じゃあこれで…。",
-  "en": "",
+  "en": "Oh, is that so, sir... Uh, I was on my way to the john, so I'll just be...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_25:059",
   "jp": "トマス：[n]がはは！[n]我慢は体に毒だぞ、傭兵。[n]機会があったらまた会おう。",
-  "en": "",
+  "en": "Gahaha! Holding it in is bad for you, mercenary. Let's meet again if we get the chance.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_25:060",
   "jp": "ファルコン：[n]近頃、友軍輸送機の物資を狙った[n]地対空部隊が出没しているのを[n]知っているか？",
-  "en": "",
+  "en": "Are you aware that a surface-to-air unit has been appearing lately, preying on the supplies aboard friendly transport aircraft?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_25:061",
   "jp": "[v0]：[n]ああ。[n]休暇中、そのニュースを聞かなかった日は[n]無いな。[n]かなり派手にやっているらしいが。",
-  "en": "",
+  "en": "Yes. There was not one day of our leave when I did not hear that news. They seem to be making quite a show of it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:062",
   "jp": "ファルコン：[n]上層部がその本隊の位置をつかんだ。",
-  "en": "",
+  "en": "The top brass have located their main force.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_25:063",
   "jp": "[v0]：[n]積荷を奪われ、本部も必死というところか。[n]場所は判明しているのか？",
-  "en": "",
+  "en": "With its cargo being stolen, headquarters must be desperate as well. Is the location known?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:064",
   "jp": "ファルコン：[n]パルンタ砂漠にある既に廃棄された[n]採掘工場の跡地だ。",
-  "en": "",
+  "en": "The site of an abandoned mining plant in the Parunta Desert.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_25:065",
   "jp": "[v0]：[n]敵は地対空部隊だ。[n]対空戦力が中心だな。",
-  "en": "",
+  "en": "The enemy is a surface-to-air unit. Its strength will be mainly anti-air.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:066",
   "jp": "ファルコン：[n]そうだな。[n]砂嵐に乗じて奇襲をかければ[n]そう怖くはない相手だ。",
-  "en": "",
+  "en": "Indeed. If you use the sandstorm to launch a surprise attack, they are not an enemy to be feared.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_25:067",
   "jp": "[v0]：[n]奪われた積荷や[n]コンテナ等があった場合は？",
-  "en": "",
+  "en": "And if we find stolen cargo or containers there?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:068",
   "jp": "ファルコン：[n]任務は敵の殲滅だが、余裕があるなら[n]奪われた積荷を回収して欲しい。",
-  "en": "",
+  "en": "Your mission is to wipe out the enemy, but if you can spare the effort, I want the stolen cargo recovered.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_25:069",
   "jp": "[v0]：[n]報酬につながるならな。[n]了解だ。[n]装備が整い次第出撃する。",
-  "en": "",
+  "en": "If it adds to our pay. Understood. We will move out as soon as our equipment is ready.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_25:070",
   "jp": "ファルコン：[n]任務は敵の殲滅だが、余裕があるなら[n]奪われた積荷を回収して欲しい。",
-  "en": "",
+  "en": "Your mission is to wipe out the enemy, but if you can spare the effort, I want the stolen cargo recovered.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_25:068"

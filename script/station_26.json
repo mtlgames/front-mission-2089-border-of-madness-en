@@ -2,56 +2,56 @@
  {
   "id": "station_26:000",
   "jp": "レイン：[n]隊長、お昼―緒にいかがですか？",
-  "en": "",
+  "en": "Captain, would you care to join me for lunch?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_26:001",
   "jp": "[v0]：[n]すまんな、既にレーションで済ませた。",
-  "en": "",
+  "en": "I am sorry. I have already had a ration.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:002",
   "jp": "レイン：[n]またレーションですか…。[n]そういえば、前のミッションの[n]敵の件はどうなりました？",
-  "en": "",
+  "en": "Rations again...? By the way, what became of the matter of that enemy from our last mission?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_26:003",
   "jp": "[v0]：[n]あの件は司令から上層部に[n]報告してもらった。[n]正規軍の調査部が動いてくれているそうだ。",
-  "en": "",
+  "en": "I had the Commander report it to the top brass. I am told the regular army's investigation department is looking into it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:004",
   "jp": "レイン：[n]やはり、基地に襲ってきた部隊で[n]終わりでは無かったですね…。",
-  "en": "",
+  "en": "So the unit that attacked our base wasn't the end of it after all...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_26:005",
   "jp": "[v0]：[n]そういうことだな。",
-  "en": "",
+  "en": "So it would seem.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:006",
   "jp": "レイン：[n]食事はまた今度ご―緒して下さい。[n]良ければ私が作ります。",
-  "en": "",
+  "en": "Please have a meal with me some other time, then. I could cook, if you like.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_26:007",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -59,63 +59,63 @@
  {
   "id": "station_26:008",
   "jp": "チャンプ：[n]お、隊長、―緒に肉食わねぇか？",
-  "en": "",
+  "en": "Oh, Captain! Wanna come eat some meat with me?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_26:009",
   "jp": "[v0]：[n]すまんな、既に済ませてある。",
-  "en": "",
+  "en": "I am sorry. I have already eaten.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:010",
   "jp": "チャンプ：[n]そりゃ残念。[n]昨日国から特上の肉が来たんで、[n]厨房で焼いてもらうところなんだ。",
-  "en": "",
+  "en": "Aw, that's a shame. Some prime meat came in from back home yesterday, and I'm about to get the kitchen to grill it up.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_26:011",
   "jp": "[v0]：[n]それは旨そうだな。[n]明日にでも―緒させてくれ。",
-  "en": "",
+  "en": "That sounds delicious. Let me join you tomorrow.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:012",
   "jp": "チャンプ：[n]それがなぁ、肉を運んでくれた[n]格納庫スタッフにもご馳走するのさ。[n]明日まで残ってれば良いが…。",
-  "en": "",
+  "en": "Well, here's the thing. I'm treatin' the hangar crew who hauled it in, too. Hope there's some left by tomorrow...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_26:013",
   "jp": "[v0]：[n]そうか。[n]気にしなくて良い。",
-  "en": "",
+  "en": "I see. Do not worry about it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:014",
   "jp": "チャンプ：[n]いやぁ、すまんな隊長。",
-  "en": "",
+  "en": "Aw, man. Sorry, Captain.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_26:015",
   "jp": "チャンプ：[n]さぁて焼き方はどうするか…。",
-  "en": "",
+  "en": "Now then, how do I want it cooked...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_26:016",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -123,42 +123,42 @@
  {
   "id": "station_26:017",
   "jp": "オッドアイ：[n]隊長、お昼食べましたか？",
-  "en": "",
+  "en": "Captain, did you have lunch yet?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_26:018",
   "jp": "[v0]：[n]10分前にな。",
-  "en": "",
+  "en": "Ten minutes ago.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:019",
   "jp": "オッドアイ：[n]なにを食べたんですか？",
-  "en": "",
+  "en": "What did you have?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_26:020",
   "jp": "[v0]：[n]MREレーションのタイプD︀だ。",
-  "en": "",
+  "en": "An MRE ration, Type D.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:021",
   "jp": "オッドアイ：[n]あ、そのタイプ！[n]何気にココアが美味しいですよね！",
-  "en": "",
+  "en": "Ooh, that type! The cocoa in it is weirdly good, isn't it!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_26:022",
   "jp": "[v0]：[n]そうだな。",
-  "en": "",
+  "en": "So it is.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_08:025"
@@ -166,63 +166,63 @@
  {
   "id": "station_26:023",
   "jp": "オッドアイ：[n]私はタイプAのビーンズと、[n]タイプEの又ードルが好きです！",
-  "en": "",
+  "en": "My favorites are the beans in Type A and the noodles in Type E!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_26:024",
   "jp": "[v0]：[n]確かに又ードルは悪くないな。[n]オッドアイ、―般食は食べないのか？[n]ここでは支給食を無理して[n]摂る必要はないが。",
-  "en": "",
+  "en": "The noodles are indeed not bad. Oddeye, do you not eat regular food? Nobody here is required to force down field rations.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:025",
   "jp": "オッドアイ：[n]食べますよ。[n]でもこの基地のメニューには、[n]好みの料理が少ないのです…。",
-  "en": "",
+  "en": "Sure I do. But there aren't many dishes I like on this base's menu...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_26:026",
   "jp": "[v0]：[n]ふむ。[n]レーションを習慣にする事は[n]傭兵としては悪くない。[n]オッドアイは多趣味のようだが、[n]支給食にもコダワリがあるようだな？",
-  "en": "",
+  "en": "Hm. Making a habit of rations is not a bad thing for a mercenary. You seem to have many hobbies, Oddeye, but you are particular about your rations as well, I see.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:027",
   "jp": "オッドアイ：[n]えへへ。[n]実はそうなんです！[n]特にタイプEの又ードルの味は、[n]トウキョウで食べたラーメンに[n]そっくりなんです。[n]あれなら毎日でも食べられますよ。",
-  "en": "",
+  "en": "Hehe. Actually, I totally am! Especially the Type E noodles. They taste exactly like the ramen I had in Tokyo. I could eat those every single day.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_26:028",
   "jp": "[v0]：[n]そうか。[n]さすがに私でも毎日同じレーションは[n]きついな。[n]よほど好きなようだ。",
-  "en": "",
+  "en": "I see. Even I would find the same ration every day hard to take. You must like them a great deal.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:029",
   "jp": "オッドアイ：[n]この間の休暇のときも、[n]毎日食べていたのです！",
-  "en": "",
+  "en": "On our last leave, I had ramen every day, too!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_26:030",
   "jp": "オッドアイ：[n]はぁ。[n]また食べに行きたいです…。",
-  "en": "",
+  "en": "Haah... I wanna go back and eat some more...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_26:031",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -230,14 +230,14 @@
  {
   "id": "station_26:032",
   "jp": "グレイ：[n]隊長、食事まだなら、―緒にどうです？",
-  "en": "",
+  "en": "Captain, if you haven't eaten yet, want to join me?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_26:033",
   "jp": "[v0]：[n]すまんな、既に済ませてある。",
-  "en": "",
+  "en": "I am sorry. I have already eaten.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_26:009"
@@ -245,70 +245,70 @@
  {
   "id": "station_26:034",
   "jp": "グレイ：[n]あ、そうですか。[n]早いですね。",
-  "en": "",
+  "en": "Oh, you have? That was quick.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_26:035",
   "jp": "[v0]：[n]レインやチャンプに[n]声をかけてみたらどうだ？",
-  "en": "",
+  "en": "Why not ask Rain or Champ?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:036",
   "jp": "グレイ：[n]…いやぁ、レインさん怖いし、[n]チャンプは肉食えってうるさいし…。",
-  "en": "",
+  "en": "...Well, Rain-san's scary, and Champ keeps nagging me to eat meat...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_26:037",
   "jp": "レイン：[n]だれが怖いですって？",
-  "en": "",
+  "en": "Who did you say is scary?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_26:038",
   "jp": "チャンプ：[n]グレイ！肉食え肉！",
-  "en": "",
+  "en": "Gray! Eat meat! Meat!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_26:039",
   "jp": "グレイ：[n]やばっ！つい言葉の弾みで…。",
-  "en": "",
+  "en": "Oh, crap! It just slipped out...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_26:040",
   "jp": "レイン：[n]怖がられるのは心外です！[n]みんなが掃除とか片付けとか[n]ちゃんとやってくれれば、[n]何にも言わないのに…。",
-  "en": "",
+  "en": "I resent being called scary! If everyone would just do their share of the cleaning and tidying up, I wouldn't say a word...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_26:041",
   "jp": "[v0]：[n]グレイ。[n]人付き合いも難しいものだな。",
-  "en": "",
+  "en": "Gray. Getting along with people is a difficult thing, is it not?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:042",
   "jp": "グレイ：[n]二人に聞こえると思いませんでした。",
-  "en": "",
+  "en": "I didn't think those two could hear me.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_26:043",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -316,21 +316,21 @@
  {
   "id": "station_26:044",
   "jp": "[v0]：[n]（前回のあのヴァンツァー、[n]目的は同じだったのに、まともに[n]戦ってこなかった。[n]本当の狙いは何だったんだ…？[n]それに上層部も調査はすると言うが、[n]やはり事件扱いしないとは…。）",
-  "en": "",
+  "en": "(That wanzer last time had the same objective as us, yet it never fought us in earnest. What was it really after...? And the top brass say they will investigate, but they still refuse to treat it as an incident...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:045",
   "jp": "[v0]：[n](みんな食事の時間は必要以上に[n]リラックスしてるな。）︀",
-  "en": "",
+  "en": "(Everyone relaxes more than necessary at mealtimes.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:046",
   "jp": "[v0]：[n](出撃だ。）︀",
-  "en": "",
+  "en": "(Time to sortie.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_21:070"
@@ -338,84 +338,84 @@
  {
   "id": "station_26:047",
   "jp": "汗かきのスレッシュ：[n]〇.C.U.海軍で大規模な演習が[n]あるらしいな。[n]…もしかしたら、この島、[n]また戦争始まるんじゃないだろうな。",
-  "en": "",
+  "en": "I hear the O.C.U. Navy's got a big exercise coming up. ...You don't think war's gonna break out on this island again, do you?",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_26:048",
   "jp": "太り気味のマット：[n]スレッシュは、ピーターが死んでから、[n]いろいろ考えることが多くなったみたいだ。[n]整備班といえど、[n]戦場にいることを実感したのかもしれん。",
-  "en": "",
+  "en": "Thresh has had a lot on his mind since Peter died. We may only be the maintenance crew, but maybe it's sunk in that we're on a battlefield too.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_26:049",
   "jp": "陰気なガブリエル：[n]…肉食って…[n]大騒ぎ…してる場合かと…小―時間…",
-  "en": "",
+  "en": "...Eat meat, he says... Is this the time... for such a racket...? I could grill him... for a good hour...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_26:050",
   "jp": "ファルコン：[n]アリーナ…[n]簡単に言えばヴァンツァーによる[n]賭けバトルだが…[n]その実行委員会からの依頼が入った。",
-  "en": "",
+  "en": "The Arena... Put simply, it is a betting sport where wanzers do battle... We have received a request from its executive committee.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_26:051",
   "jp": "[v0]：[n]最近島で話題のあれか。[n]そんなところからの依頼も請けるのか？",
-  "en": "",
+  "en": "The one everybody on the island has been talking about. We take requests even from people like that?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:052",
   "jp": "ファルコン：[n]ふむ。[n]アリーナ事業には、WAPパーツメーカー、[n]軍のスカウト、ハフマンの自治体、[n]これらの思案が集中しているしな。[n]委員会の依頼となってはいるが、[n]実際は軍からの命令と同じことだな。",
-  "en": "",
+  "en": "Hm. WAP parts makers, military scouts, Huffman's local governments... They all have their own designs on the Arena business. It may be called a request from the committee, but in practice it is the same as an order from the military.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_26:053",
   "jp": "[v0]：[n]なるほど。",
-  "en": "",
+  "en": "I see.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:054",
   "jp": "ファルコン：[n]最近アリーナエントリーWAPが、[n]何者かに襲撃を受けているそうだ。[n]そこで君達に不逞の輩を捜し出し、[n]排除して欲しいと言うことだ。[n]尚、目撃証言によれば、犯人は[n]4～5機からなるWAP隊という事だ。",
-  "en": "",
+  "en": "It seems that WAPs entered in the Arena have been coming under attack by persons unknown. You are asked to track down these scoundrels and eliminate them. According to witnesses, the culprits are a WAP unit of four or five machines.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_26:055",
   "jp": "[v0]：[n]ふむ。[n]アリーナ用のWAPを狙うと言う事は、[n]よほどの腕か、強力な装備で固めている・・･[n]と推測できるな。",
-  "en": "",
+  "en": "Hm. If they are going after Arena WAPs, we can assume that they are either highly skilled... or armed with powerful equipment.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:056",
   "jp": "ファルコン：[n]そうだな。情報の断片からすると、[n]以前基地を襲った部隊と[n]同―である可能性も高い。",
-  "en": "",
+  "en": "Indeed. From the scraps of information we have, it may well be the same unit that attacked our base.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_26:057",
   "jp": "[v0]：[n]了解。[n]装備を整え次第出撃する。",
-  "en": "",
+  "en": "Understood. We will move out as soon as our equipment is ready.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_26:058",
   "jp": "ファルコン：[n]アリーナエントリーWAPが何者かに[n]襲撃を受けている。[n]そこで君達に不逞の輩を捜し出し、[n]排除して欲しい。",
-  "en": "",
+  "en": "WAPs entered in the Arena are coming under attack by persons unknown. I want you to track down these scoundrels and eliminate them.",
   "box": "station",
   "speaker": "ファルコン"
  }

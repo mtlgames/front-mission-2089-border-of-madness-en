@@ -2,161 +2,161 @@
  {
   "id": "tactics_44:000",
   "jp": "ネクロマンサー：[n]スリングヘリの到着はまだか？",
-  "en": "",
+  "en": "Is the sling helicopter not here yet?",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:001",
   "jp": "ドルイド：[n]あと2分だ。",
-  "en": "",
+  "en": "Two more minutes.",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_44:002",
   "jp": "ネクロマンサー：[n]まだX︀ｰ00の意識は回復して[n]いないのか。",
-  "en": "",
+  "en": "Has X-00 still not regained consciousness?",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:003",
   "jp": "ウィッチ：[n]うん。[n]いきなりの実戦だったしね。[n]まったく、リッチが投入を急がなければ、[n]こんな事にはならなかったのに。",
-  "en": "",
+  "en": "Nope. I mean, it got thrown straight into real combat. Honestly, if Lich hadn't been in such a rush to send it out, this never would've happened.",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:004",
   "jp": "ネクロマンサー：[n]ぼやくな。[n]敵はウィザードや他のナンバーズを[n]撃墜している隊だ。[n]やむを得なかったのだろう。",
-  "en": "",
+  "en": "Stop grumbling. The enemy is the unit that shot down Wizard and others of the Numbers. I expect there was no other choice.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:005",
   "jp": "シャーマン：[n]全て奴らに予定を狂わされたと言う事か。",
-  "en": "",
+  "en": "So they are to blame for upsetting all our plans.",
   "box": "tactics",
   "speaker": "シャーマン"
  },
  {
   "id": "tactics_44:006",
   "jp": "ドルイド：[n]その部隊はX︀ｰ00…。[n]こいつの素体にも関係しているらしいな。",
-  "en": "",
+  "en": "I hear that unit is also connected to X-00... to the base body used for this thing.",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_44:007",
   "jp": "ウィッチ：[n]敵機影の反応。[n]来るよ！！",
-  "en": "",
+  "en": "I'm picking up enemy machines. Here they come!!",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:008",
   "jp": "シャーマン：[n]機影に混ざって、X︀シリーズの[n]反応もあるな。",
-  "en": "",
+  "en": "There is an X-series signal mixed in with them, too.",
   "box": "tactics",
   "speaker": "シャーマン"
  },
  {
   "id": "tactics_44:009",
   "jp": "ネクロマンサー：[n]ダークナイト…裏切り者の機体だ。",
-  "en": "",
+  "en": "Dark Knight... That is the traitor's machine.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:010",
   "jp": "ウィッチ：[n]ダークナイト、ホントに[n]裏切っちゃったんだね。[n]結構好きだったんだけどなぁ。",
-  "en": "",
+  "en": "So Dark Knight really did go and betray us, huh? And I kinda liked him, too.",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:011",
   "jp": "ネクロマンサー：[n]残念だったなウィッチ。[n]しかし、最後に奴の苦悶の表情を[n]拝んでおくと良い。",
-  "en": "",
+  "en": "How unfortunate for you, Witch. Still, you would do well to get one last look at his face, twisted in agony.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:012",
   "jp": "ウィッチ：[n]りょーかい♪",
-  "en": "",
+  "en": "Okey-dokey!",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:013",
   "jp": "レイン：[n]情報通り、砲台があります。",
-  "en": "",
+  "en": "There are the gun turrets, just as our information said.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_44:014",
   "jp": "[v0]：[n]ロイ、砲台の数が多くないか？",
-  "en": "",
+  "en": "Roy, are there not too many gun turrets?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:015",
   "jp": "ロイ：[n]妙だな。[n]これほど増強していたとは…。",
-  "en": "",
+  "en": "That's odd. I had no idea they had built it up this much...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_44:016",
   "jp": "オッドアイ：[n]特殊機4機発見！",
-  "en": "",
+  "en": "Four special units spotted!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_44:017",
   "jp": "ロイ：[n]あいつらは魔道士隊と呼ばれていた…。[n]ウィザード同様、パーツが自動回復する[n]機能を持っている。[n]厄介な部隊だ…。",
-  "en": "",
+  "en": "They were known as the Mage Squad... Like Wizard, their machines have a function that repairs their parts automatically. A troublesome unit...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_44:018",
   "jp": "グレイ：[n]白い奴も居るな。",
-  "en": "",
+  "en": "The white one's here, too.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_44:019",
   "jp": "オッドアイ：[n]静止してますね。",
-  "en": "",
+  "en": "It isn't moving at all, is it?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_44:020",
   "jp": "ロイ：[n]各機、魔道士隊は高等な戦術を[n]使ってくる。[n]注意してくれ。",
-  "en": "",
+  "en": "All units, the Mage Squad will use advanced tactics against us. Be careful.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_44:021",
   "jp": "[v0]：[n]了解だ。[n]魔道士隊をけん制しつつ、[n]白い機体の撃破を優先する。",
-  "en": "",
+  "en": "Roger. We will hold the Mage Squad in check and give priority to destroying the white machine.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:022",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -164,7 +164,7 @@
  {
   "id": "tactics_44:023",
   "jp": "勝利条件：魔道士隊か[n]X︀ｰ00の撃墜。[n]敗北条件：[v0]機の撃墜か[n]レイン機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]The Mage Squad or X-00 is shot down.[n]Defeat condition:[n][v0] or Rain is shot down.",
   "box": "tactics"
  },
  {
@@ -177,476 +177,476 @@
  {
   "id": "tactics_44:025",
   "jp": "ドルイド：[n]スリングヘリ到着。[n]ジャスト2分だ。",
-  "en": "",
+  "en": "The sling helicopter is here. Two minutes on the dot.",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_44:026",
   "jp": "ネクロマンサー：[n]了解。X︀ｰ00を回収させ、[n]速やかに撤退させろ。",
-  "en": "",
+  "en": "Roger. Have it pick up X-00 and withdraw at once.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:027",
   "jp": "ウィッチ：[n]回収の邪魔はさせないよ！",
-  "en": "",
+  "en": "You're not getting in the way of our pickup!",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:028",
   "jp": "ドルイド：[n]回収完了。[n]スリングヘリを撤退させる。",
-  "en": "",
+  "en": "Pickup complete. Sending the sling helicopter out of here.",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_44:029",
   "jp": "ウィッチ：[n]さぁて、後はあいつらね♪",
-  "en": "",
+  "en": "Okaaay, that just leaves those guys!",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:030",
   "jp": "ネクロマンサー：[n]出来るだけ消耗させる。",
-  "en": "",
+  "en": "Wear them down as much as you can.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:031",
   "jp": "ドルイド：[n]了解だ。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_44:032",
   "jp": "レイン：[n]隊長、試作機を積んだスリングヘリが、[n]撤退しました！",
-  "en": "",
+  "en": "Captain, the sling helicopter has withdrawn with the prototype aboard!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_44:033",
   "jp": "[v0]：[n]間に合わなかったか…。[n]ロイ、単独行動は得意だったな？",
-  "en": "",
+  "en": "We were too late... Roy, acting alone is your specialty, is it not?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:034",
   "jp": "ロイ：[n][v0]、どうするつもりだ？",
-  "en": "",
+  "en": "[v0], what are you planning to do?",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_44:035",
   "jp": "[v0]：[n]魔道士隊は我々で抑える。[n]ロイはターゲットを追跡してくれ。",
-  "en": "",
+  "en": "We will hold off the Mage Squad here. Roy, I want you to go after the target.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:036",
   "jp": "ロイ：[n]しかし…。[n]魔道士隊のこのフォーメーション、[n]奴ら確実に何かを企んでいる。[n]不本意だが―時退避したほうが良い。",
-  "en": "",
+  "en": "But... Look at the formation the Mage Squad has taken. They are definitely plotting something. I don't like it any more than you do, but we had better fall back for now.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_44:037",
   "jp": "オッドアイ：[n]ロイさん、行ってください。[n]急がないと、取り返しが付かない状態に[n]なるんですよね？[n]わたし達なら大丈夫。[n]こういうの慣れてますよ。",
-  "en": "",
+  "en": "Roy-san, please go. If you don't hurry, it'll be too late to fix things, right? We'll be fine. We're totally used to this kind of thing.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_44:038",
   "jp": "[v0]：[n]ロイ、追跡を頼む。",
-  "en": "",
+  "en": "Roy, go after it.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:039",
   "jp": "ロイ：[n]了解…。",
-  "en": "",
+  "en": "Roger...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_44:040",
   "jp": "ウィッチ：[n]えぇ～、ダークナイト逃げちゃうの？",
-  "en": "",
+  "en": "Awww, Dark Knight's running away?",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:041",
   "jp": "ネクロマンサー：[n]ちっ。[n]どこまでも卑怯な奴め！",
-  "en": "",
+  "en": "Tch. A coward to the very end!",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:042",
   "jp": "ロイ：[n]…後は頼むぞ。",
-  "en": "",
+  "en": "...I leave the rest to you.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_44:043",
   "jp": "[v0]：[n]了解。[n]任せておけ。",
-  "en": "",
+  "en": "Roger. Leave it to us.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:044",
   "jp": "ネクロマンサー：[n]そろそろだな。",
-  "en": "",
+  "en": "It is almost time.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:045",
   "jp": "ウィッチ：[n]そうだね。[n]いいタイミング♪",
-  "en": "",
+  "en": "Yep. Perfect timing!",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:046",
   "jp": "ネクロマンサー：[n]全機、起動せよ！",
-  "en": "",
+  "en": "All machines, activate!",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:047",
   "jp": "オッドアイ：[n]えっ…？",
-  "en": "",
+  "en": "Huh...?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_44:048",
   "jp": "チャンプ：[n]まじかよ！！[n]こんな数が足元にいたのか！",
-  "en": "",
+  "en": "You gotta be kiddin' me!! There were this many of 'em right under our feet!?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_44:049",
   "jp": "グレイ：[n]囲まれたのか…。",
-  "en": "",
+  "en": "So we're surrounded...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_44:050",
   "jp": "[v0]：[n]これが策か。",
-  "en": "",
+  "en": "So this was their scheme.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:051",
   "jp": "シャーマン：[n]ふぅ。[n]遠隔操作も疲れたぜ。",
-  "en": "",
+  "en": "Phew. That remote control stuff really wears you out.",
   "box": "tactics",
   "speaker": "シャーマン"
  },
  {
   "id": "tactics_44:052",
   "jp": "ドルイド：[n]ダークナイトは取り逃がしたが、[n]この部隊を手土産にできそうだ。",
-  "en": "",
+  "en": "Dark Knight got away from us, but it looks like we can bring this unit home as a present.",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_44:053",
   "jp": "ネクロマンサー：[n]さて、傭兵部隊の諸君。[n]投降してもらおうか。",
-  "en": "",
+  "en": "Now then, gentlemen of the mercenary unit. We will have your surrender.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:054",
   "jp": "レイン：[n]完全に包囲されました。[n]隊長…。",
-  "en": "",
+  "en": "We're completely surrounded. Captain...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_44:055",
   "jp": "[v0]：[n]しかし、投降するわけにはいかない。",
-  "en": "",
+  "en": "Even so, we cannot surrender.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:056",
   "jp": "オッドアイ：[n]そうですね。[n]やれるだけがんばりましょう。",
-  "en": "",
+  "en": "You're right. Let's give it everything we've got.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_44:057",
   "jp": "ヘパイスト：[n]ふむ。",
-  "en": "",
+  "en": "Hmm.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_44:058",
   "jp": "グレイ：[n]もちろん、とことん付き合いますよ。",
-  "en": "",
+  "en": "Of course. I'm with you to the bitter end.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_44:059",
   "jp": "チャンプ：[n]よし、暴れてやるぜ！",
-  "en": "",
+  "en": "Alright, time to go wild!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_44:060",
   "jp": "ネクロマンサー：[n]各員に告ぐ。[n]耐ジャマーギアを装備せよ。",
-  "en": "",
+  "en": "Attention, all members. Put on your anti-jammer gear.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:061",
   "jp": "ドルイド：[n]了解、いつでも良いぞ。",
-  "en": "",
+  "en": "Roger. Ready whenever you are.",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_44:062",
   "jp": "ウィッチ：[n]おーこわいこわい。",
-  "en": "",
+  "en": "Ooh, scary, scary.",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:063",
   "jp": "ネクロマンサー：[n]バイオジャマー発動、最大出力！！",
-  "en": "",
+  "en": "Activate the Bio-Jammer! Maximum output!!",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:064",
   "jp": "レイン：[n]！！！[n]センサーに異常！！！[n]なに？この頭痛？",
-  "en": "",
+  "en": "!!! Something's wrong with my sensors!!! What is this? This headache...?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_44:065",
   "jp": "チャンプ：[n]ぬわぁぁぁぁぁ！",
-  "en": "",
+  "en": "Gwaaaaaah!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_44:066",
   "jp": "グレイ：[n]ぐっ！",
-  "en": "",
+  "en": "Ngh!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_44:067",
   "jp": "[v0]：[n]どうしたみんな？",
-  "en": "",
+  "en": "What is wrong, everyone?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:068",
   "jp": "オッドアイ：[n]た、隊長は…[n]平気なんですか？[n]うわっ！",
-  "en": "",
+  "en": "C-Captain... You're okay...? Uwah!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_44:069",
   "jp": "[v0]：[n]…かすかにめまいがする程度だ。[n]しかしこの感じ…。",
-  "en": "",
+  "en": "...I am only slightly dizzy. But this feeling...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:070",
   "jp": "？？？：[n]隊長っ！！！",
-  "en": "",
+  "en": "Captain!!!",
   "box": "tactics",
   "speaker": "？？？"
  },
  {
   "id": "tactics_44:071",
   "jp": "[v0]：[n]機体を捨てて脱出をしろ曹長！",
-  "en": "",
+  "en": "Abandon your machine and eject, Sergeant Major!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:072",
   "jp": "？？？：[n]隊長、罠です！[n]助けてくださいっ！！[n]ぐわぁぁぁ！！",
-  "en": "",
+  "en": "Captain, it's a trap! Please, help me!! Gwaaaah!!!",
   "box": "tactics",
   "speaker": "？？？"
  },
  {
   "id": "tactics_44:073",
   "jp": "[v0]：[n]…私の判断ミス…なのか…。",
-  "en": "",
+  "en": "...Was it... my error in judgment...?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:074",
   "jp": "？？？：[n]そうだ。[n]あんたが冷酷すぎるんだよ。[n]パイロットはマシーンじゃないぜ。",
-  "en": "",
+  "en": "That's right. You're just too cold-blooded. Pilots aren't machines, y'know.",
   "box": "tactics",
   "speaker": "？？？"
  },
  {
   "id": "tactics_44:075",
   "jp": "ネクロマンサー：[n]ほう、4機か…[n]補給車輌までかかったようだな。[n]この部隊、随分成績が良い。",
-  "en": "",
+  "en": "Oh? Four of them... It seems we even caught the supply vehicle. This unit scores remarkably well.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:076",
   "jp": "ウィッチ：[n]あれ？[n]はずれ品が隊長機？[n]それじゃ、いつも通り始末しないとね。",
-  "en": "",
+  "en": "Huh? The dud's the captain's machine? Then we'd better get rid of it, same as always.",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:077",
   "jp": "ネクロマンサー：[n]まてウィッチ、奴も既に術に[n]落ちているはずだ！",
-  "en": "",
+  "en": "Wait, Witch. He should already be under the spell, too!",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:078",
   "jp": "[v0]：[n]このままでは…。",
-  "en": "",
+  "en": "At this rate...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:079",
   "jp": "ウィッチ：[n]ありゃ。[n]コクピット外しちゃった。[n]次は外さないよ！",
-  "en": "",
+  "en": "Whoopsie. I missed the cockpit. Won't miss next time!",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:080",
   "jp": "ネクロマンサー：[n]捕虜にする。[n]傷をつけるな！",
-  "en": "",
+  "en": "We are taking them prisoner. Do not damage them!",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:081",
   "jp": "レイン：[n]隊長…！[n]逃げてください…！[n]きゃぁぁぁぁぁ！！",
-  "en": "",
+  "en": "Captain...! Please, run...! Aaaaaaah!!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_44:082",
   "jp": "[v0]：[n]レインっ！[n]…また繰り返すと言うのか[n]…私は。",
-  "en": "",
+  "en": "Rain! ...Am I to repeat it all over again? ...Am I?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:083",
   "jp": "ウィッチ：[n]あーもう！[n]邪魔しないでよね！",
-  "en": "",
+  "en": "Oh, come on! Quit getting in my way!",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:084",
   "jp": "ネクロマンサー：[n]ウィッチ！[n]いい加減にしろ！",
-  "en": "",
+  "en": "Witch! That is enough!",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_44:085",
   "jp": "ウィッチ：[n]あーあ。[n]怒られちゃった…。",
-  "en": "",
+  "en": "Awww. I got yelled at...",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_44:086",
   "jp": "ヘパイスト：[n]まずい、隊長…レインと撤退しろ！[n]レイン機は直撃を受けておる…。[n]そのままでは機体が爆発するぞ…！[n]お前さん達だけでも…。[n]ぐはっ！",
-  "en": "",
+  "en": "This is bad, Captain... Take Rain and withdraw! Her machine's taken a direct hit... It's going to blow if you leave it like that...! If only the two of you can... Guhah!",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_44:087",
   "jp": "[v0]：[n]し、しかし…。",
-  "en": "",
+  "en": "B-But...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_44:088",
   "jp": "オッドアイ：[n]ごちゃごちゃいわない！[n]隊長！[n]後でいつものように助けてください！",
-  "en": "",
+  "en": "No buts, Captain! Just come and save us later, like you always do!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_44:089",
   "jp": "チャンプ：[n]ああ、信じてるさ…、[n]ぬわぁぁぁぁ！",
-  "en": "",
+  "en": "Yeah, I believe in ya, Captain... Gwaaaaah!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_44:090",
   "jp": "グレイ：[n]行ってくださいっ！",
-  "en": "",
+  "en": "Please, just go!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_44:091",
   "jp": "ヘパイスト：[n]さぁ行け！",
-  "en": "",
+  "en": "Go on, get going!",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_44:092",
   "jp": "[v0]：[n]…レイン、意識はあるか？[n]行くぞ。[n]…必ず助ける。",
-  "en": "",
+  "en": "...Rain, are you conscious? We are going. ...I will save you all, without fail.",
   "box": "tactics",
   "speaker": "[v0]"
  }

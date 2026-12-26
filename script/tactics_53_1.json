@@ -2,119 +2,119 @@
  {
   "id": "tactics_53_1:000",
   "jp": "[v0]：[n]あの建物がその施設か。",
-  "en": "",
+  "en": "So that building is the facility.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:001",
   "jp": "オッドアイ：[n]私服でミッションなんて初めてですね！",
-  "en": "",
+  "en": "This is my first mission ever in plain clothes!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:002",
   "jp": "レイン：[n]こう見ると二人とも傭兵っぽくないですね。",
-  "en": "",
+  "en": "Seeing you two like this, you don't look like mercenaries at all.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:003",
   "jp": "グレイ：[n]なるほど、だから隊長と[n]オッドアイなのか。",
-  "en": "",
+  "en": "Ah, so that's why it's the captain and Oddeye.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_53_1:004",
   "jp": "オッドアイ：[n]ふふふっ！",
-  "en": "",
+  "en": "Heheheh!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:005",
   "jp": "レイン：[n]あーもう、隊長！オッドアイも！[n]ホルスター置いて行ってください！",
-  "en": "",
+  "en": "Oh, for heaven's sake, Captain! You too, Oddeye! Leave your holsters here, please!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:006",
   "jp": "グレイ：[n]はははっ、確かに、[n]武装していたらばれますよ。",
-  "en": "",
+  "en": "Hahaha, she's right. If you're armed, they'll see right through you.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_53_1:007",
   "jp": "[v0]：[n]…ナイフは、問題無いか？",
-  "en": "",
+  "en": "...Is a knife acceptable?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:008",
   "jp": "レイン：[n]ダメです！",
-  "en": "",
+  "en": "No, it is not!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:009",
   "jp": "チャンプ：[n]素手で敵地に侵入か…。[n]俺もやってみたいぜ！",
-  "en": "",
+  "en": "Sneakin' into enemy turf bare-handed... Man, I wanna try that too!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_53_1:010",
   "jp": "レイン：[n]チャンプは顔知られてるでしょ！？",
-  "en": "",
+  "en": "Everyone knows your face, Champ!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:011",
   "jp": "チャンプ：[n]くーっ、有名人はつらいぜ…。",
-  "en": "",
+  "en": "Aw, man, it's tough bein' famous...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_53_1:012",
   "jp": "[v0]：[n]戦闘にはならないと思うが、念のため[n]我々のWAPもすぐに起動できるように[n]準備しておいてくれ。",
-  "en": "",
+  "en": "I do not expect combat, but as a precaution, have our WAPs ready to start up at any moment as well.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:013",
   "jp": "レイン：[n]了解、任せてください。",
-  "en": "",
+  "en": "Understood. Leave it to me.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:014",
   "jp": "オッドアイ：[n]あ、隊長、人影ですよ。",
-  "en": "",
+  "en": "Oh, Captain, there's somebody there.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:015",
   "jp": "[v0]：[n]よし、任務を開始する。",
-  "en": "",
+  "en": "Very well. Commencing the mission.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:016",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -128,273 +128,273 @@
  {
   "id": "tactics_53_1:018",
   "jp": "オッドアイ：[n]こんにちはー。",
-  "en": "",
+  "en": "Hello there!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:019",
   "jp": "警備兵A：[n]ん？観光かな？",
-  "en": "",
+  "en": "Hm? You folks sightseeing?",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:020",
   "jp": "[v0]：[n]そんなところだ。",
-  "en": "",
+  "en": "Something of the sort.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:021",
   "jp": "オッドアイ：[n]（隊長…もっと自然に、自然にです！）",
-  "en": "",
+  "en": "(Captain... More natural! Act natural!)",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:022",
   "jp": "[v0]：[n]（そう言われても…これが自然だ…。）",
-  "en": "",
+  "en": "(Even if you say that... This is natural for me...)",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:023",
   "jp": "オッドアイ：[n]（…。）",
-  "en": "",
+  "en": "(...)",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:024",
   "jp": "警備兵A：[n]ここは観光するような場所ではないよ。",
-  "en": "",
+  "en": "This isn't really a place for sightseeing.",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:025",
   "jp": "オッドアイ：[n]病院か何かですか？[n]随分綺麗な建物ですね。",
-  "en": "",
+  "en": "Is it a hospital or something? It's such a pretty building.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:026",
   "jp": "警備兵A：[n]病院というか…。[n]医療の研究をしている施設だな。",
-  "en": "",
+  "en": "Well, not a hospital, exactly... It's a medical research facility.",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:027",
   "jp": "オッドアイ：[n]へぇ～そうなんですね。",
-  "en": "",
+  "en": "Ooh, is that right?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:028",
   "jp": "[v0]：[n]別に怪しい者ではないが、[n]聞きたい事がある。[n]最近行方不明になったり、[n]人の出入りが多くなったりとか…[n]ありますか？",
-  "en": "",
+  "en": "We are not suspicious persons, but there is something I will ask you. Recently, persons going missing, or an increase in persons coming and going... Might you kindly have any, sir?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:029",
   "jp": "オッドアイ：[n]（た、隊長！ぎこちないですよ！）",
-  "en": "",
+  "en": "(C-Captain! You're so stiff!)",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:030",
   "jp": "[v0]：[n]（…気にするな。）",
-  "en": "",
+  "en": "(...Pay it no mind.)",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:031",
   "jp": "警備兵A：[n]んー？[n]行方不明の話は聞いてないけど、[n]あんたら何者なんだ？",
-  "en": "",
+  "en": "Hmm? I haven't heard about anybody going missing, but who are you people, anyway?",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:032",
   "jp": "[v0]：[n]ただの通りすがりだ。",
-  "en": "",
+  "en": "Merely passersby.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:033",
   "jp": "オッドアイ：[n]（…モウ…ヤバイデス…。）",
-  "en": "",
+  "en": "(...This is... SO not good...)",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:034",
   "jp": "警備兵A：[n]怪しいな。[n]ちょっと中まで来てもらおうか？",
-  "en": "",
+  "en": "That's fishy. How about you two come inside with me for a minute?",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:035",
   "jp": "オッドアイ：[n]え、ああ！[n]この人、言葉に慣れてないのです。",
-  "en": "",
+  "en": "Huh? Oh! You see, he's not very used to the language.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:036",
   "jp": "警備兵A：[n]…ふ～ん。本当に観光？",
-  "en": "",
+  "en": "...Hmmm. You're really just sightseeing?",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:037",
   "jp": "オッドアイ：[n]（…隊長、何語ならしゃべれますか？）",
-  "en": "",
+  "en": "(...Captain, what languages can you speak?)",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:038",
   "jp": "[v0]：[n]（…ロシア語、中東辺りの言語なら。）",
-  "en": "",
+  "en": "(...Russian, and some from around the Middle East.)",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:039",
   "jp": "オッドアイ：[n]「…ロシア語了解です。」[n]（ロシア語）",
-  "en": "",
+  "en": "\"...Russian it is, sir.\" (in Russian)",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:040",
   "jp": "[v0]：[n]「ほう、なかなか良い発音だな。」[n]（ロシア語）",
-  "en": "",
+  "en": "\"Oh? Your pronunciation is quite good.\" (in Russian)",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:041",
   "jp": "オッドアイ：[n]「おぉ！　隊長もすごいです！」[n]（ロシア語）",
-  "en": "",
+  "en": "\"Ooh! You're amazing too, Captain!\" (in Russian)",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:042",
   "jp": "警備兵A：[n]あれ？何語だろ…。[n]なるほど、それでぎこちないのか。",
-  "en": "",
+  "en": "Huh? What language is that...? Oh, I get it, so that's why he's so stiff.",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:043",
   "jp": "オッドアイ：[n]あ、はい、そうなのです！[n]実は、わたし達の友達がこの施設で[n]働いているんじゃないかなーって、[n]色んな医療施設を捜し歩いているんです。",
-  "en": "",
+  "en": "Oh, yes, that's right! Actually, we think a friend of ours might be working at this facility, so we've been going around to all sorts of medical centers looking.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:044",
   "jp": "[v0]：[n]連絡がつかないのでな。",
-  "en": "",
+  "en": "We have been unable to reach our friend.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:045",
   "jp": "警備兵A：[n]あー、それだったら、[n]この先10k︀m︀にあるB︀棟じゃないかな？[n]B︀棟は最近数十人のスタッフが[n]増えたとか、清掃屋が言ってたよ。",
-  "en": "",
+  "en": "Ohh, in that case, maybe you want Building B, 10 km up the road? The cleaning guy was saying they took on dozens of new staff there lately.",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:046",
   "jp": "WAPパイロット：[n]…所属不明WAP3機侵入。[n]…警備兵Aは所定の場所へ。",
-  "en": "",
+  "en": "...Three unidentified WAPs have entered the area. ...Guard A, to your post.",
   "box": "tactics",
   "speaker": "WAPパイロット"
  },
  {
   "id": "tactics_53_1:047",
   "jp": "警備兵A：[n]こんなところに敵か？[n]お嬢さん達も中に入って。[n]戦闘が始まるかもしれない。",
-  "en": "",
+  "en": "An enemy, out here? You and your friend get inside too, miss. There might be fighting.",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:048",
   "jp": "[v0]：[n]その必要はない。[n]我々はこれで失礼する。",
-  "en": "",
+  "en": "That will not be necessary. We shall take our leave.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:049",
   "jp": "警備兵A：[n]いや、さすがに危ないから。",
-  "en": "",
+  "en": "No, come on, it really is dangerous.",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:050",
   "jp": "オッドアイ：[n]あ、ホントに大丈夫ですよ。[n]警備兵Aさんまたです～！",
-  "en": "",
+  "en": "Oh, we'll be totally fine, honest. See you again, Mr. Guard A!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:051",
   "jp": "警備兵A：[n]ちょっと、おーい！[n]…なんなんだ？[n]あの二人。",
-  "en": "",
+  "en": "Wait a sec, hey! ...What's with those two?",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_1:052",
   "jp": "[v0]：[n]レイン、チャンプ、グレイ、状況は？",
-  "en": "",
+  "en": "Rain, Champ, Gray, what is your status?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:053",
   "jp": "チャンプ：[n]隊長、この施設ヤバイぜ。[n]ハンパじゃない量のセンサーが[n]設置されてる。",
-  "en": "",
+  "en": "Captain, this place is bad news. They got a crazy amount of sensors set up here.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_53_1:054",
   "jp": "レイン：[n]すいません…[n]油断してしまいました。",
-  "en": "",
+  "en": "I'm sorry... We let our guard down.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:055",
   "jp": "[v0]：[n]了解。[n]こちらも有益な情報を入手した。[n]すぐに合流する。",
-  "en": "",
+  "en": "Roger. We have obtained useful information as well. We will join you at once.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:056",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -402,28 +402,28 @@
  {
   "id": "tactics_53_1:057",
   "jp": "[v0]：[n]敵の数は？",
-  "en": "",
+  "en": "How many enemies?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:058",
   "jp": "レイン：[n]警備用のWAPが8機です。",
-  "en": "",
+  "en": "Eight security WAPs, sir.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:059",
   "jp": "[v0]：[n]よし、応戦しつつ離脱する。",
-  "en": "",
+  "en": "Very well. We will return fire and withdraw.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:060",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -431,63 +431,63 @@
  {
   "id": "tactics_53_1:061",
   "jp": "レイン：[n]全敵機の沈黙を確認。",
-  "en": "",
+  "en": "All enemy machines confirmed silent.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:062",
   "jp": "[v0]：[n]…やはりWAPでのミッションの方が[n]楽だな。",
-  "en": "",
+  "en": "...As I thought, missions in a WAP are easier.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:063",
   "jp": "オッドアイ：[n]もう、隊長のおかげで心臓が[n]□からでるところでしたよ…。",
-  "en": "",
+  "en": "Sheesh, Captain, thanks to you, my heart was in my mouth the whole time...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_1:064",
   "jp": "レイン：[n]こちらでも音声は聞いてましたが…。",
-  "en": "",
+  "en": "We were listening in over here, but...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:065",
   "jp": "グレイ：[n]レインさん笑いすぎだよ。",
-  "en": "",
+  "en": "You were laughing too hard, Rain-san.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_53_1:066",
   "jp": "チャンプ：[n]挙句に見つかっちまうしな！",
-  "en": "",
+  "en": "And then we went and got spotted!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_53_1:067",
   "jp": "レイン：[n]だって…。[n]でも、次があったら、隊長はWAPで[n]留守番ですね…。",
-  "en": "",
+  "en": "Well, I couldn't help it... But if there's a next time, Captain, you'll be minding the WAPs...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_1:068",
   "jp": "[v0]：[n]すまん…そうさせてくれ…。[n]任務は完了した。[n]基地に帰投する。",
-  "en": "",
+  "en": "My apologies... Please let me do that... The mission is complete. Returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_1:069",
   "jp": "オッドアイ：[n]了解です…。",
-  "en": "",
+  "en": "Roger, sir...",
   "box": "tactics",
   "speaker": "オッドアイ"
  }

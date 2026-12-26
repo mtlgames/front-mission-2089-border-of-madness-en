@@ -2,119 +2,119 @@
  {
   "id": "tactics_42:000",
   "jp": "ロイ：[n]全機到着したようだな。",
-  "en": "",
+  "en": "Looks like all units have arrived.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:001",
   "jp": "[v0]：[n]この橋か。",
-  "en": "",
+  "en": "So this is the bridge.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_42:002",
   "jp": "ロイ：[n]そうだ。[n]既にヴァンパイアズはハフマン各地に[n]散っている。[n]橋を制圧し、拠点に戻れないように[n]するのが本作戦の目的だ。",
-  "en": "",
+  "en": "Yes. The Vampires are already scattered all over Huffman. The aim of this operation is to capture the bridge, so that they can't get back to their stronghold.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:003",
   "jp": "[v0]：[n]本隊以外にも、対ヴァンパイアズ部隊が[n]組織されているらしいな。",
-  "en": "",
+  "en": "I hear that anti-Vampires units other than ours have also been organized.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_42:004",
   "jp": "ロイ：[n]いや、組織といっても[n]ボランティアに近い…。[n]感情的な連中が独自に[n]ヴァンパイアズを追っているのだ。",
-  "en": "",
+  "en": "Well, \"organized\" is a strong word. They're closer to volunteers... Some rather emotional people are hunting the Vampires on their own.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:005",
   "jp": "レイン：[n]感情的…。",
-  "en": "",
+  "en": "Emotional...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_42:006",
   "jp": "チャンプ：[n]うちの隊も結構感情的だよな？",
-  "en": "",
+  "en": "Our squad's pretty emotional too, ain't it?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_42:007",
   "jp": "グレイ：[n]チャンプはな？",
-  "en": "",
+  "en": "You mean you are, Champ?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_42:008",
   "jp": "チャンプ：[n]なんだよ？[n]俺だけじゃねぇだろ？[n]まぁ隊長はいつでも冷静だがな…。",
-  "en": "",
+  "en": "Say what? It ain't just me, is it? Well, okay, the captain's always cool-headed...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_42:009",
   "jp": "オッドアイ：[n]どっちにしても―度会ってみたいですね。[n]その感情軍団に。",
-  "en": "",
+  "en": "Either way, I'd love to meet them sometime. That Emotional Corps.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_42:010",
   "jp": "ロイ：[n]感情軍団…。",
-  "en": "",
+  "en": "Emotional Corps...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:011",
   "jp": "レイン：[n]調査官…。[n]気にしないでください。",
-  "en": "",
+  "en": "Investigator... Please pay no attention to her.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_42:012",
   "jp": "ロイ：[n]まぁ、この作戦が成功すれば、[n]会えるかもしれないな。",
-  "en": "",
+  "en": "Well, if this operation succeeds, you may get to meet them.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:013",
   "jp": "オッドアイ：[n]おぉ、楽しみです！",
-  "en": "",
+  "en": "Ooh, I can't wait!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_42:014",
   "jp": "[v0]：[n]敵機確認。[n]各機、橋周辺の敵勢力を排除する。[n]ナンバーズには注意しろ。",
-  "en": "",
+  "en": "Enemy machines sighted. All units, eliminate the enemy forces around the bridge. Watch out for the Numbers.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_42:015",
   "jp": "ロイ：[n]了解。[n]行くぞ！",
-  "en": "",
+  "en": "Roger. Let's go!",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:016",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -128,140 +128,140 @@
  {
   "id": "tactics_42:018",
   "jp": "デーモン：[n]やはりダークナイトか…。[n]各機、ダークナイト機は敵だ。[n]友軍信号にだまされるなよ。[n]傭兵部隊共に殲滅する。",
-  "en": "",
+  "en": "So it is Dark Knight... All units, Dark Knight's machine is an enemy. Do not be fooled by its friendly signal. We will annihilate it together with the mercenary unit.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_42:019",
   "jp": "ドラグーン：[n]裏切り者…。[n]そしてレインか…。[n]ならば…私がこの手で決着をつける。",
-  "en": "",
+  "en": "The traitor... And Rain, too... Then... I will settle this with my own hands.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_42:020",
   "jp": "デーモン：[n]ドラグーン、待て。[n]勝手に死に急ぐな。",
-  "en": "",
+  "en": "Dragoon, wait. Do not be in such a hurry to die.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_42:021",
   "jp": "ドラグーン：[n]デーモン、構わないでくれ。[n]私の正義に対する決着をつけたいのだ。",
-  "en": "",
+  "en": "Demon, leave me be. I wish to settle the matter of my own sense of justice.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_42:022",
   "jp": "デーモン：[n]貴様の自己満足に付き合う余裕は無い。[n]今は貴様1機とて無駄には出来んのだ。[n]私と連携しろ。[n]単機で挑んで勝てる相手かどうか、[n]見極めるのだ。",
-  "en": "",
+  "en": "I have no time to humor your self-satisfaction. Right now we cannot afford to waste even your one machine. Work together with me. Judge for yourself whether this is an enemy you can beat alone.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_42:023",
   "jp": "リッチ：[n]ドラグーン、デーモンの指揮下に入れよ。[n]お前の部下の命、俺の―存で[n]どうとでもなるって知ってるよな？[n]勝手に死ぬな。[n]分かってるよな？",
-  "en": "",
+  "en": "Dragoon, do what Demon tells you, all right? You do know I can do whatever I like with your men's lives, don't you? Don't go dying on me. You get what I'm saying, right?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_42:024",
   "jp": "ドラグーン：[n]（私が倒されても…結果は同じか…[n]リッチめ…。）[n]…了解。[n]無駄な消耗はすまい。",
-  "en": "",
+  "en": "(Even if I fall... the outcome is the same? Damn you, Lich...) ...Roger. I will avoid needless losses.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_42:025",
   "jp": "デーモン：[n]この橋の戦力を全てぶつけ、[n]消耗したところを―気に叩く。[n]いいなドラグーン？",
-  "en": "",
+  "en": "We throw all the forces on this bridge at them, then strike in one blow once they are worn down. Is that clear, Dragoon?",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_42:026",
   "jp": "ドラグーン：[n]了解…。",
-  "en": "",
+  "en": "Roger...",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_42:027",
   "jp": "デーモン：[n]やはり、あの部隊の力は本物だ…。",
-  "en": "",
+  "en": "So that unit's strength is the real thing after all...",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_42:028",
   "jp": "ドラグーン：[n]退くしか無いのか…。",
-  "en": "",
+  "en": "Is there nothing for it but to retreat...?",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_42:029",
   "jp": "デーモン：[n]リッチ…。[n]状況は悪い。[n]このままでは橋は落ちるぞ。",
-  "en": "",
+  "en": "Lich... The situation is bad. At this rate, the bridge will fall.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_42:030",
   "jp": "リッチ：[n]まずいなぁ…。[n]仕方がない、技術班にアレを[n]起動させる。",
-  "en": "",
+  "en": "Well, that's not good... Oh well, no choice. I'll have the tech team start that thing up.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_42:031",
   "jp": "デーモン：[n]もう動くと言うのか…？",
-  "en": "",
+  "en": "You mean to say it can already move...?",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_42:032",
   "jp": "リッチ：[n]動くだろうさ。[n]元が優秀な兵だしな。[n]ナンバーズ2機はポイントＧまで[n]後退してくれ。",
-  "en": "",
+  "en": "Oh, it'll move, all right. It used to be a top-notch soldier, after all. You two Numbers, fall back to Point G for me.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_42:033",
   "jp": "デーモン：[n]…了解。[n]ならば我々は橋を捨て後退する。[n]防衛隊すまんな。[n]時間を稼いでくれ。",
-  "en": "",
+  "en": "...Roger. Then we abandon the bridge and fall back. My apologies, defense unit. Buy us some time.",
   "box": "tactics",
   "speaker": "デーモン"
  },
  {
   "id": "tactics_42:034",
   "jp": "オッドアイ：[n]ナンバーズ撤退します！",
-  "en": "",
+  "en": "The Numbers are withdrawing!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_42:035",
   "jp": "レイン：[n]また退却…。[n]ランサー…[n]まともに戦うこともできなくなったの…。",
-  "en": "",
+  "en": "Retreating again... Lancer... Can't you even put up a proper fight anymore...?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_42:036",
   "jp": "[v0]：[n]レイン気にするな。[n]橋の制圧の仕上げに入る。",
-  "en": "",
+  "en": "Rain, do not let it trouble you. We will now finish capturing the bridge.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_42:037",
   "jp": "レイン：[n]全敵の沈黙を確認。",
-  "en": "",
+  "en": "All enemies confirmed silent.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_32:034"
@@ -269,91 +269,91 @@
  {
   "id": "tactics_42:038",
   "jp": "[v0]：[n]特殊機2機取り逃がしたが、[n]すぐに追跡する。",
-  "en": "",
+  "en": "The two special units got away from us, but we will pursue them at once.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_42:039",
   "jp": "ロイ：[n]ここで退く…？[n]ワナか？",
-  "en": "",
+  "en": "They pull back here...? Is it a trap?",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:040",
   "jp": "[v0]：[n]どうしたロイ？",
-  "en": "",
+  "en": "What is wrong, Roy?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_42:041",
   "jp": "ロイ：[n]奴らの引き際が気になる。[n]私たちを誘導しているようだが…。",
-  "en": "",
+  "en": "The way they pulled out bothers me. It's as if they're leading us somewhere...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:042",
   "jp": "オッドアイ：[n]誘導…ですか？[n]なにか強力な兵器でもあるのでしょうか？",
-  "en": "",
+  "en": "Leading us...? You think they've got some kind of super-powerful weapon or something?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_42:043",
   "jp": "ロイ：[n]思い当たるモノがある。[n]B︀2試作機と呼ばれていたが…[n]使用できるとなればかなりの脅威となる。[n]だがヴァンツァーと違い操縦できる[n]パイロットが限られると聞いていたが。",
-  "en": "",
+  "en": "One thing does come to mind. They called it the B2 prototype... If it's fit for use, it will be a considerable threat. But I'd heard that, unlike a wanzer, only a limited few pilots can operate it.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:044",
   "jp": "ヘパイスト：[n]その兵器、聞いた事があるな。[n]どこぞのお偉いさん用に開発中とか。[n]従来のヴァンツァーとは[n]コンセプトそのものが違うとか…。",
-  "en": "",
+  "en": "I've heard tell of that weapon. Being developed for some bigwig or other, they say. The whole concept's different from your ordinary wanzer, or so I hear...",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_42:045",
   "jp": "ロイ：[n]詳しいなヘパイスト。",
-  "en": "",
+  "en": "You're well informed, Hephaestus.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:046",
   "jp": "ヘパイスト：[n]長いこと傭兵をやっていると、[n]顔だけは広くなる。[n]しかしその機体の実験だか何だかで、[n]何人もの技術者が犠牲になったとも[n]聞いたぞ…。",
-  "en": "",
+  "en": "Stay a mercenary as long as I have, and you get to know a lot of folk, if nothing else. But I also heard that a good few engineers lost their lives in that machine's tests, or whatever they were...",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_42:047",
   "jp": "ロイ：[n]なるほど、技術者にも犠牲者が…。",
-  "en": "",
+  "en": "I see. So there were victims among the engineers, too...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:048",
   "jp": "[v0]：[n]その試作機が進軍先に[n]配備されているかもしれないというのか。",
-  "en": "",
+  "en": "Are you saying that this prototype may be deployed where we are headed?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_42:049",
   "jp": "ロイ：[n]このまま進軍するより、[n]―時前線基地に戻り、[n]補給したほうが良さそうだな。",
-  "en": "",
+  "en": "Rather than advance as we are, we'd do better to return to the forward base for now and resupply.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_42:050",
   "jp": "[v0]：[n]了解だ。[n]制圧作戦完了。[n]各機、進軍前に補給を行う。",
-  "en": "",
+  "en": "Roger. Capture operation complete. All units, we will resupply before we advance.",
   "box": "tactics",
   "speaker": "[v0]"
  }

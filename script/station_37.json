@@ -2,245 +2,245 @@
  {
   "id": "station_37:000",
   "jp": "レイン：[n]レインです、宜しくヘパイスト。",
-  "en": "",
+  "en": "I'm Rain. It's good to have you with us, Hephaestus.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_37:001",
   "jp": "ヘパイスト：[n]ほう、副隊長のレインさんか。[n]じかに見ると、モニター越し以上に[n]べっぴんさんじゃな。",
-  "en": "",
+  "en": "Oho, so you're Rain-san, the vice-captain. You're even more of a beauty in the flesh than over the monitor, eh?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:002",
   "jp": "レイン：[n]は、はい！？",
-  "en": "",
+  "en": "E-Excuse me!?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_37:003",
   "jp": "チャンプ：[n]大人しそうに見えるが、結構怖いぜ。",
-  "en": "",
+  "en": "She looks all quiet and gentle, but she's pretty scary.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_37:004",
   "jp": "ヘパイスト：[n]ふむ。それもまたよし！",
-  "en": "",
+  "en": "Hmm. That has its charms, too!",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:005",
   "jp": "レイン：[n]チャンプっ！",
-  "en": "",
+  "en": "Champ!",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_37:006",
   "jp": "チャンプ：[n]で、俺はチャンプだ。",
-  "en": "",
+  "en": "Anyway, I'm Champ.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_37:007",
   "jp": "ヘパイスト：[n]あの英雄さんじゃな。[n]TV︀でよく観てたわい。[n]WAPも操縦できるのかい。",
-  "en": "",
+  "en": "Ah, that hero fellow, eh? I used to watch you on TV all the time. So you can pilot a WAP, too?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:008",
   "jp": "チャンプ：[n]ああ。[n]WAPでも格闘―筋だ。",
-  "en": "",
+  "en": "Yeah. Even in a WAP, it's hand-to-hand all the way for me.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_37:009",
   "jp": "グレイ：[n]僕はグレイ。[n]宜しく。",
-  "en": "",
+  "en": "I'm Gray. Nice to meet you.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_37:010",
   "jp": "ヘパイスト：[n]ふむ。[n]おぬし、この隊で―番影が薄いのう。",
-  "en": "",
+  "en": "Hmm. You're the least noticeable one in this whole unit, aren't you?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:011",
   "jp": "オッドアイ：[n]ヘパイストさん、[n]メカニックなんですよね。[n]あ、わたしはオッドアイです。[n]目がオッドアイ…あれ？",
-  "en": "",
+  "en": "Hephaestus-san, you're a mechanic, right? Oh, I'm Oddeye. 'Cause my eyes are odd, you... huh?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_37:012",
   "jp": "ヘパイスト：[n]どれどれ、ほう、なるほど！[n]おじょうちゃんも可愛いのう。",
-  "en": "",
+  "en": "Let's have a look, now. Oho, I see! You're a cute one too, missy.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:013",
   "jp": "オッドアイ：[n]…近いですけど。",
-  "en": "",
+  "en": "...You're kinda close, though.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_37:014",
   "jp": "レイン：[n]…ヘパイストっ！",
-  "en": "",
+  "en": "...Hephaestus!",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_37:015",
   "jp": "レイン：[n]女性隊員に対するセクハラ行為に[n]類するものは、厳罰です。",
-  "en": "",
+  "en": "Any behavior toward female members that amounts to sexual harassment will be severely punished.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_37:016",
   "jp": "チャンプ：[n]キタ。",
-  "en": "",
+  "en": "Here it comes.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_37:017",
   "jp": "ヘパイスト：[n]…ワシは目が悪くてのぉ。[n]すまんすまん。[n]ふむふむ。[n]怒った顔もちゃーみんぐじゃ。",
-  "en": "",
+  "en": "...My eyes aren't what they used to be, you see. Sorry, sorry. Hmm, hmm. You're charming even when you're cross, missy.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:018",
   "jp": "レイン：[n]…もう、司令に報告します。[n]あ、隊長、ヘパイストに[n]何か言ってください。",
-  "en": "",
+  "en": "...That's it, I'm reporting this to the commander. Oh, Captain, please say something to Hephaestus.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_37:019",
   "jp": "[v0]：[n]レイン、報告の必要は無い。[n]ヘパイストは司令の古い友人らしい。[n]言動も把握しているはずだ。",
-  "en": "",
+  "en": "Rain, there is no need to report it. I hear that Hephaestus is an old friend of the commander's. He should already be aware of how the man behaves.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_37:020",
   "jp": "レイン：[n]友人…ですか…。",
-  "en": "",
+  "en": "A friend... I see...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_37:021",
   "jp": "ヘパイスト：[n]まぁそんな感じじゃな。",
-  "en": "",
+  "en": "Well, something like that, eh.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:022",
   "jp": "[v0]：[n]ヘパイスト、コミュニケーションも[n]過ぎると問題になる。[n]ほどほどにな。",
-  "en": "",
+  "en": "Hephaestus, even friendly communication becomes a problem when it goes too far. Keep it in moderation.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_37:023",
   "jp": "ヘパイスト：[n]わかったわかった。[n]美人揃いで年甲斐も無く舞い上がって[n]しまったわい。[n]ん？　︀その部隊章…[n]隊長、B︀ATSの関係者か！",
-  "en": "",
+  "en": "All right, all right. With so many beauties about, I got carried away like a man half my age. Hm? That unit emblem... Captain, you're connected to BATS!",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:024",
   "jp": "[v0]：[n]ああ、所属していた。[n]過去の話だ。",
-  "en": "",
+  "en": "Yes, I belonged to it. That is in the past.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_37:025",
   "jp": "グレイ：[n]へぇ。[n]ヘパイスト、B︀ATSを知ってるのか。",
-  "en": "",
+  "en": "Huh. You know about BATS, Hephaestus?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_37:026",
   "jp": "ヘパイスト：[n]ワシの技術者仲間の何人かが[n]配属されていたが、ある事件で、[n]組織自体解散してしまったのじゃ。",
-  "en": "",
+  "en": "A few of my engineer friends were posted there, but there was a certain incident, and the whole organization was disbanded.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:027",
   "jp": "グレイ：[n]ある事件？",
-  "en": "",
+  "en": "A certain incident?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_37:028",
   "jp": "ヘパイスト：[n]噂話に過ぎんが、実験が失敗したとかで、[n]解散したらしい。[n]組織に居た連中とはそれっきりじゃ。[n]…しかし、こうしてB︀ATSの生き残りに[n]会ったのは初めてじゃ。",
-  "en": "",
+  "en": "It's only a rumor, but they say some experiment failed and that's why it was disbanded. I never heard from my friends there again. ...But this is the first time I've ever met a BATS survivor like this.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:029",
   "jp": "[v0]：[n]解散？　︀[n]その噂は間違いだな。[n]私は全滅した現場にいた。[n]（…くっ…頭痛か…）",
-  "en": "",
+  "en": "Disbanded? That rumor is wrong. I was there when it was wiped out. (...Ngh... A headache...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_37:030",
   "jp": "ヘパイスト：[n]…ふむ、まるで他人事じゃ。[n]何にせよ、―つ宜しくな。",
-  "en": "",
+  "en": "...Hmm, you talk as if it happened to someone else. Well, whatever the case, I look forward to working with you.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:031",
   "jp": "オッドアイ：[n]レインさん、美人揃いですって。[n]わたし達ほめられましたよ？[n]なんだかうれしいですね♪",
-  "en": "",
+  "en": "Rain-san, he says we're all beauties. We just got complimented, right? That kinda makes me happy~!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_37:032",
   "jp": "レイン：[n]はいはい、[n]そういう事にしておきましょう…。",
-  "en": "",
+  "en": "Yes, yes. Let's just leave it at that...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_37:033",
   "jp": "レイン：[n]また濃い人物が増えたわね…。",
-  "en": "",
+  "en": "We've picked up yet another colorful character...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_37:034",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -248,14 +248,14 @@
  {
   "id": "station_37:035",
   "jp": "チャンプ：[n]こんな爺さんが、司令の友達とは…。",
-  "en": "",
+  "en": "This old geezer's a friend of the commander's...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_37:036",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -263,14 +263,14 @@
  {
   "id": "station_37:037",
   "jp": "オッドアイ：[n]美人揃い～♪",
-  "en": "",
+  "en": "We're all beauties~!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_37:038",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -278,7 +278,7 @@
  {
   "id": "station_37:039",
   "jp": "グレイ：[n]へぇ。[n]ヘパイスト、B︀ATSを知ってるのか。",
-  "en": "",
+  "en": "Huh. You know about BATS, Hephaestus?",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_37:025"
@@ -286,7 +286,7 @@
  {
   "id": "station_37:040",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -294,161 +294,161 @@
  {
   "id": "station_37:041",
   "jp": "ヘパイスト：[n]B︀ATSの生き残りに会ったのは[n]初めてじゃ。[n]まぁ、―つ宜しくな。",
-  "en": "",
+  "en": "I'd never met a BATS survivor before. Well, I look forward to working with you.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:042",
   "jp": "ヘパイスト：[n]了解じゃ。[n]修理と補給はまかせてくれ。",
-  "en": "",
+  "en": "Understood. Leave the repairs and supplies to me.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:043",
   "jp": "トマス：[n]あ、そこの傭兵君、ちょっといいかな。[n]俺はトマス･ノーランド。[n]第1軍の中尉だ。[n]よろしくな。",
-  "en": "",
+  "en": "Oh, you there, mercenary, got a minute? I'm Thomas Norland. First Lieutenant, 1st Army. Good to meet you.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_37:044",
   "jp": "グレイ：[n]え、はい…[n]え、トマス･ノーランド？[n]あのハフマン危機を防いだ、[n]トマスさんですか？",
-  "en": "",
+  "en": "Er, yes... Wait, Thomas Norland? The Thomas-san who prevented the Huffman Crisis?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_37:045",
   "jp": "トマス：[n]がはは！　︀[n]なんだ、俺のこと知ってるのか。[n]そうかそうか。[n]まあ、あれからも戦績を上げてるんだが、[n]あれが有名すぎて全く伝わらない[n]みたいだな。",
-  "en": "",
+  "en": "Gahaha! What, you've heard of me? Well, well! I've kept on racking up victories since then, y'know, but that one's so famous that word of the rest never seems to get around.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_37:046",
   "jp": "グレイ：[n]やぁ、感激です。[n]あの握手してもらって良いですか？",
-  "en": "",
+  "en": "Wow, this is an honor. Um, could I shake your hand?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_37:047",
   "jp": "トマス：[n]ああ、すまん。[n]申し訳ないが、今、作戦行動中でな。[n]急ぎで、武器と弾薬を[n]分けてもらいに来たんだ。",
-  "en": "",
+  "en": "Ah, sorry. I hate to say it, but I'm in the middle of an operation right now. We're in a hurry, and I came to get you to share some weapons and ammo.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_37:048",
   "jp": "グレイ：[n]あ、そうなんですか。[n]お疲れ様です。[n]正規軍の作戦中ですから、僕らが[n]ダメとは言えないですよ。[n]司令は了承してるんですよね？",
-  "en": "",
+  "en": "Oh, is that right? Thank you for your hard work. If it's a regular army operation, it's not as if we can say no. The commander's given his approval, hasn't he?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_37:049",
   "jp": "トマス：[n]ああ、もちろんだ。[n]じゃあすまないが、武器庫から[n]もらって行くよ。[n]なに、1戦闘分ぐらいあれば十分なんだ。",
-  "en": "",
+  "en": "Yeah, of course he has. Well then, sorry about this, but I'll be helping myself to the armory. Don't worry, enough for one battle or so will do us just fine.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_37:050",
   "jp": "グレイ：[n]あ、じゃあ、僕もお手伝いしましょうか？",
-  "en": "",
+  "en": "Oh, then shall I give you a hand?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_37:051",
   "jp": "トマス：[n]いやいや、それには及ばん。[n]君らも作戦があるだろう。[n]俺に気兼ねなく出撃してくれ。",
-  "en": "",
+  "en": "No, no, that won't be necessary. You fellas have your own operation, don't you? Don't mind me, just get out there.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_37:052",
   "jp": "グレイ：[n]はい、わかりました！[n]では、これで。",
-  "en": "",
+  "en": "Yes, sir, understood! I'll be off, then.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_37:053",
   "jp": "ヘパイスト：[n]ん？　︀[n]あれはトマスじゃないのか？[n]あやつまさか、今度は傭兵基地に[n]狙いを…[n]いかん、隊長に伝えておかんと…。",
-  "en": "",
+  "en": "Hm? Isn't that Thomas? Don't tell me that rascal's set his sights on the mercenary base this time... This is bad, I've got to let the captain know...",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_37:054",
   "jp": "汗かきのスレッシュ：[n]最近いろいろ悩んでたんだが、[n]戦争が起ころうが、起こるまいが、[n]俺に今できることをやっていこうと[n]思うんだ。",
-  "en": "",
+  "en": "I'd been worrying about all kinds of things lately, but I figure, whether a war breaks out or not, I'm just gonna do what I can do right now.",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_37:055",
   "jp": "太り気味のマット：[n]スレッシュの奴、最近来た爺さんと[n]しばらく話してたら、急に元気に[n]なったみたいだ。[n]あの爺さん、良いアドバイザーかもな。",
-  "en": "",
+  "en": "Thresh talked for a while with that old guy who just joined, and all of a sudden he perked right up. That old guy might make a pretty good adviser.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_37:056",
   "jp": "陰気なガブリエル：[n]……………………",
-  "en": "",
+  "en": ".....................",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_37:057",
   "jp": "ファルコン：[n]敵勢力に兵器を納品している[n]工場の存在をキャッチした。[n]本国で開発したものを、ここで[n]量産しているらしい。",
-  "en": "",
+  "en": "We have learned of a factory that is delivering weapons to the enemy forces. It seems that what they develop in their home country is mass-produced here.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_37:058",
   "jp": "[v0]：[n]その工場を叩けば良いんだな。",
-  "en": "",
+  "en": "So we just have to strike that factory.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_37:059",
   "jp": "ファルコン：[n]今回は施設への攻撃ではなく、[n]納品前の物資の破壊が任務だ。[n]搬出前のコンテナと、そのコンテナが[n]搭載されている輸送車輌がターゲットだ。[n]輸送車輌は我々に襲撃されると、[n]逃走しようとするはずだ。[n]なるべく阻止して欲しい。[n]尚、工場には防衛用大型WAPを[n]多数確認している。",
-  "en": "",
+  "en": "This time your mission is not to attack the facility, but to destroy the goods before they are delivered. Your targets are the containers awaiting shipment and the transports loaded with those containers. The transports will likely try to flee when we attack. Stop as many of them as you can. Also, a large number of heavy WAPs have been confirmed defending the factory.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_37:060",
   "jp": "[v0]：[n]工場…。[n]サカタ…インダストリィ…。",
-  "en": "",
+  "en": "A factory... Sakata... Industries...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_37:061",
   "jp": "ファルコン：[n]うむ、サカタインダストリィの[n]量産工場だ。[n]もっとも下請け的な施設のようだが。[n][v0]隊長、どうした？[n]顔色が良くないようだな。",
-  "en": "",
+  "en": "Yes, a mass-production factory of Sakata Industries. Though it seems to be more of a subcontractor's facility. What is wrong, Captain [v0]? You do not look well.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_37:062",
   "jp": "[v0]：[n]問題ない…。[n]任務了解だ。[n]搬出前のコンテナ及び、[n]輸送車輌を優先して破壊する。",
-  "en": "",
+  "en": "It is nothing... Mission understood. We will give priority to destroying the containers awaiting shipment and the transports.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_37:063",
   "jp": "ファルコン：[n]納品前の物資の破壊が任務だ。[n]搬出前のコンテナと、そのコンテナが[n]搭載されている輸送車輌がターゲットだ。[n]輸送車輌は我々に襲撃されると、[n]逃走しようとするはずだ。[n]なるべく阻止して欲しい。[n]尚、工場には防衛用大型WAPを[n]多数確認している。",
-  "en": "",
+  "en": "Your mission is to destroy the goods before they are delivered. Your targets are the containers awaiting shipment and the transports loaded with those containers. The transports will likely try to flee when we attack. Stop as many of them as you can. Also, a large number of heavy WAPs have been confirmed defending the factory.",
   "box": "station",
   "speaker": "ファルコン"
  }

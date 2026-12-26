@@ -2,14 +2,14 @@
  {
   "id": "station_29:000",
   "jp": "レイン：[n]隊長…。[n]チャンプは―人でバーで呑んでました。[n]どう声をかけていいものか…。",
-  "en": "",
+  "en": "Captain... Champ was drinking alone at the bar. I don't know what to say to him...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_29:001",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -17,14 +17,14 @@
  {
   "id": "station_29:002",
   "jp": "オッドアイ：[n]チャンプ…[n]大丈夫でしょうか？",
-  "en": "",
+  "en": "Do you think Champ's... going to be okay?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_29:003",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -32,14 +32,14 @@
  {
   "id": "station_29:004",
   "jp": "グレイ：[n]いつもの陽気な奴が居ないと、[n]ここも静かですね…。",
-  "en": "",
+  "en": "Without that cheerful guy around, it's quiet even in here...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_29:005",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -47,224 +47,224 @@
  {
   "id": "station_29:006",
   "jp": "チャンプ：[n]…隊長。",
-  "en": "",
+  "en": "...Captain.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:007",
   "jp": "[v0]：[n]良い戦士だったな。",
-  "en": "",
+  "en": "He was a good warrior.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:008",
   "jp": "チャンプ：[n]ああ、しかし、最後まで最悪な[n]性格だったがね。",
-  "en": "",
+  "en": "Yeah. Had a rotten personality right up to the end, though.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:009",
   "jp": "[v0]：[n]我々は、戦死者に対して、[n]思い出してやる事しか出来ないものだ。[n]思い出されもしない程哀れな事は[n]無いからな。",
-  "en": "",
+  "en": "All we can do for the fallen is remember them. There is nothing so pitiful as not even being remembered.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:010",
   "jp": "チャンプ：[n]奴は…。[n]俺が駆け出しのころから―緒に[n]道場でトレーニングをしていた仲だ。[n]プロの格闘家になってからも、[n]奴とは何度も試合をした。[n]そん時はもう、お互いの手の内が[n]バレバレでね。[n]いやぁ、[n]正直―番戦いたくなかった奴だった。[n]前にここで観た映像も奴との試合だ。[n]あん時の試合は盛り上がったもんだ…。",
-  "en": "",
+  "en": "Him and me... We trained together at the same dojo, back from when I was just startin' out. Even after we went pro, I fought him plenty of times. By then, we could read each other like a book. Honestly, he was the guy I least wanted to fight. That video we watched here a while back was a match with him, too. Man, that one really brought the house down...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:011",
   "jp": "[v0]：[n]友でありライバルだったわけか。",
-  "en": "",
+  "en": "So he was both your friend and your rival.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:012",
   "jp": "チャンプ：[n]奴とはそういう関係だ。[n]…しかし俺は格闘技の栄光を捨て、[n]仲間を捨て、この道を選んだ…。",
-  "en": "",
+  "en": "That's how it was with us. ...But I threw away my glory as a fighter, threw away my buddies, and chose this road...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:013",
   "jp": "[v0]：[n]事情があったんだろう？",
-  "en": "",
+  "en": "You had your reasons, did you not?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:014",
   "jp": "チャンプ：[n]…ああ。[n]時代と共に格闘技人気も低迷してね。[n]それでも根強いファンは沢山いたが、[n]エンターテイメント事業としては[n]失敗続きだった。[n]俺達の信じた道、格闘技の火を[n]消したくなかったのさ。[n]…経営難を乗り切るために、俺は[n]裏世界に多額の借金をした。[n]相手は現役のチャンピオン様とくれば、[n]そりゃもう、いくらでも貸してくれた…。",
-  "en": "",
+  "en": "...Yeah. Martial arts got less and less popular as times changed. There were still plenty of die-hard fans, but as show business, it was one flop after another. It was the road we believed in, and I didn't wanna let that fire go out. ...So to get us through the hard times, I borrowed a ton of money from the underworld. And with the reignin' champion askin', well, they'd lend me as much as I liked...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:015",
   "jp": "[v0]：[n]…彼はその事を知っていたのか？",
-  "en": "",
+  "en": "...Did he know about that?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:016",
   "jp": "チャンプ：[n]いや、誰にも言えなかった…。[n]人気の低迷は、誰のせいでもないからな。[n]結局、興行を続ければ続けるほど借金が[n]かさんでね…。[n]挙句に返済の目処も立たなくなって、[n]裏世界との契約によって俺は[n]八百長試合に手をだしたのさ…。",
-  "en": "",
+  "en": "Nah, I couldn't tell anyone... It was nobody's fault we weren't popular anymore. In the end, the more shows we put on, the more the debt piled up... Finally, I had no hope of payin' it back, so I made a deal with the underworld and got into match fixin'...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:017",
   "jp": "[v0]：[n]八百長試合か。[n]しかしチャンプの性格だ、[n]わざと負ける試合など出来ないはずだが。",
-  "en": "",
+  "en": "Fixed matches... But with your character, Champ, I would not expect you to be able to lose on purpose.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:018",
   "jp": "チャンプ：[n]はっはっはっ、さすが隊長だ、[n]全部お見通しか…。[n]その通りだ。[n]結局俺は八百長試合が出来ず、[n]対戦相手を病院送りにしちまったのさ。[n]しかも、その選手ってのが、裏世界の[n]ボスのバカ息子でねぇ…。[n]それからは裏世界の連中に追われる[n]毎日だった。",
-  "en": "",
+  "en": "Hahaha, that's our Captain. You see right through me... You got it. In the end, I couldn't throw the match, and I put the other guy in the hospital. And to top it off, that fighter was the underworld boss's idiot son... After that, I had their people chasin' me every single day.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:019",
   "jp": "[v0]：[n]その後、ハフマンに来たという事か。",
-  "en": "",
+  "en": "And after that, you came to Huffman.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:020",
   "jp": "チャンプ：[n]そういうことだ。[n]あのまま俺が格闘技界にいたら、[n]周りの奴らに迷惑がかかるしな…。[n]それと、借金を肩代わりしてくれた[n]恩人が居てね。[n]その人には傭兵で稼いだ金を[n]少しずつだが、返済にあてているのさ。",
-  "en": "",
+  "en": "That's about it. If I'd stayed in the fightin' world, I'd have caused trouble for everybody around me... Also, there's someone who took on my debt for me. I owe 'em big. I've been payin' 'em back with what I earn as a mercenary, a little at a time.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:021",
   "jp": "[v0]：[n]本来の性格は、苦労人のようだな。[n]しかしその事は墓前に報告して[n]おいた方が良い。[n]事実を隠して何も言わずに消えたチャンプ、[n]この事は許してもらえないかも[n]しれないがな。",
-  "en": "",
+  "en": "So beneath it all, you are a man who has known hardship. But you should tell him all of this at his grave. You hid the truth and disappeared without a word, Champ. He may not forgive you for that, however.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:022",
   "jp": "チャンプ：[n]へへ、そのつもりさ。[n]しかし、これで奴のためにも、[n]恩人のためにも、簡単には[n]死ねなくなったってわけだ…。[n]隊長、聞いてくれてありがとう。[n]楽になったぜ。",
-  "en": "",
+  "en": "Heh, I'm plannin' to. But now, for his sake, and for the sake of the one who helped me out, I can't go dyin' so easy anymore... Thanks for listenin', Captain. I feel better now.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:023",
   "jp": "[v0]：[n]これからも宜しくな。",
-  "en": "",
+  "en": "I look forward to fighting alongside you, as always.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:024",
   "jp": "チャンプ：[n]しかし、これで奴のためにも、[n]恩人のためにも、簡単には[n]死ねなくなったってわけだ。[n]隊長、聞いてくれてありがとう。",
-  "en": "",
+  "en": "But now, for his sake, and for the sake of the one who helped me out, I can't go dyin' so easy anymore. Thanks for listenin', Captain.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:025",
   "jp": "チャンプ：[n]出撃か。[n]よし、暴れてやる！",
-  "en": "",
+  "en": "We're movin' out? Alright, time to go wild!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_29:026",
   "jp": "汗かきのスレッシュ：[n]戦争が始まるんだよ。[n]そしたら、俺もピーターみたいに、[n]跡形も無くなるのさ。",
-  "en": "",
+  "en": "There's going to be a war, I'm telling you. And then I'll be gone without a trace, just like Peter.",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_29:027",
   "jp": "太り気味のマット：[n]スレッシュ…[n]お前そんな思いつめるなよ。[n]本当のことになったら困るだろ？",
-  "en": "",
+  "en": "Thresh... Don't brood over it like that. What if it really comes true?",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_29:028",
   "jp": "陰気なガブリエル：[n]…最近…オッドアイ…[n]ネットにあまり来ない……",
-  "en": "",
+  "en": "...Lately... Oddeye's... hardly ever online...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_29:029",
   "jp": "ファルコン：[n]上層部からの情報だ。[n]先日チャンプの事件の時に出現した[n]大型機の位置を掴んだ。[n]これを撃墜して欲しい。",
-  "en": "",
+  "en": "I have information from the top brass. They have located the heavy machine that appeared during the incident with Champ the other day. I want you to shoot it down.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_29:030",
   "jp": "[v0]：[n]…詳細を教えてくれ。",
-  "en": "",
+  "en": "...Give me the details.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:031",
   "jp": "ファルコン：[n]現在砂漠地帯に潜伏している。",
-  "en": "",
+  "en": "It is currently hiding out in the desert.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_29:032",
   "jp": "[v0]：[n]砂漠地帯か…。[n]奴らの共通行動パターンだな。[n]本隊との合流が目的か？",
-  "en": "",
+  "en": "The desert... That is a pattern they all share. Is it trying to rejoin its main force?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:033",
   "jp": "ファルコン：[n]うむ。[n]その読みは正しいようだ。[n]近隣エリアで多数の大型機の[n]反応もある。[n]同じく所属不明機だ。[n]十分に警戒したほうが良いだろう。",
-  "en": "",
+  "en": "Mm. It seems you have read it correctly. We are also picking up a large number of heavy machines in the neighboring area. They, too, are unidentified. You had best be fully on your guard.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_29:034",
   "jp": "[v0]：[n]多数の大型機…。[n]隊員たちの疲労も限界だが…。[n]休息の余裕は無さそうだ。",
-  "en": "",
+  "en": "A large number of heavy machines... My squad is at the limit of its endurance as well... But it seems there is no time to rest.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:035",
   "jp": "ファルコン：[n]近隣基地で、黒色の部隊と戦い、[n]隊員が全員生きて戻って来ているのは[n]君たちの隊だけだ。[n]何としても本隊と合流する前に、[n]逃亡した機を撃破して欲しいとの事だ。",
-  "en": "",
+  "en": "Of all the bases in the region, yours is the only squad that has fought the black unit and had every member come back alive. They want the escaped machine destroyed at all costs before it can rejoin its main force.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_29:036",
   "jp": "[v0]：[n]そのつもりだ。[n]準備が済み次第出撃する。",
-  "en": "",
+  "en": "That is my intention. We will move out as soon as our preparations are complete.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_29:037",
   "jp": "ファルコン：[n]近隣基地で、黒色の部隊に[n]太刀打ちできるのは君たちだけと、[n]上層部も認めた。[n]何としても本隊と合流する前に[n]逃亡した機を撃破して欲しい。",
-  "en": "",
+  "en": "Even the top brass have acknowledged that of all the bases in the region, yours is the only squad that can stand up to the black unit. I want the escaped machine destroyed at all costs before it can rejoin its main force.",
   "box": "station",
   "speaker": "ファルコン"
  }

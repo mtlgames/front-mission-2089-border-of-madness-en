@@ -2,77 +2,77 @@
  {
   "id": "station_20:000",
   "jp": "オッドアイ：[n]あ、隊長、お疲れ様です！",
-  "en": "",
+  "en": "Oh, Captain, good to see you!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_20:001",
   "jp": "[v0]：[n]みんなここに居たか。[n]オッドアイ、先日の記録映像を[n]貰いに来た。",
-  "en": "",
+  "en": "So this is where you all were. Oddeye, I have come for the footage from the other day.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:002",
   "jp": "オッドアイ：[n]あ、司令と観るんですよね？[n]ちゃんと編集しましたよ。",
-  "en": "",
+  "en": "Oh, you're gonna watch it with the Commander, right? I edited it all nice and proper!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_20:003",
   "jp": "[v0]：[n]そうか、それは助かる。",
-  "en": "",
+  "en": "I see. That is a great help.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:004",
   "jp": "レイン：[n]あ、隊長…。[n]しかし映像に問題が…。",
-  "en": "",
+  "en": "Oh, Captain... I'm afraid there's a problem with the footage...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_20:005",
   "jp": "チャンプ：[n]これはやりすぎだろ…。",
-  "en": "",
+  "en": "This is goin' way overboard...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_20:006",
   "jp": "グレイ：[n]ハリウッドクラスの合成ですよ、これ…。",
-  "en": "",
+  "en": "These composites are Hollywood-class, I'm telling you...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_20:007",
   "jp": "オッドアイ：[n]えへへ。[n]それほどでもないですよ～。",
-  "en": "",
+  "en": "Hehe. Oh, stop, it's not THAT good~!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_20:008",
   "jp": "[v0]：[n]これがその映像か…？",
-  "en": "",
+  "en": "So this is the footage...?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:009",
   "jp": "レイン：[n]隊長…。[n]オッドアイが戦闘映像に勝手に演出を[n]いれてしまったようで…。[n]すみません、後でマスターデータを[n]お渡しします。",
-  "en": "",
+  "en": "Captain... It seems Oddeye went and added her own special effects to the combat footage... I'm sorry. I'll give you the master data later.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_20:010",
   "jp": "グレイ：[n]ここでビーム…。[n]クラッシュしてイナズマの演出…。[n]エフェクトを入れる前提で、カメラの[n]角度まで決めているとしか思えない。",
-  "en": "",
+  "en": "Here, a beam... Then a crash, with lightning effects... The camera angles must have been picked with the effects already in mind. I can't see it any other way.",
   "box": "station",
   "speaker": "グレイ"
  },
@@ -87,112 +87,112 @@
  {
   "id": "station_20:012",
   "jp": "レイン：[n]ここで敵機を破壊して…。[n]次のカットで…あ、これ隊長機です…。",
-  "en": "",
+  "en": "Here, an enemy machine is destroyed... And in the next shot... Oh, this is your machine, Captain...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_20:013",
   "jp": "[v0]：[n]これが私か？[n]…ミサイルか？[n]しかも数百発も…[n]これほど撃った記憶は無いが？[n]しかし、こんなにミサイルの煙が[n]出ていては、視認での捕捉が[n]できなくなるな…。",
-  "en": "",
+  "en": "This is me? ...Are those missiles? And hundreds of them... I do not recall firing this many. However, with this much missile smoke in the air, it would become impossible to track a target by eye...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:014",
   "jp": "レイン：[n]いえ。[n]ですから、オッドアイの演出です…。[n]隊長はこんなに撃ってません…。",
-  "en": "",
+  "en": "No, sir. As I said, those are Oddeye's special effects... You didn't fire anywhere near this many, Captain...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_20:015",
   "jp": "オッドアイ：[n]で、最後にエンドテロップがでます。[n]…このタイミングが―番難しかったです。",
-  "en": "",
+  "en": "And then at the very end, the credits roll! ...Getting the timing right here was the hardest part.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_20:016",
   "jp": "レイン：[n]オッドアイ、これでは記録映像としては[n]使えないわよ・・･。",
-  "en": "",
+  "en": "Oddeye, we can't use this as a combat record...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_20:017",
   "jp": "オッドアイ：[n]えぇ～…。[n]これ作るために徹夜までしたんですよ…。",
-  "en": "",
+  "en": "Awww... But I even pulled an all-nighter to make this...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_20:018",
   "jp": "[v0]：[n]…中々良い映像だった。[n]頂いていく。",
-  "en": "",
+  "en": "...That was quite a good film. I will take it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:019",
   "jp": "グレイ：[n]え？まずいですよ…。[n]モノは良いんですけどねコレ…。",
-  "en": "",
+  "en": "Huh? That's a bad idea, Captain... I mean, it IS well made, but...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_20:020",
   "jp": "レイン：[n]こんなの渡したら司令に[n]怒られますよ…。",
-  "en": "",
+  "en": "If you give the Commander something like this, he'll be angry with you...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_20:021",
   "jp": "[v0]：[n]問題無い。[n]彼も司令部で暇をもてあましているに[n]違いない。",
-  "en": "",
+  "en": "It is no problem. I am certain that he, too, has more time on his hands in Headquarters than he knows what to do with.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:022",
   "jp": "オッドアイ：[n]じゃあ、今度はもうちょっと[n]がんばりますね！",
-  "en": "",
+  "en": "Then I'll try even harder on the next one!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_20:023",
   "jp": "[v0]：[n]そうか、それでは期待しておこう。",
-  "en": "",
+  "en": "I see. Then I will look forward to it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:024",
   "jp": "レイン：[n]しかし…。[n]―応マスターもお渡ししますので…。",
-  "en": "",
+  "en": "But... Well, I'll give you the master as well, just in case...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_20:025",
   "jp": "[v0]：[n]そうか。[n]それも頂いていく。",
-  "en": "",
+  "en": "I see. I will take that as well.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:026",
   "jp": "レイン：[n]頼んだ相手が悪かった…。[n]でも隊長喜んでたしなぁ…。[n]（喜んでたのかな…？）",
-  "en": "",
+  "en": "I asked the wrong person for this... But the Captain did seem happy with it... (Was he happy, though...?)",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_20:027",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -200,14 +200,14 @@
  {
   "id": "station_20:028",
   "jp": "チャンプ：[n]俺の試合の映像も[n]加工してもらいたいな…。",
-  "en": "",
+  "en": "Wish she'd jazz up the footage of my fights, too...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_20:029",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -215,14 +215,14 @@
  {
   "id": "station_20:030",
   "jp": "オッドアイ：[n]今度はもうちょっとがんばりますね！",
-  "en": "",
+  "en": "I'll try even harder on the next one!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_20:031",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -230,14 +230,14 @@
  {
   "id": "station_20:032",
   "jp": "グレイ：[n]オッドアイ才能あるよな…。[n]なんで傭兵とかやってるんだろ…。",
-  "en": "",
+  "en": "Oddeye's really got talent... What's she doing working as a mercenary...?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_20:033",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -245,14 +245,14 @@
  {
   "id": "station_20:034",
   "jp": "[v0]：[n]（映像データを司令に渡さないとな。）",
-  "en": "",
+  "en": "(I must give the video data to the Commander.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:035",
   "jp": "[v0]：[n](よし。出撃だ。）︀",
-  "en": "",
+  "en": "(Good. Time to sortie.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_02:021"
@@ -260,147 +260,147 @@
  {
   "id": "station_20:036",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]記録映像見たぞ。[n]あんなヴァンツァー見たこと無いな。[n]俺、ヴァンツァーが好きで整備班に[n]なったから、新しい機体見ちゃうと、[n]敵味方関係なく、わくわくしちゃうんだよ。",
-  "en": "",
+  "en": "Hey, [v0]. I saw that combat footage. I've never seen wanzers like those before. I joined the maintenance crew because I love wanzers, so when I see a new machine, I get all excited, friend or foe.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_20:037",
   "jp": "太り気味のマット：[n]お前らはやたらと大型機と遭遇するな…。[n]我々オペレーターが掴んでいる[n]U.S.N.の戦力分布とも[n]食い違っているが、―体どこの[n]部隊なんだろうな？",
-  "en": "",
+  "en": "You guys sure run into those large machines a lot... It doesn't match the U.S.N. force distribution that we operators have worked out, either. What unit could they be from, anyway?",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_20:038",
   "jp": "陰気なガブリエル：[n]…オッドアイの映像…[n]…見たい……",
-  "en": "",
+  "en": "...Oddeye's video... ...wanna see......",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_20:039",
   "jp": "[v0]：[n]先日の実戦映像だ。",
-  "en": "",
+  "en": "This is the footage of the recent battle.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:040",
   "jp": "ファルコン：[n]助かる。[n]早速上層部に渡しておく。[n]…ん？[n]データが2つあるようだが？",
-  "en": "",
+  "en": "Thank you. I will pass it on to the top brass right away. ...Hm? There seem to be two sets of data here.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_20:041",
   "jp": "[v0]：[n]上層部には好きなほうを渡してくれ。",
-  "en": "",
+  "en": "Give the top brass whichever one they like.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:042",
   "jp": "ファルコン：[n]それはそうと、任務の話だ。[n]ロクスタ砂漠地帯に、先日[v0]隊が[n]遭遇した所属不明部隊が補給中との[n]情報が入った。[n]これを奇襲して敵の情報を掴んで欲しい。",
-  "en": "",
+  "en": "Be that as it may, let us talk about your mission. We have received word that the unidentified unit the [v0] squad ran into the other day is resupplying in the Roxta Desert. I want you to ambush them and obtain information on the enemy.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_20:043",
   "jp": "[v0]：[n]確かにあの砂漠の丘陵なら、[n]補給作業も目立たないな。[n]黒色の機体で構成された所属不明部隊…。[n]その情報源はどこからだ？",
-  "en": "",
+  "en": "It is true that a resupply would not stand out among the hills of that desert. An unidentified unit made up of black machines... Where did this information come from?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:044",
   "jp": "ファルコン：[n]軍上層部の情報だ。[n]偶然キャッチしたらしい。[n]これで奴らの正体を掴めるかもしれない。",
-  "en": "",
+  "en": "It comes from the military's top brass. It seems they picked it up by chance. We may finally learn who these people are.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_20:045",
   "jp": "[v0]：[n]任務は了解だ。",
-  "en": "",
+  "en": "The mission is understood.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:046",
   "jp": "ファルコン：[n]奇襲は気取られないよう心がけてくれ。[n]尚、敵の全滅よりは、情報収集が任務だ。[n]上層部からの情報によれば、[n]メカニックタイプの特殊機体を[n]沈黙させれば、敵は修復できず、[n]捕獲することも可能だろう、とのことだ。",
-  "en": "",
+  "en": "Do not let them sense the ambush. Also, gathering information comes before annihilating the enemy. The top brass say that if you silence the special mechanic-type machine, the enemy cannot make repairs, and capture may even be possible.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_20:047",
   "jp": "[v0]：[n]了解。[n]短期決戦を前提に火力を集中できる[n]装備を準備しよう。",
-  "en": "",
+  "en": "Understood. We will prepare equipment that can concentrate our firepower, on the premise of a short, decisive battle.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:048",
   "jp": "ファルコン：[n]敵補給車輌を撃破すれば、[n]補給中の機体は長時間の戦闘に[n]耐えられないだろう。[n]健闘を祈る。",
-  "en": "",
+  "en": "If you destroy the enemy's supply vehicles, the machines being resupplied will not be able to endure a long battle. Good luck.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_20:049",
   "jp": "[v0]：[n]了解。[n]直ちに出撃準備をする。",
-  "en": "",
+  "en": "Understood. We will prepare to sortie at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_20:050",
   "jp": "ファルコン：[n]敵補給車輌を撃破すれば、補給中の[n]機体は長時間の戦闘に耐えられないだろう。[n]健闘を祈る。",
-  "en": "",
+  "en": "If you destroy the enemy's supply vehicles, the machines being resupplied will not be able to endure a long battle. Good luck.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_20:051",
   "jp": "バーサーカー：[n]すまないリッチ…[n]ターゲットの捕獲に失敗した。[n]しかし機体の実戦データは取れたぞ。",
-  "en": "",
+  "en": "Forgive me, Lich... We failed to capture the target. However, we did obtain live combat data on the machines.",
   "box": "station",
   "speaker": "バーサーカー"
  },
  {
   "id": "station_20:052",
   "jp": "リッチ：[n]失敗続きか…。[n]ナンバーズ形無しだな？[n]で、どうするんだ？[n]X︀ｰ01、これ以上は奴らに感づかれるぞ？[n]もっとも、正規軍が動くとは思えんが。",
-  "en": "",
+  "en": "One failure after another, huh... Not much of a showing for the Numbers, is it? So, what're you gonna do? Any more of this, X-01, and they'll catch on to us, you know? Not that I can see the regular army making a move.",
   "box": "station",
   "speaker": "リッチ"
  },
  {
   "id": "station_20:053",
   "jp": "バーサーカー：[n]補給と機体調整が済み次第、[n]奴らの基地を叩くつもりだ。",
-  "en": "",
+  "en": "As soon as we have resupplied and adjusted our machines, I intend to strike their base.",
   "box": "station",
   "speaker": "バーサーカー"
  },
  {
   "id": "station_20:054",
   "jp": "リッチ：[n]…そりゃ大胆な作戦だな。[n]で、ターゲットを確保できる自信は[n]あるのか？",
-  "en": "",
+  "en": "...Well now, that's a bold plan. So, you confident you can bag the target?",
   "box": "station",
   "speaker": "リッチ"
  },
  {
   "id": "station_20:055",
   "jp": "バーサーカー：[n]…任せてもらおう。",
-  "en": "",
+  "en": "...Leave it to me.",
   "box": "station",
   "speaker": "バーサーカー"
  },
  {
   "id": "station_20:056",
   "jp": "リッチ：[n]頼むぞ。[n]クライアントが痺れを切らす前にな。",
-  "en": "",
+  "en": "I'm counting on you. Just do it before the client runs out of patience.",
   "box": "station",
   "speaker": "リッチ"
  }

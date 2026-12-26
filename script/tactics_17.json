@@ -2,77 +2,77 @@
  {
   "id": "tactics_17:000",
   "jp": "レイン：[n]隊長…！[n]部隊のほとんどのWAPが[n]動かせません…。",
-  "en": "",
+  "en": "Captain...! Almost none of the squad's WAPs will move...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_17:001",
   "jp": "チャンプ：[n]あの野郎、レインに抱きつこうと[n]してやがったぜ…。[n]…くそっ、俺の機体は操作系統が[n]破壊されている。",
-  "en": "",
+  "en": "That bastard was tryin' to throw his arms around Rain... Damn it, the controls on my machine are wrecked.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_17:002",
   "jp": "グレイ：[n]チャンプ、奴を殴って正解だったようだな。[n]たぶんレインさんを人質にしようと[n]したんじゃないかな。[n]ちっ、こっちもだ…。[n]これでは起動できない。",
-  "en": "",
+  "en": "Sounds like you were right to punch him, Champ. I'd say he was probably trying to take Rain-san hostage. Tch, mine too... It won't start up like this.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_17:003",
   "jp": "オッドアイ：[n]こちらもダメです…ひどい状態。[n]でも、隊長の機体は無事みたいです！",
-  "en": "",
+  "en": "Mine's no good either... It's in awful shape. But your machine looks fine, Captain!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_17:004",
   "jp": "[v0]：[n]この機体だけか…。[n]しかし、格納庫の扉が潰されていては、[n]外に出るのに時間が必要だ。",
-  "en": "",
+  "en": "Only this machine... However, with the Hangar door crushed, it will take time to get outside.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:005",
   "jp": "チャンプ：[n]隊長、5ターンで良い、時間をくれ。[n]…俺たちが破壊するぜ。",
-  "en": "",
+  "en": "Captain, just gimme 5 turns. ...We'll smash it down for you.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_17:006",
   "jp": "レイン：[n]この状況ではそんなに時間は[n]無いわね…。[n]3ターンでなんとかしましょう。",
-  "en": "",
+  "en": "We don't have that kind of time, not in this situation... Let's get it done in 3.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_17:007",
   "jp": "グレイ：[n]了解。[n]やってみます。",
-  "en": "",
+  "en": "Roger. I'll give it a shot.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_17:008",
   "jp": "レイン：[n]外では車輌部隊が応戦してます。[n]隊長はコクピットから外の部隊を[n]指揮してください。",
-  "en": "",
+  "en": "Vehicle units are fighting back outside. Captain, please command them from your cockpit.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_17:009",
   "jp": "[v0]：[n]了解。[n]みんなを信じよう。",
-  "en": "",
+  "en": "Roger. I will trust all of you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:010",
   "jp": "勝利条件：アルケミスト機の撃墜。[n]敗北条件：[v0]機の撃墜か[n]アルケミストの逃亡。",
-  "en": "",
+  "en": "Victory condition:[n]Alchemist is shot down.[n]Defeat condition:[n][v0] is lost or Alchemist escapes.",
   "box": "tactics"
  },
  {
@@ -85,210 +85,210 @@
  {
   "id": "tactics_17:012",
   "jp": "アルケミスト：[n]グリフォンアイ…。聞こえるか？[n]こちらアルケミスト。ターゲットの[n]捕獲は失敗した。",
-  "en": "",
+  "en": "Gryphon Eye... Do you read me? This is Alchemist. I failed to capture the target.",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:013",
   "jp": "グリフォンアイ：[n]こちら…グリフォンアイ…。",
-  "en": "",
+  "en": "This is... Gryphon Eye...",
   "box": "tactics",
   "speaker": "グリフォンアイ"
  },
  {
   "id": "tactics_17:014",
   "jp": "アルケミスト：[n]トラブル発生…。[n]ランデブーポイントに向かう。",
-  "en": "",
+  "en": "We have a problem... I am heading for the rendezvous point.",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:015",
   "jp": "グリフォンアイ：[n]了解。[n]…急行する。",
-  "en": "",
+  "en": "Roger. ...On my way, full speed.",
   "box": "tactics",
   "speaker": "グリフォンアイ"
  },
  {
   "id": "tactics_17:016",
   "jp": "グレイ：[n]この！このっ！[n]…よし！",
-  "en": "",
+  "en": "Come on! Come on, you! ...Yes!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_17:017",
   "jp": "チャンプ：[n]やっと壊れやがった…[n]無駄に頑丈だな…。",
-  "en": "",
+  "en": "Finally busted... Damn thing's tougher than it's got any right to be...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_17:018",
   "jp": "オッドアイ：[n]この穴ならWAPも通れそうです！[n]隊長行ってください！",
-  "en": "",
+  "en": "A WAP can totally fit through this hole! Go for it, Captain!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_17:019",
   "jp": "レイン：[n]敵はまだ敷地内に居ます。[n]気をつけて下さい！",
-  "en": "",
+  "en": "The enemy is still on the base grounds. Please be careful!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_17:020",
   "jp": "[v0]：[n]みんなご苦労。[n][v0]機出撃する。",
-  "en": "",
+  "en": "Well done, everyone. [v0], moving out.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:021",
   "jp": "アルケミスト：[n]ちっ…。[n][v0]機か…。",
-  "en": "",
+  "en": "Tch... So [v0] made it out...",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:022",
   "jp": "[v0]：[n]アルケミスト。[n]もう逃がさん。",
-  "en": "",
+  "en": "Alchemist. You will not escape again.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:023",
   "jp": "アルケミスト：[n]ここまで来ればあと少しだ。[n]もっと手間取るかと思ったがな！",
-  "en": "",
+  "en": "I've come this far. Just a little more. And here I thought it would take more effort!",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:024",
   "jp": "レイン：[n]敵機がゲートに到達しました。[n]このままでは逃げられてしまいます！",
-  "en": "",
+  "en": "The enemy machine has reached the gate. At this rate, he'll get away!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_17:025",
   "jp": "[v0]：[n]了解…。",
-  "en": "",
+  "en": "Roger...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:026",
   "jp": "[v0]：[n]これ以上の抵抗は無駄だ。[n]投降しろ。",
-  "en": "",
+  "en": "Further resistance is useless. Surrender.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:027",
   "jp": "アルケミスト：[n]くっ、この機体はもうだめか…。",
-  "en": "",
+  "en": "Kh, so this machine is finished...",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:028",
   "jp": "[v0]：[n]貴様を連行する。",
-  "en": "",
+  "en": "I am taking you in.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:029",
   "jp": "アルケミスト：[n]グリフォンアイ、投降して[n]自白させられる訳にも行かない。[n]…対要塞ミサイルの用意だ。[n]私の機体をターゲットしろ。",
-  "en": "",
+  "en": "Gryphon Eye, I cannot very well surrender and be made to confess. ...Ready an anti-fortress missile. Target my machine.",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:030",
   "jp": "グリフォンアイ：[n]…捉えた。[n]アルケミスト、本当に良いのか？",
-  "en": "",
+  "en": "...Locked on. Alchemist, are you really sure about this?",
   "box": "tactics",
   "speaker": "グリフォンアイ"
  },
  {
   "id": "tactics_17:031",
   "jp": "アルケミスト：[n]構わん。撃て。[n]…こうなったら奴も道連れだ。",
-  "en": "",
+  "en": "I don't care. Fire. ...If it has come to this, I'm taking him with me.",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:032",
   "jp": "グリフォンアイ：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "グリフォンアイ"
  },
  {
   "id": "tactics_17:033",
   "jp": "アルケミスト：[n][v0]！　︀降参だ！[n]コクピットハッチがあかない。[n]WAPで外からあけてくれ。",
-  "en": "",
+  "en": "[v0]! I surrender! My cockpit hatch won't open. Use your WAP to open it from the outside.",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:034",
   "jp": "[v0]：[n]抵抗を諦めたようだな。",
-  "en": "",
+  "en": "So you have given up resisting.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:035",
   "jp": "レイン：[n]隊長、熱源接近！[n]出力の大きいミサイルです！[n]回避してください！",
-  "en": "",
+  "en": "Captain, heat source approaching! It's a high-powered missile! Please evade!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_17:036",
   "jp": "アルケミスト：[n]ちっ、またレインか…。[n]最後まで障害になるのか…。",
-  "en": "",
+  "en": "Tch, Rain again... In my way to the very end...",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:037",
   "jp": "レイン：[n]…隊長！",
-  "en": "",
+  "en": "...Captain!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_17:038",
   "jp": "[v0]：[n]レイン、助かった。[n]この爆発だ、残念ながら痕跡は残らん…。[n]任務は完了した…。",
-  "en": "",
+  "en": "Rain, you saved me. After that explosion, I regret to say no trace of him will be left... Mission complete...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:039",
   "jp": "アルケミスト：[n]グリフォンアイ。[n]こちらアルケミスト。[n]脱出ポイントに到達。[n]グリフォンアイ、対地ミサイルを発射しろ。[n]ターゲットは[v0]機。[n]基地ごと破壊しろ。",
-  "en": "",
+  "en": "Gryphon Eye. This is Alchemist. I have reached the escape point. Gryphon Eye, launch a ground-attack missile. The target is [v0]. Destroy him, base and all.",
   "box": "tactics",
   "speaker": "アルケミスト"
  },
  {
   "id": "tactics_17:040",
   "jp": "[v0]：[n]みすみす逃がしてしまうとは…。",
-  "en": "",
+  "en": "To think I let him slip right through my fingers...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_17:041",
   "jp": "アルケミスト：[n]さらばだ、[v0]。　",
-  "en": "",
+  "en": "Farewell, [v0].",
   "box": "tactics",
   "speaker": "アルケミスト"
  }

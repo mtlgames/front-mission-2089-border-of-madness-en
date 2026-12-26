@@ -2,133 +2,133 @@
  {
   "id": "station_40:000",
   "jp": "ヘパイスト：[n]ふむ、ほう、なるほど…！[n]これは…くおりてぃ高いのぅ！",
-  "en": "",
+  "en": "Hmm, ho, I see, I see...! Now this... this is what I call quality, eh!",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:001",
   "jp": "[v0]：[n]読書が趣味なのか？",
-  "en": "",
+  "en": "Is reading a hobby of yours?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:002",
   "jp": "ヘパイスト：[n]うむ。[n]生き甲斐の―つじゃ。[n]どれ、隊長も読んでみるか？",
-  "en": "",
+  "en": "Aye. It's one of the things I live for. Here, Captain, care to have a read yourself?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:003",
   "jp": "[v0]：[n]…まるで…牛だな。",
-  "en": "",
+  "en": "...She looks... just like a cow.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:004",
   "jp": "ヘパイスト：[n]いかにも。[n]キャサリン、モウこまっちゃう！てな。",
-  "en": "",
+  "en": "That she does. \"Catherine is udderly embarrassed!\" Eh?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:005",
   "jp": "[v0]：[n]…読書と言っても、この手の本は[n]文字が少ないと思うが？",
-  "en": "",
+  "en": "...You call it reading, but books of this kind seem to contain very little text.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:006",
   "jp": "ヘパイスト：[n]気にするでない。[n]この手の本は、心で読むものじゃ。",
-  "en": "",
+  "en": "Don't you fret about that. A book like this, you read with your heart.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:007",
   "jp": "[v0]：[n]心で読む…。[n]深いな。",
-  "en": "",
+  "en": "Read with your heart... That is deep.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:008",
   "jp": "ヘパイスト：[n]深いぞ。",
-  "en": "",
+  "en": "Deep it is.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:009",
   "jp": "レイン：[n]ちょっと、ヘパイスト！[n]詰所にそんな本持ち込まないで！",
-  "en": "",
+  "en": "Hey, Hephaestus! Don't bring books like that into the quarters!",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:010",
   "jp": "ヘパイスト：[n]ありゃ、レインさんに[n]見つかってしもうたか。",
-  "en": "",
+  "en": "Uh-oh. Rain-san's caught me, has she?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:011",
   "jp": "[v0]：[n]レイン、それほど気にする必要は[n]無いだろう。",
-  "en": "",
+  "en": "Rain, I see no need to be so concerned about it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:012",
   "jp": "レイン：[n]え！？た、隊長…[n]もう、ヘパイスト、[n]隊長にそんな本みせて…。[n]早く処分しなさい！",
-  "en": "",
+  "en": "Huh!? C-Captain... Honestly, Hephaestus, showing the captain a book like that... Get rid of it this instant!",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:013",
   "jp": "ヘパイスト：[n]わかった、わかったわい！[n]レイン、もう、こまっちゃう！てな。",
-  "en": "",
+  "en": "All right, all right, I hear you! \"Rain is udderly embarrassed!\" Eh?",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:014",
   "jp": "[v0]：[n]…・深いな。",
-  "en": "",
+  "en": "...That is deep.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:015",
   "jp": "レイン：[n]た、た、隊長、何を見て…[n]私をグラビアと比べないで下さい！！",
-  "en": "",
+  "en": "C-C-Captain, what are you looking at...? Please don't compare me to a pin-up girl!!",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:016",
   "jp": "ヘパイスト：[n][v0]隊長よ、[n]それが歴戦の勇士の秘訣じゃ…って、[n]レインさん、まった！[n]ぐーで、ぐーで殴るのはヤメテくれ！",
-  "en": "",
+  "en": "You see, Captain [v0], that's the secret of a battle-hardened veteran... Whoa, Rain-san, wait! Not the fist, please, not with your fist!",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:017",
   "jp": "レイン：[n]ヘパイストのせいで調子が狂います…。[n]もう…。[n]あ、牛じゃないです！",
-  "en": "",
+  "en": "Hephaestus has me completely off my stride... Honestly... Oh, and I am not a cow!",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:018",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -136,174 +136,174 @@
  {
   "id": "station_40:019",
   "jp": "チャンプ：[n]そういや対ヴァンパイアズ傭兵部隊って、[n]今までと何が違うんだ？",
-  "en": "",
+  "en": "Hey, so this anti-Vampires mercenary unit thing. What's different from before?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:020",
   "jp": "グレイ：[n]軍がヴァンパイアズの存在を認め、[n]その対応策に、軍の正式な介入は[n]まずいから、傭兵でその作戦を[n]実行するって事かな。",
-  "en": "",
+  "en": "I guess the military's admitted the Vampires exist, but it'd look bad if they stepped in officially. So they're having mercenaries carry out the operations instead.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_40:021",
   "jp": "チャンプ：[n]でも、俺らのやる事は、黒色の[n]部隊を倒すだけだよな？",
-  "en": "",
+  "en": "But all we gotta do is beat that black unit, right?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:022",
   "jp": "グレイ：　[n]まぁ、そうだろうけど…。",
-  "en": "",
+  "en": "Gray:[n]Well, yeah, I suppose so, but...",
   "box": "station"
  },
  {
   "id": "station_40:023",
   "jp": "チャンプ：[n]じゃ今までと変わらねぇよな。",
-  "en": "",
+  "en": "Then nothin's changed, has it?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:024",
   "jp": "オッドアイ：[n]変わりましたよ？",
-  "en": "",
+  "en": "Oh, but it has!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:025",
   "jp": "チャンプ：[n]え？どこがだ？",
-  "en": "",
+  "en": "Huh? Like what?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:026",
   "jp": "オッドアイ：[n]扱いがかっこよくなりました。",
-  "en": "",
+  "en": "They treat us way cooler now.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:027",
   "jp": "チャンプ：[n]扱いだけかよ…。",
-  "en": "",
+  "en": "That's all we get? Cooler treatment...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:028",
   "jp": "オッドアイ：[n]でも、[v0]隊って言う部隊名は[n]変わってませんね。[n]どうせなら、[n]ヴァンパイアズバスターズとか、[n]ヴァンパイアハンターズとか、[n]イメージチェンジしませんか？[n]隊長、何か良い名前ありませんか？",
-  "en": "",
+  "en": "But our unit name's still just \"[v0]'s squad\", huh. Why not go for a whole new image? Like the Vampires Busters, or the Vampire Hunters! Captain, got any good names?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:029",
   "jp": "[v0]：[n]隊の名前か？[n]イメージチェンジに意味はあるのか？",
-  "en": "",
+  "en": "A name for the squad? Is there any point in changing our image?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:030",
   "jp": "オッドアイ：[n]対ヴァンパイアズ傭兵部隊になった記念に、[n]気分を新たに！っていう事です。",
-  "en": "",
+  "en": "It's to celebrate becoming the anti-Vampires mercenary unit! You know, a fresh new start!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:031",
   "jp": "チャンプ：[n]記念とか、気分新たにとか…、[n]必要ねぇだろ…。",
-  "en": "",
+  "en": "Celebratin', fresh starts... We don't need any of that stuff...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:032",
   "jp": "オッドアイ：[n]う～ん。吸血鬼部隊ですよねぇ？[n]あ、にんにくと銀弾ズとかどうすか？",
-  "en": "",
+  "en": "Hmmm. We fight vampires, right? Oh, so, how about \"Garlic and the Silver Bullets\"?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:033",
   "jp": "グレイ：[n]さっきのほうがまだましだった気が[n]するけど。",
-  "en": "",
+  "en": "I kinda feel like the last ones were better.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_40:034",
   "jp": "チャンプ：[n]いきなりお笑い芸人っぽくなったな…。",
-  "en": "",
+  "en": "Now we suddenly sound like a comedy act...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:035",
   "jp": "オッドアイ：[n]にんにくがチャンプで、銀弾ズが[n]わたし達のイメージです。",
-  "en": "",
+  "en": "I'm picturing Champ as Garlic and the rest of us as the Silver Bullets.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:036",
   "jp": "チャンプ：[n]それじゃ俺が添え物みたいじゃねぇか！",
-  "en": "",
+  "en": "Hey, that makes me sound like some kinda garnish!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:037",
   "jp": "グレイ：[n]ニクはニクでもそのにくは違うけど…。",
-  "en": "",
+  "en": "Garlic does go with meat, but I don't think that includes meatheads...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_40:038",
   "jp": "オッドアイ：[n]…う～ん。[n]考えるのも大変なので、やっぱり[n]今まで通り[v0]隊で行きましょうか。",
-  "en": "",
+  "en": "...Hmmm. Thinking these up is hard work, so maybe we should just stick with \"[v0]'s squad\" like always.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:039",
   "jp": "[v0]：[n]私も自分のコードネームがそのまま[n]部隊名だったのは、少し気には[n]なっていたが、もう慣れてしまったしな。",
-  "en": "",
+  "en": "It did bother me a little that my own codename had become the name of the unit. But I have grown used to it by now.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:040",
   "jp": "オッドアイ：[n]え？[n]そう…だったんですか…？",
-  "en": "",
+  "en": "Huh? It... it did...?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:041",
   "jp": "[v0]：[n]ああ、少しな。",
-  "en": "",
+  "en": "Yes. A little.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:042",
   "jp": "チャンプ：[n]俺らのやる事は、ヴァンパイアズを[n]倒すだけだ。[n]いつも通りにな。",
-  "en": "",
+  "en": "All we gotta do is beat the Vampires. Same as always.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_40:043",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -311,14 +311,14 @@
  {
   "id": "station_40:044",
   "jp": "オッドアイ：[n]う～ん。名前って―度考え始めると、[n]つい考えちゃいますよね。[n]銀の弾丸、十字架と杭、聖水、[n]うーん…良い名前が浮かびません…。",
-  "en": "",
+  "en": "Hmmm. Once you start thinking about names, you just can't stop, huh. Silver bullets, crosses and stakes, holy water... Hmm... I can't come up with a good one...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_40:045",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -326,14 +326,14 @@
  {
   "id": "station_40:046",
   "jp": "グレイ：[n]改名はともかく、[n]ヴァンパイアバスターズや[n]ハンターズもかっこ良いなぁ。",
-  "en": "",
+  "en": "Never mind renaming us, but Vampire Busters and Hunters do sound pretty cool.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_40:047",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -341,364 +341,364 @@
  {
   "id": "station_40:048",
   "jp": "ヘパイスト：[n]とほほ、キャサリンたん、[n]さようならじゃ…。",
-  "en": "",
+  "en": "Alas, my sweet Catherine, this is goodbye...",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:049",
   "jp": "ヘパイスト：[n]キャサリンたん…[n]おっと、任務か。[n]すぐ行くわい。",
-  "en": "",
+  "en": "My sweet Catherine... Whoops, a mission, is it? I'll be right there.",
   "box": "station",
   "speaker": "ヘパイスト"
  },
  {
   "id": "station_40:050",
   "jp": "[v0]：[n]トマス･ノーランド中尉だな？",
-  "en": "",
+  "en": "You are Lieutenant Thomas Norland, correct?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:051",
   "jp": "トマス：[n]（ぎくっ）[n]おお、君が[v0]隊長か。[n]よろしくな。",
-  "en": "",
+  "en": "(Uh-oh!) Oh, so you're Captain [v0]! Good to meet you.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_40:052",
   "jp": "[v0]：[n]ヘパイストに聞いた。[n]武器や食糧をどこかに[n]横流ししているそうだな。",
-  "en": "",
+  "en": "I heard about you from Hephaestus. I am told that you divert weapons and food to somewhere outside.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:053",
   "jp": "トマス：[n]（ちっ、ヘパイストがいたのか）[n]がはは！[n]いやいや、それは昔の話さ。[n]今はそんなことやってないぞ。",
-  "en": "",
+  "en": "(Tch, Hephaestus is here?) Gahaha! No, no, that's ancient history. I don't do that kind of thing these days.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_40:054",
   "jp": "[v0]：[n]そうか？[n]では、過去に我々の基地から[n]持ち出した行為が、司令の了承を[n]得ていないというのは、どういうことだ？[n]チャンプもグレイも司令の了承済みと[n]聞いているそうだが。[n]そもそも今、ここにいることを知らせても[n]良いのか？",
-  "en": "",
+  "en": "Is that so? Then how do you explain the goods you took from our base before without the commander's approval? I hear you told both Champ and Gray that he had approved it. For that matter, may I inform him that you are here right now?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:055",
   "jp": "トマス：[n]（この隊長はダメだな。[n]ごまかせん。）[n]あーすまん。[n]観念した。[n]勝手に持ち出したのは本当だ。[n]許して欲しい。",
-  "en": "",
+  "en": "(This captain's no good. There's no fooling him.) Ahh, sorry. You've got me. It's true, I took the stuff without permission. I hope you can forgive me.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_40:056",
   "jp": "[v0]：[n]あなたはエストニアやハフマン島では、[n]英雄の―人だろう。[n]なぜこんなことを？",
-  "en": "",
+  "en": "In Estonia and on Huffman Island, you are considered one of the heroes. Why would you do this?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:057",
   "jp": "トマス：[n]エストニアから勲章をもらったときと[n]同じさ。[n]戦争は必ず、民間人の孤児や負傷者を生む。[n]そして誰の手助けも得られない人々が[n]多くいる。[n]俺は、そんな人たちに、メシや[n]身を守る武器を分けてやってるんだ。",
-  "en": "",
+  "en": "Same reason I got that medal from Estonia. War always leaves civilians behind, orphans and wounded. And there are a whole lot of them nobody lends a hand to. I share food with those people, and weapons so they can protect themselves.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_40:058",
   "jp": "[v0]：[n]勲章の話、ヘパイストから聞いている。[n]あなたが行っているだろう行為もだ。",
-  "en": "",
+  "en": "I have heard about the medal from Hephaestus. And about what you are most likely doing now.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:059",
   "jp": "トマス：[n]なら、話は早い。[n]見逃してくれないか。",
-  "en": "",
+  "en": "Then this'll be quick. Could you look the other way for me?",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_40:060",
   "jp": "[v0]：[n]……食糧の配給は確かに多いと[n]思っていた。[n]食糧庫の3分の1程度なら[n]持って行ってかまわん。[n]武器、弾薬はもうだめだ。[n]これから必要となる。[n]それから、もうこの基地には[n]来ないほうがいい。[n]これ以上は足がつく可能性が高い。",
-  "en": "",
+  "en": "...I did think that our food rations were rather large. You may take up to a third of the food store. Weapons and ammunition are out of the question. We will need them. Also, you should not come to this base again. Any more of this, and you are likely to be traced.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:061",
   "jp": "トマス：[n]がはは！[n]話のわかる奴で助かった！[n]君の言うとおりにしよう。[n]助かるよ。",
-  "en": "",
+  "en": "Gahaha! Lucky for me you're a man who understands! I'll do just as you say. You're a big help.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_40:062",
   "jp": "[v0]：[n]気にするな。[n]そもそも私は戦場を求めて彷徨っている。[n]その戦場が生み出した状況には[n]私にも責任がある。",
-  "en": "",
+  "en": "Think nothing of it. I myself wander in search of battlefields. For the conditions that those battlefields create, I also bear responsibility.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:063",
   "jp": "トマス：[n]……この世界ではそういう生き方もある。[n]だが、あまり深く考えないほうが良いぞ。[n]いつか償えると、信じるしかないさ。[n]じゃあな。",
-  "en": "",
+  "en": "...There are people who live that way in this world, too. But you'd better not think about it too hard. All we can do is believe we'll make up for it someday. So long.",
   "box": "station",
   "speaker": "トマス"
  },
  {
   "id": "station_40:064",
   "jp": "汗かきのスレッシュ：[n]あの黒い奴ら、ヴァンパイアズって[n]言うのか…。[n]なんか敵のくせに、ちょっと[n]カッコイイな…。",
-  "en": "",
+  "en": "So those guys in black, they're called the Vampires, huh... I'm telling you, for the enemy, that's kinda cool...",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_40:065",
   "jp": "太り気味のマット：[n]ガブリエルがいなくなって、[n]オペレーターのローテーションが[n]つらくなったんだ。[n]人員補充もままならんし。[n]あの野郎、ふられたぐらいで…。",
-  "en": "",
+  "en": "With Gabriel gone, the operator shifts have gotten rough. And they can't find us anybody new, either. That jerk, quitting just 'cause he got turned down...",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_40:066",
   "jp": "レイン：[n]司令、ランサー隊長の件ですが…。",
-  "en": "",
+  "en": "Commander, about Captain Lancer...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:067",
   "jp": "ファルコン：[n]彼はナンバーズになっているようだな。",
-  "en": "",
+  "en": "It appears that he has become one of the Numbers.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_40:068",
   "jp": "レイン：[n]信じられませんが…。[n]ダークナイトの話によると、ドラグーンと[n]名乗っているようです。",
-  "en": "",
+  "en": "I can hardly believe it... According to Dark Knight, he now goes by the name of Dragoon.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:069",
   "jp": "[v0]：[n][v0]だ。入る。",
-  "en": "",
+  "en": "It is [v0]. I am coming in.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:070",
   "jp": "レイン：[n]隊長、お待ちしていました。",
-  "en": "",
+  "en": "Captain, we've been waiting for you.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:071",
   "jp": "[v0]：[n]レイン、ここにいたのか。",
-  "en": "",
+  "en": "Rain, so this is where you were.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:072",
   "jp": "ファルコン：[n][v0]隊長、先ほど上層部から[n]連絡が入った。[n]ヴァンパイアズがハフマン各地に[n]戦力を分散させている今、[n]要塞化されている2箇所の拠点を[n]同時攻撃する。",
-  "en": "",
+  "en": "Captain [v0], high command contacted me a short while ago. Now, while the Vampires have their forces scattered all over Huffman, we will attack two of their fortified strongholds simultaneously.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_40:073",
   "jp": "[v0]：[n]ダークナイトの言っていた作戦だな。",
-  "en": "",
+  "en": "The operation Dark Knight spoke of.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:074",
   "jp": "ファルコン：[n]そうだ。[n][v0]隊を2チームに分け、[n]2箇所の拠点を同時攻撃してくれ。[n]Aチームは、[v0]隊長、オッドアイ。[n]B︀チームはレイン、チャンプ、グレイ、[n]ヘパイストだ。",
-  "en": "",
+  "en": "That is right. Divide [v0]'s squad into two teams and attack both strongholds simultaneously. Team A will be Captain [v0] and Oddeye. Team B will be Rain, Champ, Gray and Hephaestus.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_40:075",
   "jp": "レイン：[n]了解。[n]B︀チームは私が指揮を担当します。",
-  "en": "",
+  "en": "Understood. I will take command of Team B.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:076",
   "jp": "ファルコン：[n]B︀チームは空挺基地の制圧だ。[n]空港防衛用の戦力は侮れないが、[n]管制塔を制圧しろ。",
-  "en": "",
+  "en": "Team B is to capture the airborne base. The forces defending the airfield are not to be taken lightly, but you must seize the control tower.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_40:077",
   "jp": "レイン：[n]司令、ドラグーンは[n]出てくるのでしょうか…？",
-  "en": "",
+  "en": "Commander, do you think Dragoon will be there...?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:078",
   "jp": "ファルコン：[n]恐らくな。[n]B︀チームの目標である空挺基地に、[n]ドラグーンがいると情報が入っている。[n]…レイン、[v0]隊長と代わるか？",
-  "en": "",
+  "en": "In all likelihood. We have information that Dragoon is at the airborne base, Team B's target. ...Rain, would you rather trade places with Captain [v0]?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_40:079",
   "jp": "レイン：[n]いえ、大丈夫です。[n]現地で確かめたい事があります。",
-  "en": "",
+  "en": "No, I'll be all right. There is something I want to find out for myself there.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:080",
   "jp": "ファルコン：[n]そうか…。[n]尚、空挺基地の守備隊は、[n]施設を傷つけないため、防衛用に[n]ランチャーは配属されていない。[n]機銃が主な兵装だと思われる。[n]耐貫通装甲で作戦に挑め。",
-  "en": "",
+  "en": "I see... Note that, to avoid damage to the facility, no launchers have been assigned to the airborne base's garrison. We believe that machine guns are their main armament. Go into this operation with pierce-resistant armor.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_40:081",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Understood.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:082",
   "jp": "ファルコン：[n][v0]隊長のAチームは、[n]要塞化している工場の破壊だ。[n]こちらにはダークナイトが潜行している。[n]要塞の弱点など、貴重な情報を[n]握っているはずだ。[n]現地で彼の指示に従ってくれ。",
-  "en": "",
+  "en": "Captain [v0], your Team A is to destroy the fortified factory. Dark Knight has infiltrated that one. He should have valuable information, such as the fortress's weak points. Follow his instructions once you are there.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_40:083",
   "jp": "[v0]：[n]ではダークナイトと合流後、[n]任務を開始する。[n]敵部隊の武装はわかるか？",
-  "en": "",
+  "en": "Then we will start the mission after we join up with Dark Knight. Do we know how the enemy force is armed?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:084",
   "jp": "ファルコン：[n]恐らく工場施設を傷つけることが[n]ないよう、機銃は装備していないだろう。[n]火炎系が主な兵装だと思われる。",
-  "en": "",
+  "en": "They will probably not carry machine guns, so as not to damage the factory facilities. We believe that fire weapons are their main armament.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_40:085",
   "jp": "[v0]：[n]了解だ。情報が確かなら、[n]耐熱装甲が有効だな。[n]装備が整い次第出撃する。[n]行くぞレイン。",
-  "en": "",
+  "en": "Understood. If the information is accurate, fire-resistant armor will be effective. We will sortie as soon as our equipment is ready. Let us go, Rain.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_40:086",
   "jp": "レイン：[n]了解。[n]各機に伝えます。",
-  "en": "",
+  "en": "Understood. I'll inform all units.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_40:087",
   "jp": "ファルコン：[n][v0]隊を2チームに分け、[n]2箇所の拠点を同時攻撃してくれ。[n]Aチームは、[v0]隊長、オッドアイ。[n]B︀チームはレイン、チャンプ、グレイ、[n]ヘパイストだ。",
-  "en": "",
+  "en": "Divide [v0]'s squad into two teams and attack both strongholds simultaneously. Team A will be Captain [v0] and Oddeye. Team B will be Rain, Champ, Gray and Hephaestus.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_40:088",
   "jp": "リッチ：[n]おい、いい加減、[v0]隊を[n]おとなしくさせるよう軍に言ってくれ。[n]仲間…ってほどの仲じゃないが、[n]とにかくナンバーズが半分になっちまった。[n]仕事に支障が出るぜ。",
-  "en": "",
+  "en": "Hey, tell the military to make [v0]'s squad behave already, will you? They're my buddies... well, we're not that close, but anyway, half the Numbers are gone now. It's getting in the way of the job.",
   "box": "station",
   "speaker": "リッチ"
  },
  {
   "id": "station_40:089",
   "jp": "？？？？：[n]残念ながら無理だ。[n]軍の上層部が、君らの働きに[n]疑問を持ち始めた。",
-  "en": "",
+  "en": "Unfortunately, that is impossible. The military's top brass have begun to have doubts about your work.",
   "box": "station",
   "speaker": "？？？？"
  },
  {
   "id": "station_40:090",
   "jp": "リッチ：[n]ん？[n]軍の奴らがもう手を引くと？",
-  "en": "",
+  "en": "Hm? You're saying the military's washing its hands of us?",
   "box": "station",
   "speaker": "リッチ"
  },
  {
   "id": "station_40:091",
   "jp": "？？？？：[n]そうは言っていない。[n]君達の仕事は、我が会社にも軍にとっても[n]まだ必要だが、これ以上庇っては[n]いられなくなったということだ。",
-  "en": "",
+  "en": "That is not what I said. Your work is still necessary, both to our company and to the military. But we are no longer in a position to keep covering for you.",
   "box": "station",
   "speaker": "？？？？"
  },
  {
   "id": "station_40:092",
   "jp": "リッチ：[n]庇っていられない…[n]結果的には軍のためにやっているのに、[n]その軍から追われるってことか？",
-  "en": "",
+  "en": "No longer covering for us... So we do all this for the military's sake in the end, and now that same military's gonna hunt us down?",
   "box": "station",
   "speaker": "リッチ"
  },
  {
   "id": "station_40:093",
   "jp": "？？？？：[n]停戦協定があるから正規軍は動かんよ。[n]その代わり[v0]隊が君達専門の[n]部隊になった。",
-  "en": "",
+  "en": "There is a ceasefire agreement, so the regular army will not move. Instead, [v0]'s squad has become a unit dedicated to dealing with you.",
   "box": "station",
   "speaker": "？？？？"
  },
  {
   "id": "station_40:094",
   "jp": "リッチ：[n]なんだと！？",
-  "en": "",
+  "en": "Say what!?",
   "box": "station",
   "speaker": "リッチ"
  },
  {
   "id": "station_40:095",
   "jp": "リッチ：[n]…読めたぞ。[n]俺たちが[v0]隊を排除して、[n]今のプランが成功するならそれで良し。[n]仮に[v0]隊が俺たちを倒したら、[n]プランは諦めてシラを切る。[n]ヴァンパイアズという証拠は[v0]が[n]消してくれるわけだからな。",
-  "en": "",
+  "en": "...Ahh, I get it. If we get rid of [v0]'s squad and the current plan works out, then all's well. And if [v0]'s squad takes us down, you give up on the plan and play dumb. After all, [v0] will have wiped out the evidence for you, namely the Vampires.",
   "box": "station",
   "speaker": "リッチ"
  },
  {
   "id": "station_40:096",
   "jp": "？？？？：[n]ふ、それで、どうするリッチ。",
-  "en": "",
+  "en": "Heh. So, what will you do, Lich?",
   "box": "station",
   "speaker": "？？？？"
  },
  {
   "id": "station_40:097",
   "jp": "リッチ：[n]俺は…戦うさ。[n]前金でかなり頂いたしな。[n]レイブンとの約束もある。[n]それにアー…いや、[n][v0]とはこんどこそ決着を[n]つけたいからな。",
-  "en": "",
+  "en": "Me...? I'll fight. I got a pretty fat advance, after all. And there's my promise with Raven. Besides, ah... no, with [v0], I want to settle things for good this time.",
   "box": "station",
   "speaker": "リッチ"
  },
  {
   "id": "station_40:098",
   "jp": "？？？？：[n]よし。[n]引き続き任務に当たってくれ。[n]それから最近君達の動きが、軍に[n]知られているフシがある。[n]気をつけることだ。",
-  "en": "",
+  "en": "Good. Carry on with your mission. One more thing. There are signs that the military has been learning of your movements lately. Be careful.",
   "box": "station",
   "speaker": "？？？？"
  },
  {
   "id": "station_40:099",
   "jp": "リッチ：[n]はーん…。[n]俺にも思い当たることがある。[n]わかった。[n]気をつけよう。",
-  "en": "",
+  "en": "Hmmm... Come to think of it, something does ring a bell. Got it. I'll watch out.",
   "box": "station",
   "speaker": "リッチ"
  }

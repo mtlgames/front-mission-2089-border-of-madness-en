@@ -2,63 +2,63 @@
  {
   "id": "tactics_27:000",
   "jp": "レイン：[n]反抗勢力を発見。[n]WAP5、旧式です。",
-  "en": "",
+  "en": "Anti-Arena forces spotted. Five WAPs, all old models.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_27:001",
   "jp": "グレイ：[n]仕掛けられた爆弾はどこだ？[n]そもそもWAPに搭乗したまま[n]探せるんだろうか…って[n]まさかあのコンテナが？",
-  "en": "",
+  "en": "Where are the bombs they planted? Can we even look for them while we're sitting in our WAPs...? Wait, don't tell me it's those containers?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_27:002",
   "jp": "[v0]：[n]うむ。[n]恐らくあのコンテナが時限爆弾だろう。",
-  "en": "",
+  "en": "Mm. Those containers are most likely the time bombs.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_27:003",
   "jp": "オッドアイ：[n]あ、ほんとだ。[n]時限装置の反応ありました。",
-  "en": "",
+  "en": "Oh, you're right. I'm picking up timers.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_27:004",
   "jp": "チャンプ：[n]なら話は早いじゃねーか。",
-  "en": "",
+  "en": "Well, that makes things simple.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_27:005",
   "jp": "レイン：[n]爆発物処理班へ。[n]コンテナが時限爆弾です。[n]処理願います。",
-  "en": "",
+  "en": "Bomb disposal squad, the containers are the time bombs. Please dispose of them.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_27:006",
   "jp": "爆発物処理班：[n]了解。[n]我々がコンテナに接近し時限装置を[n]破壊する。[n]援護を頼む。",
-  "en": "",
+  "en": "Roger. We will approach the containers and destroy the timers. Requesting cover.",
   "box": "tactics",
   "speaker": "爆発物処理班"
  },
  {
   "id": "tactics_27:007",
   "jp": "[v0]：[n]了解。[n]爆発物処理班を護衛しつつ、[n]敵機を殲滅する。",
-  "en": "",
+  "en": "Roger. We will wipe out the enemy machines while escorting the bomb disposal squad.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_27:008",
   "jp": "グレイ：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_25:015"
@@ -66,7 +66,7 @@
  {
   "id": "tactics_27:009",
   "jp": "勝利条件：全敵の撃墜か[n]全ての爆弾の処理。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Destroy all enemies or clear all bombs.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics"
  },
  {
@@ -79,97 +79,97 @@
  {
   "id": "tactics_27:011",
   "jp": "レイン：[n]隊長、敵の増援です。",
-  "en": "",
+  "en": "Captain, enemy reinforcements.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_27:012",
   "jp": "[v0]：[n]増援を確認。",
-  "en": "",
+  "en": "Reinforcements confirmed.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_27:013",
   "jp": "チャンプ：[n]旧式だが結構な数だな。",
-  "en": "",
+  "en": "They're old models, but there's a whole lot of 'em.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_27:014",
   "jp": "レイン：[n]処理車輌被弾。",
-  "en": "",
+  "en": "The disposal vehicle has been hit.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_27:015",
   "jp": "グレイ：[n]ちっ、処理車輌が居なくなると、[n]時限爆弾の解除が出来ないな…。",
-  "en": "",
+  "en": "Tch, if we lose the disposal vehicle, there's no way to disarm those time bombs...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_27:016",
   "jp": "チャンプ：[n]最悪コンテナをWAPで破壊するか？",
-  "en": "",
+  "en": "Worst case, we just smash the containers with our WAPs?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_27:017",
   "jp": "オッドアイ：[n]建造物を破壊する規模の爆発物ですよ？[n]そんなことしたら、もれなく全員爆死です。",
-  "en": "",
+  "en": "Those bombs can bring down a building, you know? Do that and every last one of us gets blown to bits.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_27:018",
   "jp": "[v0]：[n]レイン、処理車輌の手配はできるか？",
-  "en": "",
+  "en": "Rain, can you arrange for another disposal vehicle?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_27:019",
   "jp": "レイン：[n]車輌の手配は可能らしいです。[n]しかし、車輌を失うと経費にペナルティが[n]発生するそうです…。",
-  "en": "",
+  "en": "They say they can send another. But apparently, for every vehicle we lose, a penalty will be charged to our expenses...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_27:020",
   "jp": "チャンプ：[n]くっ。[n]赤字はごめんだぜ…。",
-  "en": "",
+  "en": "Ngh. I ain't finishin' this job in the red...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_27:021",
   "jp": "[v0]：[n]報酬が欲しければ、処理車輌を[n]護衛しろと言うことだ。",
-  "en": "",
+  "en": "In other words, if we want our pay, we must protect the disposal vehicle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_27:022",
   "jp": "爆発物処理班：[g1140][n]全ての時限装置を破壊した。",
-  "en": "",
+  "en": "Bomb Disposal Squad:[g1140][n]All timers have been destroyed.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:023",
   "jp": "レイン：[n]敵残存戦力武装解除、投降するようです。",
-  "en": "",
+  "en": "The remaining enemy forces are disarming. They appear to be surrendering.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_27:024",
   "jp": "[v0]：[n]任務完了。[n]これより帰投する。",
-  "en": "",
+  "en": "Mission complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_05:024"
@@ -177,126 +177,126 @@
  {
   "id": "tactics_27:025",
   "jp": "レイン：[n]敵反抗勢力、沈黙しました。",
-  "en": "",
+  "en": "The anti-Arena forces have been silenced.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_27:026",
   "jp": "[v0]：[n]了解。[n]後は処理班に任せるしか無いな。",
-  "en": "",
+  "en": "Roger. We can only leave the rest to the disposal squad.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_27:027",
   "jp": "オッドアイ：[n]隊長…。[n]時限装置が起動してます！",
-  "en": "",
+  "en": "Captain... The timers are going off!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_27:028",
   "jp": "グレイ：[n]やば…。",
-  "en": "",
+  "en": "Oh, crap...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_27:029",
   "jp": "[v0]：[n]時間をかけすぎたか。[n]各機、至急このエリアから撤退する。[n]爆発に巻き込まれるなよ。",
-  "en": "",
+  "en": "Did we take too long? All units, withdraw from this area immediately. Do not get caught in the explosion.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_27:030",
   "jp": "施設爆破まで残り1ターン。",
-  "en": "",
+  "en": "1 turn left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:031",
   "jp": "施設爆破まで残り2ターン。",
-  "en": "",
+  "en": "2 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:032",
   "jp": "施設爆破まで残り3ターン。",
-  "en": "",
+  "en": "3 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:033",
   "jp": "施設爆破まで残り4ターン。",
-  "en": "",
+  "en": "4 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:034",
   "jp": "施設爆破まで残り5ターン。",
-  "en": "",
+  "en": "5 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:035",
   "jp": "施設爆破まで残り6ターン。",
-  "en": "",
+  "en": "6 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:036",
   "jp": "施設爆破まで残り7ターン。",
-  "en": "",
+  "en": "7 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:037",
   "jp": "施設爆破まで残り8ターン。",
-  "en": "",
+  "en": "8 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:038",
   "jp": "施設爆破まで残り9ターン。",
-  "en": "",
+  "en": "9 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:039",
   "jp": "施設爆破まで残り10ターン。",
-  "en": "",
+  "en": "10 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:040",
   "jp": "施設爆破まで残り11ターン。",
-  "en": "",
+  "en": "11 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:041",
   "jp": "施設爆破まで残り12ターン。",
-  "en": "",
+  "en": "12 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:042",
   "jp": "施設爆破まで残り13ターン。",
-  "en": "",
+  "en": "13 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:043",
   "jp": "施設爆破まで残り14ターン。",
-  "en": "",
+  "en": "14 turns left until the facility explodes.",
   "box": "tactics"
  },
  {
   "id": "tactics_27:044",
   "jp": "施設爆破まで残り15ターン。",
-  "en": "",
+  "en": "15 turns left until the facility explodes.",
   "box": "tactics"
  }
 ]

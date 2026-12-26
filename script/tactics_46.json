@@ -2,70 +2,70 @@
  {
   "id": "tactics_46:000",
   "jp": "グレイ：[n]目標地点に到着。",
-  "en": "",
+  "en": "We've arrived at the target point.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_46:001",
   "jp": "チャンプ：[n]あれか…[n]魔道士部隊の奴らだ！",
-  "en": "",
+  "en": "That them...? It's those Mage Squad guys!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_46:002",
   "jp": "グレイ：[n]しかし、二人はどこに…？",
-  "en": "",
+  "en": "But where are the two of them...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_46:003",
   "jp": "チャンプ：[n]奴らを墜とせば、奪還出来るって事か…。",
-  "en": "",
+  "en": "So if we take those guys down, we can get 'em back, huh...?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_46:004",
   "jp": "[v0]：[n]そう簡単に行くとは思えないが。[n]…ロイの機体も確認出来ないな。",
-  "en": "",
+  "en": "I do not think it will go that easily. ...I cannot confirm Roy's machine, either.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_46:005",
   "jp": "グレイ：[n]まだですね。",
-  "en": "",
+  "en": "Not here yet, is he?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_46:006",
   "jp": "[v0]：[n]…我々だけで強襲をかける。",
-  "en": "",
+  "en": "...We will make the assault on our own.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_46:007",
   "jp": "チャンプ：[n]んじゃ行くか！",
-  "en": "",
+  "en": "Alright, let's do it!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_46:008",
   "jp": "グレイ：[n]奴らには借りを返さないとな。",
-  "en": "",
+  "en": "We've got to pay those guys back for last time.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_46:009",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -79,280 +79,280 @@
  {
   "id": "tactics_46:011",
   "jp": "ウィッチ：[n]えー？[n]何で奴らがここに来たわけ？",
-  "en": "",
+  "en": "Whaaat? What are those guys doing here?",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_46:012",
   "jp": "ネクロマンサー：[n]しまった…[n]完全に不意をつかれた。[n]各機、出来るだけ時間を稼ぐぞ。",
-  "en": "",
+  "en": "Damn... They have caught us completely off guard. All machines, buy us as much time as you can.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_46:013",
   "jp": "シャーマン：[n]X︀ｰ15、了解。",
-  "en": "",
+  "en": "X-15, roger.",
   "box": "tactics",
   "speaker": "シャーマン"
  },
  {
   "id": "tactics_46:014",
   "jp": "ドルイド：[n]X︀ｰ18、了解だ。",
-  "en": "",
+  "en": "X-18, roger.",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_46:015",
   "jp": "ウィッチ：[n]でも、倒しちゃっても良いんだよね！？",
-  "en": "",
+  "en": "But it's okay if we just beat them, right!?",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_46:016",
   "jp": "ネクロマンサー：[n]よし、準備完了。[n]…アンデッド隊！！",
-  "en": "",
+  "en": "Good, ready to go. ...Undead unit!!",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_46:017",
   "jp": "グレイ：[n]これは…WAPなのか…！？",
-  "en": "",
+  "en": "Are those things... WAPs...!?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_46:018",
   "jp": "チャンプ：[n]新型かよ…[n]くそっ、数が多いぜ…。",
-  "en": "",
+  "en": "Some new model, huh...? Damn it, there's a ton of 'em...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_46:019",
   "jp": "シャーマン：[n]ちっ…。[n]遠隔操作が…。[n]アンデッド隊制御不能…！",
-  "en": "",
+  "en": "Tch... The remote control's... The Undead unit is out of control...!",
   "box": "tactics",
   "speaker": "シャーマン"
  },
  {
   "id": "tactics_46:020",
   "jp": "ネクロマンサー：[n]…やはり不完全か…しかし[n]時間稼ぎにはなる。",
-  "en": "",
+  "en": "...So they are incomplete after all... Still, they will buy us some time.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_46:021",
   "jp": "ドルイド：[n]神経接続フィルターも作動しないぞ。",
-  "en": "",
+  "en": "The neural link filter isn't working, either.",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_46:022",
   "jp": "ウィッチ：[n]何この不良品！[n]あたしを攻撃しないでよ！[n]ちょっと、こいつらウザイ！[n]ネクロマンサー、ジャマー使わないの？",
-  "en": "",
+  "en": "What is with this defective junk!? Don't attack me! Ugh, these things are so annoying! Necromancer, aren't you gonna use the jammer?",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_46:023",
   "jp": "ネクロマンサー：[n]今は無理だ。[n]チャージに時間がかかる。",
-  "en": "",
+  "en": "Not now. It takes time to charge.",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_46:024",
   "jp": "チャンプ：[n]なんだよ！？[n]どういう事だ？？",
-  "en": "",
+  "en": "What the heck!? What's goin' on??",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_46:025",
   "jp": "[v0]：[n]どうやらあの新型は[n]システムに異常があるようだ。[n]この隙に、魔道士隊を優先して攻撃する。",
-  "en": "",
+  "en": "It appears something is wrong with those new models' systems. We will use this opening to attack the Mage Squad first.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_46:026",
   "jp": "ロイ：[n]…こちらロイ機…。[n]…[v0]隊、聞こえるか？",
-  "en": "",
+  "en": "...This is Roy... ...[v0]'s unit, can you hear me?",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_46:027",
   "jp": "[v0]：[n]こちら[v0]。[n]ロイ、なぜ合流しない。",
-  "en": "",
+  "en": "This is [v0]. Roy, why have you not joined us?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_46:028",
   "jp": "ロイ：[n]…すまない、トラブルで合流できない。[n]だがな、よく聞け[v0]…[n]ヴァンパイアズは事実上崩壊した。[n]クライアントが奴らを切ったようだ。[n]恐らく港の魔道士隊は、試作機を[n]積み込み、逃亡するつもりだろう。",
-  "en": "",
+  "en": "...Sorry, I've run into trouble and can't join you. But listen carefully, [v0]... The Vampires have, for all practical purposes, collapsed. It seems the client cut them loose. The Mage Squad at the port is most likely planning to load up the prototypes and make a run for it.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_46:029",
   "jp": "[v0]：[n]二人の姿が見えないが。",
-  "en": "",
+  "en": "I do not see the two of them here.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_46:030",
   "jp": "ロイ：[n]…二人の足取りは判明した。[n]…グレイロック近郊の医療施設だ。[n]そこに黒幕のリッチも居る。[n]すぐに引き返せるか？",
-  "en": "",
+  "en": "...I have traced the two of them. ...They are in a medical facility near Gray Rock. Lich, the mastermind, is there, too. Can you turn back right away?",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_46:031",
   "jp": "[v0]：[n]残念ながら、魔道士隊が[n]それを許してくれそうに無い。",
-  "en": "",
+  "en": "Unfortunately, it does not look like the Mage Squad will allow that.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_46:032",
   "jp": "ロイ：[n]すまない、組織崩壊の煽りで[n]情報が錯綜していたようだ。[n]隙を見て奴を抑え込むつもりだが、[n]君らが来るまで待てるかどうか…。",
-  "en": "",
+  "en": "Sorry. It seems the information got entangled when the organization fell apart. I intend to find an opening and pin him down, but I don't know if I can wait until you get here...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_46:033",
   "jp": "[v0]：[n]了解、魔道士隊を殲滅し、[n]引き返すとしよう。[n]死に急ぐなよ。[n]ロイ。",
-  "en": "",
+  "en": "Roger. We will wipe out the Mage Squad and turn back. Do not be in a hurry to die, Roy.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_46:034",
   "jp": "ロイ：[n]リッチがX︀ｰ00B︀2を起動させたら、[n]私は動く。[n]オッドアイたちだけは必ず助ける…。",
-  "en": "",
+  "en": "If Lich activates the X-00B2, I will make my move. I will save Oddeye and Hephaestus, if nothing else...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_46:035",
   "jp": "[v0]：[n]まて、ロイ。[n]慎重に行動した方が良い。[n]…通信が途絶えたか。[n]各機、引き続き魔道士隊を殲滅する。",
-  "en": "",
+  "en": "Wait, Roy. You had better act with caution. ...The transmission has cut off. All units, continue wiping out the Mage Squad.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_46:036",
   "jp": "ドルイド：[n]…くっ、機体が！",
-  "en": "",
+  "en": "...Kh, my machine!",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_46:037",
   "jp": "シャーマン：[n]…まずい、完全に押されている。",
-  "en": "",
+  "en": "...This is bad. They are completely overpowering us.",
   "box": "tactics",
   "speaker": "シャーマン"
  },
  {
   "id": "tactics_46:038",
   "jp": "ネクロマンサー：[n]…盾にも…なれないと言うのか…。",
-  "en": "",
+  "en": "...Can I not even... serve as a shield...?",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_46:039",
   "jp": "ウィッチ：[n]…動いて！[n]動いてよ！！",
-  "en": "",
+  "en": "...Move! Come on, move!!",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_46:040",
   "jp": "ドルイド：[n]…たった3機に…。",
-  "en": "",
+  "en": "...Beaten by just three machines...",
   "box": "tactics",
   "speaker": "ドルイド"
  },
  {
   "id": "tactics_46:041",
   "jp": "シャーマン：[n]…この魔道士隊が壊滅か…。",
-  "en": "",
+  "en": "...So this is the end of the Mage Squad...",
   "box": "tactics",
   "speaker": "シャーマン"
  },
  {
   "id": "tactics_46:042",
   "jp": "ウィッチ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "ウィッチ"
  },
  {
   "id": "tactics_46:043",
   "jp": "ネクロマンサー：[n]…魔道士隊…退避失敗…。",
-  "en": "",
+  "en": "...Mage Squad... failed to withdraw...",
   "box": "tactics",
   "speaker": "ネクロマンサー"
  },
  {
   "id": "tactics_46:044",
   "jp": "チャンプ：[n]結局、あのジャマーも使わなかったのか。",
-  "en": "",
+  "en": "They never did use that jammer thing in the end, huh?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_46:045",
   "jp": "グレイ：[n]逃亡中だったせいで、準備は[n]何もしてなかったみたいだな。",
-  "en": "",
+  "en": "They were on the run, so it looks like they didn't have anything ready.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_46:046",
   "jp": "チャンプ：[n]ガチンコ勝負じゃ、魔道士隊も[n]こんなものか。",
-  "en": "",
+  "en": "Guess in a straight-up fight, even the Mage Squad ain't all that.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_46:047",
   "jp": "グレイ：[n]隊長、どうします？[n]引き返します？",
-  "en": "",
+  "en": "What do we do, Captain? Turn back?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_46:048",
   "jp": "[v0]：[n]白い奴と、黒幕が相手となると、[n]下手には動けない。[n]基地に立ち寄り、情報を待つ。",
-  "en": "",
+  "en": "If we are up against the white one and the mastermind, we cannot move carelessly. We will stop at the base and wait for information.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_46:049",
   "jp": "グレイ：[n]了解、しかし時間はなさそうですね。",
-  "en": "",
+  "en": "Roger. It doesn't look like we've got much time, though.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_46:050",
   "jp": "[v0]：[n]ああ、情報が無ければ、[n]グレイロックに向かうまでだ。",
-  "en": "",
+  "en": "Yes. If there is no information, we will simply head for Gray Rock.",
   "box": "tactics",
   "speaker": "[v0]"
  }

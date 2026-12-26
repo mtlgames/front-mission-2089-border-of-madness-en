@@ -2,56 +2,56 @@
  {
   "id": "tactics_10:000",
   "jp": "レイン：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_10:001",
   "jp": "チャンプ：[n]バギーめ…[n]連絡ぐらいよこせよ…。",
-  "en": "",
+  "en": "Damn it, Buggy... You coulda at least called in...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_10:002",
   "jp": "オッドアイ：[n]機体故障で[n]動けなくなっているのでしょうか？",
-  "en": "",
+  "en": "Do you think his machine broke down and he's stuck out here?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_10:003",
   "jp": "チャンプ：[n]それならまだマシなんだが。",
-  "en": "",
+  "en": "That'd be the good news.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_10:004",
   "jp": "[v0]：[n]どちらにしても我々で探し出して[n]連れ戻すしかない。",
-  "en": "",
+  "en": "Either way, all we can do is find him and bring him back.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:005",
   "jp": "オッドアイ：[n]もちろんです。",
-  "en": "",
+  "en": "Of course, sir.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_10:006",
   "jp": "チャンプ：[n]待ってろよ。[n]今迎えに行くからな！",
-  "en": "",
+  "en": "Hang in there. We're comin' to get you!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_10:007",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -65,77 +65,77 @@
  {
   "id": "tactics_10:009",
   "jp": "レイン：[n]友軍WAP…バギー機を発見。[n]パイロットは…居ません。",
-  "en": "",
+  "en": "Friendly WAP sighted... It's Buggy's. The pilot is... not here.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_10:010",
   "jp": "チャンプ：[n]シートに血痕があるな…。",
-  "en": "",
+  "en": "There's blood on the seat...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_10:011",
   "jp": "[v0]：[n]バギーの足跡は…これか？",
-  "en": "",
+  "en": "Buggy's footprints... Are these the ones?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:012",
   "jp": "オッドアイ：[n]ありますね。[n]あれ？隊長…[n]見たことの無いWAPの足跡もあります！[n]バギーさんを追ってるようです。",
-  "en": "",
+  "en": "Yep, there they are. Huh? Captain... There are tracks from a WAP I've never seen before, too! It looks like it's chasing Buggy-san.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_10:013",
   "jp": "チャンプ：[n]…バギーの奴、[n]WAPを棄てて逃げたようだな。[n]隊長、すぐに追いかけよう！",
-  "en": "",
+  "en": "...Looks like Buggy ditched his WAP and ran for it. Captain, we gotta go after him, now!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_10:014",
   "jp": "[v0]：[n]待て。[n]接近するローター音を感知した。[n]この機体…。[n]識別コードが―致しない…。[n]アンノウンか…。",
-  "en": "",
+  "en": "Wait. I am picking up rotor noise, closing in. This machine... Its identification code does not match... An unknown...?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:015",
   "jp": "グリフォンアイ：[n]グリフォン隊長、[n]ターゲットの部隊を発見しました。[n]WAPの機影４機を確認。",
-  "en": "",
+  "en": "Captain Gryphon, I've located the target unit. Four WAPs confirmed.",
   "box": "tactics",
   "speaker": "グリフォンアイ"
  },
  {
   "id": "tactics_10:016",
   "jp": "グリフォン：[n]グリフォンアイ、[n]ターゲットのWAPには注意しろ。[n]今度こそ無傷で捕獲するのだ。",
-  "en": "",
+  "en": "Gryphon Eye, be careful of the target WAPs. This time, we capture them undamaged.",
   "box": "tactics",
   "speaker": "グリフォン"
  },
  {
   "id": "tactics_10:017",
   "jp": "グリフォンアイ：[n]こちらグリフォンアイ、了解。[n]直ちに展開中の部隊に連絡します。",
-  "en": "",
+  "en": "Gryphon Eye here, roger. Contacting all deployed units immediately.",
   "box": "tactics",
   "speaker": "グリフォンアイ"
  },
  {
   "id": "tactics_10:018",
   "jp": "[v0]：[n]各機対空迎撃態勢を取れ。[n]バギーの手がかりを掴んだら脱出する。",
-  "en": "",
+  "en": "All units, prepare for anti-air combat. Once we have a lead on Buggy, we pull out.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:019",
   "jp": "オッドアイ：[n]了解です。",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_04:009"
@@ -143,42 +143,42 @@
  {
   "id": "tactics_10:020",
   "jp": "グリフォンアイ：[n]メイデーメイデー！[n]こちらグリフォンアイ。[n]直撃を受けた。[n]だ、だめだ、墜ち…。",
-  "en": "",
+  "en": "Mayday, mayday! This is Gryphon Eye. We've taken a direct hit. I-It's no good, we're going d...",
   "box": "tactics",
   "speaker": "グリフォンアイ"
  },
  {
   "id": "tactics_10:021",
   "jp": "[v0]：[n]これでしばらく増援は来ないだろう。[n]各機残りの戦力を叩くぞ。",
-  "en": "",
+  "en": "That should hold off their reinforcements for a while. All units, take out the remaining forces.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:022",
   "jp": "レイン：[n]隊長！[n]バギーです！[n]発見しました、酷い怪我をしています。",
-  "en": "",
+  "en": "Captain! It's Buggy! I've found him. He's badly hurt.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_10:023",
   "jp": "バギー：[n]ぐっ…。",
-  "en": "",
+  "en": "Ngh...",
   "box": "tactics",
   "speaker": "バギー"
  },
  {
   "id": "tactics_10:024",
   "jp": "[v0]：[n]怪我人を抱えて戦線を[n]離脱するのは無理だ。[n]残敵を駆逐する。",
-  "en": "",
+  "en": "We cannot withdraw from the front while carrying a wounded man. We will wipe out the remaining enemies.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:025",
   "jp": "チャンプ：[n]了解だ！",
-  "en": "",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_09:012"
@@ -186,168 +186,168 @@
  {
   "id": "tactics_10:026",
   "jp": "レイン：[n]隊長…バギーです。[n]…息をしていません。",
-  "en": "",
+  "en": "Captain... It's Buggy. ...He isn't breathing.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_10:027",
   "jp": "[v0]：[n]敵の偵察ヘリを逃したか。[n]増援を警戒する。[n]蘇生処置は戦闘後だ…。",
-  "en": "",
+  "en": "So the enemy recon helicopter got away. Watch for reinforcements. We will try to resuscitate him after the battle...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:028",
   "jp": "レイン：[n]バギー、しっかりして！",
-  "en": "",
+  "en": "Buggy, stay with me!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_10:029",
   "jp": "バギー：[n]レ、レインか…。[n][v0]隊長も…。",
-  "en": "",
+  "en": "R-Rain...? And Captain [v0]...",
   "box": "tactics",
   "speaker": "バギー"
  },
  {
   "id": "tactics_10:030",
   "jp": "[v0]：[n]チャンプ、[n]ファーストエイドキットはあるな？[n]応急処置だ。[n]バギー、簡単で良い、[n]何があったか話せるか？",
-  "en": "",
+  "en": "Champ, you have a first aid kit, correct? Give him emergency treatment. Buggy, keep it brief. Can you tell us what happened?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:031",
   "jp": "バギー：[n]センサーがイカレて…。[n]この森に迷い込ん…で…。[n]真っ黒な…WAPが…。[n]う…ぐぐ…。",
-  "en": "",
+  "en": "My sensors went haywire... Wandered into... this forest... A pitch-black... WAP... Ugh... Nngh...",
   "box": "tactics",
   "speaker": "バギー"
  },
  {
   "id": "tactics_10:032",
   "jp": "[v0]：[n]わかった、もう大丈夫だ。",
-  "en": "",
+  "en": "I understand. You are safe now.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:033",
   "jp": "チャンプ：[n]出血が止まらない…。[n]くそっ！[n]脈がどんどん弱まってる…。[n]くそう！[n]モルヒネも足りねぇ！",
-  "en": "",
+  "en": "The bleeding won't stop... Damn it! His pulse is gettin' weaker and weaker... Damn it! We ain't got enough morphine, either!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_10:034",
   "jp": "レイン：[n]救援ヘリはとっくに要請してあるのに…。",
-  "en": "",
+  "en": "I called for a rescue helicopter ages ago...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_10:035",
   "jp": "[v0]：[n]ここは敵地だ。[n]簡単に近付けないのだろう…。",
-  "en": "",
+  "en": "This is enemy territory. They cannot get close easily...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:036",
   "jp": "バギー：[n]…か…母さん、ごめんよ…。",
-  "en": "",
+  "en": "...M... Mom, I'm sorry...",
   "box": "tactics",
   "speaker": "バギー"
  },
  {
   "id": "tactics_10:037",
   "jp": "[v0]：[n]バギー、もう喋るな。[n]呼吸を楽にしろ。",
-  "en": "",
+  "en": "Buggy, do not talk anymore. Just breathe easy.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:038",
   "jp": "バギー：[n]レイン…。[n]か、母さんに、俺の金…送ってやって…。",
-  "en": "",
+  "en": "Rain... M-My money... send it to my mom...",
   "box": "tactics",
   "speaker": "バギー"
  },
  {
   "id": "tactics_10:039",
   "jp": "レイン：[n]わかったわ…約束する。",
-  "en": "",
+  "en": "All right... I promise.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_10:040",
   "jp": "バギー：[n]あ、ありが…。",
-  "en": "",
+  "en": "Th-Thank y...",
   "box": "tactics",
   "speaker": "バギー"
  },
  {
   "id": "tactics_10:041",
   "jp": "チャンプ：[n]目を開けろ！[n]寝るな！！",
-  "en": "",
+  "en": "Open your eyes! Don't you go to sleep!!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_10:042",
   "jp": "レイン：[n]バギー！！",
-  "en": "",
+  "en": "Buggy!!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_10:043",
   "jp": "[v0]：[n]…バギーと機体を回収し帰投する。",
-  "en": "",
+  "en": "...We will recover Buggy and his machine and return to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:044",
   "jp": "チャンプ：[n]了解…。",
-  "en": "",
+  "en": "Roger...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_10:045",
   "jp": "チャンプ：[n]ひどく殴られたみたいだな。[n]顔が別人だぜ…。[n]さらに至近距離から頭部に銃創が…。",
-  "en": "",
+  "en": "Looks like they beat him real bad. You can't even tell it's his face... And then there's a gunshot to the head, from close up...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_10:046",
   "jp": "レイン：[n]バギー…。[n]拷問を受けたのね…。",
-  "en": "",
+  "en": "Buggy... They tortured you...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_10:047",
   "jp": "オッドアイ：[n]ひどすぎます…。",
-  "en": "",
+  "en": "This is too cruel...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_10:048",
   "jp": "[v0]：[n]…バギーと機体を回収し帰投する。[n]レイン、彼の遺品を遺族に[n]送る手配をしてくれ。",
-  "en": "",
+  "en": "...We will recover Buggy and his machine and return to base. Rain, arrange for his belongings to be sent to his family.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_10:049",
   "jp": "レイン：[n]…了解。",
-  "en": "",
+  "en": "...Roger.",
   "box": "tactics",
   "speaker": "レイン"
  }

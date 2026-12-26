@@ -2,159 +2,159 @@
  {
   "id": "station_23:000",
   "jp": "レイン：[n]隊長、休暇の予定はありますか？",
-  "en": "",
+  "en": "Captain, do you have any plans for your leave?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_23:001",
   "jp": "[v0]：[n]特に行くところも帰るところもない。[n]基地で待機だ。",
-  "en": "",
+  "en": "I have nowhere in particular to go, or to go home to. I will stand by at the base.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:002",
   "jp": "レイン：[n]あら、そうなんですね…。[n]3人はハフマンを離れたようですね。[n]私は帰国するかどうか[n]迷っているのですが…[n]必要ならば残りましょうか？",
-  "en": "",
+  "en": "Oh, I see... It seems the other three have already left Huffman. I haven't made up my mind whether to go home myself... Shall I stay, if you need me?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_23:003",
   "jp": "[v0]：[n]修復作業中で、基地も半閉鎖状態だ。[n]我々に今仕事は無いし、もし敵が[n]襲ってきても、よその部隊が相手を[n]することになるだろう。[n]レインも帰国してリフレッシュした方が[n]良い。",
-  "en": "",
+  "en": "With the repairs going on, the base is half closed. There is no work for us now, and should the enemy attack, some other unit will deal with them. You had better go home and refresh yourself as well, Rain.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:004",
   "jp": "レイン：[n]そうですか…。[n]国に帰っても、色々面倒なんですよね…。[n]将来どうするんだとか、いろいろ言われて…。",
-  "en": "",
+  "en": "I suppose so... But going home comes with troubles of its own... They keep asking what I mean to do with my future, and so on...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_23:005",
   "jp": "[v0]：[n]周りも心配しているのだろう。",
-  "en": "",
+  "en": "They must be worried about you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:006",
   "jp": "レイン：　[n]それもわかるのですが…。[n]もともと家が軍属の家系で、私が傭兵を[n]やっている事に対して否定的なんです。[n]はぁ…。[n]挙句の果てにお見合い話まで持ち出して…。",
-  "en": "",
+  "en": "Rain:[n]I do understand that, but... I come from a military family, you see, and they don't approve of my working as a mercenary. Haah... And to top it all off, they've even started bringing up marriage interviews...",
   "box": "station"
  },
  {
   "id": "station_23:007",
   "jp": "[v0]：[n]親のことだけを考えて生きる人生もある。[n]そして自分の信じる道を進む人生もある。[n]どっちにするかは、レインが決めることだ。",
-  "en": "",
+  "en": "There are lives lived with only one's parents in mind. And there are lives spent following the path one believes in. Which it will be is for you to decide, Rain.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:008",
   "jp": "レイン：　[n]…そうですよね。[n]考えておきます。",
-  "en": "",
+  "en": "Rain:[n]...You're right. I will think it over.",
   "box": "station"
  },
  {
   "id": "station_23:009",
   "jp": "レイン：[n]それでは、帰国してきます。",
-  "en": "",
+  "en": "Well then, I am off home for a while.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_23:010",
   "jp": "[v0]：[n]（賑やかな環境に慣れたせいか、[n]静かな状況に違和感があるな）[n]（ここに来るまでは、[n]まったく逆だったが…。）",
-  "en": "",
+  "en": "(Perhaps I have grown used to lively surroundings. This quiet feels strange.) (Before I came here, it was quite the opposite...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:011",
   "jp": "[v0]：[n]（休暇か。[n]特に予定も無いが…。）",
-  "en": "",
+  "en": "(Leave. Not that I have any plans...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:012",
   "jp": "[v0]：[n](新兵器のテストか。[n]暇つぶしにはなりそうだ。）︀",
-  "en": "",
+  "en": "(A new weapon test. It should help to kill some time.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:013",
   "jp": "汗かきのスレッシュ：[n]あんたが[v0]かい？[n]整備班のスレッシュだ。[n]今日から俺が担当だ。[n]あんたの機体はやたら傷むらしいが、[n]ピーターと同じぐらい上手く[n]整備するから安心してくれ。",
-  "en": "",
+  "en": "You [v0]? Thresh, maintenance crew. I'm on your machine as of today. Hear it gets banged up like crazy, but I'll keep it running just as good as Peter did, I'm telling you, so don't you worry.",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_23:014",
   "jp": "太り気味のマット：[n]え、スレッシュとピーターが似てるって？[n]まあ、同じ整備班で、着てるものが[n]―緒だからな。",
-  "en": "",
+  "en": "Huh? Thresh and Peter look alike, you say? Well, they're on the same maintenance crew and wear the same getup, so there you go.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_23:015",
   "jp": "陰気なガブリエル：[n]…しばらく…マットと休暇だ…[n]またな…",
-  "en": "",
+  "en": "...Going on leave... with Matt... for a while... See you...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_23:016",
   "jp": "ファルコン：[n]我が傭兵部隊をバックアップして[n]くれている企業から、試作パーツの[n]トライアルにパイロットを貸して[n]欲しいとの依頼があった。[n]休暇中のところすまないが、君が適任だ。",
-  "en": "",
+  "en": "One of the companies that back our mercenary unit has asked us to lend them a pilot for a trial of prototype parts. I am sorry to interrupt your leave, but you are the right man for it.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_23:017",
   "jp": "[v0]：[n]丁度暇をもてあましていた所だ。[n]で、その新兵器とは？",
-  "en": "",
+  "en": "I was just wondering what to do with my time. So, what is this new weapon?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:018",
   "jp": "ファルコン：[n]格闘用の装備とのことだ。[n]詳しくは現地で聞いてくれ。[n]武器実験用のキルハウスで派遣技術員の[n]ライコフが待っている。",
-  "en": "",
+  "en": "I am told it is equipment for melee combat. Ask for the details on site. Raikov, the engineer they have sent, is waiting for you at the kill house used for weapon tests.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_23:019",
   "jp": "[v0]：[n]ということは、実弾訓練だな。",
-  "en": "",
+  "en": "Then it will be live-ammo training.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:020",
   "jp": "ファルコン：[n]その通りだ。[n]なお、遮蔽物は除去してある。[n]技術員の度肝を抜いてみろ。",
-  "en": "",
+  "en": "Exactly. Incidentally, the cover has been cleared away. Go and scare the wits out of that engineer.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_23:021",
   "jp": "[v0]：[n]了解。[n]準備をしよう。",
-  "en": "",
+  "en": "Understood. I will get ready.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_23:022",
   "jp": "ファルコン：[n]遮蔽物は除去してある。[n]技術員の度肝を抜いてみろ。",
-  "en": "",
+  "en": "The cover has been cleared away. Go and scare the wits out of that engineer.",
   "box": "station",
   "speaker": "ファルコン"
  }

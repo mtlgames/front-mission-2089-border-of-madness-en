@@ -2,70 +2,70 @@
  {
   "id": "tactics_20:000",
   "jp": "レイン：[n]目標エリアに到達。[n]こちらに気付いていないようです。",
-  "en": "",
+  "en": "We've reached the target area. They don't seem to have noticed us.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_20:001",
   "jp": "グレイ：[n]情報は正確だったみたいだな。",
-  "en": "",
+  "en": "Looks like the information was accurate.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_20:002",
   "jp": "チャンプ：[n]よし、この前のお礼を利子を[n]つけてたっぷり返してやるぜ！",
-  "en": "",
+  "en": "Alright, time to pay 'em back for last time, with a whole lotta interest!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_20:003",
   "jp": "[v0]：[n]チャンプ、いくら敵が補給中と言っても、[n]あの部隊は侮るな。",
-  "en": "",
+  "en": "Champ, the enemy may be resupplying, but do not underestimate that unit.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_20:004",
   "jp": "チャンプ：[n]そういえば…奴らは化け物だったぜ…。",
-  "en": "",
+  "en": "Oh yeah... Those guys were monsters...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_20:005",
   "jp": "オッドアイ：[n]機体、実力ともに高レベルです…。",
-  "en": "",
+  "en": "Their machines and their skills are both super high-level...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_20:006",
   "jp": "[v0]：[n]こちらに被害が出るようなら、[n]デザートカラーのメカニックタイプ機体を[n]優先して攻撃する。[n]あの機体がいる限り、敵のWAPは徐々に[n]回復してしまうようだ。[n]各機無理はするな。",
-  "en": "",
+  "en": "If we start taking damage, give priority to the desert-colored mechanic-type machine. As long as that machine is there, the enemy WAPs will gradually be repaired. All units, do not take needless risks.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_20:007",
   "jp": "レイン：[n]了解。[n]この奇襲は情報収集が目的でしたね。",
-  "en": "",
+  "en": "Roger. The purpose of this ambush is to gather information, after all.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_20:008",
   "jp": "[v0]：[n]各機ウェポンセイフティ解除。[n]臨戦態勢をとれ。[n]奇襲開始だ。",
-  "en": "",
+  "en": "All units, weapon safeties off. Prepare for combat. We begin the ambush.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_20:009",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -73,7 +73,7 @@
  {
   "id": "tactics_20:010",
   "jp": "勝利条件：ウィザード機の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Wizard is shot down.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics"
  },
  {
@@ -86,91 +86,91 @@
  {
   "id": "tactics_20:012",
   "jp": "ウィザード：[n]どうやらここに感づいた部隊が[n]居たようだ。",
-  "en": "",
+  "en": "It appears a unit has caught on to our being here.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_20:013",
   "jp": "キマイラ：[n]…また奴らか。",
-  "en": "",
+  "en": "...Them again.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_20:014",
   "jp": "バーサーカー：[n]傭兵の割には行動が素早いな。[n]さすが。と言うところか。",
-  "en": "",
+  "en": "They move fast for mercenaries. Impressive, I suppose I should say.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_20:015",
   "jp": "ゴーレム：[n]あれが噂の部隊ね…。[n]楽しめそうじゃない。",
-  "en": "",
+  "en": "So that's the squad I've heard so much about... This could be fun.",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_20:016",
   "jp": "バーサーカー：[n]とはいえ我々は補給中だ。[n]特に整備中のキマイラ機は移動も出来ん。[n]油断はするな。",
-  "en": "",
+  "en": "Even so, we are in the middle of resupplying. Chimera's machine is under maintenance and cannot even move. Do not let your guard down.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_20:017",
   "jp": "キマイラ：[n]…了解。[n]砲台代わりにはなる。",
-  "en": "",
+  "en": "...Roger. I can still serve as a gun battery.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_20:018",
   "jp": "バーサーカー：[n]…被弾率50%か。[n]ここで機体を失うわけにはいかん。[n]本機は戦闘を離脱する。",
-  "en": "",
+  "en": "...Hit rate against me, 50 percent. I cannot afford to lose this machine here. I am withdrawing from combat.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_20:019",
   "jp": "ゴーレム：[n]私がここまでやられるなんて、[n]…データ以上の実力じゃない。",
-  "en": "",
+  "en": "To think they'd do this much damage to me... They're even better than the data said.",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_20:020",
   "jp": "キマイラ：[n]…機体損傷率50%。[n]本機は―時後退する。",
-  "en": "",
+  "en": "...Machine damage at 50 percent. Falling back for now.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_20:021",
   "jp": "キマイラ：[n]…支援部隊壊滅。ケーブル断絶。[n]…この状況では推定戦闘時間3分も無い。[n]…本機は―時後退する。",
-  "en": "",
+  "en": "...Support unit wiped out. Cable severed. ...In this situation, estimated combat time is under three minutes. ...Falling back for now.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_20:022",
   "jp": "レイン：[n]大型機撤退していきます。",
-  "en": "",
+  "en": "The large machine is withdrawing.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_20:023",
   "jp": "[v0]：[n]深追いはするな。[n]メカニックタイプに攻撃を集中させる。",
-  "en": "",
+  "en": "Do not chase it too far. Concentrate your attacks on the mechanic type.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_20:024",
   "jp": "チャンプ：[n]了解だ！",
-  "en": "",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_09:012"
@@ -178,98 +178,98 @@
  {
   "id": "tactics_20:025",
   "jp": "ウィザード：[n]機体損傷、出力低下。[n]行動不能だ。",
-  "en": "",
+  "en": "Machine damaged, power falling. I can no longer move.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_20:026",
   "jp": "バーサーカー：[n]ウィザード、黒煙が出ているのが見える。[n]脱出しろ。",
-  "en": "",
+  "en": "Wizard, I can see black smoke coming from you. Eject.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_20:027",
   "jp": "ウィザード：[n]だめだ。[n]何度か試したが脱出装置が作動しない。",
-  "en": "",
+  "en": "No good. I have tried several times, but the ejection system will not respond.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_20:028",
   "jp": "ゴーレム：[n]待ってウィザード、手を貸すわ。",
-  "en": "",
+  "en": "Hold on, Wizard, I'll give you a hand.",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_20:029",
   "jp": "バーサーカー：[n]よせゴーレム…。[n]ウィザード、拠点から撤退命令が来た。[n]我々は撤退する…。",
-  "en": "",
+  "en": "Stop, Golem... Wizard, the order to withdraw has come from base. We are pulling out...",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_20:030",
   "jp": "ウィザード：[n]気にする必要は無い。[n]私の方が先に逝くだけの事。[n]なかなか良いチームだった。[n]またな。",
-  "en": "",
+  "en": "There is no need to let it trouble you. I am merely going on ahead. We made a rather good team. See you.",
   "box": "tactics",
   "speaker": "ウィザード"
  },
  {
   "id": "tactics_20:031",
   "jp": "ゴーレム：[n]…そんな。[n]…またね、ウィザード。",
-  "en": "",
+  "en": "...No... ...See you, Wizard.",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_20:032",
   "jp": "バーサーカー：[n]…全機撤退。",
-  "en": "",
+  "en": "...All units, withdraw.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_20:033",
   "jp": "レイン：[n]メカニックタイプ大破。[n]残りは撤退したようです。",
-  "en": "",
+  "en": "The mechanic type is wrecked. The rest seem to have withdrawn.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_20:034",
   "jp": "[v0]：[n]了解。[n]各機、敵部隊の情報収集にあたれ。",
-  "en": "",
+  "en": "Roger. All units, start gathering information on the enemy unit.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_20:035",
   "jp": "オッドアイ：[n]さすがにこの爆発では、[n]メカニックタイプの機体回収は[n]無理ですね・・・。",
-  "en": "",
+  "en": "After an explosion like that, I guess there's no way we're recovering the mechanic type...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_20:036",
   "jp": "チャンプ：[n]車輌も派手に潰しちまったしな…。",
-  "en": "",
+  "en": "And we went and flattened the vehicles real good, too...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_20:037",
   "jp": "レイン：[n]さぁ、ぼやかないで探すわよ。",
-  "en": "",
+  "en": "Come on, quit grumbling and start searching.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_20:038",
   "jp": "グレイ：[n]了解…。",
-  "en": "",
+  "en": "Roger that...",
   "box": "tactics",
   "speaker": "グレイ"
  }

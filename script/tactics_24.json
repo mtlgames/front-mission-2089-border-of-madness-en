@@ -2,75 +2,75 @@
  {
   "id": "tactics_24:000",
   "jp": "ライコフ：[n]引き続き、テストに参加して頂いて[n]ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much for taking part in our tests once again.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:001",
   "jp": "[v0]：[n]バックパックのテストと聞いたが？",
-  "en": "",
+  "en": "I was told this is a test of a backpack.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_24:002",
   "jp": "ライコフ：[n]エンジンをチューンした改良型と戦闘を[n]してもらいます。[n]前回同様全力で戦闘してください。",
-  "en": "",
+  "en": "You will be fighting an improved model with a tuned engine. Please fight with everything you have, just as you did last time.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:003",
   "jp": "[v0]：[n]了解だ。[n]オッドアイ、聞いての通りだ。[n]実戦だと思え。",
-  "en": "",
+  "en": "Roger. Oddeye, you heard him. Treat this as real combat.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_24:004",
   "jp": "オッドアイ：[n]了解です。[n]でも良いんですか？[n]壊しちゃいますよ？",
-  "en": "",
+  "en": "Roger! But is that really okay? I'm gonna break them, you know?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_24:005",
   "jp": "ライコフ：[n]遠慮はいりません。[n]データ収集が目的ですので。",
-  "en": "",
+  "en": "There is no need for restraint. Our purpose is to collect data, after all.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:006",
   "jp": "オッドアイ：　[n]なるほど～。[n]でもなんだか勿体無いですね。[n]あ、良い成績がだせたら、実験用の[n]スペアパーツを貰っても良いですか？",
-  "en": "",
+  "en": "Oddeye:[n]I seee. It feels like kind of a waste, though. Oh, if we get good results, can I have the spare parts from the experiment?",
   "box": "tactics"
  },
  {
   "id": "tactics_24:007",
   "jp": "ライコフ：　[n]構いませんよ。[n]成績次第では差し上げましょう。",
-  "en": "",
+  "en": "Raikov:[n]I do not mind at all. Depending on your results, they are yours.",
   "box": "tactics"
  },
  {
   "id": "tactics_24:008",
   "jp": "オッドアイ：[n]やたっ！[n]それなら手加減無しで行きますよ！",
-  "en": "",
+  "en": "Yesss! Then I'm not holding anything back!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_24:009",
   "jp": "[v0]：[n]よし、攻撃を開始する。",
-  "en": "",
+  "en": "Good. Commencing attack.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_24:010",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -84,21 +84,21 @@
  {
   "id": "tactics_24:012",
   "jp": "[v0]：[n]さて、次は？",
-  "en": "",
+  "en": "Now, what is next?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_24:013",
   "jp": "ライコフ：[n]ターゲットアルファ、全機活動停止。[n]続いてターゲットベータ起動。",
-  "en": "",
+  "en": "Target Alpha, all units inactive. Now activating Target Beta.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:014",
   "jp": "オッドアイ：[n]了解です。",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_04:009"
@@ -106,84 +106,84 @@
  {
   "id": "tactics_24:015",
   "jp": "ライコフ：[n]ターゲットオールクリア。[n]データ収集問題なし。",
-  "en": "",
+  "en": "All targets clear. No problems with the data collection.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:016",
   "jp": "[v0]：[n]もう終わりか？",
-  "en": "",
+  "en": "Is it over already?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_24:017",
   "jp": "ライコフ：[n]さすがです。[n]これだけの戦闘データが収集できれば[n]大助かりです！",
-  "en": "",
+  "en": "Impressive as ever. Being able to collect this much combat data is a tremendous help!",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:018",
   "jp": "オッドアイ：[n]放熱効率が以前のタイプより[n]若干良いみたいですね。",
-  "en": "",
+  "en": "The heat dissipation seems a teensy bit more efficient than on the previous type.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_24:019",
   "jp": "ライコフ：[n]おや？気がつきましたか？[n]そこが改良のポイントなんですよ！[n]これで試験終了です。[n]お約束通り、報酬にパーツを追加して[n]おきますね。",
-  "en": "",
+  "en": "Oh? You noticed? That is the very heart of the improvement! This concludes the test. As promised, I shall add some parts to your reward.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:020",
   "jp": "[v0]：[n]これで終わりか。",
-  "en": "",
+  "en": "Is that the end of it?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_24:021",
   "jp": "ライコフ：[n]はい、[n]少々時間がかかりましたね。[n]しかし、おかげさまでデータは[n]収集できました。[n]お疲れ様でした。",
-  "en": "",
+  "en": "Yes. It did take a little while, did it not? Nevertheless, thanks to you, we were able to collect our data. Thank you for your hard work.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:022",
   "jp": "オッドアイ：[n]あのぉ…。[n]パーツの話は…？",
-  "en": "",
+  "en": "Ummm... What about those parts...?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_24:023",
   "jp": "ライコフ：[n]…あ、すみません。[n]スペアパーツが故障しているようです…。",
-  "en": "",
+  "en": "...Ah, my apologies. It appears that the spare parts are broken...",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:024",
   "jp": "オッドアイ：[n]えぇ～…。[n]あ、ジャンクパーツでもいいですよ？",
-  "en": "",
+  "en": "Awwww... Oh, I'll take junk parts, too, you know?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_24:025",
   "jp": "ライコフ：[n]いや、これを元に改良しますので…。[n]また完動品を持ってきますよ。",
-  "en": "",
+  "en": "Well, no, we shall be basing our improvements on these... I will bring you some in full working order another time.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_24:026",
   "jp": "オッドアイ：[n]残念です…。",
-  "en": "",
+  "en": "What a bummer...",
   "box": "tactics",
   "speaker": "オッドアイ"
  }

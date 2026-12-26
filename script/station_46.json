@@ -2,154 +2,154 @@
  {
   "id": "station_46:000",
   "jp": "グレイ：[n]隊長のおかげで助かりました。[n]何と言ったらいいか。",
-  "en": "",
+  "en": "We were saved thanks to you, Captain. I don't know what to say.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_46:001",
   "jp": "[v0]：[n]いや、礼は司令に言って欲しい。[n]軍規に反して、私をみんなの[n]救出に向かわせたのだ。",
-  "en": "",
+  "en": "No, it is the Commander you should thank. He went against military regulations and sent me to rescue you all.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:002",
   "jp": "チャンプ：[n]司令が！？",
-  "en": "",
+  "en": "The Commander did that!?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_46:003",
   "jp": "[v0]：[n]何事も無ければ良いのだが…。",
-  "en": "",
+  "en": "I only hope nothing comes of it...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:004",
   "jp": "チャンプ：[n]わかった。[n]グレイ、後で俺達も礼を言っておこう。",
-  "en": "",
+  "en": "Got it. Gray, let's you and me go thank him, too, later on.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_46:005",
   "jp": "グレイ：[n]そうだな。[n]…ところで隊長、その後オッドアイと[n]ヘパイストの行方は掴めたんでしょうか？",
-  "en": "",
+  "en": "Yeah, let's. ...By the way, Captain, have you found out where Oddeye and Hephaestus went after that?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_46:006",
   "jp": "[v0]：[n]まだだ。[n]調査官が情報収集に出ているが、[n]連絡が無い。",
-  "en": "",
+  "en": "Not yet. The Investigator is out gathering information, but we have not heard from him.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:007",
   "jp": "チャンプ：[n]時間が掛かるとまずいな…。[n]早いところ俺達も動いた方が[n]良さそうだが。",
-  "en": "",
+  "en": "It'll be bad news if this drags on... Seems to me we oughta get movin' quick, too.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_46:008",
   "jp": "グレイ：[n]…いや、それも傭兵の[n]任務外行動になってしまう。",
-  "en": "",
+  "en": "...No, that would count as mercenaries acting outside of a mission, too.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_46:009",
   "jp": "チャンプ：[n]くそぅ…。[n]レインもまだ昏睡状態か…。",
-  "en": "",
+  "en": "Damn it... And Rain's still in a coma, huh...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_46:010",
   "jp": "[v0]：[n]いまは安静にさせたほうが良い。",
-  "en": "",
+  "en": "It is better to let her rest for now.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:011",
   "jp": "グレイ：[n]あの時の頭痛…。[n]僕やチャンプはすぐに治ったけどなぁ。",
-  "en": "",
+  "en": "That headache back then... Champ and I got over it right away, though.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_46:012",
   "jp": "チャンプ：[n]そういやオッドアイとヘパイストの[n]頭痛は長引いていたようだな。",
-  "en": "",
+  "en": "Come to think of it, Oddeye's and Hephaestus's headaches sure seemed to drag on.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_46:013",
   "jp": "[v0]：[n]レインはあの攻撃を受けたのは[n]2度目だったようだ。",
-  "en": "",
+  "en": "It seems that was the second time Rain suffered that attack.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:014",
   "jp": "チャンプ：[n]前隊の壊滅時…か。[n]バイオジャマー…。[n]奴らなんて研究してやがるんだ。",
-  "en": "",
+  "en": "The first bein' when her previous unit got wiped out, huh...? The Bio-Jammer... What the heck kinda stuff are those guys researchin'?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_46:015",
   "jp": "[v0]：[n]司令部に行ってみる。[n]そろそろ情報が来るかも知れん。",
-  "en": "",
+  "en": "I will go to Headquarters. There may be some information coming in soon.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:016",
   "jp": "チャンプ：[n]バイオジャマー…。[n]奴らなんて研究してやがるんだ。",
-  "en": "",
+  "en": "The Bio-Jammer... What the heck kinda stuff are those guys researchin'?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_46:017",
   "jp": "チャンプ：[n]よし、急いで現地に行こうぜ。",
-  "en": "",
+  "en": "Alright, let's hurry up and get over there.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_46:018",
   "jp": "グレイ：[n]時間が掛かるとまずい事に[n]なるだろうな…。",
-  "en": "",
+  "en": "If this takes too long, things could turn ugly...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_46:019",
   "jp": "グレイ：[n]了解。[n]急行しましょう。",
-  "en": "",
+  "en": "Understood. Let's get there, fast.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_46:020",
   "jp": "[v0]：[n](眠っているようだ。[n]今はそっとしておこう。）",
-  "en": "",
+  "en": "(She seems to be asleep. I will leave her be for now.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:021",
   "jp": "レイン：[n]スーッ、スーッ…。",
-  "en": "",
+  "en": "Zzz... Zzz...",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_45:028"
@@ -157,7 +157,7 @@
  {
   "id": "station_46:022",
   "jp": "レイン：[n]スーッ、スーッ…。",
-  "en": "",
+  "en": "Zzz... Zzz...",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_45:028"
@@ -165,77 +165,77 @@
  {
   "id": "station_46:023",
   "jp": "[v0]：[n](二人は何処に連れられたのだ…。）︀",
-  "en": "",
+  "en": "(Where have the two of them been taken...?)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:024",
   "jp": "[v0]：[n]出撃だ。",
-  "en": "",
+  "en": "We are moving out.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:025",
   "jp": "堅物のサム：[n]仲間を連れ戻すとはな。[n]正直、基地の誰もが無理だと思ってたよ。",
-  "en": "",
+  "en": "So you really brought your comrades back. To be honest, everyone on the base thought it was impossible.",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_46:026",
   "jp": "賭け事好きのディーン：[n]君達が成功すると思ってたよ！[n]っていうか予想が外れたら、[n]サムにメシをおごることになってたんだ。[n]あいつ大食いだから助かったよ。",
-  "en": "",
+  "en": "I knew you guys would pull it off! I mean, if I'd called it wrong, I was gonna have to buy Sam dinner. That guy eats like a horse, so you really saved my wallet.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_46:027",
   "jp": "ファルコン：[n]はい、今ここに居ます。[n]了解。繋ぎます。[n][v0]隊長、調査官から連絡だ。",
-  "en": "",
+  "en": "Yes, he is here now. Understood. I will put you through. Captain [v0], it is the Investigator.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_46:028",
   "jp": "ロイ：[n][v0]隊長、オッドアイと[n]ヘパイストの居場所がわかった。[n]港を経由して別の施設へと[n]移送されるようだ。[n]急いで出撃した方が良いだろう。",
-  "en": "",
+  "en": "Captain [v0], I have found out where Oddeye and Hephaestus are. It seems they are to be moved to another facility by way of the port. You had better sortie as soon as you can.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_46:029",
   "jp": "[v0]：[n]港だな。[n]了解だ。[n]急行する。",
-  "en": "",
+  "en": "The port. Understood. We will hurry there.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:030",
   "jp": "ロイ：[n]それにしても組織が混沌としている…。[n]情報が錯綜している。[n]何か大変なことが起きたようだ。[n][v0]隊長、港では魔道士隊が[n]控えている。",
-  "en": "",
+  "en": "Even so, their organization is in chaos... The information is hopelessly entangled. It seems something serious has happened. Captain [v0], the Mage Squad is waiting at the port.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_46:031",
   "jp": "[v0]：[n]厄介な相手だな。",
-  "en": "",
+  "en": "They are troublesome opponents.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_46:032",
   "jp": "ロイ：[n]私も向かう。[n]現地で落ち合おう…。",
-  "en": "",
+  "en": "I am heading there, too. Let us meet up on site...",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_46:033",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Understood.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_01:036"
@@ -243,7 +243,7 @@
  {
   "id": "station_46:034",
   "jp": "ファルコン：[n]船に移送されては[n]助けられなくなる恐れがある…。[n][v0]隊長、幸運を祈る。",
-  "en": "",
+  "en": "Once they are moved onto a ship, we may no longer be able to save them... Good luck, Captain [v0].",
   "box": "station",
   "speaker": "ファルコン"
  }

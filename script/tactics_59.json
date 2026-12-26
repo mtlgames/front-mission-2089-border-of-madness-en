@@ -2,77 +2,77 @@
  {
   "id": "tactics_59:000",
   "jp": "レイン：[n]U.S.N.海兵隊のWAP隊を確認。[n]数は最低でも11。",
-  "en": "",
+  "en": "I have visual on the U.S.N. Marines' WAP unit. There are at least 11 of them.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:001",
   "jp": "オッドアイ：[n]戦争かぁ…。[n]なんだか実感無いですね。",
-  "en": "",
+  "en": "War, huh... It just, like, doesn't feel real, you know?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:002",
   "jp": "グレイ：[n]WAPに乗ってしまえば同じ事だな。",
-  "en": "",
+  "en": "Once you're in a WAP, it's all the same.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_59:003",
   "jp": "チャンプ：[n]さて、最後のミッションか。[n]隊長、派手にやれば良いんだったな？",
-  "en": "",
+  "en": "So this is our last mission, huh. We just gotta put on a big show, right, Captain?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_59:004",
   "jp": "[v0]：[n]そうだ。[n]我々がここにいたという、[n]印象を付けてやれ。[n]各機、攻撃開始だ。",
-  "en": "",
+  "en": "Yes. Leave them with the impression that we were here. All units, begin the attack.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:005",
   "jp": "チャンプ：[n]はっはっは！[n]そりゃ良いミッションだぜ！[n]チャンプ機行くぜ！",
-  "en": "",
+  "en": "Hahaha! Now that's my kinda mission! Champ, movin' out!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_59:006",
   "jp": "グレイ：[n]海兵隊か。[n]さぁて、どれだけ訓練してきたのかな？[n]グレイ機、中央WAPを狙撃し、[n]出鼻をくじく。",
-  "en": "",
+  "en": "The Marines, huh. Well now, I wonder how much training they've had? This is Gray. I'll snipe the center WAP and trip them up right at the start.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_59:007",
   "jp": "オッドアイ：[n]各センサー感度良好！[n]ターゲットロック…。[n]オッドアイ機、右舷WAP隊の腕部並びに[n]脚部を破壊します！",
-  "en": "",
+  "en": "All sensors reading loud and clear! Target locked... This is Oddeye! I'm gonna bust up the arms and legs of the WAPs on the right!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:008",
   "jp": "レイン：[n]隊長、私達も行きましょう。",
-  "en": "",
+  "en": "Captain, let's go, too.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:009",
   "jp": "[v0]：[n]了解だレイン。[n][v0]機、レイン機、敵の懐に入り、[n]敵部隊をかく乱する。",
-  "en": "",
+  "en": "Roger, Rain. [v0] and Rain will get in close and throw the enemy unit into disarray.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:010",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -86,76 +86,76 @@
  {
   "id": "tactics_59:012",
   "jp": "U.S.N.海兵隊A：[n]なんだこいつら…。[n]たった5機で突っ込んでくるのか！[n]…こっちは海兵隊だぞ！？",
-  "en": "",
+  "en": "What's with these guys...? They're charging us with just five machines! ...We're the Marines, damn it!!",
   "box": "tactics",
   "speaker": "U.S.N.海兵隊A"
  },
  {
   "id": "tactics_59:013",
   "jp": "U.S.N.海兵隊B︀：[n]今までのWAPと動きが違いすぎます…。",
-  "en": "",
+  "en": "They move nothing like any WAP we've ever faced...",
   "box": "tactics",
   "speaker": "U.S.N.海兵隊B︀"
  },
  {
   "id": "tactics_59:014",
   "jp": "U.S.N.海兵隊A：[n]全機シミュレーション通りに動け！",
-  "en": "",
+  "en": "All units, move just like in the simulations!",
   "box": "tactics",
   "speaker": "U.S.N.海兵隊A"
  },
  {
   "id": "tactics_59:015",
   "jp": "U.S.N.海兵隊B︀：[n]やってますって…。[n]全く通用してないんですよ！",
-  "en": "",
+  "en": "We are... It's not working on them at all!",
   "box": "tactics",
   "speaker": "U.S.N.海兵隊B︀"
  },
  {
   "id": "tactics_59:016",
   "jp": "U.S.N.海兵隊A：[n]な、なに…。[n]じゃ、どうすりゃ良いんだよ。",
-  "en": "",
+  "en": "Wh-What...? Then what the heck are we supposed to do?",
   "box": "tactics",
   "speaker": "U.S.N.海兵隊A"
  },
  {
   "id": "tactics_59:017",
   "jp": "U.S.N.海兵隊B︀：[n]む、無理だよこんなの…。",
-  "en": "",
+  "en": "W-We can't do this...",
   "box": "tactics",
   "speaker": "U.S.N.海兵隊B︀"
  },
  {
   "id": "tactics_59:018",
   "jp": "レイン：[n]さらに敵機影出現。[n]かなりの数ですが…。",
-  "en": "",
+  "en": "More enemy machines have appeared. There are quite a lot of them...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:019",
   "jp": "チャンプ：　[n]もろいな…新兵か？",
-  "en": "",
+  "en": "Champ:[n]These guys are fallin' apart... They rookies?",
   "box": "tactics"
  },
  {
   "id": "tactics_59:020",
   "jp": "グレイ：[n]そうかもしれない。[n]反応が遅いし…なにより経験不足だ。[n]頼む、いい加減逃げ出してくれ…。",
-  "en": "",
+  "en": "Could be. They're slow to react... and more than anything, they've got no experience. Please, just run away already...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_59:021",
   "jp": "[v0]：[n]各機、これが実戦だという事を[n]教えてやれ。",
-  "en": "",
+  "en": "All units, teach them that this is live combat.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:022",
   "jp": "オッドアイ：[n]了解です…。",
-  "en": "",
+  "en": "Roger, sir...",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_53_1:069"
@@ -163,237 +163,237 @@
  {
   "id": "tactics_59:023",
   "jp": "U.S.N.海兵隊A：[n]なんてことだ…。[n]これが実戦…。[n]これが最前線…。[n]悪夢だ…。",
-  "en": "",
+  "en": "Oh my God... So this is live combat... This is the front line... It's a nightmare...",
   "box": "tactics",
   "speaker": "U.S.N.海兵隊A"
  },
  {
   "id": "tactics_59:024",
   "jp": "レイン：[n]U.S.N.海兵隊の沈黙を確認。[n]もしくは撤退しました。",
-  "en": "",
+  "en": "The U.S.N. Marines have gone silent. Either that, or they've withdrawn.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:025",
   "jp": "チャンプ：[n]…全機急所は外しておいた。[n]逃げ切るだけの機能は残してある。",
-  "en": "",
+  "en": "...I kept clear of the vital spots on every one of 'em. Left 'em enough workin' parts to get away.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_59:026",
   "jp": "グレイ：[n]すいません隊長、僕もです。",
-  "en": "",
+  "en": "Sorry, Captain. So did I.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_59:027",
   "jp": "オッドアイ：[n]あんな新兵さん達相手では、[n]コクピットには[n]当てられませんよ…。",
-  "en": "",
+  "en": "They were just a bunch of poor rookies. There's no way I could hit them in the cockpit...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:028",
   "jp": "レイン：[n]私も。[n]さすがに気が引けたわ…。",
-  "en": "",
+  "en": "Me, too. Even I didn't have the heart for it...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:029",
   "jp": "[v0]：[n]それで良い。[n]このミッションは殺戮が目的では無い。[n]任務は完了だ。",
-  "en": "",
+  "en": "That is fine. Slaughter is not the purpose of this mission. Mission complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:030",
   "jp": "チャンプ：[n]さて、これからどうするか。",
-  "en": "",
+  "en": "So, what do we do now?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_59:031",
   "jp": "グレイ：[n]このままハフマンに居ても、傭兵は[n]後方支援部隊に配属されるだろうな。[n]以前そういうのを見たよ。",
-  "en": "",
+  "en": "If we just stay on Huffman, mercenaries will probably get assigned to rear support units. I've seen it happen before.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_59:032",
   "jp": "オッドアイ：[n]そんなのイヤです…。",
-  "en": "",
+  "en": "I don't wanna do that...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:033",
   "jp": "レイン：[n]このまま傭兵を続けていくにも、[n]私達は知りすぎてしまったわね。[n]味方に殺されるかもしれないわ。",
-  "en": "",
+  "en": "And we know too much to simply go on being mercenaries. We could be killed by our own side.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:034",
   "jp": "オッドアイ：[n]もう、後には退けません…。[n]でもどうしたら良いのか…。",
-  "en": "",
+  "en": "There's no turning back now... But what are we supposed to do...?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:035",
   "jp": "[v0]：[n]我々[v0]隊の任務は、[n]これで終わる。[n]傭兵はこれ以上の介入は出来ない。[n]さて…ロイに頼んでC.Ⅰ.S.U.の[n]就職先を手に入れた。[n]傭兵としての自由は失われるが、[n]私は行くつもりだ。[n]皆の席もあるが、どうするかは自由だ。",
-  "en": "",
+  "en": "With this, the mission of [v0]'s squad comes to an end. Mercenaries can intervene no further. Now then... I have asked Roy and obtained a position at C.I.S.U. My freedom as a mercenary will be lost, but I intend to go. There are places for all of you as well, but what you do is up to you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:036",
   "jp": "オッドアイ：[n]え、臨時雇いじゃない、[n]C.Ⅰ.S.U.の実行部隊ですか？",
-  "en": "",
+  "en": "Huh? So not just temps, but, like, an actual C.I.S.U. action unit?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:037",
   "jp": "[v0]：　[n]ここまで真相を知っていても、[n]動きが取れない。[n]大きな存在にかき消されてしまうのが[n]オチだ。[n]だが、ロイと共に仕事をしていれば、[n]いつか真相を暴く日もあるのではないかと[n]思ってな。",
-  "en": "",
+  "en": "[v0]:[n]We know this much of the truth, and yet we cannot make a move. We would only end up snuffed out by something far larger than ourselves. But if I work alongside Roy, I believe the day may come when we can bring the truth to light.",
   "box": "tactics"
  },
  {
   "id": "tactics_59:038",
   "jp": "グレイ：[n]たしかに、傭兵の身分では[n]限界がありますね。[n]C.Ⅰ.S.U.なら、ファルコン司令や、[n]ほかのウヤムヤになっていた件の真相も[n]解明できるかもしれないな…。[n]隊長、僕も連れて行ってください。",
-  "en": "",
+  "en": "It's true, there's only so much you can do as a mercenary. With C.I.S.U., we might be able to find out the truth about Commander Falcon and all the other things that got swept under the rug... Captain, please take me with you.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_59:039",
   "jp": "チャンプ：[n]ほう、グレイだけじゃ心細いだろ？[n]俺もお供するぜ？[n]なぁに、金は十分溜まったしな、[n]傭兵業は店じまいだ！",
-  "en": "",
+  "en": "Oh yeah? You'd get lonely with just Gray, right? I'm comin' along, too! Hey, I've saved up plenty of cash. I'm closin' up shop on this mercenary business!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_59:040",
   "jp": "オッドアイ：[n]そういう事なら、わたしも付いて[n]行きたいです！[n]また公務員に戻ります！[n]レインさんも行きますよね？[n][v0]隊みんなで[n]C.Ⅰ.S.U.入りです！",
-  "en": "",
+  "en": "If that's how it is, then I wanna come, too! I'm going back to being a public servant! You're coming too, right, Rain-san? The whole [v0] squad's joining C.I.S.U.!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:041",
   "jp": "レイン：[n]私は…。父や兄とは違う。[n]公的な組織には加わりたくないと、[n]傭兵になったわ…。",
-  "en": "",
+  "en": "I... I'm not like my father and brother. I became a mercenary because I didn't want to join any public organization...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:042",
   "jp": "[v0]：[n]……。[n]レイン、私が隊長になったときに[n]言ったことを覚えているか…？[n]私が隊長では隊はまとまらない。[n]C.Ⅰ.S.U.では傭兵と違い、[n]微妙な判断が求められる任務が[n]多いだろう。[n][n]レイン、君が必要だ。[n]―緒に来てくれ。",
-  "en": "",
+  "en": "...... Rain, do you remember what I said when I became captain...? With me as captain, this squad will not hold together. Unlike mercenary work, many of the missions at C.I.S.U. will call for delicate judgment.[n][n]Rain, I need you. Come with me.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:043",
   "jp": "レイン：[n]…はい。",
-  "en": "",
+  "en": "...Yes.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:044",
   "jp": "オッドアイ：[n]おぉ、ちょっとびっくりしました…。",
-  "en": "",
+  "en": "Whoa, that kinda startled me...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:045",
   "jp": "チャンプ：[n]ああ…。[n]プロポーズかと思ったぜ…。",
-  "en": "",
+  "en": "Yeah... I thought he was proposin'...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_59:046",
   "jp": "グレイ：[n]はは、でもレインさん居ないと[n]ホントまとまらないしな、ウチの隊は…。",
-  "en": "",
+  "en": "Haha. But it's true, without Rain-san, this squad of ours really wouldn't hold together...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_59:047",
   "jp": "レイン：[n]もう…。[n]結局部隊のお母さん役なのね…。[n]ま、そういうのも悪くないか…。",
-  "en": "",
+  "en": "Honestly... So I end up as the unit's mom after all... Well, maybe that's not so bad...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:048",
   "jp": "[v0]：[n]C.Ⅰ.S.U.では、核心に[n]触れることになる。",
-  "en": "",
+  "en": "At C.I.S.U., we will be touching the very heart of the matter.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:049",
   "jp": "グレイ：[n]望むところです！",
-  "en": "",
+  "en": "That's just what I want!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_59:050",
   "jp": "[v0]：[n]初戦で戦死するかもしれない。",
-  "en": "",
+  "en": "We may die in our first battle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:051",
   "jp": "チャンプ：[n]そんなの傭兵になった時から[n]腹はくくってるぜ！",
-  "en": "",
+  "en": "I've been ready for that since the day I turned mercenary!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_59:052",
   "jp": "[v0]：[n]謀略によって、仲間の誰かが[n]敵になるかもしれない。",
-  "en": "",
+  "en": "Through some plot, one of our own may become our enemy.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:053",
   "jp": "オッドアイ：[n]嫌ですけど…覚悟してます。",
-  "en": "",
+  "en": "I'd hate that... but I'm prepared for it.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_59:054",
   "jp": "[v0]：[n]内部からの暗殺の可能性もある。",
-  "en": "",
+  "en": "There is also the possibility of assassination from within.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_59:055",
   "jp": "レイン：[n]十分に想定しています！",
-  "en": "",
+  "en": "I've taken that fully into account!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_59:056",
   "jp": "[v0]：[n]…よし。[n]傭兵部隊[v0]隊、[n]全ミッションクリア。[n]これより帰投する！",
-  "en": "",
+  "en": "...Good. Mercenary unit, [v0]'s squad. All missions cleared. We are returning to base!",
   "box": "tactics",
   "speaker": "[v0]"
  }

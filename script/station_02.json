@@ -14,224 +14,224 @@
  {
   "id": "station_02:002",
   "jp": "レイン：[n]―つ伺ってもよろしいでしょうか？",
-  "en": "",
+  "en": "May I ask you something?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:003",
   "jp": "[v0]：[n]ああ。[n]私に答えられる内容ならばな。",
-  "en": "",
+  "en": "Yes. If it is something I can answer.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:004",
   "jp": "レイン：[n]ここに来る前は、[n]「ある部隊で功績を挙げていた」と[n]資料にありましたが、どの様な戦場を[n]経験されてきたのですか？",
-  "en": "",
+  "en": "Your file says that before coming here, you \"distinguished yourself in a certain unit\". What kind of battlefields have you been through?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:005",
   "jp": "[v0]：[n]…過去に参加した作戦によっては、[n]傭兵間に確執を生む。[n]親しい傭兵であっても、[n]過去の仕事を明かさないのが、[n]傭兵の規則ではないのか？",
-  "en": "",
+  "en": "...Some past operations can create bad blood between mercenaries. Is it not a rule among us never to reveal our past jobs, even to a mercenary we are close to?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:006",
   "jp": "レイン：[n]はい、理解しています…。[n]それでは質問を変えます。[n]実戦で生き延びるのに必要な条件とは[n]なんでしょう？",
-  "en": "",
+  "en": "Yes, I'm aware of that... Then let me change the question. What does it take to survive in real combat?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:007",
   "jp": "[v0]：[n]そうだな…。",
-  "en": "",
+  "en": "Let me see...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:008",
   "jp": "[v0]：[n]運だな。[n]私が戦場で生き延びたのは、[n]ただ運が良かったに過ぎない。",
-  "en": "",
+  "en": "Luck. I survived on the battlefield only because I was lucky. Nothing more.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:009",
   "jp": "レイン：[n]運ですか…？[n]いえ、運だけではあのような[n]WAP操縦はできません。",
-  "en": "",
+  "en": "Luck...? No, luck alone doesn't let anyone handle a WAP like that.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:010",
   "jp": "[v0]：[n]いや。運だ。[n]どんな屈強なベテラン兵でも、流れ弾を[n]―発食らったら戦死する。[n]戦場を飛び交う無数の弾丸を全て[n]見切れる奴などはいない。[n]流れ弾に当たらないように、テクニックで[n]確率を下げる事は可能だろう。[n]しかし、100%生き残れる保証は[n]どこにもない。",
-  "en": "",
+  "en": "No. It is luck. Even the toughest veteran dies if he takes a single stray bullet. No one can see through every one of the countless bullets flying across a battlefield. With technique, it may be possible to lower the odds of being hit by one. But nowhere is there a guarantee that you will survive 100% of the time.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:011",
   "jp": "レイン：[n]最強の兵などいない…。[n]だからWAP操縦のテクニックを磨き、[n]実戦を潜り抜けてきたのですね。",
-  "en": "",
+  "en": "There's no such thing as the strongest soldier... So that is why you honed your WAP technique and made it through real combat.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:012",
   "jp": "[v0]：[n]規則だ。[n]答えるわけにはいかない。",
-  "en": "",
+  "en": "Discipline. The rules do not allow me to answer.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:013",
   "jp": "レイン：[n]そうですね。[n]申し訳ありません…。[n]任務や規則に忠実だからこそ、[n]戦場を生き延びられた[n]という事なのですね。",
-  "en": "",
+  "en": "You're right. I apologize... So you survived the battlefield precisely because you are faithful to your missions and the rules.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:014",
   "jp": "[v0]：[n]そうかもしれないな。[n]質問に対する答えはそれで良いか？",
-  "en": "",
+  "en": "Perhaps so. Does that answer your question?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:015",
   "jp": "レイン：[n]はい、あなたの強さがわかったような[n]気がします…。[n]ところで、演習の話が来ています。[n]詳しくは司令に直接聞いてください。[n]私は別の任務がありますので[n]今回は参加できません。[n]それから、今回から格納庫が[n]使用可能になっています。[n]格納庫はWAPの装備変更や、[n]パーツの売買が可能な施設です。[n]使い方はユウジ･キノシタに[n]聞いてください。",
-  "en": "",
+  "en": "Yes, I feel I understand your strength a little now... By the way, there is word of another exercise. Please ask the Commander directly for the details. I have a different assignment, so I can't take part this time. Also, the Hangar is available to you from now on. It's where you can change the equipment of your WAP and buy or sell parts. Please ask Yuji Kinoshita how to use it.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:016",
   "jp": "[v0]：[n]わかった。[n]司令のところに行ってみる。",
-  "en": "",
+  "en": "Understood. I will go and see the Commander.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:017",
   "jp": "レイン：[n]演習内容は司令に直接聞いてください。[n]それから、今回から格納庫が[n]使用可能になっています。[n]格納庫はWAPの装備変更や、[n]パーツの売買が可能な施設です。[n]使い方はユウジ･キノシタに[n]聞いてください。",
-  "en": "",
+  "en": "Please ask the Commander directly about the exercise. Also, the Hangar is available to you from now on. It's where you can change the equipment of your WAP and buy or sell parts. Please ask Yuji Kinoshita how to use it.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:018",
   "jp": "レイン：[n]私は別の任務に出かけます。",
-  "en": "",
+  "en": "I'm heading out on a different assignment.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_02:019",
   "jp": "[v0]：[n](訓練で金を稼げるとは思わなかったな…。）︀",
-  "en": "",
+  "en": "(I did not expect to earn money from training...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:020",
   "jp": "[v0]：[n](さっそくセットアップでもしておこう。）︀",
-  "en": "",
+  "en": "(I should do my setup right away.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:021",
   "jp": "[v0]：[n](よし。出撃だ。）︀",
-  "en": "",
+  "en": "(Good. Time to sortie.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:022",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]君のヴァンツァーの整備したんだけど…。[n]どうしたらあんなに関節部分が傷むんだ？　︀[n]もうちょっと、優しく、やさしーく[n]扱ってくれよ。",
-  "en": "",
+  "en": "Hey, [v0]. I did the maintenance on your wanzer, but... How'd you manage to wear out the joints that badly? Be a little more gentle with it, would you? Geeently.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_02:023",
   "jp": "太り気味のマット：[n]腕前の噂は本当だったようだな。[n]基地中、お前の話で持ちきりだ。",
-  "en": "",
+  "en": "Looks like the rumors about you were true. You're all anybody on this base is talkin' about.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_02:024",
   "jp": "陰気なガブリエル：[n]格納庫…最初はわかりづらいかも…[n]ユウジの話…聞いとけ…[n]それから…アイテムの装備…忘れがち…[n]バックパックが無くても…4つまでは[n]装備できるぞ…",
-  "en": "",
+  "en": "Hangar... confusing at first... maybe... Yuji's talk... listen to it... And... equipping items... easy to forget... No backpack... still holds four...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_02:025",
   "jp": "ファルコン：[n]昨日ハフマンに友軍の下士官達が着任した。[n]そこで、実戦経験の豊富な君に、[n]WAP戦での実戦の感触をレクチャーして[n]やってほしい。",
-  "en": "",
+  "en": "Some junior officers of ours arrived on Huffman yesterday. You have ample combat experience, so I would like you to teach them what real WAP combat feels like.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_02:026",
   "jp": "[v0]：[n]下士官の演習か。[n]了解だ。[n]演習は前回のキルハウスか？",
-  "en": "",
+  "en": "An exercise for junior officers. Understood. Is it in the same kill house as last time?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:027",
   "jp": "ファルコン：[n]そうだ。[n]今回は障害物をいくつか配してある。",
-  "en": "",
+  "en": "Yes. This time, I have had some obstacles placed in it.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_02:028",
   "jp": "[v0]：[n]参加する機体の数は？",
-  "en": "",
+  "en": "How many machines will take part?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:029",
   "jp": "ファルコン：[n]3機の小隊だ。[n]実戦の雰囲気を掴ませるため、[n]実弾を装填した火器を装備させてある。[n]今回は、下士官機を攻撃不能にしつつ、[n]ポイントB︀に到着すれば君の勝利と[n]いうことになる。",
-  "en": "",
+  "en": "A platoon of three. To give them a feel for real combat, I have had them equipped with firearms loaded with live rounds. This time, you win if you reach Point B while leaving the officers' machines unable to attack.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_02:030",
   "jp": "[v0]：[n]攻撃不能という事は、ボディパーツ以外を[n]破壊するという事か。",
-  "en": "",
+  "en": "Unable to attack... You mean I should destroy the parts other than the body.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:031",
   "jp": "ファルコン：[n]うむ。[n]ターゲットの撃破は極力避けるように。[n]あくまでも演習という事を忘れるな。[n]彼らの攻撃をかいくぐりポイントB︀を[n]目指してくれ。",
-  "en": "",
+  "en": "Yes. Avoid destroying the targets as far as possible. Do not forget that this is only an exercise. Slip through their attacks and make for Point B.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_02:032",
   "jp": "[v0]：[n]了解だ。[n]直ちに準備する。",
-  "en": "",
+  "en": "Understood. I will prepare at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_02:033",
   "jp": "ファルコン：[n]ターゲットの撃破は極力避けるように。[n]彼らの攻撃をかいくぐりポイントB︀を[n]目指してくれ。",
-  "en": "",
+  "en": "Avoid destroying the targets as far as possible. Slip through their attacks and make for Point B.",
   "box": "station",
   "speaker": "ファルコン"
  }

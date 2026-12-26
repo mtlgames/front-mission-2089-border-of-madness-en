@@ -2,299 +2,299 @@
  {
   "id": "station_53:000",
   "jp": "レイン：[n]隊長、おはようございます。",
-  "en": "",
+  "en": "Good morning, Captain.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_53:001",
   "jp": "[v0]：[n]レイン、寝不足のようだな。",
-  "en": "",
+  "en": "Rain. You appear short on sleep.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:002",
   "jp": "レイン：[n]え！顔に出てました？[n]…オッドアイの手伝いをしていたら、[n]朝になってしまいました…。[n]私は途中で寝てしまったようですが、[n]オッドアイが頑張って解析したみたいです。",
-  "en": "",
+  "en": "Oh! Does it show? ...I was helping Oddeye, and before I knew it, it was morning... I seem to have dozed off partway, but Oddeye kept at it and finished the analysis.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_53:003",
   "jp": "[v0]：[n]そうか。[n]ご苦労だったな。[n]少し休むと良い。",
-  "en": "",
+  "en": "I see. Good work. You should get some rest.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:004",
   "jp": "レイン：[n]ありがとうございます。[n]私は大丈夫ですが、でもせっかくなので、[n]シャワーに行ってきますね。",
-  "en": "",
+  "en": "Thank you, sir. I'm quite all right, but since you offer, I think I'll go and take a shower.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_53:005",
   "jp": "レイン：[n]私、徹夜って[n]出来ないたちなんですよねぇ…。[n]それではシャワーに行ってきます。",
-  "en": "",
+  "en": "I've never been any good at staying up all night... Well then, I'm off to take a shower.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_53:006",
   "jp": "レイン：[n]潜入作戦ですか？[n]バックアップ了解です。[n]早速準備しますね。",
-  "en": "",
+  "en": "An undercover operation? Understood, I'll provide backup. I'll get ready right away.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_53:007",
   "jp": "レイン：[n]え？[n]私と隊長が潜入作戦ですか？[n]服装は…。[n]さすがにこのままではおかしいですよね？[n]隊長はどうします？[n]スーツですか？",
-  "en": "",
+  "en": "What? You and I, on an undercover operation? What should I wear...? We'd look rather odd dressed like this, wouldn't we? What will you wear, Captain? A suit?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_53:008",
   "jp": "[v0]：[n]スーツの類は持ち合わせていないな…。[n]目立たない程度の私服で良いと思うが。",
-  "en": "",
+  "en": "I do not own a suit, or anything like one... I believe plain clothes will do, as long as they do not stand out.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:009",
   "jp": "レイン：[n]そ、そうですよね…。[n]了解です、早速着替えてきますね。",
-  "en": "",
+  "en": "O-Of course... Understood. I'll go and get changed right away.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_53:010",
   "jp": "オッドアイ：[n]ふわぁ～…。[n]おはよーゴザイマス…。",
-  "en": "",
+  "en": "Fwaaah... Gooood morning, sirrr...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:011",
   "jp": "チャンプ：[n]オッドアイ、まさか寝てないのか？",
-  "en": "",
+  "en": "Oddeye, don't tell me you ain't slept!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_53:012",
   "jp": "オッドアイ：[n]ふふふ。[n]アイシャのためです。[n]これくらいなんともありません！[n]レインさんにも手伝ってもらいました。[n]おかげで解析できましたよ！",
-  "en": "",
+  "en": "Hehehe. It's for Aisha. This is nothing at all! Rain-san helped me out too. And thanks to that, I cracked it!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:013",
   "jp": "グレイ：　[n]二人とも徹夜かぁ…。",
-  "en": "",
+  "en": "Gray:[n]You both pulled an all-nighter, huh...",
   "box": "station"
  },
  {
   "id": "station_53:014",
   "jp": "オッドアイ：[n]理論は単純でした。[n]受信機でキャッチした信号の変動地点から、[n]発信機が途絶えた地点。[n]この間にすり代わった可能性があります。",
-  "en": "",
+  "en": "The theory was simple. There's the point where the signal we picked up changed, and the point where the transmitter went dead. They might've made the switch somewhere between the two.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:015",
   "jp": "チャンプ：[n]え？[n]なんでそう言えるんだ？",
-  "en": "",
+  "en": "Huh? How d'you figure that?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_53:016",
   "jp": "オッドアイ：[n]あの発信機は、軍では[n]あまり使われない電波を使ってました。[n]でも、アイシャがそれに気付いて、[n]わたし達が拾いやすいように出力を[n]変えたんだと思います。[n]使い方を教えてないけど、[n]すぐにわかったんでしょうね。[n]それがわたしの誤算でした…。[n]だから電源消耗が激しかったんですね。[n]いくら受信機の出力を上げたとしても、[n]それほど発信機の負担にはならないと思い、[n]そこからシミュレートしてみました。[n]そうすると、",
-  "en": "",
+  "en": "That transmitter used a frequency the military hardly ever uses. But I think Aisha noticed, and changed the output so it'd be easier for us to pick up. I never taught her how to use it, but I guess she figured it out right away. That's where I miscalculated... No wonder it was burning through its battery so fast. I assumed that however far I turned up the receiver, it wouldn't put much strain on the transmitter, and I ran a simulation from there. And when I did that...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:017",
   "jp": "チャンプ：　[n]スマン、オッドアイ。[n]君が何を言っているのか、[n]さっぱりワカリマセン。",
-  "en": "",
+  "en": "Champ:[n]Sorry, Oddeye. I regret to inform you, I do not comprehend one single word you are saying.",
   "box": "station"
  },
  {
   "id": "station_53:018",
   "jp": "グレイ：[n]なるほど！[n]簡単に言うと、アイシャが良かれと思って、[n]発信機の出力を上げたら、敵に気付かれ、[n]逆に利用されたと言う事か。",
-  "en": "",
+  "en": "I get it! So in simple terms, Aisha meant well and turned up the transmitter's output, but the enemy noticed and used it against us.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_53:019",
   "jp": "オッドアイ：[n]たぶん間違いないです。[n]あ、隊長、[n]これがシミュレートの結果です。",
-  "en": "",
+  "en": "I'm pretty sure that's it. Oh, Captain, here are the results of the simulation.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:020",
   "jp": "[v0]：[n]さすがだな。[n]早速ロイに持って行こう。[n]オッドアイ、少し休むと良い。",
-  "en": "",
+  "en": "Impressive work. I will take this to Roy at once. Oddeye, you should get some rest.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:021",
   "jp": "オッドアイ：[n]はーい。[n]出撃が決まったら教えてくださ～い。",
-  "en": "",
+  "en": "Okaaay. Let me know when we're heading ooout...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:022",
   "jp": "[v0]：[n]わかった。[n]司令部に行ってくる。",
-  "en": "",
+  "en": "Understood. I am going to Headquarters.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:023",
   "jp": "チャンプ：[n]オッドアイとアイシャ…。[n]あの二人、もしかしてすごい奴らなのか？",
-  "en": "",
+  "en": "Oddeye and Aisha... Hey, are those two, like, seriously amazing?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_53:024",
   "jp": "グレイ：[n]今気付いたのか…。[n]って、[n]チャンプも十分すごいはずなんだが…。",
-  "en": "",
+  "en": "You only just noticed...? I mean, you're supposed to be pretty amazing yourself, Champ...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_53:025",
   "jp": "チャンプ：[n]いや、なんか、[n]ものすごい距離を感じるぞ？[n]久々にロードワークに行ってくる…。",
-  "en": "",
+  "en": "Nah, it's like they're miles and miles away from me, y'know? Gonna go do some roadwork. Been a while...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_53:026",
   "jp": "グレイ：[n]ああ。[n]僕は付き合わないけど…。",
-  "en": "",
+  "en": "Sure. Don't expect me to come along, though...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_53:027",
   "jp": "チャンプ：[n]気にするな。[n]今日は―人で走ってくるぜ…。",
-  "en": "",
+  "en": "Don't sweat it. Today I'm runnin' alone...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_53:028",
   "jp": "グレイ：[n]何へこんでるんだ。",
-  "en": "",
+  "en": "What are you so down about?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_53:029",
   "jp": "チャンプ：[n]ロードワークに行ってくるぜ！",
-  "en": "",
+  "en": "I'm off to do my roadwork!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_53:030",
   "jp": "チャンプ：[n]は？[n]潜入作戦？[n]敵地で大暴れか。[n]面白そうだな！[n]って、俺は後方待機か…。",
-  "en": "",
+  "en": "Huh? Undercover operation? So we go wild in enemy territory? Sounds like fun! Wait, I'm on standby in the rear...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_53:031",
   "jp": "オッドアイ：[n]徹夜明けのコーヒーはカクベツデス！",
-  "en": "",
+  "en": "Coffee after an all-nighter is, like, EXTRA special, sir!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:032",
   "jp": "オッドアイ：[n]えぇ！[n]わたしと隊長がですか？じゃ、変装ですね！[n]ん～、どんなコスチュームがイイかなぁ…。[n]隊長はどんな格好で行きます？[n]わたしも隊長に合わせたほうが[n]いいですよね？",
-  "en": "",
+  "en": "Whaaat! You and me, Captain? Then we need disguises! Hmm, what kind of costume would be good...? What are you going as, Captain? I should match you, right?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:033",
   "jp": "[v0]：[n]特に考えてはいなかったが、[n]目立たない程度の私服で良いと思うが。",
-  "en": "",
+  "en": "I had not given it much thought, but I believe plain clothes will do, as long as they do not stand out.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:034",
   "jp": "オッドアイ：[n]あ、そうですね。[n]危なくコスプレに走りそうでした…。[n]早速着替えに行ってきます！",
-  "en": "",
+  "en": "Oh, good point. I was this close to going full cosplay... I'll go get changed right away!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:035",
   "jp": "オッドアイ：[n]潜入作戦？[n]了解です、バックアップは任せてください！",
-  "en": "",
+  "en": "Undercover operation? Got it, leave the backup to me!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_53:036",
   "jp": "グレイ：[n]チャンプ、何へこんでるんだ。",
-  "en": "",
+  "en": "Champ, what are you so down about?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_53:037",
   "jp": "グレイ：[n]潜入作戦ですか？[n]了解です。[n]出撃準備をします。",
-  "en": "",
+  "en": "An undercover operation? Understood. I'll get ready to move out.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_53:038",
   "jp": "[v0]：[n](発信機をすり替えるような敵か…。）︀",
-  "en": "",
+  "en": "(An enemy capable of swapping out the transmitter...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:039",
   "jp": "[v0]：[n](私服…。[n]この前レインとオッドアイの3人で[n]行った時に買った服しか無いが…。）︀",
-  "en": "",
+  "en": "(Plain clothes... All I have is what I bought when I went out with Rain and Oddeye the other day...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:040",
   "jp": "堅物のサム：[n]〇.C.U.のそれぞれの基地に、[n]どんどん物資が送られてるな。[n]ここだけの話、U.S.N.側も[n]同じように増強されてるんだ。[n]ホント、―触即発だよ。",
-  "en": "",
+  "en": "Supplies are pouring into every O.C.U. base. Just between us, the U.S.N. side is building up in exactly the same way. Honestly, one spark and it all goes up.",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_53:041",
   "jp": "賭け事好きのディーン：[n]不謹慎だとは思うけど、[n]君らがアイシャを救出できるかで[n]賭けが始まってるんだ。[n]もちろん俺は救出するほうに賭けてるぜ。",
-  "en": "",
+  "en": "I know it's in poor taste, but there's a pool going on whether you guys can rescue Aisha. My money's on the rescue, of course.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_53:042",
   "jp": "物知り顔のジョン：[n][v0]隊長、君のB︀ATS以前の[n]記録を探させてもらった。[n]スモレンスクの孤児院に居た事は[n]わかったが、その前後が―切不明だな…。[n]あ、いや、答えたくなければいいんだ…。[n]それから〇.C.U.に渡って、[n]入隊試験後すぐに特殊部隊入りか…",
-  "en": "",
+  "en": "Captain [v0], I looked for your records from before BATS. You were in an orphanage in Smolensk, but before and after that, it's a complete blank... Ah, no, you needn't answer if you'd rather not... Then you came to the O.C.U. and joined special forces right after the entrance exam...",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
@@ -313,35 +313,35 @@
  {
   "id": "station_53:045",
   "jp": "[v0]：[n]オッドアイがデコイプロセスを解析した。[n]これがそのデータらしい。",
-  "en": "",
+  "en": "Oddeye has analyzed how the decoy was done. This is the data.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:046",
   "jp": "ロイ：[n]…なるほど。[n]北上していた可能性があるのか。[n]私の部下から、本国からハフマンに[n]優秀な医療スタッフを強制的に[n]集めている組織があるらしいという[n]情報が入った。[n]それが先の現場の丁度北にあたる[n]地域での話だ。",
-  "en": "",
+  "en": "...I see. So they may have been moving north. My people have informed me of an organization that appears to be rounding up skilled medical staff in the home country and forcing them to come to Huffman. The area in question happens to lie directly north of the last site.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_53:047",
   "jp": "[v0]：[n]可能性はあるな。[n]しかし、医療関係の非戦闘組織が[n]相手となると、我々傭兵部隊が[n]接触するのは難しいな。",
-  "en": "",
+  "en": "It is possible. But if we are dealing with a non-combat medical organization, it will be difficult for a mercenary unit like ours to make contact.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:048",
   "jp": "ロイ：[n]よって今回はWAPでの作戦は見送る。[n]施設のスタッフと接触して情報を[n]掴んで欲しい。[n]言わば潜入作戦だ。",
-  "en": "",
+  "en": "So there will be no WAP operation this time. I want you to approach the facility's staff and get information. In other words, go undercover.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_53:049",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Understood.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_01:036"
@@ -349,42 +349,42 @@
  {
   "id": "station_53:050",
   "jp": "ロイ：[n]現地での情報収集は、隊長ともう―人。[n]パートナーは女性のほうが[n]怪しまれずに済むだろう。[n]オッドアイとレインどちらかと[n]医療スタッフに接触してみてくれ。",
-  "en": "",
+  "en": "You and one other will gather the information on site. A female partner should attract less suspicion. Take either Oddeye or Rain and try to make contact with the medical staff.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_53:051",
   "jp": "[v0]：[n]それなら…。",
-  "en": "",
+  "en": "In that case...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:052",
   "jp": "ロイ：[n]なるほど。[n]確かに彼女なら任務に向いているな。[n]今回WAPでの作戦ではないが、[n]念のため3人にはWAPで[n]待機させたほうが良いだろう。",
-  "en": "",
+  "en": "I see. Yes, she is well suited to the job. This is not a WAP operation, but as a precaution, it would be best to have the other three stand by in their WAPs.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_53:053",
   "jp": "[v0]：[n]了解だ。[n]出撃準備をする。",
-  "en": "",
+  "en": "Understood. I will prepare to move out.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:054",
   "jp": "ロイ：[n]今回WAPでの作戦ではないが、[n]念のため3人にはWAPで[n]待機させたほうが良いだろう。",
-  "en": "",
+  "en": "This is not a WAP operation, but as a precaution, it would be best to have the other three stand by in their WAPs.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_53:055",
   "jp": "[v0]：[n]オッドアイがデコイプロセスを解析した。[n]これがそのデータらしい。",
-  "en": "",
+  "en": "Oddeye has analyzed how the decoy was done. This is the data.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_53:045"
@@ -392,7 +392,7 @@
  {
   "id": "station_53:056",
   "jp": "ロイ：[n]…なるほど。[n]北上していた可能性があるのか。[n]私の部下から、本国からハフマンに[n]優秀な医療スタッフを強制的に[n]集めている組織があるらしいという[n]情報が入った。[n]それが先の現場の丁度北にあたる[n]地域での話だ。",
-  "en": "",
+  "en": "...I see. So they may have been moving north. My people have informed me of an organization that appears to be rounding up skilled medical staff in the home country and forcing them to come to Huffman. The area in question happens to lie directly north of the last site.",
   "box": "station",
   "speaker": "ロイ",
   "dup": "station_53:046"
@@ -400,7 +400,7 @@
  {
   "id": "station_53:057",
   "jp": "[v0]：[n]可能性はあるな。[n]しかし、医療関係の非戦闘組織が[n]相手となると、我々傭兵部隊が[n]接触するのは難しいな。",
-  "en": "",
+  "en": "It is possible. But if we are dealing with a non-combat medical organization, it will be difficult for a mercenary unit like ours to make contact.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_53:047"
@@ -408,14 +408,14 @@
  {
   "id": "station_53:058",
   "jp": "ロイ：[n]よって今回はWAPでの作戦は見送る。施設のスタッフと接触して情報を[n]掴んで欲しい。[n]言わば潜入作戦だ。",
-  "en": "",
+  "en": "So there will be no WAP operation this time. I want you to approach the facility's staff and get information. In other words, go undercover.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_53:059",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Understood.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_01:036"
@@ -423,34 +423,34 @@
  {
   "id": "station_53:060",
   "jp": "ロイ：今回WAPでの作戦ではないが、[n]念のため、チャンプ、グレイ、オッドアイの[n]3名はWAPで待機させ、隊長と[n]レインの2名で医療スタッフと[n]接触してみてくれ。",
-  "en": "",
+  "en": "Roy:[n]This is not a WAP operation, but as a precaution, have Champ, Gray and Oddeye stand by in their WAPs, while you and Rain try to make contact with the medical staff.",
   "box": "station"
  },
  {
   "id": "station_53:061",
   "jp": "[v0]：[n]敵に気取られた場合、[n]戦闘も止む無しか。",
-  "en": "",
+  "en": "If the enemy sees through us, combat may be unavoidable.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:062",
   "jp": "ロイ：[n]君なら対人戦も得意だった筈だ。[n]しかし、WAPが相手となれば、[n]3名は待機させておきたい。",
-  "en": "",
+  "en": "As I recall, you are good at fighting on foot as well. But should it come to WAPs, I want those three standing by.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_53:063",
   "jp": "[v0]：[n]…了解だ。[n]出撃準備をする。",
-  "en": "",
+  "en": "...Understood. I will prepare to move out.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_53:064",
   "jp": "ロイ：[n]今回WAPでの作戦ではないが、[n]念のため、チャンプ、グレイ、オッドアイの[n]３名はWAPで待機させ、隊長と[n]レインの2名で施設のスタッフと[n]接触してみてくれ。",
-  "en": "",
+  "en": "This is not a WAP operation, but as a precaution, have Champ, Gray and Oddeye stand by in their WAPs, while you and Rain try to make contact with the facility's staff.",
   "box": "station",
   "speaker": "ロイ"
  }

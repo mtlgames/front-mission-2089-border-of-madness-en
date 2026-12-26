@@ -2,63 +2,63 @@
  {
   "id": "station_09:000",
   "jp": "レイン：[n]隊長。[n]おはようございます。",
-  "en": "",
+  "en": "Good morning, Captain.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:001",
   "jp": "[v0]：[n]おはようレイン。",
-  "en": "",
+  "en": "Good morning, Rain.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:002",
   "jp": "レイン：[n]あら？[n]隊長、目の下にくまができてません？",
-  "en": "",
+  "en": "Oh? Captain, do you have dark circles under your eyes?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:003",
   "jp": "[v0]：[n]ああ、昨夜激しい頭痛に襲われて、[n]寝不足のようだ。",
-  "en": "",
+  "en": "Yes. I had a violent headache last night. It seems I did not get enough sleep.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:004",
   "jp": "レイン：[n]頭痛ですか？[n]もしかして持病でしょうか？",
-  "en": "",
+  "en": "A headache? Is it a chronic condition, by any chance?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:005",
   "jp": "[v0]：[n]…ああ、2年ほど前から時々発作的に[n]激しい頭痛があるのだ。[n]医務室でもらった鎮痛剤のおかげで、[n]今は落ち着いているが。",
-  "en": "",
+  "en": "...Yes. For about two years now, I have had sudden attacks of violent headaches. The painkillers I got from the infirmary have it under control for now.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:006",
   "jp": "レイン：[n]ストレスかもしれませんね。[n]無理しないでくださいね。",
-  "en": "",
+  "en": "It might be stress. Please don't push yourself.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:007",
   "jp": "レイン：[n]隊長。[n]あまり無理しないでくださいね。",
-  "en": "",
+  "en": "Captain. Please don't push yourself too hard.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:008",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -66,84 +66,84 @@
  {
   "id": "station_09:009",
   "jp": "チャンプ：[n]お、隊長。[n]おはよう！",
-  "en": "",
+  "en": "Oh, Captain. Mornin'!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_09:010",
   "jp": "[v0]：[n]おはようチャンプ。[n]…朝から随分と豪華な食事だな。",
-  "en": "",
+  "en": "Good morning, Champ. ...That is quite a lavish meal for this early in the day.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:011",
   "jp": "チャンプ：[n]ここのステーキ旨いぜ？[n]隊長も―緒に肉食わねぇか？",
-  "en": "",
+  "en": "The steak here is damn good! How 'bout havin' some meat with me, Captain?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_09:012",
   "jp": "[v0]：[n]たしかに朝食に肉料理は[n]消化に良いらしいが…。[n]さすがに朝からは食えないな。",
-  "en": "",
+  "en": "I have heard that meat at breakfast is good for the digestion... But even so, I could not eat that in the morning.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:013",
   "jp": "チャンプ：[n]この血の滴るようなレア。[n]食えないなんて勿体無いぜ！",
-  "en": "",
+  "en": "Look how rare it is, drippin' with blood! You're missin' out if you can't eat this!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_09:014",
   "jp": "[v0]：[n]私はサプリメントとレーションで十分だ。",
-  "en": "",
+  "en": "Supplements and rations are enough for me.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:015",
   "jp": "チャンプ：[n]朝からレーションかよ…？[n]あんな不味い物よく食えるなぁ…。",
-  "en": "",
+  "en": "Rations, first thing in the mornin'...? How can you eat that nasty stuff...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_09:016",
   "jp": "[v0]：[n]味には拘らないようにしている。[n]戦場では食事など選べないのでな。[n]慣らすように朝から食っていたら、[n]自然と習慣になったようだ。",
-  "en": "",
+  "en": "I make a point of not caring about taste. One cannot choose one's meals on the battlefield. I began eating them in the morning to get used to them, and it naturally became a habit.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:017",
   "jp": "チャンプ：[n]俺には真似できねぇや…。",
-  "en": "",
+  "en": "I could never do what you do...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_09:018",
   "jp": "[v0]：[n]私もだ。朝から肉は真似できない。",
-  "en": "",
+  "en": "Nor I what you do. I could never eat meat in the morning.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:019",
   "jp": "チャンプ：[n]肉うめぇ！",
-  "en": "",
+  "en": "Man, this meat's good!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_09:020",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -151,77 +151,77 @@
  {
   "id": "station_09:021",
   "jp": "オッドアイ：[n]ふわぁ…[n]隊長おはよーございます…。",
-  "en": "",
+  "en": "Yaaawn... Mornin', Captain...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_09:022",
   "jp": "[v0]：[n]おはようオッドアイ。[n]まだ眠そうだな。",
-  "en": "",
+  "en": "Good morning, Oddeye. You still look sleepy.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:023",
   "jp": "オッドアイ：[n]はい…。[n]朝弱いんですよ…。[n]あ、隊長も目の下にくま作ってますね。[n]私も朝までネットで戦闘していました…。",
-  "en": "",
+  "en": "Yeah... I'm no good in the mornings... Oh, you've got dark circles under your eyes too, Captain. I was up till morning fighting online myself...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_09:024",
   "jp": "[v0]：[n]ネットで戦闘？",
-  "en": "",
+  "en": "Fighting online?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:025",
   "jp": "オッドアイ：[n]はい…。[n]私の所属するクランで[n]イベントがあったのですよ。[n]決勝戦の相手が結構強くて…。",
-  "en": "",
+  "en": "Yep... The clan I'm in had an event. The team we faced in the final was pretty tough...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_09:026",
   "jp": "[v0]：[n]何かの勝負をしていたようだな。",
-  "en": "",
+  "en": "It sounds as if you were in some kind of contest.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:027",
   "jp": "オッドアイ：[n]はい。[n]おかげで優勝できたので、しばらくは[n]ログインを控えようと思ってます。",
-  "en": "",
+  "en": "Yep! And it paid off, 'cause we won! So I think I'll cut down on logging in for a while.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_09:028",
   "jp": "[v0]：[n]なるほど。[n]無理はするな。[n]仕事に響くぞ。",
-  "en": "",
+  "en": "I see. Do not overdo it. It will affect your work.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:029",
   "jp": "オッドアイ：[n]はーい。[n]気をつけます。",
-  "en": "",
+  "en": "Okaaay. I'll be careful.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_09:030",
   "jp": "オッドアイ：[n]ふわぁ…。",
-  "en": "",
+  "en": "Yaaawn...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_09:031",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -229,56 +229,56 @@
  {
   "id": "station_09:032",
   "jp": "バギー：[n]隊長おはよう！",
-  "en": "",
+  "en": "Morning, Captain!",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_09:033",
   "jp": "[v0]：[n]バギーか。[n]朝から元気じゃないか。",
-  "en": "",
+  "en": "Buggy. You are full of energy this morning.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:034",
   "jp": "バギー：[n]WAPのリハビリをしようと思ったんだが、[n]朝からじゃないと、訓練施設が[n]つかえなくってねぇ。",
-  "en": "",
+  "en": "I figured I'd get some WAP rehab in, but mornings are the only time I can get the training facility, y'know?",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_09:035",
   "jp": "[v0]：[n]なるほどな。[n]そういえば、アルケミストの姿が[n]見えないようだが？",
-  "en": "",
+  "en": "I see. By the way, I do not see Alchemist anywhere.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:036",
   "jp": "バギー：[n]まだ寝てるんじゃないかなぁ。[n]奴はまじめすぎなのか[n]付き合い悪くってね。",
-  "en": "",
+  "en": "Probably still asleep. Maybe he's just too serious, but the guy's not much for hanging out with us, y'know?",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_09:037",
   "jp": "[v0]：[n]そうか。",
-  "en": "",
+  "en": "I see.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:038",
   "jp": "バギー：[n]さて、久々にWAPだ。",
-  "en": "",
+  "en": "Well, time to get back in a WAP. It's been a while.",
   "box": "station",
   "speaker": "バギー"
  },
  {
   "id": "station_09:039",
   "jp": "バギー：[n]さて、久々にWAPだ。",
-  "en": "",
+  "en": "Well, time to get back in a WAP. It's been a while.",
   "box": "station",
   "speaker": "バギー",
   "dup": "station_09:038"
@@ -286,21 +286,21 @@
  {
   "id": "station_09:040",
   "jp": "[v0]：[n]（アルケミストがいないようだな…、[n]彼はなぜか以前いた部隊を思い出させる…。）[n]（未だにあのことを思い出すと、[n]頭痛が起きるな…。）",
-  "en": "",
+  "en": "(Alchemist does not seem to be here... For some reason, he reminds me of the unit I used to be in...) (Even now, remembering what happened brings on a headache...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:041",
   "jp": "[v0]：[n](久々に激しい頭痛があったな…。）︀[n](医務室にある薬。多めに貰っておくか。）︀",
-  "en": "",
+  "en": "(It has been a while since I had a headache that violent...) (The medicine in the infirmary... I should ask for extra.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:042",
   "jp": "[v0]：[n](よし。出撃だ。）︀",
-  "en": "",
+  "en": "(Good. Time to sortie.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_02:021"
@@ -308,175 +308,175 @@
  {
   "id": "station_09:043",
   "jp": "レイン：[n]……あの、エレンさん、[n]もし機密に触れていたら[n]申し訳ないのですが…。",
-  "en": "",
+  "en": "......Um, Ellen-san? I'm sorry if this touches on anything classified, but...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:044",
   "jp": "エレン：[n]どうしたの、あらたまって？",
-  "en": "",
+  "en": "What is it? Why so formal?",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_09:045",
   "jp": "レイン：[n]傭兵の行方不明事件って、[n]正規軍には伝わってますか？",
-  "en": "",
+  "en": "Has the regular army been told about the mercenaries who have gone missing?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:046",
   "jp": "エレン：[n]ああ、その件…。[n]あなたも被害者だってことまで[n]知ってるわよ。",
-  "en": "",
+  "en": "Oh, that... I even know that you were one of the victims.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_09:047",
   "jp": "レイン：[n]正規軍は調査などを[n]行っているのでしょうか？",
-  "en": "",
+  "en": "Is the regular army conducting any kind of investigation?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:048",
   "jp": "エレン：[n]…やってないし、[n]やろうともしていないわ。",
-  "en": "",
+  "en": "...No, they aren't. And they don't intend to, either.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_09:049",
   "jp": "レイン：[n]えっ？",
-  "en": "",
+  "en": "What?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:050",
   "jp": "エレン：[n]国境調査の命令が出たときに[n]言われたのよ。[n]極力その件については接触を[n]避けるようにって。",
-  "en": "",
+  "en": "When I got my orders for the border inspection, I was told to avoid any contact with that matter as far as possible.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_09:051",
   "jp": "レイン：[n]そんな…。[n]国境を守るために傭兵を雇っているのに、[n]行方不明になっても調査をしないなんて[n]矛盾してませんか！？",
-  "en": "",
+  "en": "But that's... They hire mercenaries to protect the border, and then when we go missing, they don't even investigate? Isn't that a contradiction!?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:052",
   "jp": "エレン：[n]そうね。[n]だけどレイン、私もただの傭兵。[n]下されたミッションについての質問は[n]できても、出されていないミッションを[n]実行することは無理よ。",
-  "en": "",
+  "en": "It is. But Rain, I'm just a mercenary, too. I can ask questions about a mission I've been given, but I can't carry out one that was never ordered.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_09:053",
   "jp": "レイン：[n]すいません。[n]つい…[n]あ、隊長、いつからそこに？",
-  "en": "",
+  "en": "I'm sorry. I just... Oh, Captain, how long have you been standing there?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:054",
   "jp": "[v0]：[n]すまない。[n]聞くつもりは無かったのだが…。[n]レイン、君らしくないな。[n]傭兵の規則はわかっていると思うが。",
-  "en": "",
+  "en": "I am sorry. I did not mean to listen in... Rain, this is not like you. You know the rules for mercenaries, I trust.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:055",
   "jp": "エレン：[n]いいのよ、[v0]。[n]レインは被害者なんだから[n]憤慨する気持ちはわかるわ。[n]…今度機会があれば、[n]この件聞いてみるけど、[n]あまり期待しないでね。",
-  "en": "",
+  "en": "It's all right, [v0]. Rain was one of the victims, so I understand why she's outraged. ...If I get the chance, I'll ask about it, but don't get your hopes up, okay?",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_09:056",
   "jp": "レイン：[n]ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_09:057",
   "jp": "エレン：[n]傭兵が行方不明になっている件…[n]今度機会があれば、聞いてみるけど、[n]あまり期待しないでね。",
-  "en": "",
+  "en": "About those missing mercenaries... If I get the chance, I'll ask about it, but don't get your hopes up, okay?",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_09:058",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]なんか、また傭兵の脱走者が[n]出たって噂だな。[n]本当は脱走じゃなくて[n]行方不明事件かもな。",
-  "en": "",
+  "en": "Hey, [v0]. Rumor has it some more mercenaries have deserted. Maybe they didn't really desert, though. Maybe they went missing.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_09:059",
   "jp": "太り気味のマット：[n]アルケミストはお前の部隊には[n]所属していないようだな。[n]ファルコンはもう―隊作るつもりかね？",
-  "en": "",
+  "en": "Looks like Alchemist hasn't been assigned to your squad. Is Falcon planning to put together another one?",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_09:060",
   "jp": "陰気なガブリエル：[n]…オッドアイ…強い…[n]…まったく歯が立たない…",
-  "en": "",
+  "en": "...Oddeye... strong... ...No match for her... at all...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_09:061",
   "jp": "ファルコン：[n]遺憾ながら、近隣の傭兵部隊から[n]3名の脱走者が出た。[n]彼らはウェイン山脈の森林地帯を逃亡中だ。",
-  "en": "",
+  "en": "I regret to say that three pilots have deserted from a nearby mercenary unit. They are now on the run in the forests of the Wayne Mountains.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_09:062",
   "jp": "[v0]：[n]傭兵契約58条、任務外行動は[n]契約破棄とみなし、脱走扱いとなり、[n]場合によっては懸賞金を科される。[n]…彼らの逮捕が任務か？",
-  "en": "",
+  "en": "Mercenary contract, article 58. Acting outside a mission is deemed a breach of contract and treated as desertion. In some cases, a bounty is imposed. ...Our mission is to arrest them?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:063",
   "jp": "ファルコン：[n]無論、投降を促してもいいが、[n]抵抗するようならWAPごと撃破しても[n]構わない。",
-  "en": "",
+  "en": "You may urge them to surrender, of course. But if they resist, I do not mind if you destroy them along with their WAPs.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_09:064",
   "jp": "[v0]：[n]部隊の規律を正すためか…。",
-  "en": "",
+  "en": "To maintain discipline in the ranks...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:065",
   "jp": "ファルコン：[n]うむ、傭兵の規則だ。[n]彼らはまともな装備もない状態だ。[n]すぐに追いつけるだろうが、[n]潜伏している可能性が高い。",
-  "en": "",
+  "en": "Yes. Those are the rules for mercenaries. They do not have any decent equipment. You should catch up with them soon, but it is very likely that they are in hiding.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_09:066",
   "jp": "[v0]：[n]できるだけ早期に発見し、無力化し、[n]連れ帰れば良いのだな？",
-  "en": "",
+  "en": "So we find them as early as possible, neutralize them, and bring them back. Correct?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:067",
   "jp": "ファルコン：[n]可能ならばな。[n]現場での判断は君に任せる。[n]しかし…彼らの逃亡に使用している[n]WAPも貴重な戦力だ。[n]パーツだけでも持ち帰ってくれ[n]という話だ。",
-  "en": "",
+  "en": "If you can. I leave the decisions in the field to you. However... the WAPs they are using to escape are also valuable assets. I am told we should at least recover the parts.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -491,21 +491,21 @@
  {
   "id": "station_09:069",
   "jp": "ファルコン：[n]今回もバギーを増援として参加させる。[n]現地で合流後任務を開始してくれ。",
-  "en": "",
+  "en": "Buggy will reinforce you again this time. Begin the mission once you have linked up with him on site.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_09:070",
   "jp": "[v0]：[n]了解。直ちに出撃する。",
-  "en": "",
+  "en": "Understood. We will move out at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_09:071",
   "jp": "ファルコン：[n]今回もバギーを増援として参加させる。[n]現地で合流後任務を開始してくれ。",
-  "en": "",
+  "en": "Buggy will reinforce you again this time. Begin the mission once you have linked up with him on site.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_09:069"
@@ -513,70 +513,70 @@
  {
   "id": "station_09:072",
   "jp": "？？？：[n]例の部隊の生存者2名を確認。[n]引き続き監視を行う。",
-  "en": "",
+  "en": "Two survivors of the unit in question confirmed. Continuing surveillance.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_09:073",
   "jp": "？？？：[n]監視は良い。[n]そろそろどっちか誘い出せないのか？[n]クライアントがうるさいんでな。",
-  "en": "",
+  "en": "Enough with the surveillance. Can't you lure one of them out already? The client won't stop nagging me.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_09:074",
   "jp": "？？？：[n]無理だ。[n]勘の鋭い奴が隊長をやっている。[n]これ以上の行動は感づかれそうだ。[n]それに…いやなんでもない。",
-  "en": "",
+  "en": "Impossible. Their captain has sharp instincts. Any further action and he'll catch on. Besides... No, forget it.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_09:075",
   "jp": "？？？：[n]なんだよその勘の鋭い奴ってのは？[n]気になる事があるならちゃんと報告しろ。",
-  "en": "",
+  "en": "What's this about sharp instincts? If something's bothering you, report it properly.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_09:076",
   "jp": "？？？：[n]…コウモリの翼を模したタトゥを[n]している男が隊長をやっているのだが、[n]この部隊章は見たことが無い。",
-  "en": "",
+  "en": "...The man serving as captain has a tattoo in the shape of bat wings. I've never seen that unit emblem before.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_09:077",
   "jp": "？？？：[n]何だと！？[n]コウモリの翼…その男の名前は？",
-  "en": "",
+  "en": "What!? Bat wings... What's this man's name?",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_09:078",
   "jp": "？？？：[n][v0]と名乗っている。[n]もちろん傭兵のコードネームだ。[n]本名は不明。",
-  "en": "",
+  "en": "He goes by [v0]. A mercenary codename, of course. Real name unknown.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_09:079",
   "jp": "？？？：[n][v0]…。[n]ばかな…そんなはずは無い。[n]…X︀ｰ26、その男も監視しておけ。",
-  "en": "",
+  "en": "[v0]... That's crazy... It can't be. ...X-26, keep that man under surveillance, too.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_09:080",
   "jp": "？？？：[n]了解。[n]以上報告を終える。",
-  "en": "",
+  "en": "Roger. End of report.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_09:081",
   "jp": "？？？：[n]（コウモリの翼…[v0]…[n]バレット[v0]…。）[n]（しかし、奴が戦場に戻って[n]来るはずが無い…。）",
-  "en": "",
+  "en": "(Bat wings... [v0]... Bullet [v0]...) (But there's no way he'd ever come back to the battlefield...)",
   "box": "station",
   "speaker": "？？？"
  }

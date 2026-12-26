@@ -45,8 +45,10 @@ def line_width(line, glyphs, font, id_=None):
         if m := re.fullmatch(r"\[(x|dx|v)(-?\d+)\]", token):
             n = int(m[2])
             x = n if m[1] == "x" else x + (n if m[1] == "dx" else widest[n] + 1)
-        elif msg.raw_token(token) is None:
-            x += font.width(ord(msg.encode_en(token, glyphs, font))) + 1
+        else:
+            if token not in font.advance:
+                font.advance[token] = 0 if msg.raw_token(token) else font.width(ord(msg.encode_en(token, glyphs, font))) + 1
+            x += font.advance[token]
         right = max(right, x)
     return right - 1
 

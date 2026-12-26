@@ -2,77 +2,77 @@
  {
   "id": "tactics_16:000",
   "jp": "輸送部隊：[n]積荷の搬入終了しました！",
-  "en": "",
+  "en": "We've finished loading the cargo!",
   "box": "tactics",
   "speaker": "輸送部隊"
  },
  {
   "id": "tactics_16:001",
   "jp": "[v0]：[n]了解。[n]速やかに移動を開始しろ。[n]我々は引き続き護衛する。",
-  "en": "",
+  "en": "Roger. Start moving at once. We will continue to escort you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_16:002",
   "jp": "輸送部隊：[n]了解。[n]これでもう安心だ…。",
-  "en": "",
+  "en": "Roger. We can finally relax...",
   "box": "tactics",
   "speaker": "輸送部隊"
  },
  {
   "id": "tactics_16:003",
   "jp": "レイン：[n]残念ながらそうもいきません。[n]武装ゲリラと思われるW︀AP部隊を確認、[n]西からです。",
-  "en": "",
+  "en": "Unfortunately, you can't. I have a WAP unit, believed to be armed guerrillas, coming from the west.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:004",
   "jp": "グレイ：[n]やっぱり来たか。",
-  "en": "",
+  "en": "So they did come.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_16:005",
   "jp": "オッドアイ：[n]さらに接近する機影があります。[n]4…5…6…結構な数ですよ。",
-  "en": "",
+  "en": "I've got more signals closing in! 4... 5... 6... That's quite a crowd!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_16:006",
   "jp": "[v0]：[n]各機、戦闘準備だ。[n]敵機を輸送部隊に近づけるな。",
-  "en": "",
+  "en": "All units, prepare for battle. Do not let the enemy near the convoy.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_16:007",
   "jp": "チャンプ：[n]積荷は何としてでも守ってみせるぜ！",
-  "en": "",
+  "en": "I'll protect that cargo, no matter what it takes!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_16:008",
   "jp": "[v0]：[n]輸送部隊。[n]敵はひきつける。[n]隙を見て発進してくれ。",
-  "en": "",
+  "en": "Convoy. We will draw the enemy to us. Watch for an opening and move out.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_16:009",
   "jp": "輸送部隊：[n]了解…。[n]脱出ポイントまでまだかかりそうだ。[n]頼むぞ！",
-  "en": "",
+  "en": "Roger... Looks like it's still a ways to the escape point. We're counting on you!",
   "box": "tactics",
   "speaker": "輸送部隊"
  },
  {
   "id": "tactics_16:010",
   "jp": "勝利条件：輸送車輌のエリア脱出。[n]敗北条件：[v0]機の撃墜か[n]輸送車輌の全滅。",
-  "en": "",
+  "en": "Victory condition:[n]The convoy escapes the area.[n]Defeat condition:[n][v0] or the whole convoy is lost.",
   "box": "tactics"
  },
  {
@@ -85,70 +85,70 @@
  {
   "id": "tactics_16:012",
   "jp": "レイン：[n]敵増援を確認！",
-  "en": "",
+  "en": "Enemy reinforcements confirmed!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:013",
   "jp": "輸送部隊：[n]これでは脱出ポイントまでたどり着けん！",
-  "en": "",
+  "en": "We'll never make it to the escape point like this!",
   "box": "tactics",
   "speaker": "輸送部隊"
  },
  {
   "id": "tactics_16:014",
   "jp": "[v0]：[n]了解だ。[n]各機、増援部隊を排除する。",
-  "en": "",
+  "en": "Roger. All units, eliminate the reinforcements.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_16:015",
   "jp": "レイン：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:016",
   "jp": "？？？：[n]トレーニングターゲット…[n]武装ゲリラを確認。[n]…このWAP部隊は、例の傭兵部隊と[n]交戦中のようだ。[n]しかし…予定通り[n]実戦データを収集する。",
-  "en": "",
+  "en": "Training target... Armed guerrillas confirmed. ...This WAP unit seems to be engaged with the mercenary unit in question. But... collecting live combat data, as planned.",
   "box": "tactics",
   "speaker": "？？？"
  },
  {
   "id": "tactics_16:017",
   "jp": "オッドアイ：[n]さらに増援。[n]…あれ？見た事の無い機影です。",
-  "en": "",
+  "en": "More reinforcements. ...Huh? I've never seen a silhouette like that before.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_16:018",
   "jp": "グレイ：[n]大型WAP！？[n]こんな部隊にも配備されていると言うのか？",
-  "en": "",
+  "en": "A large WAP!? You mean to say even a force like this has been issued one?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_16:019",
   "jp": "レイン：[n]大型機、識別コードが―致しません。[n]…別勢力？",
-  "en": "",
+  "en": "The large machine's identification code doesn't match. ...Another faction?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:020",
   "jp": "[v0]：[n]気にするなレイン。[n]敵対行動をとっているものは[n]全て排除する。[n]任務は輸送部隊の死守だ。",
-  "en": "",
+  "en": "Pay it no mind, Rain. Anything that takes hostile action is to be eliminated. Our mission is to defend the convoy to the last.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_16:021",
   "jp": "レイン：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_16:015"
@@ -156,98 +156,98 @@
  {
   "id": "tactics_16:022",
   "jp": "？？？：[n]…―旦退くぞ。[n]…やはり例の部隊が相手では、[n]この機体だけでは無理のようだ。",
-  "en": "",
+  "en": "...Falling back for now. ...As expected, this machine alone is not enough against that unit.",
   "box": "tactics",
   "speaker": "？？？"
  },
  {
   "id": "tactics_16:023",
   "jp": "レイン：[n]輸送部隊健在！[n]作戦成功です。",
-  "en": "",
+  "en": "The convoy is safe! The operation is a success.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:024",
   "jp": "輸送部隊：[n]優秀な部隊に護衛してもらえたようだ。[n]護衛感謝する。",
-  "en": "",
+  "en": "Looks like we got ourselves an excellent escort. Thank you for the protection.",
   "box": "tactics",
   "speaker": "輸送部隊"
  },
  {
   "id": "tactics_16:025",
   "jp": "チャンプ：[n]はは。[n]今日はドライブ日和だ。[n]後は積荷を無事に運んでくれ。",
-  "en": "",
+  "en": "Haha. Perfect day for a drive, ain't it? Now just get that cargo there in one piece.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_16:026",
   "jp": "レイン：[n]…それにしてもあの大型機は[n]なんだったのかしら。",
-  "en": "",
+  "en": "...Still, I wonder what that large machine was.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:027",
   "jp": "グレイ：[n]あの機体、正規軍にも[n]少数しか配備されていないのに…。",
-  "en": "",
+  "en": "Even the regular army has only a handful of those in service...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_16:028",
   "jp": "オッドアイ：[n]あんなのが相手になるなら、[n]こっちも戦力を強化しないと[n]いけませんね。",
-  "en": "",
+  "en": "If we're gonna be up against things like that, we've gotta power up our side too!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_16:029",
   "jp": "[v0]：[n]今の戦闘記録は録っていたか？",
-  "en": "",
+  "en": "Were you recording that battle just now?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_16:030",
   "jp": "オッドアイ：[n]もちろん録ってます！",
-  "en": "",
+  "en": "Of course I was!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_16:031",
   "jp": "[v0]：[n]後で映像データをくれ。[n]司令に報告しておく。",
-  "en": "",
+  "en": "Give me the video data later. I will report it to the Commander.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_16:032",
   "jp": "オッドアイ：[n]了解です。[n]ちゃんと観やすいように[n]編集しておきますね！",
-  "en": "",
+  "en": "Understood! I'll edit it all nice and proper so it's easy to watch!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_16:033",
   "jp": "レイン：[n]残存輸送部隊の離脱を確認。",
-  "en": "",
+  "en": "The remaining convoy vehicles are confirmed clear of the area.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:034",
   "jp": "輸送部隊：[n]こっちは、なんとか離脱に成功した！[n]護衛部隊も早く離脱を！",
-  "en": "",
+  "en": "We managed to get clear somehow! Escort unit, you get out of there too, quick!",
   "box": "tactics",
   "speaker": "輸送部隊"
  },
  {
   "id": "tactics_16:035",
   "jp": "チャンプ：[n]了解だ！",
-  "en": "",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_09:012"
@@ -255,56 +255,56 @@
  {
   "id": "tactics_16:036",
   "jp": "？？？：[n]…実戦データは十分だ。[n]このエリアから撤退する。[n]…しかし、例の傭兵部隊、やるな。[n]次はターゲットを頂くとしよう。",
-  "en": "",
+  "en": "...Sufficient combat data obtained. Withdrawing from this area. ...That mercenary unit is not bad, though. Next time, we take the target.",
   "box": "tactics",
   "speaker": "？？？"
  },
  {
   "id": "tactics_16:037",
   "jp": "レイン：[n]敵残存部隊、撤退を開始。[n]…どうやらあきらめたようです。",
-  "en": "",
+  "en": "The remaining enemy units are beginning to withdraw. ...It seems they've given up.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:038",
   "jp": "オッドアイ：[n]ふぅ…　。[n]あんな敵相手にするなら、[n]もっとWAPを強化しないとダメですね。",
-  "en": "",
+  "en": "Phew... If we're gonna fight enemies like that, we totally have to beef up our WAPs more.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_16:039",
   "jp": "レイン：[n]…確かに大型機は厄介ね。",
-  "en": "",
+  "en": "...That large machine certainly is trouble.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:040",
   "jp": "グレイ：[n]あの火力…。[n]単機では相手にしたくないなぁ。",
-  "en": "",
+  "en": "That firepower... I wouldn't want to face it on my own.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_16:041",
   "jp": "[v0]：[n]護衛任務完了。[n]帰投する。",
-  "en": "",
+  "en": "Escort mission complete. We return to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_16:042",
   "jp": "レイン：[n]輸送部隊全滅！[n]作戦失敗です…。",
-  "en": "",
+  "en": "The convoy has been wiped out! The operation has failed...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_16:043",
   "jp": "[v0]：[n]くっ！[n]守りきれなかったか…。",
-  "en": "",
+  "en": "Ngh! We could not protect them...",
   "box": "tactics",
   "speaker": "[v0]"
  }

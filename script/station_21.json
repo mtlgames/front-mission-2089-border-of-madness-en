@@ -2,14 +2,14 @@
  {
   "id": "station_21:000",
   "jp": "レイン：[n]隊長、ちょっと良いですか？",
-  "en": "",
+  "en": "Captain, do you have a moment?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:001",
   "jp": "[v0]：[n]ああ。",
-  "en": "",
+  "en": "Yes.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_13:001"
@@ -17,461 +17,461 @@
  {
   "id": "station_21:002",
   "jp": "レイン：[n]隊長の射撃の腕、かなりのものと[n]聞きました。[n]この間、人質になりかけた件もありますし、[n]護身用にもうちょっと訓練したいと[n]思いまして。[n]宜しければレクチャーして頂けませんか？",
-  "en": "",
+  "en": "I have heard that you are quite a marksman, Captain. After nearly being taken hostage the other day, I thought I should train a little more, to be able to protect myself. Would you be willing to give me a lesson?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:003",
   "jp": "[v0]：[n]なるほど、それでは今から[n]シューティングレンジに行ってみるか？",
-  "en": "",
+  "en": "I see. Then shall we go to the shooting range now?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:004",
   "jp": "レイン：[n]是非お願いします。",
-  "en": "",
+  "en": "Yes, please.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:005",
   "jp": "レイン：　[n]初めてここに入りました…。",
-  "en": "",
+  "en": "Rain:[n]This is the first time I have been in here...",
   "box": "station"
  },
  {
   "id": "station_21:006",
   "jp": "[v0]：[n]レイン。[n]自分の銃は持ってきたか？",
-  "en": "",
+  "en": "Rain. Did you bring your own gun?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:007",
   "jp": "レイン：[n]はい。[n]これです。",
-  "en": "",
+  "en": "Yes. Here it is.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:008",
   "jp": "[v0]：[n]7m︀m︀か。[n]22＋1発。[n]ウェイトはやや重いおかげで反動も軽い。[n]正規軍の士官たちに支給されるような[n]タイプだな。[n]弾が入っているなら、早速撃ってみろ。",
-  "en": "",
+  "en": "A 7mm. 22 rounds, plus one in the chamber. It is somewhat heavy, but that keeps the recoil light. The type issued to officers of the regular army. If it is loaded, go ahead and fire it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:009",
   "jp": "レイン：[n]了解です…。",
-  "en": "",
+  "en": "Understood...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:010",
   "jp": "[v0]：[n]レイン、利き目はどっちだ？",
-  "en": "",
+  "en": "Rain, which is your dominant eye?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:011",
   "jp": "レイン：[n]右目ですが。",
-  "en": "",
+  "en": "My right eye.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:012",
   "jp": "[v0]：[n]…フォームがなっていない。[n]手を貸そう。[n]利き目の右目はつむるな。[n]両目を開き、サイト越しにターゲットに[n]集中しろ。[n]体重は両足にかけた方が良い。[n]肘は伸ばしきるな。[n]緊張するな。[n]力が入りすぎてもターゲットには[n]当たらない。",
-  "en": "",
+  "en": "...Your form is poor. Let me help you. Do not shut your right eye, the dominant one. Keep both eyes open and focus on the target through the sights. It is better to put your weight on both feet. Do not lock your elbows. Do not tense up. Too much force, and you will not hit the target, either.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:013",
   "jp": "レイン：[n]こ、こうですか…。",
-  "en": "",
+  "en": "L-Like this...?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:014",
   "jp": "[v0]：[n]よし、そのフォームは悪くない。[n]トリガーを引いてみろ。",
-  "en": "",
+  "en": "Good, that form is not bad. Try pulling the trigger.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:015",
   "jp": "レイン：[n]了解。撃ちます…。",
-  "en": "",
+  "en": "Understood. Firing...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:016",
   "jp": "[v0]：[n]トリガーにはある程度遊び幅がある。[n]遊びの幅を覚え、あらかじめ[n]そこまでトリガーを絞り、最後に[n]呼吸を整えて、―気に引け。[n]さもないとガク引きになり、[n]ターゲットには命中しなくなる。",
-  "en": "",
+  "en": "A trigger has a certain amount of slack. Learn how much, and take it up beforehand. Then, at the end, steady your breathing and pull in one motion. Otherwise you will jerk the trigger and miss the target.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:017",
   "jp": "レイン：[n]難しいですね…。",
-  "en": "",
+  "en": "This is difficult...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:018",
   "jp": "[v0]：[n]拳銃と言うものは、技術と鍛練が必要だ。[n]難しくて当たり前だと思って良い。[n]その―連の動作を3秒以内に[n]済ませるよう練習するんだな。[n]これを身体に馴染ませれば[n]WAPの射撃においても有効だ。",
-  "en": "",
+  "en": "A handgun demands technique and discipline. You may take it for granted that it is difficult. Practice until you can do that whole sequence within three seconds. Once your body has learned it, it will also help your shooting in a WAP.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:019",
   "jp": "レイン：[n]色々アドバイスありがとうございました。[n]以前から、もっと射撃の訓練をしろと[n]言われていたのですが、ようやく[n]やる気になりました。",
-  "en": "",
+  "en": "Thank you for all the advice. I have been told for a long time that I should do more shooting practice, and now I finally feel motivated to.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:020",
   "jp": "レイン：[n]色々アドバイスありがとうございました。",
-  "en": "",
+  "en": "Thank you for all the advice.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:021",
   "jp": "レイン：[n]基地に直接攻撃？[n]出撃準備します。",
-  "en": "",
+  "en": "A direct attack on the base? I will prepare to sortie.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_21:022",
   "jp": "チャンプ：[n]隊長。[n]みんなシューティングレンジに[n]行ったみたいだぜ。",
-  "en": "",
+  "en": "Captain. Looks like everybody's gone off to the shooting range.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_21:023",
   "jp": "[v0]：[n]チャンプは行かないのか？",
-  "en": "",
+  "en": "You are not going, Champ?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:024",
   "jp": "チャンプ：[n]銃はどうもなぁ…。[n]俺は自分のコブシを信じたいんでね。",
-  "en": "",
+  "en": "Guns just ain't my thing... I'd rather put my faith in my own two fists.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_21:025",
   "jp": "[v0]：[n]ふむ。[n]チャンプは格闘術に長けていたな。[n]戦場では殴りあう局面も想定されるが、[n]格闘術は体力を消耗する。[n]可能なら護身武器を身につけて[n]おいたほうが良い。",
-  "en": "",
+  "en": "Hm. You are skilled in the martial arts, Champ. Fistfights can be expected on the battlefield as well, but fighting hand-to-hand drains your stamina. If possible, you had better carry a weapon for self-defense.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:026",
   "jp": "チャンプ：[n]理屈はわかってるが…。[n]やっぱり、―番信用できるのは[n]自分のコブシだ。",
-  "en": "",
+  "en": "I get the logic and all, but... When it comes down to it, what I trust most is my own two fists.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_21:027",
   "jp": "[v0]：[n]近接格闘に持ち込むのは難しいが。[n]まあいい。[n]そこまでの自信とプライドは[n]立派なものだ。",
-  "en": "",
+  "en": "It is difficult to bring a fight into close quarters. But very well. Such confidence and pride are admirable.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:028",
   "jp": "チャンプ：[n]へへ、そりゃどうも。[n]隊長もマーシャルアーツとか鍛えた方が[n]良いぜ？",
-  "en": "",
+  "en": "Heheh, well, thanks. You oughta train in martial arts or something too, Captain.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_21:029",
   "jp": "[v0]：[n]確かに、ここの所実戦的な練習は[n]していないな。[n]今度手合わせしてくれ。",
-  "en": "",
+  "en": "It is true that I have not done any practical training of late. Spar with me sometime.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:030",
   "jp": "チャンプ：[n]よろこんで。[n]いつでも相手になるぜ！[n]でも隊長、怪我するかもしれねぇぞ？",
-  "en": "",
+  "en": "With pleasure. I'll take you on anytime! But you might get hurt, y'know, Captain?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_21:031",
   "jp": "[v0]：[n]大丈夫だ。[n]手加減はする。",
-  "en": "",
+  "en": "Do not worry. I will go easy on you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:032",
   "jp": "チャンプ：[n]え？　︀[n]俺がやられる側かよ…。",
-  "en": "",
+  "en": "Huh? I'm the one who's gonna get creamed...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_21:033",
   "jp": "チャンプ：[n]やっぱり、―番信用できるのは[n]自分のコブシだ。",
-  "en": "",
+  "en": "When it comes down to it, what I trust most is my own two fists.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_21:034",
   "jp": "チャンプ：[n]基地を襲撃するとは、どこのどいつだ…[n]返り討ちにしてやるぜ！",
-  "en": "",
+  "en": "What kinda punk goes and raids our base...? I'm gonna send 'em home cryin'!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_21:035",
   "jp": "オッドアイ：[n]あ、隊長！",
-  "en": "",
+  "en": "Oh, Captain!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:036",
   "jp": "[v0]：[n]オッドアイ、射撃訓練か。[n]熱心だな。",
-  "en": "",
+  "en": "Target practice, Oddeye? You are very diligent.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:037",
   "jp": "オッドアイ：[n]たまにストレス解消に撃ってますよ。",
-  "en": "",
+  "en": "I come and shoot now and then to blow off stress.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:038",
   "jp": "[v0]：[n]ほう、…45□径か。[n]オッドアイ、銃を見せてくれ。",
-  "en": "",
+  "en": "Oh, ...a .45. Oddeye, show me your gun.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:039",
   "jp": "オッドアイ：[n]いいですよ。[n]どうです？ビンテージ物ですが、[n]これが扱いやすいんですよ。",
-  "en": "",
+  "en": "Sure thing. What do you think? It's a vintage piece, but it's super easy to handle.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:040",
   "jp": "[v0]：[n]ビンテージ…。[n]コルトM1911A1がベースか。[n]恐ろしいほどチューンを施してあるな。[n]現在でも通用する信頼性が高い銃の―つだ。その完成度の高さは唯―無二。[n]そのコンセプトは近代銃の基礎でもある。",
-  "en": "",
+  "en": "Vintage... Based on a Colt M1911A1. It has been tuned to a frightening degree. One of the few guns reliable enough to serve even today. Its perfection is unrivaled, and its concept is the foundation of modern firearms.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:041",
   "jp": "オッドアイ：[n]えへへ。[n]そこが良いんですよね。[n]でも、ハンマーとマガジンキャッチが[n]コピー品しかなくて…。[n]結構探したんですが、なかなか[n]見つからないんです。",
-  "en": "",
+  "en": "Hehehe. That's what's so great about it, right? But the hammer and the magazine catch are only reproductions... I've looked all over the place, but I just can't find the real ones.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:042",
   "jp": "[v0]：[n]この銃に関しては、当時の物に[n]こだわる必要は無い。[n]質の良いカスタムパーツは[n]いくらでもあるだろう。",
-  "en": "",
+  "en": "With this gun, there is no need to insist on parts from the period. There must be any number of good custom parts.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:043",
   "jp": "オッドアイ：[n]でもこだわりたいところなのです…。[n]それにしても隊長詳しいですね。[n]あ、隊長の銃も見せてもらっても[n]良いですか？",
-  "en": "",
+  "en": "But I WANT to insist on it, sir... You sure know your stuff, though, Captain. Oh, can I see your gun, too?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:044",
   "jp": "[v0]：[n]ああ、これだ。",
-  "en": "",
+  "en": "Yes, here it is.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:045",
   "jp": "オッドアイ：[n]あれ？リボルバー？[n]しかもなんですこれ…？[n]原型がわかりません…。",
-  "en": "",
+  "en": "Huh? A revolver? And what even IS this...? I can't tell what it was originally...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:046",
   "jp": "[v0]：[n]フレームは特殊部隊向けの[n]カスタムガンメーカーの―品物だ。[n]357マグナム弾仕様で、[n]ファストドロウスタイルを重視した仕様だ。",
-  "en": "",
+  "en": "The frame is a one-off by a custom gunmaker that supplies special forces. It is chambered for .357 Magnum and built with the fast draw in mind.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:047",
   "jp": "オッドアイ：[n]す、すごい…。[n]でもリボルバーって実戦に向かないって[n]よく聞きますよ？[n]装弾数も携帯弾数も少ない上に、[n]メンテも面倒くさいですし。",
-  "en": "",
+  "en": "W-Wow... But don't people always say revolvers are no good in real combat? They don't hold many rounds, you can't carry many rounds, and they're a total pain to maintain.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:048",
   "jp": "[v0]：[n]用途次第ではあるな。[n]技術さえ身に付けば、支給品の[n]オートマチックより信頼性は高い。[n]理想は部隊内での弾薬の譲渡が可能な[n]支給品のほうが良いのだが、自分の[n]納得するものでない限り信頼は出来ない。[n]命を預けるわけだしな。",
-  "en": "",
+  "en": "It depends on the use. If you have the skill, it is more reliable than a standard-issue automatic. Ideally, one should carry the issued gun, so that ammunition can be shared within the squad, but I cannot trust one I am not satisfied with. I am entrusting my life to it, after all.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:049",
   "jp": "オッドアイ：[n]なるほど、隊長もこだわり派なんですね！",
-  "en": "",
+  "en": "I get it! So you're picky about your gear too, Captain!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:050",
   "jp": "[v0]：[n]これが―番と言うわけではないが、[n]他に信頼できる物に出会った事が[n]無いだけだ。",
-  "en": "",
+  "en": "I do not claim that this is the best. I have simply never come across another that I could trust.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:051",
   "jp": "オッドアイ：[n]45□径も好きですが、リボルバー[n]欲しくなってきました！",
-  "en": "",
+  "en": "I love my .45, but now I'm starting to want a revolver!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:052",
   "jp": "[v0]：[n]オッドアイ、自分にあった銃に[n]出会えるといいな。",
-  "en": "",
+  "en": "Oddeye, I hope you find the gun that is right for you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:053",
   "jp": "オッドアイ：[n]この銃グレイにでもあげちゃおうかな…。",
-  "en": "",
+  "en": "Maybe I'll just give this gun to Gray or somebody...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:054",
   "jp": "オッドアイ：[n]敵が来たのですか？[n]すぐに準備します！",
-  "en": "",
+  "en": "The enemy's here? I'll get ready right away!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_21:055",
   "jp": "グレイ：[n]隊長、お疲れ様です。",
-  "en": "",
+  "en": "Good to see you, Captain.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_21:056",
   "jp": "[v0]：[n]中々良い腕じゃないか。",
-  "en": "",
+  "en": "You are quite a good shot.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:057",
   "jp": "グレイ：[n]いやぁ、さすがに最近鈍ってますよ。[n]それにハンドガンは苦手なんですよ。",
-  "en": "",
+  "en": "Nah, I've gotten rusty lately. Besides, handguns aren't my strong suit.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_21:058",
   "jp": "[v0]：[n]自分の扱いやすい銃を使うといい。",
-  "en": "",
+  "en": "You should use a gun that is easy for you to handle.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:059",
   "jp": "グレイ：[n]ライフルなら自信があるんですけど、[n]さすがにWAPに積むわけにも[n]いきませんからねぇ…。",
-  "en": "",
+  "en": "I'm confident with a rifle, but I can't exactly load one into a WAP...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_21:060",
   "jp": "[v0]：[n]狙撃用ライフルか？",
-  "en": "",
+  "en": "A sniper rifle?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:061",
   "jp": "グレイ：[n]はい。[n]特殊部隊では狙撃チームにいました。[n]でもWAP隊に移籍になったので、[n]それ以来全然扱ってないんです。[n]もう1年以上になりますよ。",
-  "en": "",
+  "en": "Yes. I was on a sniper team in the special forces. But then I got transferred to a WAP unit, and I haven't touched one since. It's been over a year now.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_21:062",
   "jp": "[v0]：[n]なるほど。[n]ライフルを扱えると言う事は、[n]基礎は問題ないようだな。[n]護身用に45□径辺りを携帯してはどうだ？",
-  "en": "",
+  "en": "I see. If you can handle a rifle, there should be no problem with your fundamentals. Why not carry something like a .45 for self-defense?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:063",
   "jp": "グレイ：[n]やはり45□径がベストですかねぇ。[n]そういやオッドアイの銃も…[n]あれは良い銃だったなぁ…。",
-  "en": "",
+  "en": "So a .45 really is the best choice, huh... Come to think of it, Oddeye's gun... Now that was a nice gun...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_21:064",
   "jp": "[v0]：[n]オッドアイに交渉してみるんだな。",
-  "en": "",
+  "en": "You should try negotiating with Oddeye.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:065",
   "jp": "グレイ：[n]む、無理ですよ…。[n]あんなビンテージ品…。",
-  "en": "",
+  "en": "N-No way... Not for a vintage piece like that...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_21:066",
   "jp": "グレイ：[n]オッドアイの銃、良い銃だったなぁ…。",
-  "en": "",
+  "en": "Oddeye's gun sure was a nice one...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_21:067",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -479,14 +479,14 @@
  {
   "id": "station_21:068",
   "jp": "[v0]：[n](後で私も射撃訓練をしておくか。）︀",
-  "en": "",
+  "en": "(Perhaps I should do some shooting practice later, too.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:069",
   "jp": "[v0]：[n](後で私も射撃訓練をしておくか。）︀",
-  "en": "",
+  "en": "(Perhaps I should do some shooting practice later, too.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_21:068"
@@ -494,98 +494,98 @@
  {
   "id": "station_21:070",
   "jp": "[v0]：[n](出撃だ。）︀",
-  "en": "",
+  "en": "(Time to sortie.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:071",
   "jp": "ファルコン：[n]先の奇襲作戦で収集された敵の情報は、[n]上層部に送っておいた。[n]しかし現在、わかっているのは[n]〇.C.U.でもU.S.N.でもない…[n]つまり軍属では無いという事くらいだ。",
-  "en": "",
+  "en": "The information on the enemy gathered in the recent ambush has been sent to the top brass. At present, however, all we know is that they are neither O.C.U. nor U.S.N... In other words, that they do not belong to any military.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_21:072",
   "jp": "[v0]：[n]あの戦力で所属不明か…。[n]もし私兵だった場合、装備から判断すると、[n]よほどの組織が後ろにいるようだが。",
-  "en": "",
+  "en": "That much fighting power, and no known affiliation... If they are a private army, then judging from their equipment, a very considerable organization is behind them.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:073",
   "jp": "ファルコン：[n]ハフマン島各地での傭兵消息不明事件と、[n]なんらかの関係があるかもしれないな。",
-  "en": "",
+  "en": "There may be some connection with the mercenaries who have gone missing all over Huffman Island.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_21:074",
   "jp": "[v0]：[n]アルケミストもその部隊の関係者とも[n]考えられるな。[n]しかし、なぜこの基地に潜入していたの[n]だろうか…・。",
-  "en": "",
+  "en": "It is possible that Alchemist, too, was connected to that unit. But why had he infiltrated this base...?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:075",
   "jp": "ファルコン：[n]この件については調査中だ。[n]何しろ情報がまるで無いのだ…。[n]奴らがこの基地に目的があるとしたら、[n]今後も狙われる可能性は0では[n]無さそうだが。",
-  "en": "",
+  "en": "That matter is under investigation. The trouble is, we have no information at all... If they have some objective at this base, the chance that we will be targeted again does not appear to be zero.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_21:076",
   "jp": "[v0]：[n]…この爆発と振動…ミサイルか？",
-  "en": "",
+  "en": "...That explosion, and this shaking... Missiles?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:077",
   "jp": "ファルコン：[n]直接、基地に攻撃だと！？[n]監視はどうなってる！？",
-  "en": "",
+  "en": "A direct attack on the base!? What are the lookouts doing!?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_21:078",
   "jp": "[v0]：[n]…施設攻略のセオリー通りなら、[n]砲撃後、機動兵器による強襲部隊が[n]来るだろう。",
-  "en": "",
+  "en": "...If they follow the textbook for assaulting a facility, then after the bombardment, a strike force of mobile weapons will come.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:079",
   "jp": "ファルコン：[n]…むぅ。[n]君の言う通りらしい。[n]残ったセンサーが接近する熱源を[n]キャッチした。[n]この状況で味方とは思えない。[n]急いで迎撃にあたってくれ。",
-  "en": "",
+  "en": "...Hrm. It appears you are right. Our remaining sensors have picked up heat sources approaching. Under the circumstances, I cannot imagine they are friendly. Go and intercept them at once.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_21:080",
   "jp": "[v0]：[n]格納庫の被害と守備隊の状況はわかるか？[n]迎撃しようにも、WAPがすでに[n]破壊されているかもしれん。",
-  "en": "",
+  "en": "Do you know the damage to the hangars and the state of the garrison? We may wish to intercept, but our WAPs may already have been destroyed.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:081",
   "jp": "ファルコン：[n]対空、対地設備はほぼ全滅…ん？[n]おお、君達のWAP格納庫は無事のようだ。",
-  "en": "",
+  "en": "Anti-air and anti-ground defenses are almost all gone... Hm? Oh, your WAP hangar appears to be unharmed.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_21:082",
   "jp": "[v0]：[n]我々のWAP格納庫だけが無事なのか？[n]（なにか狙いがあるな…だが、[n]今それを探っている余裕は無い。）[n]了解。直ちに迎撃にあたる。",
-  "en": "",
+  "en": "Only our WAP hangar is unharmed? (There is some purpose behind this... But there is no time to look into it now.) Understood. We will intercept them immediately.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_21:083",
   "jp": "ファルコン：[n]…君達のWAP格納庫は無事のようだ。[n]急いで迎撃にあたってくれ。",
-  "en": "",
+  "en": "...Your WAP hangar appears to be unharmed. Go and intercept them at once.",
   "box": "station",
   "speaker": "ファルコン"
  }

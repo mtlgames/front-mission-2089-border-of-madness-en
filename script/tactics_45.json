@@ -2,35 +2,35 @@
  {
   "id": "tactics_45:000",
   "jp": "[v0]：[n]ロイ。",
-  "en": "",
+  "en": "Roy.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:001",
   "jp": "ロイ：[n][v0]隊長、無事だったか…。",
-  "en": "",
+  "en": "Captain [v0]. So you made it out safely...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:002",
   "jp": "[v0]：[n]ああ。[n]レインは療養中だ。[n]収容施設に動きは？",
-  "en": "",
+  "en": "Yes. Rain is recovering. Is there any movement at the prison camp?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:003",
   "jp": "ロイ：[n]まだだ。[n]歩哨の話だと、そろそろ護送車輌が[n]到着する。",
-  "en": "",
+  "en": "Not yet. From what the sentries were saying, the escort vehicle should arrive soon.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:004",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_01:005"
@@ -38,203 +38,203 @@
  {
   "id": "tactics_45:005",
   "jp": "ロイ：[n]君達が魔道士隊を引き付けてくれた[n]おかげで、X︀ｰ00B︀2の居場所と、[n]奴らの研究内容がわかった。",
-  "en": "",
+  "en": "Thanks to your unit keeping the Mage Squad busy, I found out where the X-00B2 is and what they are researching.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:006",
   "jp": "[v0]：[n]…そうか。",
-  "en": "",
+  "en": "...I see.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:007",
   "jp": "ロイ：[n]隊の壊滅を気にしているようだな。[n]君達の受けた攻撃は、バイオジャマーと[n]呼ばれていて、脳波に影響を与える。[n]…彼らはチェッカーとして[n]使っているようだが。",
-  "en": "",
+  "en": "The destruction of your unit seems to be weighing on you. The attack you suffered is called the Bio-Jammer. It affects the brainwaves. ...Though it seems they use it as a checker.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:008",
   "jp": "[v0]：[n]…仲間は殆ど頭痛を訴えていたが、[n]私には効かなかった。",
-  "en": "",
+  "en": "...Nearly all of my comrades complained of headaches, but it had no effect on me.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:009",
   "jp": "ロイ：[n]つまり、君は不適応者だったのだろう。",
-  "en": "",
+  "en": "In other words, you must have been incompatible.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:010",
   "jp": "[v0]：[n]どういう事だ？",
-  "en": "",
+  "en": "What do you mean?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:011",
   "jp": "ロイ：[n]バイオジャマーによって影響を[n]受ける者が、適応者…[n]彼らの欲している人間だ。[n]恐らく個々の脳波によって彼らの[n]システムに合わない要素があるのだろう。",
-  "en": "",
+  "en": "Those who are affected by the Bio-Jammer are the compatible ones... the people they are after. Most likely it comes down to each person's brainwaves. Some must have elements that do not suit their system.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:012",
   "jp": "[v0]：[n]私は不適合ゆえに、[n]影響しなかった…という事か。",
-  "en": "",
+  "en": "Then it did not affect me... because I am incompatible.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:013",
   "jp": "ロイ：[n]そしてこの先の施設には適応者が[n]集められ、次世代兵器の生体部品と[n]なるようだ。",
-  "en": "",
+  "en": "And in the facility up ahead, it seems that compatible people are gathered together and turned into biological parts for next-generation weapons.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:014",
   "jp": "[v0]：[n]生体部品？[n]なぜパイロットと呼ばないのだ？",
-  "en": "",
+  "en": "Biological parts? Why do they not call them pilots?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:015",
   "jp": "ロイ：[n]パイロットと呼んで良いものかどうか…。[n]瀕死の重傷を負ったパイロットに[n]特殊な洗脳を施し、獣のような闘争本能、[n]運動能力、反射神経のみを強調させる。[n]目を覚ましたパイロットは、[n]もはや人格を無くし、生体兵器として[n]戦地に放り込まれる。[n]本来、肉体的苦痛は必要ないんだが、[n]ナイトメアは個人的趣味で[n]暴走したようだ…。",
-  "en": "",
+  "en": "I am not sure you could call them pilots... They take a mortally wounded pilot and put him through a special brainwashing that heightens only his beast-like fighting instinct, physical ability and reflexes. When the pilot wakes up, his personality is already gone, and he is thrown into the battlefield as a living weapon. Physical suffering is not actually required, but it seems Nightmare got carried away with his personal tastes...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:016",
   "jp": "[v0]：[n]ヴァンパイアズは洗脳を[n]受けていないのか？",
-  "en": "",
+  "en": "Have the Vampires themselves not been brainwashed?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:017",
   "jp": "ロイ：[n]洗脳を行うと、制御しづらくなるようだ。[n]ヴァンパイアズはあくまでも[n]ベテラン傭兵を集めているに過ぎない。",
-  "en": "",
+  "en": "It seems brainwashing makes them harder to control. The Vampires are nothing more than a collection of veteran mercenaries.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:018",
   "jp": "[v0]：[n]なるほど。",
-  "en": "",
+  "en": "I see.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:019",
   "jp": "ロイ：[n]調べによると、レインの前隊も[n]バイオジャマーの攻撃を受けた。[n]そして、適応者と判断された2名だけ[n]運良く生還した。[n]残った隊長らはヴァンパイアズと交戦し、[n]敗北した。[n]隊員を人質にとられた隊長は、[n]ヴァンパイアズとなる契約を[n]交わしたようだ。",
-  "en": "",
+  "en": "According to my findings, Rain's previous unit was also attacked with the Bio-Jammer. And only the two who were judged compatible were lucky enough to make it back alive. The captain and the others who stayed behind fought the Vampires and lost. With his squad members taken hostage, it seems the captain signed a contract to become one of the Vampires.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:020",
   "jp": "[v0]：[n]それがドラグーン。[n]ランサーか。[n]…生還した2名とは、つまり[n]レインとバギー。[n]適応者として彼らに狙われ続けたと[n]いうことか。",
-  "en": "",
+  "en": "And that was Dragoon. Lancer. ...So the two who made it back alive were Rain and Buggy. You are saying the enemy kept hunting them because they were compatible.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:021",
   "jp": "ロイ：[n]そうだ。[n]しかし、[v0]隊結成後、[n]ヴァンパイアズは敗北続きだ。[n]戦闘で消耗したヴァンパイアズは、[n]君達の部隊をプランから外し、[n]アリーナランカーなどに[n]手を回していたのだ。",
-  "en": "",
+  "en": "That's right. But ever since your unit was formed, Captain [v0], the Vampires have suffered one defeat after another. Worn down by the fighting, they dropped your unit from their plan and turned their attention to the likes of the Arena rankers.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:022",
   "jp": "[v0]：[n]なるほど…。[n]しかし、今は隊員が囚われてしまった…。",
-  "en": "",
+  "en": "I see... But now my squad members have been captured...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:023",
   "jp": "ロイ：[n]隊員達は優秀なパイロットだ。[n]放っておけば、隊員達が[n]生体部品にされるのは[n]時間の問題だろう…。",
-  "en": "",
+  "en": "They are excellent pilots. If we do nothing, it is only a matter of time before they are made into biological parts...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:024",
   "jp": "[v0]：[n]軍はこの非人道的なプランを[n]把握しているのか…？",
-  "en": "",
+  "en": "Is the military aware of this inhuman plan...?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:025",
   "jp": "ロイ：[n]私はそれを追っている。[n]関与している企業、そして[n]軍部の明白な証拠を掴み、[n]この事件を徹底究明する事。[n]それが私の任務だ。",
-  "en": "",
+  "en": "That is what I am pursuing. To get hold of clear evidence against the companies and the elements of the military involved, and to get to the bottom of this affair. That is my mission.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:026",
   "jp": "[v0]：[n]敵は巨大だな。",
-  "en": "",
+  "en": "The enemy is a giant.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:027",
   "jp": "ロイ：[n]ああ。[n]だからこそ隊員の救出には[n]私も協力させてもらう。[n]軍とヴァンパイアズの関係を[n]暴くには[v0]隊の力が必要だ。",
-  "en": "",
+  "en": "Yes. Which is exactly why I will be helping you rescue your squad members, too. I need the strength of your unit to expose the ties between the military and the Vampires, Captain [v0].",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:028",
   "jp": "[v0]：[n]了解だ。[n]こちらこそ協力を頼む。",
-  "en": "",
+  "en": "Roger. I ask for your cooperation as well.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:029",
   "jp": "[v0]：[n]車輌が来たようだ。",
-  "en": "",
+  "en": "The vehicle appears to have arrived.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:030",
   "jp": "ロイ：[n]ターゲットに間違い無い。[n]護衛にWAPが4機か…。",
-  "en": "",
+  "en": "That is our target, no question. And four WAPs escorting it...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:031",
   "jp": "[v0]：[n]問題無い。[n]行動を開始する。",
-  "en": "",
+  "en": "That is not a problem. Commencing operation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:032",
   "jp": "ロイ：[n]援護する。",
-  "en": "",
+  "en": "I will cover you.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:033",
   "jp": "勝利条件：車輌以外の全敵を撃墜。[n]敗北条件：[v0]機の撃墜か[n]敵車輌の撤退。",
-  "en": "",
+  "en": "Victory condition:[n]All enemies but the vehicle shot down.[n]Defeat condition: [v0] shot down[n]or the enemy vehicle withdraws.",
   "box": "tactics"
  },
  {
@@ -247,126 +247,126 @@
  {
   "id": "tactics_45:035",
   "jp": "チャンプ：[n]くそう…この拘束具さえ外れれば…。",
-  "en": "",
+  "en": "Damn it... If I could just get these restraints off...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_45:036",
   "jp": "グレイ：[n]待ってくれ。[n]この安全ピンでなんとか…。",
-  "en": "",
+  "en": "Hold on. Maybe I can do something with this safety pin...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_45:037",
   "jp": "チャンプ：[n]そんなんで開くのか？[n]あ、ちょっ、手首を刺すな！",
-  "en": "",
+  "en": "You can open 'em with that thing? Ow, hey, quit stabbin' my wrist!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_45:038",
   "jp": "グレイ：[n]くそ、やっぱりダメみたいだ。",
-  "en": "",
+  "en": "Damn. Looks like it's no good after all.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_45:039",
   "jp": "チャンプ：[n]車輌の見張りがおとなしくなったのに[n]逃げ出せないとはな。",
-  "en": "",
+  "en": "We get the guards in here to quiet down, and we still can't bust out.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_45:040",
   "jp": "グレイ：[n]ああ。さすがだよチャンプ。[n]まったく、[n]蹴りだけで何人病院送りにしたんだか。",
-  "en": "",
+  "en": "Yeah. You really are something, Champ. Honestly, how many people did you put in the hospital with just your kicks?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_45:041",
   "jp": "チャンプ：[n]いやいや、俺の必殺技は、コブシだぜ？[n]今は使えねぇけどな。",
-  "en": "",
+  "en": "Nah, nah, my killer move's my fists, y'know? Can't use 'em right now, though.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_45:042",
   "jp": "グレイ：[n]まったくだ。[n]この状況、なんとかしないと…。",
-  "en": "",
+  "en": "You can say that again. We've got to do something about this mess...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_45:043",
   "jp": "チャンプ：[n]お？[n]グレイ見ろよ、隊長と調査官だ。",
-  "en": "",
+  "en": "Huh? Gray, look! It's the Captain and the Investigator.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_45:044",
   "jp": "グレイ：[n]ふぅ、これで助かったな…。",
-  "en": "",
+  "en": "Phew. Looks like we're saved...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_45:045",
   "jp": "ロイ：[n]護送車輌があのポイントにたどり着くと、[n]救出できなくなる。[n]車輌を傷つけないように、[n]護衛機を墜とさなければならない…。",
-  "en": "",
+  "en": "Once the escort vehicle reaches that point, we will no longer be able to rescue them. We have to bring down its escorts without damaging the vehicle...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:046",
   "jp": "[v0]：[n]了解。[n]護衛機を殲滅する。",
-  "en": "",
+  "en": "Roger. Wiping out the escorts.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:047",
   "jp": "[v0]：[n]チャンプ、グレイ！",
-  "en": "",
+  "en": "Champ! Gray!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:048",
   "jp": "チャンプ：[n]隊長！",
-  "en": "",
+  "en": "Captain!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_45:049",
   "jp": "グレイ：[n]すみません、僕らが居ながら…[n]オッドアイとヘパイストは、[n]ここに到着後すぐに移送されて[n]しまいました。",
-  "en": "",
+  "en": "I'm sorry. We were right there with them, and still... Oddeye and Hephaestus were moved somewhere else as soon as we got here.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_45:050",
   "jp": "ロイ：[n]だとすると、この先の施設では無いな…。[n]二人の移送先が特定できん。[n]君達は―度基地に戻り、[n]戦闘準備をしてくれ。[n]私は研究施設に潜入し、情報を得る。",
-  "en": "",
+  "en": "In that case, they will not be in the facility up ahead... I can't pin down where the two of them were taken. I want you all to go back to base for now and prepare for battle. I will infiltrate the research facility and get information.",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:051",
   "jp": "[v0]：[n]…了解だ。[n]帰投するぞ。[n]二人のWAPも準備してある。",
-  "en": "",
+  "en": "...Roger. We are returning to base. Your WAPs are ready for you as well.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:052",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -374,28 +374,28 @@
  {
   "id": "tactics_45:053",
   "jp": "ロイ：[n]いかん…護送車輌が[n]脱出してしまった…。",
-  "en": "",
+  "en": "This is bad... The escort vehicle has gotten away...",
   "box": "tactics",
   "speaker": "ロイ"
  },
  {
   "id": "tactics_45:054",
   "jp": "[v0]：[n]すまない…。[n]みんな…。",
-  "en": "",
+  "en": "I am sorry... Everyone...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_45:055",
   "jp": "チャンプ：[n]そ、そんな、隊長ぉぉぉぉ！！[n]助けてくれぇぇぇぇ！！！",
-  "en": "",
+  "en": "N-No way! Captaaaaain!! Heeeeelp!!!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_45:056",
   "jp": "グレイ：[n]チャンプ、耳が痛いよ…。[n]しかしこれで、終わりか…。[n]隊長、後は頼みます…。",
-  "en": "",
+  "en": "Champ, you're hurting my ears... So this is the end, then... Captain, we leave the rest to you...",
   "box": "tactics",
   "speaker": "グレイ"
  }

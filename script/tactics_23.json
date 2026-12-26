@@ -2,28 +2,28 @@
  {
   "id": "tactics_23:000",
   "jp": "ライコフ：[n]参加ありがとうございます。[n]今回は新しい兵器のテストとなります。",
-  "en": "",
+  "en": "Thank you very much for participating. Today we will be testing a new weapon.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_23:001",
   "jp": "[v0]：[n]了解だ。[n]実弾を使って良いと聞いているが？",
-  "en": "",
+  "en": "Roger. I was told I may use live ammunition.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_23:002",
   "jp": "ライコフ：[n]はい構いません。[n]それと、新兵器を装備したターゲットは[n]無人機です。[n]こちらでスタッフが無線で操縦しますので、[n]手加減は無用ですよ。",
-  "en": "",
+  "en": "Yes, that is quite all right. Also, the targets equipped with the new weapon are unmanned. Our staff will be operating them by radio, so there is no need whatsoever to hold back.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_23:003",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_01:005"
@@ -31,21 +31,21 @@
  {
   "id": "tactics_23:004",
   "jp": "ライコフ：[n]それでは、良いデータが取れる事を[n]期待します。",
-  "en": "",
+  "en": "Well then, I look forward to obtaining some good data.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_23:005",
   "jp": "[v0]：[n]テストを開始する。",
-  "en": "",
+  "en": "Beginning the test.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_23:006",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -59,35 +59,35 @@
  {
   "id": "tactics_23:008",
   "jp": "ライコフ：[n]データ記録良好。[n]問題ありません。[n]（というか、このパイロットは反応が[n]良すぎるような…。）[n]次のターゲットを出します。[n]宜しいですか？",
-  "en": "",
+  "en": "Data is recording nicely. No problems at all. (Or rather, is this pilot not reacting a little TOO well...?) I shall send out the next targets. Are you ready?",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_23:009",
   "jp": "[v0]：[n]続けてくれ。",
-  "en": "",
+  "en": "Continue.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_23:010",
   "jp": "ライコフ：[n]ターゲットオールクリア！[n]…す、素晴らしい…[n]あの…すごい成績です。[n]えーと、どうですか、新兵器の[n]様子はいかがですか？",
-  "en": "",
+  "en": "All targets clear! ...M-Magnificent... Er... Those are astonishing results. Let me see, what did you think? How did the new weapon seem to you?",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_23:011",
   "jp": "[v0]：[n]アームへの反動が強いようにみえる。[n]恐らく関節部のダメージが[n]蕃積しやすいだろう。",
-  "en": "",
+  "en": "The recoil on the arm looks strong. Most likely, damage will tend to build up in the joints.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_23:012",
   "jp": "ライコフ：[n]（普通のパイロットじゃないな、[n]この人は…。）[n]っと…なるほど、参考になります。[n]次回までに調整しておきます。[n]テストメニュー終了です。[n]お疲れ様でした。",
-  "en": "",
+  "en": "(This is no ordinary pilot, this one...) Ahem... I see, that is most helpful. I shall have it adjusted by next time. That concludes the test program. Thank you for your hard work.",
   "box": "tactics",
   "speaker": "ライコフ"
  }

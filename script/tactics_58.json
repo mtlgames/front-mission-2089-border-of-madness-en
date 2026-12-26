@@ -2,56 +2,56 @@
  {
   "id": "tactics_58:000",
   "jp": "レイン：[n]守備隊の姿は見えません。[n]…居ました実験機です。",
-  "en": "",
+  "en": "I don't see any sign of the guards. ...There it is. The experimental machine.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_58:001",
   "jp": "[v0]：[n]機影を確認した。[n]アイシャ、映像を転送する。",
-  "en": "",
+  "en": "I have visual on the machine. Aisha, I am sending you the picture.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:002",
   "jp": "アイシャ：[n]見えます。[n]タイプは…X︀ｰ00…。[n]ヴァンパイア機と同じタイプです。",
-  "en": "",
+  "en": "I see it. The type is... X-00... It's the same type as the Vampire machine.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:003",
   "jp": "オッドアイ：[n]ヴァンパイア…！！",
-  "en": "",
+  "en": "Vampire...!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_58:004",
   "jp": "チャンプ：[n]…奴らめ。",
-  "en": "",
+  "en": "...Those bastards.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_58:005",
   "jp": "グレイ：[n]まだ犠牲を増やそうと言うのか…。",
-  "en": "",
+  "en": "They still want to add to the victims...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_58:006",
   "jp": "[v0]：[n]目視では1機だ。[n]守備隊の出現前に奇襲をかける。[n]アイシャ機は後方で待機。[n]引き続きモニター監視を頼む。",
-  "en": "",
+  "en": "I see only one machine. We will strike by surprise before the guards appear. Aisha, stand by in the rear and keep watching the monitors for us.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:007",
   "jp": "アイシャ：[n]はい！",
-  "en": "",
+  "en": "Okay!",
   "box": "tactics",
   "speaker": "アイシャ",
   "dup": "tactics_50:024"
@@ -59,28 +59,28 @@
  {
   "id": "tactics_58:008",
   "jp": "オッドアイ：[n]アイシャ、欲しい映像があったら[n]言ってくださいね。[n]がんばって撮影します！",
-  "en": "",
+  "en": "Aisha, if there's any footage you want, just say so, okay? I'll do my best to film it!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_58:009",
   "jp": "アイシャ：[n]よろしくねオッドアイ！",
-  "en": "",
+  "en": "Thanks, Oddeye! I'm counting on you!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:010",
   "jp": "[v0]：[n]任務を開始する。",
-  "en": "",
+  "en": "Commencing the mission.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:011",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]アイシャ機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Aisha is shot down.",
   "box": "tactics",
   "dup": "tactics_50:027"
  },
@@ -94,385 +94,385 @@
  {
   "id": "tactics_58:013",
   "jp": "B︀組織司令官：[n]奇襲だと！？[n]防衛部隊は何をしている！[n]ええい、実験機を出せ！！",
-  "en": "",
+  "en": "A surprise attack!? What is the defense unit doing!? Argh, send out the experimental machine!!",
   "box": "tactics",
   "speaker": "B︀組織司令官"
  },
  {
   "id": "tactics_58:014",
   "jp": "ギルモア：[n]おい、何を言ってるんだ…？[n]正常稼動の保証は無いぞ！",
-  "en": "",
+  "en": "Hey, what are you talking about...? There's no guarantee it'll run properly!",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:015",
   "jp": "B︀組織司令官：[n]構わん、実戦データが欲しかったんだろ？[n]いい機会じゃないか。",
-  "en": "",
+  "en": "So what? You wanted live combat data, didn't you? Here's your big chance.",
   "box": "tactics",
   "speaker": "B︀組織司令官"
  },
  {
   "id": "tactics_58:016",
   "jp": "ギルモア：[n]どうなっても知らんぞ…。",
-  "en": "",
+  "en": "Don't blame me for what happens...",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:017",
   "jp": "レイン：[n]実験機起動！",
-  "en": "",
+  "en": "The experimental machine is starting up!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_58:018",
   "jp": "アイシャ：[n]コントロールケーブルも無しに…。[n]暴走は無いと言うの…？",
-  "en": "",
+  "en": "Without even a control cable... Are they saying it won't run wild...?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:019",
   "jp": "オッドアイ：[n]以前の機体とは明らかに動きが違います。",
-  "en": "",
+  "en": "It's moving, like, totally differently from the one before.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_58:020",
   "jp": "[v0]：[n]むしろ通常のWAP以下だ。[n]各機、火力を集中し、―気に殲滅する。",
-  "en": "",
+  "en": "If anything, it is worse than an ordinary WAP. All units, concentrate your fire and wipe it out in one stroke.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:021",
   "jp": "レイン：[n]実験機の沈黙を確認。[n]引き続き敵増援。[n]守備隊です。[n]レーダーに複数機影確認。",
-  "en": "",
+  "en": "The experimental machine has gone silent. Enemy reinforcements coming in behind it. It's the guards. I have multiple machines on radar.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_58:022",
   "jp": "[v0]：[n]実験機、やけに手応えが無かったな…。[n]第ニ波も引き続き掃討する。",
-  "en": "",
+  "en": "That experimental machine put up remarkably little resistance... We will go on and clear out the second wave as well.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:023",
   "jp": "アイシャ：[n]さっきの実験機は正常稼動では[n]なさそうです。[n]コアも搭載されていないようです。[n]パイロットは、通常の[n]テストパイロットだと思います。[n]…あれ？チャンプ！",
-  "en": "",
+  "en": "I don't think that experimental machine was running properly. It doesn't seem to have had a core installed, either. The pilot was probably just an ordinary test pilot. ...Huh? Champ!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:024",
   "jp": "チャンプ：[n]ん、どうした？",
-  "en": "",
+  "en": "Hm, what's up?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_58:025",
   "jp": "アイシャ：[n]15秒前の映像、もう―度[n]ズームで見れる？",
-  "en": "",
+  "en": "The picture from 15 seconds ago. Can I see it again, zoomed in?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:026",
   "jp": "チャンプ：[n]15秒って…。[n]ちょっと待ってろ…。[n]この辺か？",
-  "en": "",
+  "en": "15 seconds, she says... Hang on a sec... 'Round here?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_58:027",
   "jp": "アイシャ：[n]ううん、3秒戻りすぎ。",
-  "en": "",
+  "en": "Nuh-uh, that's 3 seconds too far back.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:028",
   "jp": "チャンプ：[n]戻りすぎって…微妙だな…。[n]この辺か？",
-  "en": "",
+  "en": "Too far back? Talk about picky... 'Round here?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_58:029",
   "jp": "アイシャ：[n]…うん、そこ。[n]その映像。",
-  "en": "",
+  "en": "...Yeah, there. That picture.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:030",
   "jp": "チャンプ：[n]何かあったのか？",
-  "en": "",
+  "en": "Ya find somethin'?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_58:031",
   "jp": "アイシャ：[n]うん、私のアシスタントが何人か[n]映っています。[n]彼らも実験が終わったら、[n]極秘裏に排除されるかもしれません…。",
-  "en": "",
+  "en": "Yeah. Some of my assistants are in it. Once the experiments are over, they might be secretly eliminated, too...",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:032",
   "jp": "チャンプ：[n]助けたほうが良さそうだな。",
-  "en": "",
+  "en": "Sounds like we'd better go help 'em.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_58:033",
   "jp": "アイシャ：[n]…隊長、可能ですか？",
-  "en": "",
+  "en": "...Captain, is that possible?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:034",
   "jp": "[v0]：[n]やってみなければわからないが…[n]可能な限り、研究員を救助、[n]解放を約束しよう。",
-  "en": "",
+  "en": "I cannot know until we try... but I promise that we will rescue and free the researchers, as far as we are able.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:035",
   "jp": "アイシャ：[n]ありがとうございます！",
-  "en": "",
+  "en": "Thank you so much!",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:036",
   "jp": "ギルモア：[n]…これがヴァンパイアズを壊滅させた[n]傭兵部隊の力って事か。",
-  "en": "",
+  "en": "...So this is what the mercenary unit that wiped out the Vampires can do.",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:037",
   "jp": "B︀組織司令官：[n]な、なに！？[n]こいつらが…。[n]データどころでは無いじゃないか…。",
-  "en": "",
+  "en": "Wh-What!? These are the ones who...? This is no time to be worrying about data...",
   "box": "tactics",
   "speaker": "B︀組織司令官"
  },
  {
   "id": "tactics_58:038",
   "jp": "ギルモア：[n]さて、どうするんだ？[n]主任。",
-  "en": "",
+  "en": "Well, what'll you do now, Chief?",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:039",
   "jp": "B︀組織司令官：[n]こうなったら実験機全機の投入だ…。[n]コアの実装作業を急げ！",
-  "en": "",
+  "en": "Now there's nothing for it but to throw in every experimental machine we've got... Hurry up and get the cores installed!",
   "box": "tactics",
   "speaker": "B︀組織司令官"
  },
  {
   "id": "tactics_58:040",
   "jp": "ギルモア：[n]気は確かなのか…？[n]コアシステムは未完成だ。[n]搭載した瞬間暴走するぞ…！[n]テストパイロットでなんとかしろ！[n]（なるほど良い動きだ。ドクターブラウンが[n]逃げ出しちまった以上、ここでの研究は[n]終わりだろう。[n]この混乱に紛れて俺も脱走するか…。）",
-  "en": "",
+  "en": "Are you out of your mind...? The Core System isn't finished. They'll run wild the instant you load it...! Make do with the test pilots! (Hm, they do move well. With Dr. Brown gone and run off, the research here is as good as over. Maybe I'll slip away in the confusion myself...)",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:041",
   "jp": "B︀組織司令官：[n]じ、実験機が全機壊滅だと…。[n]こ、降参だ！[n]ここを放棄する！[n]撃たないでくれー！！",
-  "en": "",
+  "en": "Th-The experimental machines... all wiped out...? I-I surrender! We're abandoning this place! Don't shoooot!!",
   "box": "tactics",
   "speaker": "B︀組織司令官"
  },
  {
   "id": "tactics_58:042",
   "jp": "レイン：[n]どういうこと…？[n]敵司令官らしき人物が投降すると[n]言ってます…。",
-  "en": "",
+  "en": "What's going on...? Someone who appears to be the enemy commander says he's surrendering...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_58:043",
   "jp": "オッドアイ：[n]あーあ、敵の偉そうな人、[n]混乱しちゃってますね。",
-  "en": "",
+  "en": "Oh boy, that important-looking enemy guy's totally losing it, huh?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_58:044",
   "jp": "グレイ：[n]…今回は自爆しないようだな。",
-  "en": "",
+  "en": "...Looks like they're not blowing themselves up this time.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_58:045",
   "jp": "[v0]：[n]グレイ、チャンプは研究員の解放を。",
-  "en": "",
+  "en": "Gray, Champ, free the researchers.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:046",
   "jp": "グレイ：[n]了解、車輌の確保をします。",
-  "en": "",
+  "en": "Roger. We'll secure some vehicles.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_58:047",
   "jp": "[v0]：[n]レインは私と投降する敵の身柄を確保。[n]不穏な動きを見せた場合、[n]攻撃を許可する。",
-  "en": "",
+  "en": "Rain, you and I will take the surrendering enemies into custody. If they make any suspicious moves, you have permission to attack.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:048",
   "jp": "レイン：[n]了解。[n]投降者はこっちに！[n]武装を解除し整列しろ！",
-  "en": "",
+  "en": "Roger. Anyone surrendering, over here! Drop your weapons and line up!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_58:049",
   "jp": "[v0]：[n]アイシャ、オッドアイと共に[n]施設の確認を。",
-  "en": "",
+  "en": "Aisha, check the facility together with Oddeye.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:050",
   "jp": "アイシャ：[n]了解です。[n]…よかった、みんな元気そうね。",
-  "en": "",
+  "en": "Roger. ...Thank goodness, everybody looks all right.",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:051",
   "jp": "ギルモア：[n]た、助かったよ…。",
-  "en": "",
+  "en": "Y-You saved us...",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:052",
   "jp": "アイシャ：[n]あれ、ドクターギルモア？",
-  "en": "",
+  "en": "Huh? Dr. Gilmore?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:053",
   "jp": "ギルモア：[n]その声は、ドクターアイシャ…[n]生きてたのか！",
-  "en": "",
+  "en": "That voice... Dr. Aisha... You're alive!",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:054",
   "jp": "アイシャ：[n]あなたはこの施設に居たのね。[n]ドクターブラウンもご―緒？",
-  "en": "",
+  "en": "So this is the facility you were at. Is Dr. Brown with you?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:055",
   "jp": "ギルモア：[n]ドクターブラウンは3日前に[n]逃げ出しちまったよ。",
-  "en": "",
+  "en": "Dr. Brown up and ran off three days ago.",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:056",
   "jp": "アイシャ：[n]あらそう…無事だと良いけど…。",
-  "en": "",
+  "en": "Oh, I see... I hope he's all right...",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_58:057",
   "jp": "[v0]：[n]まだここは安全を保証できない。[n]すまないが、続きは基地で[n]話してくれないか？",
-  "en": "",
+  "en": "I cannot guarantee that it is safe here yet. I am sorry, but could you continue this talk at our base?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:058",
   "jp": "ギルモア：[n]ああ、申し訳ない。[n]あと、私は知人の家に厄介になりますよ。",
-  "en": "",
+  "en": "Ah, my apologies. As for me, I'll go and impose on an acquaintance of mine.",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:059",
   "jp": "[v0]：[n]そうか、それで良いのならこの場で[n]解放しよう。",
-  "en": "",
+  "en": "I see. If that is what you prefer, we will release you here.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:060",
   "jp": "ギルモア：[n]そうしてくれると助かるよ。[n]聴取で貴重な時間を[n]失いたくないのでな…。",
-  "en": "",
+  "en": "I'd appreciate that. I don't care to lose precious time being questioned...",
   "box": "tactics",
   "speaker": "ギルモア"
  },
  {
   "id": "tactics_58:061",
   "jp": "グレイ：[n]聞いたかチャンプ？[n]この間偵察に行ったラーカスの[n]研究施設が破壊されたらしいぞ。",
-  "en": "",
+  "en": "You hear that, Champ? That research facility in Larcus we scouted the other day? They say it's been destroyed.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_58:062",
   "jp": "チャンプ：[n]発表では〇.C.U.軍の仕業って事に[n]なってるな。[n]時間からすると俺達の事では[n]なさそうだが…。",
-  "en": "",
+  "en": "The official word is the O.C.U. military did it. Goin' by the time, it don't sound like they mean us, though...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_58:063",
   "jp": "[v0]：[n]どうした？[n]トラブルか？",
-  "en": "",
+  "en": "What is it? Is there trouble?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:064",
   "jp": "グレイ：[n]いえ隊長、研究員達がテレビを観ろと…。",
-  "en": "",
+  "en": "No, Captain. The researchers said we should watch the TV...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_58:065",
   "jp": "[v0]：[n]…なるほど。[n]あの施設か。[n]奴ら得意の証拠潰しを利用した、[n]情報操作だろう…。[n]しかし、真実はどうあれ、停戦条約が[n]破られた。[n]これを機に戦争が始まると見て[n]間違い無いだろうな。",
-  "en": "",
+  "en": "...I see. That facility. They have taken their usual trick of destroying the evidence and used it to manipulate information... However, whatever the truth may be, the ceasefire has been broken. I have no doubt that this will be the start of a war.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_58:066",
   "jp": "レイン：[n]大量の兵器が島に運び込まれていたのは…[n]これを予期していたのでしょうか…。",
-  "en": "",
+  "en": "All those weapons being brought onto the island... Were they expecting this to happen...?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_58:067",
   "jp": "[v0]：[n]…この紛争、筋書きがあるかも[n]しれないな。[n]さて、大きな戦闘が起きるかもしれん。[n]我々も帰投し、WAPの整備をする。",
-  "en": "",
+  "en": "...There may be a script behind this conflict. Now then, a major battle may be coming. Let us return to base and service our WAPs.",
   "box": "tactics",
   "speaker": "[v0]"
  }

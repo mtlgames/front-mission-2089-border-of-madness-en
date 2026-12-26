@@ -2,84 +2,84 @@
  {
   "id": "tactics_40:000",
   "jp": "[v0]：[n]Aチーム…目標到達。[n]B︀チーム首尾…はどうだ？",
-  "en": "",
+  "en": "Team A... target reached. Team B, what is... your status?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_40:001",
   "jp": "レイン：[n]こちらB︀チーム。[n]空挺基地前に到着。",
-  "en": "",
+  "en": "This is Team B. We have arrived at the airborne base.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_40:002",
   "jp": "[v0]：[n]拠点同時攻撃を行う。[n]時刻合わせ良いな？",
-  "en": "",
+  "en": "We will attack both strongholds simultaneously. Ready to synchronize the time?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_40:003",
   "jp": "レイン：[n]3･2･1…作戦開始まで3分。",
-  "en": "",
+  "en": "3, 2, 1... Three minutes until the operation begins.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_40:004",
   "jp": "オッドアイ：[n]隊長、ダーク…ナイトさんが[n]まだ到着していませんよ。",
-  "en": "",
+  "en": "Captain, Dark... Knight-san isn't here yet.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_40:005",
   "jp": "[v0]：[n]時間にずれが…あるようだな。",
-  "en": "",
+  "en": "There seems to be... a discrepancy in the time.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_40:006",
   "jp": "ヘパイスト：[n]ここの敵戦力なら、B︀チームは[n]先に攻撃を仕掛けても問題あるまい。",
-  "en": "",
+  "en": "With the enemy strength we've got here, there's no harm in Team B attacking first, eh?",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_40:007",
   "jp": "[v0]：[n]了解。[n]Aチームは1分待って、作戦を始める。[n]B︀チームは予定通り作戦を開始してくれ。",
-  "en": "",
+  "en": "Roger. Team A will wait one minute, then begin the operation. Team B, begin the operation as planned.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_40:008",
   "jp": "チャンプ：[n]それじゃ、B︀チーム！[n]おっ始めようぜ！",
-  "en": "",
+  "en": "Alright, Team B! Let's get this party started!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_40:009",
   "jp": "レイン：[n]了解、作戦を開始します。",
-  "en": "",
+  "en": "Roger, beginning the operation.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_40:010",
   "jp": "[v0]：[n]健闘を…祈る。",
-  "en": "",
+  "en": "Good... luck.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_40:011",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：レイン機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n]Rain is shot down.",
   "box": "tactics"
  },
  {
@@ -92,14 +92,14 @@
  {
   "id": "tactics_40:013",
   "jp": "レイン：[n]あの巨大突撃槍…。[n]やはりランサー隊長…。[n]チャンプ、グレイ、ナンバーズを確認。",
-  "en": "",
+  "en": "That giant assault lance... So it really is Captain Lancer... Champ, Gray, Numbers sighted.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_40:014",
   "jp": "チャンプ：[n]了解だ。",
-  "en": "",
+  "en": "Roger that.",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_28:041"
@@ -107,140 +107,140 @@
  {
   "id": "tactics_40:015",
   "jp": "ドラグーン：[n]このタイミングで襲撃か…。[n]傭兵部隊…。[n]レインなのか…。",
-  "en": "",
+  "en": "A raid, at a time like this... A mercenary unit... Is that you, Rain...?",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_40:016",
   "jp": "ヘパイスト：[n]ふむ。[n]特殊機は1機か。[n]問題なかろう。",
-  "en": "",
+  "en": "Hmm. Just the one special unit, eh? Shouldn't be any trouble.",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_40:017",
   "jp": "レイン：[n]各機、どうやらあの機体がドラグーンよ。[n]巨大突撃槍での―撃離脱戦法を[n]得意としているはず…。",
-  "en": "",
+  "en": "All units, that machine is apparently Dragoon. His specialty should be hit-and-run tactics with that giant assault lance...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_40:018",
   "jp": "チャンプ：[n]なんて武器だ…。[n]近接に持ち込むと危険って事か…。[n]しかしレイン、攻撃して良いんだな？",
-  "en": "",
+  "en": "That's one hell of a weapon... So it's bad news if he gets up close... But Rain, you're okay with us attackin' him?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_40:019",
   "jp": "レイン：[n]構わないわ。[n]敵に寝返った人など…。",
-  "en": "",
+  "en": "I don't mind. Not a man who's gone over to the enemy...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_40:020",
   "jp": "ドラグーン：[n]レイン。[n]強くなったな…。[n]君に墜とされるなら本望だ。",
-  "en": "",
+  "en": "Rain. You have grown strong... If I am to be shot down by you, I could ask for nothing more.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_40:021",
   "jp": "リッチ：[n]ド…ラグーン、死…に急ぐな。[n]その施設は放棄しろ…撤退し、[n]デーモンと…合流し…ろ。",
-  "en": "",
+  "en": "D...Dragoon, don't be in... such a hurry to die. Abandon that facility... Pull out and join up... with Demon.",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_40:022",
   "jp": "ドラグーン：[n]しかし、レインが…。[n]私の隊の生き残りがここに。",
-  "en": "",
+  "en": "But Rain is here... A survivor of my squad is here.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_40:023",
   "jp": "リッチ：[n]あの適合者か。[n]しかしそんな奴は…。[n]すでに…。[n]それよりこれ以上ナンバーズを…[n]消耗したくない。[n]撤退しないのならば…。[n]分かってるだろうな？",
-  "en": "",
+  "en": "The compatible one, huh? But anybody like that's... already... More to the point, I don't want to lose... any more of the Numbers. If you won't pull out... You know what happens, right?",
   "box": "tactics",
   "speaker": "リッチ"
  },
  {
   "id": "tactics_40:024",
   "jp": "ドラグーン：[n]くっ…。[n]了解。[n]ドラグーン撤退する。",
-  "en": "",
+  "en": "Kh... Roger. Dragoon, withdrawing.",
   "box": "tactics",
   "speaker": "ドラグーン"
  },
  {
   "id": "tactics_40:025",
   "jp": "レイン：[n]まちなさい！[n]ランサーっ！",
-  "en": "",
+  "en": "Stop right there! Lancer!!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_40:026",
   "jp": "チャンプ：[n]よせレイン。[n]罠かもしれんぞ！",
-  "en": "",
+  "en": "Don't do it, Rain. It could be a trap!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_40:027",
   "jp": "グレイ：[n]ナンバーズの撃墜より、[n]今は管制塔の制圧が任務だ。[n]大丈夫かいレインさん？",
-  "en": "",
+  "en": "Right now our mission is to take the control tower, not to shoot down the Numbers. Are you okay, Rain-san?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_40:028",
   "jp": "レイン：[n]了解…。[n]ごめんみんな。[n]任務続行します。",
-  "en": "",
+  "en": "Roger... I'm sorry, everyone. Continuing the mission.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_40:029",
   "jp": "チャンプ：[n]よし、管制塔制圧！",
-  "en": "",
+  "en": "Alright, control tower's ours!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_40:030",
   "jp": "レイン：[n]こちらB︀チーム。[n]空挺基地を制圧しました。",
-  "en": "",
+  "en": "This is Team B. We have captured the airborne base.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_40:031",
   "jp": "[v0]：[n]…了…解…。[n]…こちらも…作戦…。",
-  "en": "",
+  "en": "...Ro...ger... ...Our... operation... too...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_40:032",
   "jp": "ヘパイスト：[n]電波状況が悪いようじゃな。",
-  "en": "",
+  "en": "Looks like the radio reception's poor, eh?",
   "box": "tactics",
   "speaker": "ヘパイスト"
  },
  {
   "id": "tactics_40:033",
   "jp": "グレイ：[n]予定通り、Aチームに合流しよう。",
-  "en": "",
+  "en": "Let's join up with Team A, as planned.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_40:034",
   "jp": "チャンプ：[n]そうだな。",
-  "en": "",
+  "en": "Yeah, let's do that.",
   "box": "tactics",
   "speaker": "チャンプ"
  }

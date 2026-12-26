@@ -2,63 +2,63 @@
  {
   "id": "tactics_22:000",
   "jp": "ファルコン：[n]敵機動部隊が接近中だ。[n]今、この基地は裸同然。[n]侵入されたらひとたまりも無い、[n][v0]隊頼んだぞ。",
-  "en": "",
+  "en": "Enemy mobile units are closing in. Right now, this base is as good as naked. If they get inside, we will not last a moment. We are counting on you, [v0] squad.",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_22:001",
   "jp": "[v0]：[n]了解。[n]予定通り10ターンを目標に防衛する。",
-  "en": "",
+  "en": "Roger. We will defend for 10 turns, as planned.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_22:002",
   "jp": "チャンプ：[n]なぁ司令、守りきったらボーナスを[n]弾んでもらわないとって、グレイが[n]言ってたぜ？",
-  "en": "",
+  "en": "Hey, Commander, Gray was sayin' that if we hold this place, you gotta cough up a nice fat bonus.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_22:003",
   "jp": "グレイ：[n]チャンプは詰所のメニューをもっと[n]旨いものにしてくれって言ってたじゃ[n]ないか！",
-  "en": "",
+  "en": "And Champ, YOU were saying you wanted him to put something tastier on the menu at the quarters!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_22:004",
   "jp": "オッドアイ：[n]あ、わたしは休暇が欲しいです～。",
-  "en": "",
+  "en": "Oh, and I'd like some time off, pleeease!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_22:005",
   "jp": "レイン：[n]―緒に新パーツの発注をお願いします。",
-  "en": "",
+  "en": "And an order for new parts while you're at it, please.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_22:006",
   "jp": "ファルコン：[n]…解った。[n]可能な限り、前向きに検討しておく…。",
-  "en": "",
+  "en": "...Very well. I will give it all my favorable consideration, as far as possible...",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_22:007",
   "jp": "[v0]：[n]よし。[n]防衛任務を開始する。",
-  "en": "",
+  "en": "Good. We begin the defense mission.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_22:008",
   "jp": "勝利条件：10ターンの間、基地を防衛。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Defend the base for 10 turns.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics"
  },
  {
@@ -71,14 +71,14 @@
  {
   "id": "tactics_22:010",
   "jp": "レイン：[n]敵部隊沈黙しました。[n]敵残存戦力の反応ありません。",
-  "en": "",
+  "en": "The enemy unit has been silenced. No readings from any remaining enemy forces.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_22:011",
   "jp": "[v0]：[n]任務完了。",
-  "en": "",
+  "en": "Mission complete.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_02:021"
@@ -86,110 +86,110 @@
  {
   "id": "tactics_22:012",
   "jp": "チャンプ：[n]よしっ！[n]旨いメシ頂きだぜ！[n]グレイ、ボーナスの使い道考えとけよ！",
-  "en": "",
+  "en": "Alright! Good grub, here we come! Gray, you better start thinkin' how to spend that bonus!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_22:013",
   "jp": "オッドアイ：[n]久しぶりの休暇です～。",
-  "en": "",
+  "en": "My first time off in ages! Yaaay!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_22:014",
   "jp": "[v0]：[n]ファルコン。[n]後は任せる。",
-  "en": "",
+  "en": "Falcon. I leave the rest to you.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_22:015",
   "jp": "ファルコン：[n]う、うむ…。[n]仕方あるまい。[n]各部署に申請してみよう…。",
-  "en": "",
+  "en": "Y-Yes, well... I suppose there is no helping it. I will put in requests with each department...",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_22:016",
   "jp": "レイン：[n]敵残存戦力撤退します。",
-  "en": "",
+  "en": "The remaining enemy forces are withdrawing.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_22:017",
   "jp": "[v0]：[n]任務完了。[n]ファルコン。[n]成功報酬については、良い返事を期待する。",
-  "en": "",
+  "en": "Mission complete. Falcon. As for our reward, I expect a favorable answer.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_22:018",
   "jp": "ファルコン：[n]う、うむ…。[n]最善を尽くす…。",
-  "en": "",
+  "en": "Y-Yes, well... I will do my best...",
   "box": "tactics",
   "speaker": "ファルコン"
  },
  {
   "id": "tactics_22:019",
   "jp": "基地防衛完了まで残り1ターン。",
-  "en": "",
+  "en": "1 turn left until the base defense is complete.",
   "box": "tactics"
  },
  {
   "id": "tactics_22:020",
   "jp": "基地防衛完了まで残り2ターン。",
-  "en": "",
+  "en": "2 turns left until the base defense is complete.",
   "box": "tactics"
  },
  {
   "id": "tactics_22:021",
   "jp": "基地防衛完了まで残り3ターン。",
-  "en": "",
+  "en": "3 turns left until the base defense is complete.",
   "box": "tactics"
  },
  {
   "id": "tactics_22:022",
   "jp": "基地防衛完了まで残り4ターン。",
-  "en": "",
+  "en": "4 turns left until the base defense is complete.",
   "box": "tactics"
  },
  {
   "id": "tactics_22:023",
   "jp": "基地防衛完了まで残り5ターン。",
-  "en": "",
+  "en": "5 turns left until the base defense is complete.",
   "box": "tactics"
  },
  {
   "id": "tactics_22:024",
   "jp": "基地防衛完了まで残り6ターン。",
-  "en": "",
+  "en": "6 turns left until the base defense is complete.",
   "box": "tactics"
  },
  {
   "id": "tactics_22:025",
   "jp": "基地防衛完了まで残り7ターン。",
-  "en": "",
+  "en": "7 turns left until the base defense is complete.",
   "box": "tactics"
  },
  {
   "id": "tactics_22:026",
   "jp": "基地防衛完了まで残り8ターン。",
-  "en": "",
+  "en": "8 turns left until the base defense is complete.",
   "box": "tactics"
  },
  {
   "id": "tactics_22:027",
   "jp": "基地防衛完了まで残り9ターン。",
-  "en": "",
+  "en": "9 turns left until the base defense is complete.",
   "box": "tactics"
  },
  {
   "id": "tactics_22:028",
   "jp": "基地防衛完了まで残り10ターン。",
-  "en": "",
+  "en": "10 turns left until the base defense is complete.",
   "box": "tactics"
  }
 ]

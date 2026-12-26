@@ -2,98 +2,98 @@
  {
   "id": "station_33:000",
   "jp": "レイン：[n]最近軍の動きが活発になってきましたね。[n]本国から大量の物資が送られていますし。",
-  "en": "",
+  "en": "The military has become more active lately, hasn't it? Huge amounts of supplies are being sent over from back home, too.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_33:001",
   "jp": "[v0]：[n]ハフマンでは珍しい話では無い。[n]傭兵である我々は気にする事も無いだろう。",
-  "en": "",
+  "en": "That is not unusual in Huffman. We are mercenaries. It need not concern us.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:002",
   "jp": "グレイ：[n]しかし、あの物資の量なら、数千数万の[n]兵を維持できますね。[n]まるで戦争の準備とも考えられます。[n]戦争になれば我々傭兵にも影響が[n]あると思いますが。",
-  "en": "",
+  "en": "But with that many supplies, you could maintain thousands of troops, even tens of thousands. You could almost take it for preparations for war. And if it does come to war, I think it'll affect us mercenaries, too.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_33:003",
   "jp": "[v0]：[n]ハフマンでの傭兵は、領土の国境維持に[n]貢献している。[n]しかし、それを崩すまでの力は[n]与えられていない。[n]その力の準備のための盾に過ぎん。",
-  "en": "",
+  "en": "In Huffman, mercenaries help to maintain the borders of the territory. However, we have not been given the strength to break that balance. We are merely a shield while that strength is being prepared.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:004",
   "jp": "グレイ：[n]軍はその均衡を崩そうと[n]してるんだろうか…。",
-  "en": "",
+  "en": "So is the military trying to break that balance now...?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_33:005",
   "jp": "[v0]：[n]真意はわからんが、誰もが推測できる[n]範囲と言う事だ。[n]我々に居場所が無くなれば、ハフマンを[n]離れるだけの話だ。[n]きな臭い場所は幾らでもある。",
-  "en": "",
+  "en": "I do not know their true intentions, but it is within the range of what anyone could guess. If there is no longer a place for us, we simply leave Huffman. There is no shortage of places that smell of gunpowder.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:006",
   "jp": "レイン：[n]ハフマンを離れる…。[n]しかし、その前に行方不明になった仲間や、[n]暗躍する黒色の部隊、傭兵は真相を[n]知る権利も無いのでしょうか…。",
-  "en": "",
+  "en": "Leave Huffman... But before that, what about our missing comrades, and the black unit operating in the shadows? Don't mercenaries even have the right to know the truth...?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_33:007",
   "jp": "グレイ：[n]本来なら特殊部隊がその辺りの究明に[n]動いていても不思議ではない。[n]しかし何度か奴らと交戦している我々に[n]真相が伝わってこないと言う事は…。",
-  "en": "",
+  "en": "Normally it wouldn't be strange if special forces were already looking into it. But we've fought those guys several times now. If even we aren't being told the truth, then that means...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_33:008",
   "jp": "レイン：[n]あれだけ犠牲者が出たというのに…。[n]傭兵は捨て駒って事なんでしょうか。",
-  "en": "",
+  "en": "Even after so many people have been lost... Are mercenaries just disposable pawns, then?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_33:009",
   "jp": "[v0]：[n]そのための契約金のはずだ。[n]傭兵に志願した時の書類に[n]書いてあったはずだ。",
-  "en": "",
+  "en": "That is what the contract money is for. It should have been written in the papers when you volunteered as a mercenary.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:010",
   "jp": "グレイ：[n]金をもらって軍の盾に…か。[n]確かにそういう契約だしなぁ…。",
-  "en": "",
+  "en": "Take the money and be the army's shield... huh. I guess that is what we signed up for...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_33:011",
   "jp": "[v0]：[n]軍の正式な書類など、複雑かつ遠まわしな[n]文面で書かれているものだ。",
-  "en": "",
+  "en": "Official military documents are always written in complicated and roundabout language.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:012",
   "jp": "レイン：[n]行方不明になった仲間や、暗躍する[n]黒色の部隊、傭兵は真相を知る権利も[n]無いのでしょうか…。",
-  "en": "",
+  "en": "Our missing comrades, and the black unit operating in the shadows... Don't mercenaries even have the right to know the truth...?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_33:013",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -101,7 +101,7 @@
  {
   "id": "station_33:014",
   "jp": "グレイ：[n]金をもらって軍の盾に…か。[n]確かにそういう契約だしなぁ…。",
-  "en": "",
+  "en": "Take the money and be the army's shield... huh. I guess that is what we signed up for...",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_33:010"
@@ -109,7 +109,7 @@
  {
   "id": "station_33:015",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -117,98 +117,98 @@
  {
   "id": "station_33:016",
   "jp": "オッドアイ：[n]あっちの二人、なんだか難しい顔を[n]して話してますね。",
-  "en": "",
+  "en": "Those two over there sure are talking with serious looks on their faces.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_33:017",
   "jp": "チャンプ：[n]傭兵の契約の話だろ？[n]軍にファイトマネーをもらって戦闘する。[n]これだけの話じゃねぇか。",
-  "en": "",
+  "en": "They're on about mercenary contracts, right? The army pays us our purse, and we fight. That's all there is to it, ain't it?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_33:018",
   "jp": "オッドアイ：[n]シンプルです。",
-  "en": "",
+  "en": "Simple as can be!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_33:019",
   "jp": "[v0]：[n]確かにシンプルだ。[n]契約書類にサインをするかどうか。[n]そしてサインをした者がここに居る。[n]それだけの話だ。",
-  "en": "",
+  "en": "It is indeed simple. Either you sign the contract or you do not. And those who signed it are here. That is all there is to it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:020",
   "jp": "チャンプ：[n]サインは得意さ。",
-  "en": "",
+  "en": "Signin' stuff's my specialty.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_33:021",
   "jp": "オッドアイ：[n]チャンプは契約書類を色紙と間違えて[n]サインしたんですよね。",
-  "en": "",
+  "en": "You signed your contract 'cause you thought it was an autograph card, right, Champ?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_33:022",
   "jp": "チャンプ：[n]はっはっは！[n]いくら脳筋男でも、そこまで考え無しでは[n]行動しないぜ？",
-  "en": "",
+  "en": "Hahaha! I may be a meathead, but even I ain't that thoughtless, y'know?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_33:023",
   "jp": "オッドアイ：[n]え、だってレインさん言ってましたよ？[n]どうせチャンプは酔っ払って、ファンの[n]人と間違えて契約書類にサインした[n]だけでしょ？って。",
-  "en": "",
+  "en": "Huh? But that's what Rain-san said! \"I bet Champ was just drunk, mistook them for fans and signed the contract.\" Right?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_33:024",
   "jp": "チャンプ：[n]オッドアイは俺を知らないとして…。[n]レインめ！[n]っつーか、みんな俺を誰だと[n]思ってやがるんだ？[n]俺様はなぁっ！[n]異種格闘技三冠を征しベルトを[n]統合した初代王者！[n]しかも12回防衛記録を持った偉大なるっ！",
-  "en": "",
+  "en": "Okay, Oddeye, you don't know who I am, but... Damn that Rain! Heck, who do you all think I am!? I'm the great Champ! I took the triple crown of mixed martial arts and unified the belts, the first champion ever! With a record twelve title defenses, the one, the only, the mighty--",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_33:025",
   "jp": "オッドアイ：[n]酔っ払いでお調子者の変な脳筋男？",
-  "en": "",
+  "en": "--weird, drunken, show-off meathead?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_33:026",
   "jp": "チャンプ：[n]長ぇよ！[n]しかもなんで毎回増えてくんだよっ！[n]頼むから、脳筋男くらいで勘弁してくれ…。",
-  "en": "",
+  "en": "That's too damn long! And why's it get longer every time!? I'm beggin' ya, just leave it at \"meathead\"...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_33:027",
   "jp": "[v0]：[n]確かに長いな。",
-  "en": "",
+  "en": "It is indeed long.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:028",
   "jp": "チャンプ：[n]俺の栄光って…。[n]なんだったんだろう…。",
-  "en": "",
+  "en": "My glory days... What were they even for...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_33:029",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -216,14 +216,14 @@
  {
   "id": "station_33:030",
   "jp": "オッドアイ：[n]隊長にダメ出しされたので、[n]もうちょっと短い名前考えておきます。",
-  "en": "",
+  "en": "The captain shot it down, so I'll think up a shorter name for you.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_33:031",
   "jp": "オッドアイ：[n]あ、出撃ですね。[n]準備します！",
-  "en": "",
+  "en": "Oh, are we moving out? I'll get ready!",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_05:047"
@@ -231,84 +231,84 @@
  {
   "id": "station_33:032",
   "jp": "汗かきのスレッシュ：[n]物資は届いた。[n]あとはキッカケさえあれば良いんだよ。",
-  "en": "",
+  "en": "The supplies are here. Now all it takes is something to set it off.",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_33:033",
   "jp": "太り気味のマット：[n]ううむ、なんだかスレッシュの[n]言うとおりになってるな…。[n]実際、格納庫にまた新製品が[n]供給されてるしな…。[n]俺まで不安になってきたよ。[n]ん、珍しいなガブリエル、[n]お前笑ってるのか？",
-  "en": "",
+  "en": "Hrmm, things are kinda going the way Thresh said... Matter of fact, the hangar just got more new stuff in again... Now he's got me worried, too. Huh, that's a rare sight. Gabriel, are you laughing?",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_33:034",
   "jp": "陰気なガブリエル：[n]…くくく…酔っ払いで…お調子者の[n]…変な…脳筋…くくく…",
-  "en": "",
+  "en": "...Heh heh heh... weird... drunken... ...show-off... meathead... Heh heh heh...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_33:035",
   "jp": "ファルコン：[n]正規軍の大規模な作戦を控え、[n]本国より大量の物資がこの島に[n]届いているのは知っているな？",
-  "en": "",
+  "en": "You know that, with a major operation by the regular army ahead, large amounts of supplies are arriving on this island from home, yes?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_33:036",
   "jp": "[v0]：[n]戦争を始められるほどの[n]物資を搬入しているそうだな。",
-  "en": "",
+  "en": "I hear they are bringing in enough supplies to start a war.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:037",
   "jp": "ファルコン：[n]うむ。[n]実は、昨日輸送部隊から、[n]現在輸送に使用しているルートで[n]敵影を確認する前に撃墜されたと[n]報告がある。",
-  "en": "",
+  "en": "Indeed. As it happens, we had a report from a transport unit yesterday. They were shot down on the route now used for transport, before they could even sight the enemy.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_33:038",
   "jp": "[v0]：[n]敵は地上部隊か？",
-  "en": "",
+  "en": "Is the enemy a ground unit?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:039",
   "jp": "ファルコン：[n]恐らくな。[n]…本来ならルートを変えるべき[n]なんだろうが、あまりにも物資が[n]多いため、輸送にはこのハイウェイを[n]使用せざるを得ない。[n]そこで、[v0]隊で輸送部隊の[n]護衛をしてもらいたい。",
-  "en": "",
+  "en": "Most likely. ...By rights we should change the route, but there are so many supplies that we have no choice but to use this highway. That is why I want your unit, [v0], to escort the transport unit.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_33:040",
   "jp": "[v0]：[n]なるほど。[n]撃墜された部隊の残骸から、[n]敵部隊の痕跡は残っていたのか？",
-  "en": "",
+  "en": "I see. Was there any trace of the enemy unit in the wreckage of the unit that was shot down?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:041",
   "jp": "ファルコン：[n]派手な燃焼痕は特に[n]見当たらなかった事から、[n]ミサイルの類ではないようだな。[n]恐らくWAPによる遠距離からの[n]狙撃だと思われるが、正確には[n]敵戦力は確認されていない。",
-  "en": "",
+  "en": "No major burn marks were found, so it does not appear to have been missiles or the like. It was most likely sniping by WAPs from long range, but the exact enemy strength has not been confirmed.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_33:042",
   "jp": "[v0]：[n]了解。[n]耐貫通装甲が必須のようだな。[n]準備が整い次第出撃する。",
-  "en": "",
+  "en": "Understood. Pierce-resistant armor will be essential, it seems. We will sortie as soon as we are ready.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_33:043",
   "jp": "ファルコン：[n]派手な燃焼痕は特に[n]見当たらなかった事から、[n]ミサイルの類ではないようだな。[n]恐らくWAPによる遠距離からの[n]狙撃だと思われるが、正確には[n]敵戦力は確認されていない。",
-  "en": "",
+  "en": "No major burn marks were found, so it does not appear to have been missiles or the like. It was most likely sniping by WAPs from long range, but the exact enemy strength has not been confirmed.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_33:041"
@@ -316,7 +316,7 @@
  {
   "id": "station_33:044",
   "jp": "僕らが身を挺して守った情報は、[n]レイチェルとともに本国に送られた。[n][n]ハフマン島で、今起きている事件。[n]暗躍する黒色の部隊。[n]見え隠れする背後の組織。[n]そして隊長の言っていたレイチェルが[n]本当に探していたもの。[n]これらが公に発表されれば、事件の[n]肥大化を未然に防ぐことも[n]できたかもしれない。[n][n]しかし、レイチェルがニュースを[n]公表することはなかった…。",
-  "en": "",
+  "en": "The information we'd protected with our own bodies was sent back home along with Rachel.[n][n]The incidents happening now on Huffman Island. The black unit operating in the shadows. The organization we kept glimpsing behind it. And the thing the captain said Rachel had really been looking for. If all of that had been made public, maybe we could've kept the whole affair from swelling any further.[n][n]But Rachel's news never came out...",
   "box": "station"
  }
 ]

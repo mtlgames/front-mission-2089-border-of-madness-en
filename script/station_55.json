@@ -2,42 +2,42 @@
  {
   "id": "station_55:000",
   "jp": "レイン：[n]アイシャさん無事でよかったですね。",
-  "en": "",
+  "en": "I'm so glad Aisha-san is safe.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_55:001",
   "jp": "[v0]：[n]あの状況でよく施設から[n]抜け出せたものだ。",
-  "en": "",
+  "en": "It is remarkable that she was able to slip out of the facility in that situation.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:002",
   "jp": "レイン：[n]これでB組織の研究にも支障を[n]きたす事になるんでしょうか。",
-  "en": "",
+  "en": "Do you think this will hinder B Organization's research?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_55:003",
   "jp": "[v0]：[n]アイシャはB組織にとって重要人物だ。[n]彼女の代わりになる人間が[n]見つかるまでは、研究が止まるだろう。[n]今のうちに敵を追い詰めたいものだ。",
-  "en": "",
+  "en": "Aisha is a key person for B Organization. Their research will likely stop until they find someone to take her place. I would like to corner the enemy while we can.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:004",
   "jp": "レイン：[n]B︀組織を追い詰める時間…。[n]どれほど余裕ができたのでしょう…。",
-  "en": "",
+  "en": "Time to corner B Organization... I wonder how much of it we've gained...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_55:005",
   "jp": "レイン：[n]B︀組織を追い詰める時間…。[n]どれほど余裕ができたのでしょう…。",
-  "en": "",
+  "en": "Time to corner B Organization... I wonder how much of it we've gained...",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_55:004"
@@ -45,238 +45,238 @@
  {
   "id": "station_55:006",
   "jp": "レイン：[n]糸□が見つかったようですね。[n]了解です。[n]出撃準備をしてきます。",
-  "en": "",
+  "en": "It seems we've found a lead. Understood. I'll go and get ready to move out.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_55:007",
   "jp": "グレイ：[n]それにしてもあの友軍部隊、[n]頼もしかったなぁ。",
-  "en": "",
+  "en": "You know, that allied unit sure was something. It was good to have them there.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_55:008",
   "jp": "チャンプ：[n]ああ、チャリオット隊と言ってたな。[n]トーネードだ。[n]奴も随分と逞しくなってたぜ。",
-  "en": "",
+  "en": "Yeah, that was Chariot. Tornado's outfit. He's gotten a whole lot tougher too.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_55:009",
   "jp": "グレイ：[n]チャンプとオッドアイは[n]知り合いだったらしいな。",
-  "en": "",
+  "en": "I hear you and Oddeye already knew him, Champ.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_55:010",
   "jp": "チャンプ：[n]まぁ、傭兵同期生ってところだ。",
-  "en": "",
+  "en": "Well, you could say we were in the same mercenary class.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_55:011",
   "jp": "[v0]：[n]彼らがヴァンパイアズの拠点を[n]墜としたらしい。",
-  "en": "",
+  "en": "It seems they are the ones who took down the Vampires base.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:012",
   "jp": "グレイ：[n]なるほど。[n]別働隊というのは彼らの事だったのか。",
-  "en": "",
+  "en": "I see. So they were the other team back then.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_55:013",
   "jp": "[v0]：[n]チャリオット隊といえば、友軍でも[n]名の通った部隊だ。[n]隊長自ら視察に来ていて、その時[n]トーネードの配属が決定した。",
-  "en": "",
+  "en": "Chariot is a well-known name among our allies. Their captain came in person to observe the trainees, and that was when Tornado's assignment was decided.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:014",
   "jp": "チャンプ：[n]場合によっては、俺がチャリオットに[n]配属されていたかもな。",
-  "en": "",
+  "en": "Things go a little different, and maybe I'd have ended up in Chariot.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_55:015",
   "jp": "[v0]：[n]いや、あの時チャリオットでは[n]アサルトを捜していたようだ。[n]チャンプとオッドアイは既に[n]選考から外れていたと思う。",
-  "en": "",
+  "en": "No, I believe Chariot was looking for an Assault at the time. I think you and Oddeye had already been ruled out, Champ.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:016",
   "jp": "グレイ：[n]なるほど。[n]しかし共闘した仲間としては、[n]チャリオットの他の隊員にも[n]会ってみたいなぁ。",
-  "en": "",
+  "en": "I see. Still, we did fight side by side. I'd like to meet the rest of Chariot too.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_55:017",
   "jp": "チャンプ：[n]そうだな。[n]奴らと―杯やってみたいぜ。",
-  "en": "",
+  "en": "Yeah. I wanna have a drink with those guys.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_55:018",
   "jp": "[v0]：[n]チャリオットはロイの管轄部隊の[n]―つになっているらしい。[n]そのうち機会もあるだろう。",
-  "en": "",
+  "en": "Chariot is apparently one of the units under Roy's jurisdiction now. I expect we will get the chance before long.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:019",
   "jp": "チャンプ：[n]いつか奴らと―杯やってみたいぜ。",
-  "en": "",
+  "en": "I wanna have a drink with those guys someday.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_55:020",
   "jp": "チャンプ：[n]俺達もB組織をぶっ潰しに行こうぜ！",
-  "en": "",
+  "en": "Let's go smash B Organization to bits!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_55:021",
   "jp": "グレイ：[n]チャリオットの他の隊員にも[n]会ってみたいなぁ。",
-  "en": "",
+  "en": "I'd like to meet the rest of Chariot too.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_55:022",
   "jp": "グレイ：[n]ようやく手がかりを掴めましたね。[n]早速出撃準備をしておきます。",
-  "en": "",
+  "en": "We finally have something to go on. I'll get ready to move out right away.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_55:023",
   "jp": "アイシャ：[n]詰所に入る事、調査官に[n]許可を貰いました。[n]隊長、救助ありがとうございます。",
-  "en": "",
+  "en": "The Investigator gave me permission to come into the quarters. Captain, thank you for rescuing me.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_55:024",
   "jp": "[v0]：[n]よく施設から出られたな。",
-  "en": "",
+  "en": "I am impressed that you made it out of the facility.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:025",
   "jp": "アイシャ：[n]施設に混沌を招いてくれた[n]皆さんのおかげでした。",
-  "en": "",
+  "en": "It was all thanks to you guys, for bringing chaos to the facility.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_55:026",
   "jp": "オッドアイ：[n]混沌…。[n]よくわからないですけど、[n]よかったです…。",
-  "en": "",
+  "en": "Chaos... I don't really get it, but I'm so glad...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_55:027",
   "jp": "アイシャ：[n]それとオッドアイにもらった、[n]シシさんのおかげ。",
-  "en": "",
+  "en": "And thanks to Shishi-san, the one you gave me, Oddeye.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_55:028",
   "jp": "オッドアイ：[n]あー、アイシャ、[n]よく発信機の事わかりましたね！",
-  "en": "",
+  "en": "Oh yeah, Aisha, I can't believe you figured out the transmitter!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_55:029",
   "jp": "アイシャ：[n]捕らわれた時、時間があったので[n]色々いじってみたの。",
-  "en": "",
+  "en": "I had time on my hands when they were holding me, so I fiddled with it a bit.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_55:030",
   "jp": "オッドアイ：[n]なるほど、そうだったんですね！",
-  "en": "",
+  "en": "Ohhh, so that's how!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_55:031",
   "jp": "アイシャ：[n]でも出力を大きくしたらばれちゃって…[n]中の発信機は持っていかれたわ。",
-  "en": "",
+  "en": "But when I turned up the output, they caught on... They took away the transmitter that was inside.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_55:032",
   "jp": "[v0]：[n]やはりそうか。[n]だがアイシャの居場所を[n]突き止める手がかりにはなった。",
-  "en": "",
+  "en": "As I suspected. Still, Aisha, it gave us a clue to finding out where you were.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:033",
   "jp": "オッドアイ：[n]ふふ。[n]よかったです～。",
-  "en": "",
+  "en": "Hehe. I'm so glad!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_55:034",
   "jp": "アイシャ：[n]しばらくここで厄介になります。[n]みなさんよろしくおねがいしますね。",
-  "en": "",
+  "en": "I'll be imposing on you here for a while. I'm looking forward to it, everyone.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_55:035",
   "jp": "[v0]：[n]ああ、事が済むまで、[n]ここに居た方が安全だ。",
-  "en": "",
+  "en": "Yes. You are safer here until this is over.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:036",
   "jp": "オッドアイ：[n]うんうん、ヨロシクです！",
-  "en": "",
+  "en": "Yep, yep, welcome aboard!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_55:037",
   "jp": "オッドアイ：[n]アイシャヨロシクです！",
-  "en": "",
+  "en": "Welcome aboard, Aisha!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_55:038",
   "jp": "オッドアイ：[n]ミッションですね、了解です！[n]出撃準備します！",
-  "en": "",
+  "en": "A mission, right? Got it! I'll get ready to move out!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_55:039",
   "jp": "アイシャ：[n]しばらくここで厄介になります。[n]みなさんよろしくおねがいしますね。",
-  "en": "",
+  "en": "I'll be imposing on you here for a while. I'm looking forward to it, everyone.",
   "box": "station",
   "speaker": "アイシャ",
   "dup": "station_55:034"
@@ -284,154 +284,154 @@
  {
   "id": "station_55:040",
   "jp": "アイシャ：[n]わかりました。[n]ここでお留守番してます。[n]みなさん気をつけていってらっしゃい！",
-  "en": "",
+  "en": "Okay. I'll hold down the fort here. Take care out there, everyone!",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_55:041",
   "jp": "堅物のサム：[n]あ、[n]アイシャ戻ってきてるじゃないか。[n]良かったな。",
-  "en": "",
+  "en": "Oh, hey, Aisha's back. I'm glad.",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_55:042",
   "jp": "賭け事好きのディーン：[n]イエス！[n]アイシャが帰ってきた！　︀[n]さっそくバイキングの予約をしないと！[n]あと、君達の分を入れる容器も[n]用意しないとな。",
-  "en": "",
+  "en": "YES! Aisha's back! I gotta book that buffet right away! Oh, and I'll need containers to pack up your share, too.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_55:043",
   "jp": "物知り顔のジョン：[n]なぜ君達が集められたのか…[n]そもそもヴァンパイアズを倒すため[n]だったのかも知れないな。[n]つまり彼らの証拠を消すために、[n]わざわざ集められたのかも[n]しれないということだ。",
-  "en": "",
+  "en": "The reason you were all brought together... Maybe it was to take down the Vampires in the first place. In other words, someone may have gone to the trouble of gathering you to get rid of the evidence of what they were.",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
  {
   "id": "station_55:044",
   "jp": "ロイ：[n][v0]隊長。[n]ご苦労だった。[n]おかげでドクターアイシャの保護、[n]ならびに施設での研究概要が判明した。",
-  "en": "",
+  "en": "Captain [v0]. Well done. Thanks to you, Dr. Aisha is safe, and we have an outline of the research conducted at the facility.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_55:045",
   "jp": "[v0]：[n]作戦の成功はチャリオット隊の[n]協力があってこそだ。",
-  "en": "",
+  "en": "The operation only succeeded because we had Chariot's help.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:046",
   "jp": "ロイ：[n]元々チャリオット隊は[n]私の直属の部下が指揮をとっていた。[n]しかし、先の対ヴァンパイアズ作戦の[n]被害により、基地と隊長を失ってしまい、[n]トーネードに引き継いでもらったのさ。",
-  "en": "",
+  "en": "Chariot was originally commanded by one of my own direct subordinates. But the losses in the operation against the Vampires cost them their base and their captain, so I had Tornado take over.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_55:047",
   "jp": "[v0]：[n]トーネード…。[n]彼は成長したな。",
-  "en": "",
+  "en": "Tornado... He has come a long way.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:048",
   "jp": "ロイ：[n]ほう、知り合いだったのか。",
-  "en": "",
+  "en": "Oh? You know him?",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_55:049",
   "jp": "[v0]：[n]以前チャンプやオッドアイと[n]演習をした事がある。",
-  "en": "",
+  "en": "We once took part in an exercise together with Champ and Oddeye.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:050",
   "jp": "ロイ：[n]なるほど。[n]彼をスカウトした傭兵基地とは、[n]君達が居た基地だったのか…。[n]彼らには、逃亡したナンバーズの[n]行方を追わせていた。",
-  "en": "",
+  "en": "I see. So the mercenary base they scouted him from was the one you were at... I have had them tracking down one of the Numbers, who got away.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_55:051",
   "jp": "[v0]：[n]まだナンバーズが残って居たのか。",
-  "en": "",
+  "en": "There is still one of the Numbers left?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:052",
   "jp": "ロイ：[n]正確には行方不明だ。[n]しかし拠点崩壊後、物的証拠が[n]何―つ残っていない。[n]もし生存しているとしたら、[n]あのリッチよりも厄介な相手であると[n]言うことは間違いない。",
-  "en": "",
+  "en": "Strictly speaking, whereabouts unknown. But after the base fell, not one piece of physical evidence was left behind. If this one is still alive, we are without question dealing with someone even more troublesome than that Lich.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_55:053",
   "jp": "[v0]：[n]リッチよりも…。[n]それで、ハフマンでの調査を[n]継続するという事か。",
-  "en": "",
+  "en": "More than Lich... So that is why the investigation on Huffman will continue.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:054",
   "jp": "ロイ：[n]そういう事だ。[n]先日より内務調査に対する批判が[n]強まってきた。[n]トーネード達には、私の代わりに[n]本国からガードを派遣するつもりだ。[n][v0]隊にはハフマンでの調査を[n]継続してもらいたい。",
-  "en": "",
+  "en": "Exactly. Criticism of the internal investigation has been mounting lately. As for Tornado's people, I intend to have guards sent from the home country to look after them in my place. I would like [v0]'s squad to continue the investigation on Huffman.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_55:055",
   "jp": "[v0]：[n]了解だ。[n]任せてもらおう。",
-  "en": "",
+  "en": "Understood. You can leave it to us.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:056",
   "jp": "ロイ：[n]チャリオット隊の得た情報からすると、[n]ヴァンパイアズの研究組織が[n]手がけていたのは、[n]PS(パペットソルジャー）︀プランと[n]呼ばれていた。[n]「兵士を人形のように操る」のが[n]目的だそうだ。[n][n]そしてアイシャを誘拐した新しい組織は、[n]そのPSプランを元に新たな研究を[n]行っているらしい。[n]とりあえず我々はこの組織を[n]「B︀組織」と称する事にした。[n][n]先日アイシャを保護したB︀組織の[n]施設は最近増築されたものだが、[n]今回は旧医療施設を調査してもらいたい。",
-  "en": "",
+  "en": "According to the information Chariot obtained, what the Vampires' research group was working on was called the PS (Puppet Soldier) Plan. Its purpose, I am told, was \"to control soldiers like puppets.\"[n][n]And the new organization that abducted Aisha seems to be conducting new research based on that PS Plan. For the time being, we have decided to call it \"B Organization\".[n][n]The B Organization facility where you secured Aisha the other day was a recent extension. This time, I want you to investigate the old medical facility.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_55:057",
   "jp": "[v0]：[n]旧医療施設には何か残っているのか？[n]証拠を消すのは得意なはずだが。",
-  "en": "",
+  "en": "Is there anything left in the old medical facility? They ought to be good at erasing evidence.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:058",
   "jp": "ロイ：[n]確かに。[n]だが手がかりが残っている可能性が[n]ある以上、調査しないわけにもいくまい。[n]ただし、敵が出現した場合、君達の[n]部隊以外、まともに戦える奴らがいない。[n]そういうことだ。",
-  "en": "",
+  "en": "True. But as long as there may be a clue left, we can hardly not investigate. However, should the enemy appear, there is no one but your squad who can put up a decent fight. That is how things stand.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_55:059",
   "jp": "[v0]：[n]なるほど。[n]了解だ。[n]装備を整え出撃しよう。",
-  "en": "",
+  "en": "I see. Understood. We will gear up and move out.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_55:060",
   "jp": "ロイ：[n]よろしく頼む。",
-  "en": "",
+  "en": "I am counting on you.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_55:061",
   "jp": "ロイ：[n]B︀組織の、旧医療施設を[n]調査してもらいたい。[n]敵が出現する可能性もある。[n]準備を怠るな。",
-  "en": "",
+  "en": "I want you to investigate B Organization's old medical facility. The enemy may appear. Be thorough in your preparations.",
   "box": "station",
   "speaker": "ロイ"
  }

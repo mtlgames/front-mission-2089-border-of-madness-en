@@ -2,35 +2,35 @@
  {
   "id": "station_04:000",
   "jp": "レイン：[n][v0]隊長。[n]隊長就任おめでとうございます。",
-  "en": "",
+  "en": "Captain [v0]. Congratulations on your appointment as captain.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_04:001",
   "jp": "[v0]：[n]私は指揮をするより、戦闘に集中したい[n]タイプだ。[n]しかし、司令の判断だ。[n]今はそれに従うつもりだ。",
-  "en": "",
+  "en": "I am the type who would rather focus on fighting than on command. But it is the Commander's decision. For now, I intend to follow it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:002",
   "jp": "レイン：[n]私は[v0]隊長をサポートして[n]いきます。[n]隊長は今まで通り、戦闘に集中して[n]ください。",
-  "en": "",
+  "en": "I will be supporting you, Captain [v0]. Please keep focusing on the fighting, just as you have been.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_04:003",
   "jp": "[v0]：[n]そうしてくれると助かる。",
-  "en": "",
+  "en": "That would be a great help.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:004",
   "jp": "レイン：[n]私は[v0]隊長をサポートして[n]いきます。[n]隊長は今まで通り、戦闘に集中して[n]ください。",
-  "en": "",
+  "en": "I will be supporting you, Captain [v0]. Please keep focusing on the fighting, just as you have been.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_04:002"
@@ -38,49 +38,49 @@
  {
   "id": "station_04:005",
   "jp": "レイン：[n]任務ですね。出撃準備します。",
-  "en": "",
+  "en": "A mission, then. I'll get ready to sortie.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_04:006",
   "jp": "チャンプ：[n]ぐご～…。",
-  "en": "",
+  "en": "Gaaahhh... Zzz...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_04:007",
   "jp": "[v0]：[n]…寝ているのか。",
-  "en": "",
+  "en": "...Is he asleep?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:008",
   "jp": "レイン：[n]コードネーム：チャンプ…。[n]見ての通り、格闘技界で有名な[n]人物ですね。[n]こんなところでいびきをかいて[n]居眠りとは…。[n]さすが大物といったところでしょうか。",
-  "en": "",
+  "en": "Codename: Champ... As you can see, he's a famous figure in the martial arts world. And here he is, snoring away in a place like this... I suppose that's a big shot for you.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_04:009",
   "jp": "[v0]：[n]…すまないレイン。[n]格闘技界に関しては情報が無い。[n]目覚めたら自室に行くよう指示をしてくれ。",
-  "en": "",
+  "en": "...I am sorry, Rain. I have no information on the martial arts world. When he wakes up, tell him to go to his own room.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:010",
   "jp": "レイン：[n]は、はい…。",
-  "en": "",
+  "en": "Y-yes, sir...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_04:011",
   "jp": "チャンプ：[n]ぐご～…。",
-  "en": "",
+  "en": "Gaaahhh... Zzz...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_04:006"
@@ -88,140 +88,140 @@
  {
   "id": "station_04:012",
   "jp": "チャンプ：[n]…ん、出撃か？？",
-  "en": "",
+  "en": "...Mm? We movin' out??",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_04:013",
   "jp": "オッドアイ：[n]あ、隊長ですね。[n]採用ありがとうございます！",
-  "en": "",
+  "en": "Oh, you're the captain, right? Thanks so much for picking me!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:014",
   "jp": "[v0]：[n]君はたしか…。",
-  "en": "",
+  "en": "You are, if I recall...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:015",
   "jp": "オッドアイ：[n]コードネーム：オッドアイです。[n]眼がオッドアイなんですよ。",
-  "en": "",
+  "en": "Codename: Oddeye! 'Cause my eyes are odd, you see.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:016",
   "jp": "[v0]：[n]眼？[n]ほう、シルバーとブルーだな。[n]今はそういうのが流行なのか？",
-  "en": "",
+  "en": "Your eyes? Ah. One silver and one blue. Is that the fashion these days?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:017",
   "jp": "オッドアイ：[n]どうなんでしょう？[n]流行かどうかはわかりません。",
-  "en": "",
+  "en": "Hmm, is it? I couldn't tell you if it's in fashion or not.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:018",
   "jp": "レイン：[n]た、隊長！",
-  "en": "",
+  "en": "C-Captain!",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_04:019",
   "jp": "レイン：[n]流行とかでは無く、オッドアイの眼は[n]本物です…。",
-  "en": "",
+  "en": "It isn't a fashion. Oddeye's eyes really are two different colors...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_04:020",
   "jp": "オッドアイ：[n]あ、はい。[n]本物ですよ。[n]でも、たまに片方の色に合わせた[n]コンタクトもします。",
-  "en": "",
+  "en": "Oh, yep. They're the real thing. But sometimes I wear a contact to match one to the other.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:021",
   "jp": "[v0]：[n]そうなのか。色々大変だな。",
-  "en": "",
+  "en": "I see. That must be hard on you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:022",
   "jp": "レイン：[n]いえ、それほど大変でも無いかと…。",
-  "en": "",
+  "en": "No, I don't think it's all that hard...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_04:023",
   "jp": "オッドアイ：[n]え、大変ですよ。[n]シルバーにしようか、ブルーにしようか、[n]迷いまくりで。",
-  "en": "",
+  "en": "Huh? It totally is! Do I go silver? Do I go blue? I can never make up my mind!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:024",
   "jp": "[v0]：[n]そのままではいけないものなのか？",
-  "en": "",
+  "en": "Can you not simply leave them as they are?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:025",
   "jp": "オッドアイ：[n]あ！そうですね。[n]眼の色をそろえたら、コードネームの[n]由来がなくなっちゃいますね。",
-  "en": "",
+  "en": "Oh! Good point! If my eyes matched, my codename wouldn't make any sense!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:026",
   "jp": "レイン：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_04:027",
   "jp": "オッドアイ：[n]もうコンタクトはやめます！",
-  "en": "",
+  "en": "That's it, no more contacts for me!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:028",
   "jp": "オッドアイ：[n]任務ですね、準備をしておきます！",
-  "en": "",
+  "en": "A mission, right? I'll go get ready!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:029",
   "jp": "[v0]：[n](隊員も増え、任務に幅もでるな。）︀",
-  "en": "",
+  "en": "(With more members, we can take on a wider range of missions.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:030",
   "jp": "[v0]：[n](私が隊長とは…。昔を思い出す…。）︀",
-  "en": "",
+  "en": "(So I am a captain... It brings back the old days...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:031",
   "jp": "[v0]：[n](よし。出撃だ。）︀",
-  "en": "",
+  "en": "(Good. Time to sortie.)",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_02:021"
@@ -229,97 +229,97 @@
  {
   "id": "station_04:032",
   "jp": "トーネード：[n]手荷物はこんなものかな…。[n]あ、[v0]さん…ですね。",
-  "en": "",
+  "en": "That should be all my bags... Oh, you're... [v0]-san, right?",
   "box": "station",
   "speaker": "トーネード"
  },
  {
   "id": "station_04:033",
   "jp": "[v0]：[n]チャリオット隊に配属が決まったようだな。",
-  "en": "",
+  "en": "I hear you have been assigned to Chariot.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:034",
   "jp": "トーネード：[n]はい。[n]色々ありがとうございました。",
-  "en": "",
+  "en": "Yes. Thank you for everything.",
   "box": "station",
   "speaker": "トーネード"
  },
  {
   "id": "station_04:035",
   "jp": "オッドアイ：[n]あ、4号機さん。[n]もう出るんですか？",
-  "en": "",
+  "en": "Oh, it's Unit 4! Are you leaving already?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:036",
   "jp": "トーネード：[n]オッドアイ…さん。[n]僕のコードネームはトーネードです…。",
-  "en": "",
+  "en": "Oddeye...-san. My codename is Tornado...",
   "box": "station",
   "speaker": "トーネード"
  },
  {
   "id": "station_04:037",
   "jp": "オッドアイ：[n]あ、ごめんなさい。[n]トーネードさんですね。[n]ハフマンに居るならまた会えるかも[n]知れないですね！",
-  "en": "",
+  "en": "Oops, sorry! Tornado-san, got it. If you're staying on Huffman, maybe we'll run into each other again!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:038",
   "jp": "トーネード：[n]ですね。[n]隊は違いますが、お互いがんばりましょう。",
-  "en": "",
+  "en": "Maybe so. We're in different squads now, but let's both do our best.",
   "box": "station",
   "speaker": "トーネード"
  },
  {
   "id": "station_04:039",
   "jp": "オッドアイ：[n]はい、がんばります！",
-  "en": "",
+  "en": "Yep, I'll give it my all!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_04:040",
   "jp": "トーネード：　[n][v0]さん、オッドアイさん。[n]それではそろそろ行きます。",
-  "en": "",
+  "en": "Tornado:[n][v0]-san, Oddeye-san. I'd better be on my way.",
   "box": "station"
  },
  {
   "id": "station_04:041",
   "jp": "[v0]：[n]健闘を祈る。",
-  "en": "",
+  "en": "Good luck out there.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:042",
   "jp": "トーネード：[n]よし、そろそろ行こう。",
-  "en": "",
+  "en": "All right, time I got going.",
   "box": "station",
   "speaker": "トーネード"
  },
  {
   "id": "station_04:043",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]来て早々隊長になったんだってな。[n]頑張れよ！",
-  "en": "",
+  "en": "Hey, [v0]. I hear they made you captain the minute you got here. Go get 'em!",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_04:044",
   "jp": "太り気味のマット：[n]お前の腕なら隊長は当たり前だな。[n]ところで…。[n]あそこで寝てる奴のイビキを[n]何とかしてくれんか？",
-  "en": "",
+  "en": "With your skills, 'course they made you captain. By the way... Can't you do something about that guy snoring over there?",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_04:045",
   "jp": "陰気なガブリエル：[n]…オッドアイか……オッドアイね…[n]格納庫に…新しいパーツ入ったの…[n]教えるか…",
-  "en": "",
+  "en": "...Oddeye... Oddeye, huh... New parts... in the hangar... Maybe I'll tell her...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
@@ -378,168 +378,168 @@
  {
   "id": "station_04:054",
   "jp": "ファルコン：[n]さて、[v0]隊の結成直後だが、[n]今回の任務は2種類だ。[n]―つは、偵察部隊の襲撃任務。[n]もう―つはWAP単機による狙撃任務だ。[n]どちらを選択するかは君に任せよう。",
-  "en": "",
+  "en": "Now then. Captain [v0]'s squad has only just been formed, but there are two missions this time. One is a raid on a recon unit. The other is a sniping mission for a single WAP. I leave the choice to you.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:055",
   "jp": "[v0]：[n]偵察部隊の襲撃と、狙撃任務か。[n]そうだな…。",
-  "en": "",
+  "en": "A raid on a recon unit, or a sniping mission. Let me see...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:056",
   "jp": "ファルコン：[n]偵察部隊襲撃任務か。[n]先ほど諜報部から西ペセタ郊外の平原に、[n]敵補給部隊が集結しているとの情報が[n]入った。",
-  "en": "",
+  "en": "The raid on the recon unit, then. Intelligence has just informed us that an enemy supply unit is gathering on the plains outside West Peseta.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:057",
   "jp": "[v0]：[n]西ペセタ郊外の平原か。[n]見通しのいい平原地帯だ。",
-  "en": "",
+  "en": "The plains outside West Peseta. That is open ground with a clear view.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:058",
   "jp": "ファルコン：[n]そうだ。[n][v0]隊はこれをかく乱、殲滅せよ。",
-  "en": "",
+  "en": "Correct. [v0]'s squad is to throw them into disarray and wipe them out.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:059",
   "jp": "[v0]：[n]了解だ。[n]それで、敵部隊の情報はあるのか？",
-  "en": "",
+  "en": "Understood. Do we have any information on the enemy unit?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:060",
   "jp": "ファルコン：[n]輸送車輌と護衛の武装車輌で[n]構成されている。[n]尚、敵はポイントB︀に達してしまうと、[n]こちらから手を出せなくなる恐れがある。",
-  "en": "",
+  "en": "It consists of transport vehicles and an armed escort. Be aware that if the enemy reaches Point B, we may no longer be able to touch them.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:061",
   "jp": "[v0]：[n]輸送車輌の撃破が最優先だな？",
-  "en": "",
+  "en": "So destroying the transports is the top priority?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:062",
   "jp": "ファルコン：[n]そうだ。[n]さらに、可能ならばB︀ポイントに敵が[n]たどり着く前に全敵殲滅を目指してくれ。",
-  "en": "",
+  "en": "Correct. And if at all possible, aim to destroy every enemy before they can reach Point B.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:063",
   "jp": "[v0]：[n]と言うことは、評価による報酬を[n]期待して良いんだな？",
-  "en": "",
+  "en": "In other words, I can expect a bonus based on our performance?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:064",
   "jp": "ファルコン：[n]もちろんだ。[n]作戦内容に適したセットアップをしてくれ。[n]初任務から失敗されてはかなわんからな。[n]どうだ？このミッションを請けるか？",
-  "en": "",
+  "en": "Of course. Choose a setup that suits the operation. I can't have you failing your very first mission. Well? Will you accept this mission?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:065",
   "jp": "[v0]：[n]請けよう。[n]車輌が相手ならライフルが有効だな。[n]格納庫にて機体のチェック後、[n]直ちに出撃する。",
-  "en": "",
+  "en": "I accept. Rifles should be effective against vehicles. We will check our machines in the hangar and move out at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:066",
   "jp": "ファルコン：[n][v0]隊による初任務だ。[n]作戦内容に適したセットアップをしてくれ。",
-  "en": "",
+  "en": "This is the first mission for [v0]'s squad. Choose a setup that suits the operation.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:067",
   "jp": "ファルコン：[n]もう―つのミッションは、",
-  "en": "",
+  "en": "As for the other mission...",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:068",
   "jp": "ファルコン：[n]狙撃任務か。[n]昨夜未明、フリーダム空港に敵の[n]戦地調査団が到着した。[n]現地諜報員より、その調査団が今夜、[n]ペセタへ向かう模様との連絡が入った。",
-  "en": "",
+  "en": "The sniping mission, then. Before dawn today, an enemy survey mission landed at Freedom Airport. Our local agents report that it will likely head for Peseta tonight.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:069",
   "jp": "[v0]：[n]なかなかの獲物だな。[n]当然それなりの護衛部隊が[n]警護しているだろう。",
-  "en": "",
+  "en": "That is quite a prize. Naturally, it will have an escort to match.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:070",
   "jp": "ファルコン：[n]大部隊を送り込んでは敵に[n]察知されてしまう。[n]そこで、遠距離攻撃が可能な装備を[n]施したWAP単機による狙撃を行う。",
-  "en": "",
+  "en": "If we send in a large force, the enemy will detect it. We will therefore use a single WAP, equipped for long-range attack, to snipe the target.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:071",
   "jp": "[v0]：[n]いち早く狙撃ポイントに移動、[n]ターゲットが搭乗している車輌。[n]指揮車を狙えばいいんだな。",
-  "en": "",
+  "en": "I move to the sniping point ahead of them and aim for the vehicle carrying the target: the command car. Correct?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:072",
   "jp": "ファルコン：[n]うむ。[n]それと、機体は所属不明機を装ってくれ。[n]捕虜になっても支援は―切できない。[n]心して任務にあたってくれ。",
-  "en": "",
+  "en": "Yes. Also, disguise your wanzer as an unidentified machine. If you are captured, we can give you no help whatsoever. Keep that in mind out there.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:073",
   "jp": "[v0]：[n]脱出の支援はあるのか？",
-  "en": "",
+  "en": "Will I have support for my escape?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:074",
   "jp": "ファルコン：[n]無論だ。[n]狙撃が完了したら速やかに[n]ポイントAに移動しろ。[n]回収ヘリをまわす。[n]ただし、10ターンを超えればヘリは[n]基地へ帰還させるぞ。[n]どうだ？このミッションを請けるか？",
-  "en": "",
+  "en": "Of course. Once the sniping is done, move to Point A immediately. We will send a helicopter to pick you up. However, if you take more than 10 turns, I will order it back to base. Well? Will you accept this mission?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:075",
   "jp": "[v0]：[n]請けよう。[n]このミッションは、他の敵に構っている暇は[n]なさそうだな。[n]格納庫にて装備を整えた後、出撃する。",
-  "en": "",
+  "en": "I accept. It seems I will have no time to bother with other enemies on this one. I will equip myself in the hangar, then move out.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_04:076",
   "jp": "ファルコン：[n]狙撃が完了したら速やかにポイントAに[n]移動しろ。[n]回収ヘリをまわす。[n]ただし、10ターンを超えればヘリは[n]基地へ帰還させるぞ。",
-  "en": "",
+  "en": "Once the sniping is done, move to Point A immediately. We will send a helicopter to pick you up. However, if you take more than 10 turns, I will order it back to base.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:077",
   "jp": "ファルコン：[n]もう―つのミッションは、",
-  "en": "",
+  "en": "As for the other mission...",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_04:067"
@@ -547,21 +547,21 @@
  {
   "id": "station_04:078",
   "jp": "ファルコン：[n][v0]話は聞いていたのか？[n]選択肢は2つだ。[n]どちらを請けるのかね？",
-  "en": "",
+  "en": "[v0], were you listening? You have two options. Which one will you accept?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:079",
   "jp": "ファルコン：[n]よし。偵察部隊襲撃任務だな。[n][v0]隊による初任務だ。[n]作戦内容に適したセットアップをしてくれ。",
-  "en": "",
+  "en": "Very well. The raid on the recon unit. This is the first mission for [v0]'s squad. Choose a setup that suits the operation.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_04:080",
   "jp": "ファルコン：[n]よし。狙撃任務だな。[n][v0]隊による初任務だ。[n]作戦内容に適したセットアップをしてくれ。",
-  "en": "",
+  "en": "Very well. The sniping mission. This is the first mission for [v0]'s squad. Choose a setup that suits the operation.",
   "box": "station",
   "speaker": "ファルコン"
  }

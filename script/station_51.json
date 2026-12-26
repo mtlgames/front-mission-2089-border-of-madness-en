@@ -2,147 +2,147 @@
  {
   "id": "station_51:000",
   "jp": "グレイ：[n]それにしても、護衛任務を[n]失敗するとは…。[n]今までのミッションは全て[n]順調にこなせていたのに…。",
-  "en": "",
+  "en": "Still, to think we'd fail an escort mission... Every mission until now had gone so smoothly...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_51:001",
   "jp": "レイン：[n]敵対勢力との戦闘で、[n]完全に隙を突かれたわね。",
-  "en": "",
+  "en": "While we were fighting the hostile forces, they caught us completely off guard.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_51:002",
   "jp": "オッドアイ：[n]アイシャ大丈夫かなぁ…。[n]あ、隊長。",
-  "en": "",
+  "en": "I hope Aisha's okay... Oh, Captain.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_51:003",
   "jp": "[v0]：[n]レインの言う事も―理ある。[n]しかし、護衛対象から目を離したというのは、[n]我々のミスだったな。",
-  "en": "",
+  "en": "There is some truth in what Rain says. However, it was our own mistake to take our eyes off the person we were escorting.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:004",
   "jp": "レイン：[n]予想外の抵抗にてこずったって[n]いうのもありますね。",
-  "en": "",
+  "en": "It's also true that they put up more of a fight than we expected.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_51:005",
   "jp": "チャンプ：[n]ヴァンパイアズを倒した後の[n]慢心ってやつか…。",
-  "en": "",
+  "en": "We beat the Vampires and got cocky. That what they call it...?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_51:006",
   "jp": "グレイ：[n]確かに…。[n]油断してたかもしれない。",
-  "en": "",
+  "en": "You're right... We might have let our guard down.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_51:007",
   "jp": "[v0]：[n]しかし、オッドアイの秘密兵器が[n]不幸中の幸いだったな。",
-  "en": "",
+  "en": "Still, Oddeye's secret weapon was the one stroke of luck in all this.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:008",
   "jp": "オッドアイ：[n]シシさん…。[n]あれはですね、アイシャがハフマンの事[n]よくわからないって言ってたので、[n]メモリー機能の他に、迷子用の発信機を[n]仕込んでたんです…。",
-  "en": "",
+  "en": "Shishi-san... See, Aisha said she didn't really know her way around Huffman, so besides the memory function, I'd put in a transmitter in case she got lost...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_51:009",
   "jp": "[v0]：[n]なるほど。[n]迷子用という事は、信号の強度は[n]それほど高くは無いようだな。",
-  "en": "",
+  "en": "I see. If it is meant for finding a lost child, the signal cannot be very strong.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:010",
   "jp": "オッドアイ：[n]そうですねぇ。[n]ハフマンは軍事施設が多いので、[n]電波状況が悪いんですよね。",
-  "en": "",
+  "en": "That's right. Huffman's got lots of military facilities, so the reception's pretty bad.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_51:011",
   "jp": "レイン：[n]確かに…。[n]本国製のケータイもほとんど[n]使い物にならないし…。",
-  "en": "",
+  "en": "That's true... Even phones made in the home country are practically useless here...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_51:012",
   "jp": "オッドアイ：[n]こんなにすぐに役に立つなんて…。[n]ちゃんと使い方の説明しておけば[n]よかったです…。",
-  "en": "",
+  "en": "I never thought it'd come in handy so soon... I should've explained to her how to use it...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_51:013",
   "jp": "[v0]：[n]アイシャを殺さずに拉致したということは、[n]研究員の能力が必要なはずだ。[n]すぐに命を奪うような事はしないだろう。",
-  "en": "",
+  "en": "They abducted Aisha instead of killing her. That must mean they need her abilities as a researcher. They will not take her life right away.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:014",
   "jp": "オッドアイ：[n]あ、そうですね。[n]手がかりさえつかめれば、[n]助け出せそうです！",
-  "en": "",
+  "en": "Oh, that's right. If we can just get hold of a lead, I bet we can rescue her!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_51:015",
   "jp": "[v0]：[n]まずは、調査官の情報により、[n]足取を調べ、その信号を手がかりに、[n]捜すしかないようだ。",
-  "en": "",
+  "en": "First, we use the investigator's information to pick up their trail. Then we search with that signal as our lead. There is no other way.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:016",
   "jp": "レイン：[n]今度の敵は―体どこの部隊でしょう…。",
-  "en": "",
+  "en": "I wonder what unit we're up against this time...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_51:017",
   "jp": "レイン：[n]出撃了解です。[n]すぐに準備します。",
-  "en": "",
+  "en": "Sortie understood. I'll get ready right away.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_51:018",
   "jp": "チャンプ：[n]次、奴らに会ったら、[n]汚名を晴らしたいぜ…。",
-  "en": "",
+  "en": "Next time we run into those guys, I wanna clear our name...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_51:019",
   "jp": "チャンプ：[n]よし、暴れてやるぜ！",
-  "en": "",
+  "en": "Alright, let's go raise some hell!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_51:020",
   "jp": "オッドアイ：[n]こんなにすぐに役に立つなんて…。[n]ちゃんと使い方の説明しておけば[n]よかったです…。",
-  "en": "",
+  "en": "I never thought it'd come in handy so soon... I should've explained to her how to use it...",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_51:012"
@@ -150,112 +150,112 @@
  {
   "id": "station_51:021",
   "jp": "オッドアイ：[n]アイシャが居るかもしれませんね！[n]出撃の準備をしてきます！",
-  "en": "",
+  "en": "Aisha might be there! I'll go get ready to sortie!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_51:022",
   "jp": "グレイ：[n]あの部隊…。[n]ヴァンパイアズの残党にしては、[n]整いすぎているような気がします。",
-  "en": "",
+  "en": "That unit... They seem a bit too well organized to be Vampires remnants.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_51:023",
   "jp": "グレイ：[n]インテリジェンスビル…。[n]怪しいですね。[n]了解です、出撃準備をします。",
-  "en": "",
+  "en": "A high-tech office building... Sounds fishy. Got it, I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_51:024",
   "jp": "堅物のサム：[n]この間、基地にいた女の子が[n]誘拐されたんだって？[n]あんなジュニアハイぐらいの子を[n]さらってどうする気なんだろう？[n]え、あれでも18歳？　︀[n]脳神経学の権威？　︀[n]それ本当？",
-  "en": "",
+  "en": "I hear that girl who was at the base the other day got kidnapped. What could they want with a kid who's barely in junior high? Huh, she's 18? And an authority on neurology? Is that true?",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_51:025",
   "jp": "賭け事好きのディーン：[n]さっき聞いたんだけど、[n]ミスターキノシタの息子さん、[n]随分前に家出して消息不明らしいよ。[n]大変だよなあ。",
-  "en": "",
+  "en": "I just heard about Mr. Kinoshita's son. Word is he ran away from home ages ago, and nobody's heard from him since. That's gotta be rough.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_51:026",
   "jp": "物知り顔のジョン：[n]〇.C.U.軍で今―番強い傭兵は[n]たぶん君達だけど、正規軍にも[n]ずば抜けて成績の良い部隊があるんだ。[n]確か隊長の名前は[n]ロイド･クライブだったかな。[n]流石に停戦協定があるから、[n]彼らが動くことは無いと思うけど。",
-  "en": "",
+  "en": "You're probably the strongest mercenaries in the O.C.U. forces right now, but the regular army has a unit with outstanding results, too. I think the captain's name was Royd Clive. There's the cease-fire agreement, though, so I doubt they'll be making any moves.",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
  {
   "id": "station_51:027",
   "jp": "[v0]：[n]持ち帰ったパーツから、[n]部隊の特定は可能か？",
-  "en": "",
+  "en": "Can the unit be identified from the parts we brought back?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:028",
   "jp": "ロイ：[n]回収したパーツは、[n]大量に普及している機体だ。[n]…部隊の特定には時間がかかるな。",
-  "en": "",
+  "en": "The parts you recovered come from a machine in very wide circulation. ...Identifying the unit will take time.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_51:029",
   "jp": "[v0]：[n]そうは言っても、ヴァンツァーだ。[n]簡単には購入できないだろう。",
-  "en": "",
+  "en": "Even so, it is a wanzer. It cannot be something one simply buys.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:030",
   "jp": "ロイ：[n]やはり、ドクターアイシャは、[n]他の研究員同様に組織に[n]囚われた可能性が濃厚だ。",
-  "en": "",
+  "en": "As I thought, it is highly likely that Dr. Aisha is being held by the organization, just like the other researchers.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_51:031",
   "jp": "[v0]：[n]たしかに、仲間の研究員が移送されたと[n]本人も言っていたな。[n]それについての情報は？",
-  "en": "",
+  "en": "Yes, she told us herself that her fellow researchers had been transferred. Is there any information on that?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:032",
   "jp": "ロイ：[n]グレイロック近郊の[n]インテリジェンスビルに、多くの白衣姿の[n]人間が運び込まれているという[n]情報を得た。[n]確実に組織の動きとは断定できないが…。",
-  "en": "",
+  "en": "I have a report that a large number of people in white lab coats are being taken into a high-tech office building near Gray Rock. I can't say for certain that it's the organization's doing, though...",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_51:033",
   "jp": "[v0]：[n]…今はその情報に頼るしかないな。[n]…恐らく研究内容が目的だ。[n]…だとすると研究員の命は無事だろう。",
-  "en": "",
+  "en": "...For now, that information is all we have to rely on. ...They are most likely after the research itself. ...If so, the researchers should be alive.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:034",
   "jp": "ロイ：[n]しかし放っておけば、間違いなく[n]犠牲者が増える。[n]―刻も早く研究員達を保護したい。[n][v0]隊長、現場に研究員が[n]居るようなら、ビルを強襲し、彼らを[n]救い出してくれ。",
-  "en": "",
+  "en": "But if we leave this alone, there will without question be more victims. I want those researchers under our protection as soon as possible. Captain [v0], if they are at the site, storm the building and get them out.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_51:035",
   "jp": "[v0]：[n]了解だ。[n]敵部隊は、空港を襲った部隊と[n]同じものが想定できるな。[n]至急、出撃準備をする。",
-  "en": "",
+  "en": "Understood. We can assume the enemy unit is the same one that attacked us at the airport. We will prepare to sortie at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_51:036",
   "jp": "ロイ：[n]研究員達はグレイロック近郊の[n]インテリジェンスビルに[n]軟禁されている可能性がある。",
-  "en": "",
+  "en": "The researchers may be confined in a high-tech office building near Gray Rock.",
   "box": "station",
   "speaker": "ロイ"
  }

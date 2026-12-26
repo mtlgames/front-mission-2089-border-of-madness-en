@@ -2,252 +2,252 @@
  {
   "id": "station_16:000",
   "jp": "レイン：[n]隊長。[n]ここに居ましたか。[n]アルケミストが隊長を捜していましたが、[n]会いました？",
-  "en": "",
+  "en": "Captain, here you are. Alchemist was looking for you. Did you see him?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_16:001",
   "jp": "[v0]：[n]いや？[n]ここしばらく姿を見ていないが。",
-  "en": "",
+  "en": "No. I have not seen him for some time.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:002",
   "jp": "レイン：[n]さっき、アルケミストに前隊の話を[n]聞かれました。[n]珍しいですね…。",
-  "en": "",
+  "en": "Alchemist asked me about your previous unit just now. That's unusual for him...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_16:003",
   "jp": "レイン：[n]アルケミストは隊長に何の話を…。",
-  "en": "",
+  "en": "I wonder what Alchemist wants to talk to you about, Captain...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_16:004",
   "jp": "レイン：[n]任務ですね。[n]オッドアイにも伝えておきます。",
-  "en": "",
+  "en": "A mission, then. I'll let Oddeye know as well.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_16:005",
   "jp": "グレイ：[n]あ、隊長。[n]アルケミストの事ですが…。[n]彼も特殊部隊あがりですかね？[n]雰囲気と言うかなんというか…。",
-  "en": "",
+  "en": "Oh, Captain. About Alchemist... Do you think he's ex-special forces, too? It's something in his manner, or, how should I put it...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_16:006",
   "jp": "[v0]：[n]私もそう感じたが、[n]特に詮索はしないつもりだ。",
-  "en": "",
+  "en": "I had the same impression. However, I do not intend to pry.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:007",
   "jp": "グレイ：[n]それにしても、他の傭兵を避けるように[n]してるみたいですね。[n]愛想も悪いし…。",
-  "en": "",
+  "en": "Still, he seems to be avoiding the other mercenaries. He isn't very friendly, either...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_16:008",
   "jp": "[v0]：[n]そういう個性ということだろう。[n]任務はこなしているようだ。[n]気にする必要は無い。",
-  "en": "",
+  "en": "I take it that is simply his personality. He is carrying out his missions. There is no need to let it bother you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:009",
   "jp": "グレイ：[n]それにしてもアルケミスト[n]無愛想だよなぁ…。",
-  "en": "",
+  "en": "Still, Alchemist really isn't the friendly type, is he...?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_16:010",
   "jp": "グレイ：[n]任務了解。[n]チャンプを呼んできます。",
-  "en": "",
+  "en": "Mission understood. I'll go get Champ.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_16:011",
   "jp": "アルケミスト：[n][v0]隊長。[n]捜しました。",
-  "en": "",
+  "en": "Captain [v0]. I have been looking for you.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_16:012",
   "jp": "[v0]：[n]そうか。[n]用件はなんだ？",
-  "en": "",
+  "en": "I see. What do you need?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:013",
   "jp": "アルケミスト：[n]以前、特殊部隊の話をされましたね。[n]実は私も元特殊部隊員でした。[n]傭兵規則があったので、答え方が[n]わからず、変に誤魔化してしまいました。[n]申し訳ありません。",
-  "en": "",
+  "en": "You once spoke to me about special forces. The truth is, I was in the special forces as well. With the mercenary rules as they are, I did not know how to answer, and I gave you an odd, evasive reply. My apologies.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_16:014",
   "jp": "[v0]：[n]規則だからな。[n]気にはしていない。",
-  "en": "",
+  "en": "Those are the rules. It does not bother me.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:015",
   "jp": "アルケミスト：[n]規則違反ついでにお聞きしますが、[n]その部隊章、隊長はどこの[n]所属だったのです？[n]…知り合いがその隊に[n]居たかもしれないので。",
-  "en": "",
+  "en": "Since I am already breaking the rules, may I ask you something? That unit emblem, Captain. Which unit did you belong to? ...An acquaintance of mine may have been in it.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_16:016",
   "jp": "[v0]：[n]急にコミュニケーションとは珍しいな。",
-  "en": "",
+  "en": "It is unusual for you to make conversation so suddenly.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:017",
   "jp": "アルケミスト：[n]…この性格のせいで、[n]どうも孤立してしまいます。",
-  "en": "",
+  "en": "...With this personality of mine, I am afraid I tend to end up isolated.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_16:018",
   "jp": "[v0]：[n]それも個性だ。[n]時間が経てばじきに馴染むだろう。[n]私の居た隊は…、",
-  "en": "",
+  "en": "That is simply who you are. Given time, you will soon fit in. The unit I was in was...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:019",
   "jp": "レイン：[n]隊長、司令がお呼びです。",
-  "en": "",
+  "en": "Captain, the Commander is asking for you.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_16:020",
   "jp": "アルケミスト：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_16:021",
   "jp": "[v0]：[n]すまないアルケミスト。[n]話は後だ。",
-  "en": "",
+  "en": "I am sorry, Alchemist. We will talk later.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:022",
   "jp": "レイン：[n]アルケミストごめんね。",
-  "en": "",
+  "en": "Sorry, Alchemist.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_16:023",
   "jp": "アルケミスト：[n]いえ。[n]構いません。[n]私も別のシングルミッションの[n]準備に行きます。",
-  "en": "",
+  "en": "Not at all. I do not mind. I must go and prepare for a solo mission of my own.",
   "box": "station",
   "speaker": "アルケミスト"
  },
  {
   "id": "station_16:024",
   "jp": "レイン：[n]（珍しいわね…。）",
-  "en": "",
+  "en": "(That's unusual...)",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_16:025",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]さっきアルケミストが、[n]いきなり変なこと聞いてきたぞ。[n][v0]が前に所属していた部隊を[n]知っているか？って。[n]実際知らないから、そう言ったけど。",
-  "en": "",
+  "en": "Hey, [v0]. Alchemist came up and asked me something weird just now. \"Do you know what unit [v0] used to be in?\" he says. I really don't know, so that's what I told him.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_16:026",
   "jp": "太り気味のマット：[n]アルケミストの奴、[n]今日、新パーツが入荷したのを見て[n]傭兵基地には、どれぐらいのペースで[n]新製品が来るのか？って聞いてたよ。[n]そんなの知ってどうするって感じだけど。[n]あと、お前のことを[n]やたら聞き回ってるが…。[n]あいつと何かあったのか？",
-  "en": "",
+  "en": "That Alchemist. He saw the new parts come in today and asked how often a mercenary base gets new products. What good would knowing that do him? And he's been asking everybody about you, over and over... Something happen between you two?",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_16:027",
   "jp": "ファルコン：[n]我々の勢力下にある16番ドックにて[n]友軍の新型WAPパーツの陸揚げが[n]行われる。[n]しかし、これを武装ゲリラが[n]狙っているとの情報が入った。",
-  "en": "",
+  "en": "New WAP parts for our allies will be unloaded at Dock 16, which is under our control. However, we have received word that armed guerrillas are after them.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_16:028",
   "jp": "[v0]：[n]陸揚げ作業の守備が我々の任務か？",
-  "en": "",
+  "en": "Then our mission is to guard the unloading work?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:029",
   "jp": "ファルコン：[n]そうだ。[n]パーツを積んだ輸送車輌がエリア外に[n]脱出するまで護衛してくれ。[n]彼らが全滅することは許されない。",
-  "en": "",
+  "en": "That's right. Escort the transport vehicles carrying the parts until they get out of the area. We cannot allow them to be wiped out.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_16:030",
   "jp": "[v0]：[n]予想される武装ゲリラの規模は？",
-  "en": "",
+  "en": "What is the expected size of the guerrilla force?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:031",
   "jp": "ファルコン：[n]恐らく遠距離武器を装備したWAPが[n]部隊の中心だろう。[n]敵の射程に注意してくれ。",
-  "en": "",
+  "en": "I expect the core of the force to be WAPs equipped with long-range weapons. Be careful of the enemy's range.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_16:032",
   "jp": "[v0]：[n]陽動の可能性も想定できるな。",
-  "en": "",
+  "en": "We can also assume the possibility of a diversion.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:033",
   "jp": "ファルコン：[n]うむ。[n]…それと、正体不明の大型WAPも[n]観測されている。[n]正確な情報ではないが警戒しておいた方が[n]よさそうだ。",
-  "en": "",
+  "en": "Yes. ...One more thing. A large WAP of unknown origin has also been observed. The information is not precise, but you would do well to be on your guard.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_16:034",
   "jp": "[v0]：[n]あらゆる状況に対応する必要が[n]ありそうだな。[n]作戦内容は把握した。[n]出撃準備をする。",
-  "en": "",
+  "en": "It seems we must be ready to respond to any situation. I understand the details of the operation. We will prepare to sortie.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_16:035",
   "jp": "ファルコン：[n]輸送車輌がエリア外に脱出するまで[n]護衛してくれ。[n]彼らが全滅することは許されない。",
-  "en": "",
+  "en": "Escort the transport vehicles until they get out of the area. We cannot allow them to be wiped out.",
   "box": "station",
   "speaker": "ファルコン"
  }

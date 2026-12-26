@@ -2,35 +2,35 @@
  {
   "id": "station_45:000",
   "jp": "[v0]：[n]…レイン。",
-  "en": "",
+  "en": "...Rain.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:001",
   "jp": "ドクター：[n]まだ意識が戻っていません…。[n]外傷は無いのですが、脳波に[n]異常な数値が出ています。[n]…そう、まるであなたの様な波形です。",
-  "en": "",
+  "en": "She still hasn't regained consciousness... She has no external injuries, but her brainwaves are showing abnormal readings. ...Yes, the pattern looks almost like yours.",
   "box": "station",
   "speaker": "ドクター"
  },
  {
   "id": "station_45:002",
   "jp": "[v0]：[n]…そうか。",
-  "en": "",
+  "en": "...I see.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:003",
   "jp": "衛生兵：[n]ドクター、患者です！",
-  "en": "",
+  "en": "Doctor, we have a patient!",
   "box": "station",
   "speaker": "衛生兵"
  },
  {
   "id": "station_45:004",
   "jp": "ドクター：[n]わかった。すぐに処置する！[n][v0]隊長、失礼します。[n]安静にさせてやってください。",
-  "en": "",
+  "en": "All right. I'll treat them right away! Captain [v0], if you'll excuse me. Please let her rest.",
   "box": "station",
   "speaker": "ドクター"
  },
@@ -45,266 +45,266 @@
  {
   "id": "station_45:006",
   "jp": "？？？：[n]隊長！！[n]敵に囲まれています！！",
-  "en": "",
+  "en": "Captain!! We're surrounded by the enemy!!",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_45:007",
   "jp": "[v0]：[n]そんなはずは無い。",
-  "en": "",
+  "en": "That cannot be.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:008",
   "jp": "？？？：[n]ヒックス、ローガン、サトウ、被弾！[n]くそっ…どうなってやがるっ…！！",
-  "en": "",
+  "en": "Hicks, Logan and Sato are hit! Damn it... What the hell is going on...!?",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_45:009",
   "jp": "？？？：[n]バレット[v0]隊長！[n]うわっ！！！",
-  "en": "",
+  "en": "Captain Bullet [v0]! Uwaah!!!",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_45:010",
   "jp": "[v0]：[n]違う…。[n]これは罠だ。",
-  "en": "",
+  "en": "No... This is a trap.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:011",
   "jp": "グレッグ：[n]違わないだろ？[n]これはあんたが考えた作戦だ。[n]あんたがハズレを引いたんだろ？[n]あんたの時代は終わったんだ。",
-  "en": "",
+  "en": "Oh, but it isn't, is it? This is the operation you came up with. And you're the one who drew the dud, right? Your time is over.",
   "box": "station",
   "speaker": "グレッグ"
  },
  {
   "id": "station_45:012",
   "jp": "レイン：[n]…隊長…[v0]隊長？",
-  "en": "",
+  "en": "...Captain... Captain [v0]?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:013",
   "jp": "[v0]：[n]…違うっ！！",
-  "en": "",
+  "en": "...No!!",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:014",
   "jp": "レイン：[n]隊長！[n]大丈夫ですか？",
-  "en": "",
+  "en": "Captain! Are you all right?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:015",
   "jp": "[v0]：[n]レイン…？[n]意識が戻ったのか。",
-  "en": "",
+  "en": "Rain...? You have regained consciousness.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:016",
   "jp": "レイン：[n]え？はい。[n]隊長うなされていましたね。",
-  "en": "",
+  "en": "Hm? Yes. You were having a nightmare, weren't you, Captain?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:017",
   "jp": "[v0]：[n]すまん。[n]夢を見ていたようだ…。[n]レインは大丈夫か？",
-  "en": "",
+  "en": "I am sorry. It seems I was dreaming... Are you all right, Rain?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:018",
   "jp": "レイン：[n]…まだ頭痛が残っていますが。[n]隊長も疲れていたんですね。",
-  "en": "",
+  "en": "...I still have a headache, but yes. You were tired too, weren't you, Captain?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:019",
   "jp": "[v0]：[n]レイン、すまなかった。[n]４人は囚われてしまった…。[n]残念ながら生死は不明だ。",
-  "en": "",
+  "en": "Rain, I am sorry. The other four were captured... I regret to say we do not know if they are alive or dead.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:020",
   "jp": "レイン：[n]そうですか…。[n]救助に…。[n]はっ、傭兵契約第32条…。",
-  "en": "",
+  "en": "I see... Then we have to rescue... Oh! Article 32 of the mercenary contract...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:021",
   "jp": "[v0]：[n]…傭兵が囚われた場合、[n]軍は―切介入しない。[n]しかし登録先のアドレスに保証金が[n]支払われる。[n]…58条、[n]任務外行動は契約破棄とみなし、[n]脱走扱いとなり、場合によっては[n]懸賞金を科される。[n]レイン、今は大事な作戦中だが、[n]私は傭兵契約を破棄するつもりだ。",
-  "en": "",
+  "en": "...\"If a mercenary is captured, the military will not intervene in any way. However, a guarantee will be paid to the registered address.\" ...Article 58. \"Acting outside of a mission is regarded as breach of contract and treated as desertion, and in some cases a bounty will be imposed.\" Rain, we are in the middle of an important operation, but I intend to break my mercenary contract.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:022",
   "jp": "レイン：[n]私も行きます。[n]賞金を懸けられたとしても、[n]隊長となら…。",
-  "en": "",
+  "en": "I'm going, too. Even if they put a bounty on my head, if I'm with you, Captain...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:023",
   "jp": "[v0]：[n]…その身体だ。[n]治療に専念しておけ。",
-  "en": "",
+  "en": "...Not in your condition. Concentrate on your treatment.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:024",
   "jp": "レイン：[n]しかし…。[n]たい、うっ…頭が…。",
-  "en": "",
+  "en": "But... Capt-- Ugh... My head...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:025",
   "jp": "[v0]：[n]安静にしておけ。[n]…司令と話をしてくる。",
-  "en": "",
+  "en": "You must rest. ...I will go and talk with the Commander.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:026",
   "jp": "レイン：[n]…た、隊長っ…！[n]待ってください…。[n]う、うう…。",
-  "en": "",
+  "en": "...C-Captain...! Please, wait... Ngh... Ugh...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:027",
   "jp": "レイン：[n]うっ…頭が…。",
-  "en": "",
+  "en": "Ugh... My head...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:028",
   "jp": "レイン：[n]スーッ、スーッ…。",
-  "en": "",
+  "en": "Zzz... Zzz...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_45:029",
   "jp": "[v0]：[n](レインの頭痛…。[n]私と同じなのかもしれない…。[n]だとしたら今は安静に[n]させておきたい…。）",
-  "en": "",
+  "en": "(Rain's headache... It may be the same as mine... If so, I want her to rest for now...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:030",
   "jp": "[v0]：[n]レイン…行って来る。",
-  "en": "",
+  "en": "Rain... I am going now.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:031",
   "jp": "堅物のサム：[n]仲間が敵に捕まったって？　︀[n]心配だろうな…。",
-  "en": "",
+  "en": "I heard your squadmates got captured by the enemy. You must be worried...",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_45:032",
   "jp": "賭け事好きのディーン：[n]今まで無敵だった君達の部隊も、[n]遂にやられたか…。",
-  "en": "",
+  "en": "That unit of yours was on one heck of a winning streak, but I guess even you guys finally lost one...",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_45:033",
   "jp": "ファルコン：[n]…レインの容体は？",
-  "en": "",
+  "en": "...How is Rain's condition?",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:034",
   "jp": "[v0]：[n]基地の迅速な対応のおかげで、[n]意識を取り戻した。",
-  "en": "",
+  "en": "Thanks to the quick response of the base, she has regained consciousness.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:035",
   "jp": "ファルコン：[n]そうか…。[n]2度目だな。レインは。",
-  "en": "",
+  "en": "I see... This makes it the second time for Rain.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:036",
   "jp": "[v0]：[n]2度目？",
-  "en": "",
+  "en": "The second time?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:037",
   "jp": "ファルコン：[n]うむ。[n]以前、前隊が消息を絶った時と[n]酷似している…。[n]あの時も生還したのは、被弾した[n]バギー機とレイン機の2機だった。[n]その時と同じだ。[n]前隊も同じ敵に同じ攻撃を[n]受けたのかもしれないな。",
-  "en": "",
+  "en": "Yes. It closely resembles the time her previous unit disappeared... Then, too, only two machines made it back, Buggy's and Rain's, and both had been hit. It is just the same as it was then. Her previous unit may well have suffered the same attack from the same enemy.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:038",
   "jp": "[v0]：[n]すまない。[n]作戦中に判断を誤ってしまったようだ。[n]敵の危険性は調査官に忠告されていたが、[n]対応できなかった。",
-  "en": "",
+  "en": "I am sorry. It seems I made an error in judgment during the operation. The Investigator had warned me of the danger the enemy posed, but I was not able to deal with it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:039",
   "jp": "ファルコン：[n]しかしその混乱の中、レインを[n]救助出来たではないか。[n]君ほどの傭兵が、らしくないな。[n]ミスを気にするとは。",
-  "en": "",
+  "en": "But you did manage to rescue Rain in the midst of that chaos, did you not? This is not like you. A mercenary of your caliber, letting a mistake weigh on him.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:040",
   "jp": "[v0]：[n]以前も、私のミスで隊を[n]壊滅させてしまった。",
-  "en": "",
+  "en": "It has happened before. My mistake led to the destruction of my unit.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:041",
   "jp": "ファルコン：[n]今の君からは想像が付かんな。",
-  "en": "",
+  "en": "I cannot imagine that, seeing you as you are now.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:042",
   "jp": "[v0]：[n]当時私は、自分以外を信用しない、[n]機械のような存在だった。[n]それが原因だったのだ…。[n]それを改善すべくこの隊では、他人、[n]いや、仲間を信じ行動しようと決めたのだ。[n]しかし、やはり部隊を壊滅に[n]追い込んでしまった…。",
-  "en": "",
+  "en": "At the time, I trusted no one but myself. I was like a machine. That was the cause of it... To correct that, I decided that in this unit I would act with trust in others. No, in my comrades. However, I have driven my unit to destruction once again...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:043",
   "jp": "ファルコン：[n]君のそのコミュニケーションの違和感は[n]そういう事だったのか。[n]どうだ、今の隊は？[n]仲間は信じられそうか？",
-  "en": "",
+  "en": "So that is the reason for the awkward way you communicate. What of the unit you have now? Do you feel you can trust your comrades?",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -319,84 +319,84 @@
  {
   "id": "station_45:045",
   "jp": "ファルコン：[n]ロイ調査官の情報によると、[n]仲間が囚われた現場には[n]敵の気配は無かったようだ。[n]現場から北西にある収容所へ[n]護送されたらしい。",
-  "en": "",
+  "en": "According to Investigator Roy's information, there was no sign of the enemy at the site where your comrades were captured. It seems they were taken under escort to a prison camp to the northwest of the site.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:046",
   "jp": "[v0]：[n]…！　収容所…[n]つまり生存しているのだな？[n]…ファルコン司令。[n]大事な作戦中にすまんが、[n]傭兵契約を破棄し、任務外行動を[n]しようと思う。",
-  "en": "",
+  "en": "...! A prison camp... Then they are alive? ...Commander Falcon. I am sorry to do this in the middle of an important operation, but I intend to break my mercenary contract and act outside of my mission.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:047",
   "jp": "ファルコン：[n]待ってくれ[v0]隊長。[n]私からの任務だ。[n]囚われた傭兵達…我々の仲間、[n]チャンプ、オッドアイ、グレイ、[n]ヘパイストの4名を救出して欲しい。[n]本作戦はこの基地の司令として、[n]いや、友人としての頼みだ。",
-  "en": "",
+  "en": "Wait, Captain [v0]. I have a mission for you. I want you to rescue the four captured mercenaries... our comrades, Champ, Oddeye, Gray and Hephaestus. I ask this of you as the commander of this base. No, I ask it as your friend.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:048",
   "jp": "[v0]：[n]ファルコン司令…。",
-  "en": "",
+  "en": "Commander Falcon...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:049",
   "jp": "ファルコン：[n]私が友人と言うのは不服か？[n]…すまんな、[n]今の私に出来る事はこの位しか無い。",
-  "en": "",
+  "en": "Do you object to my calling myself your friend? ...I am sorry. This is about all that I am able to do for you now.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:050",
   "jp": "[v0]：[n]…いやそれで十分だ。[n]しかし、司令は軍人だ。[n]ただでは済まないはずだ…。",
-  "en": "",
+  "en": "...No, it is more than enough. But you are a military man, Commander. You will not get away with this unpunished...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:051",
   "jp": "ファルコン：[n]気にするな。[n]なに、報告書類を提出するだけだ。",
-  "en": "",
+  "en": "Do not let it trouble you. Why, I will only have to submit some written reports.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:052",
   "jp": "[v0]：[n]ダンボール何箱分の書類だ？",
-  "en": "",
+  "en": "How many cardboard boxes of written reports?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:053",
   "jp": "ファルコン：[n]はははっ。[n][v0]隊長、面白いことを言うな。[n]おっと、丁度、調査官の情報が入った。[n]…ふむ[n]…調査官も救助に合流してくれるそうだ。[n]何か情報を得たようだ。[n]急いで出撃した方が良いだろう。",
-  "en": "",
+  "en": "Hahaha. That is an amusing thing to say, Captain [v0]. Ah, some information from the Investigator has just come in. ...Hm. ...It seems the Investigator will be joining you for the rescue. He appears to have learned something. You had better sortie as soon as you can.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:054",
   "jp": "[v0]：[n]…了解！",
-  "en": "",
+  "en": "...Understood!",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:055",
   "jp": "ファルコン：[n]ああ、[v0]隊長、言い忘れていたが、[n]鹵獲されてしまった仲間の機体は、[n]整備クルーの意向で全く同じ物を[n]準備しておいた。[n]後はパイロットを乗せてやるだけだ。[n]…頼んだぞ。",
-  "en": "",
+  "en": "Oh, Captain [v0], there is something I forgot to tell you. As for your comrades' machines that were captured, we have prepared exact duplicates. It was the maintenance crew's idea. All that remains is to put the pilots in them. ...I am counting on you.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:056",
   "jp": "[v0]：[n]了解だ。[n]出撃する。",
-  "en": "",
+  "en": "Understood. I will sortie.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_01:032"
@@ -404,21 +404,21 @@
  {
   "id": "station_45:057",
   "jp": "ファルコン：[n]調査官も救助に合流してくれるそうだ。[n]何か情報を得たようだ。[n]急いで出撃した方が良いだろう。",
-  "en": "",
+  "en": "It seems the Investigator will be joining you for the rescue. He appears to have learned something. You had better sortie as soon as you can.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_45:058",
   "jp": "[v0]：[n]レイン、しっかりしろ。[n]レインっ！！",
-  "en": "",
+  "en": "Rain, stay with me. Rain!!",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_45:059",
   "jp": "レイン：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_04:026"
@@ -426,7 +426,7 @@
  {
   "id": "station_45:060",
   "jp": "[v0]：[n]レイン…。[n]こちら[v0]機、ファルコン司令、[n]医療スタッフを待機させてくれ。[n]レイン機が直撃を受けた…。",
-  "en": "",
+  "en": "Rain... This is [v0]. Commander Falcon, have the medical staff standing by. Rain's machine has taken a direct hit...",
   "box": "station",
   "speaker": "[v0]"
  }

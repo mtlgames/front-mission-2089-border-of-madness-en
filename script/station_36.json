@@ -2,84 +2,84 @@
  {
   "id": "station_36:000",
   "jp": "レイン：[n]帰投後、オッドアイはここに来てません。[n]彼女にとってはつらい任務でしたね…。",
-  "en": "",
+  "en": "Oddeye hasn't come by here since we got back. That was a painful mission for her, wasn't it...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_36:001",
   "jp": "レイン：[n]…任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "...A mission, sir? I'll get ready to sortie.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_36:002",
   "jp": "チャンプ：[n]オッドアイは…そういえば考え事しながら、[n]格納庫に行ったみたいだな。",
-  "en": "",
+  "en": "Oddeye... Come to think of it, looked like she went off to the hangar, all lost in thought.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_36:003",
   "jp": "チャンプ：[n]…出撃か。",
-  "en": "",
+  "en": "...Headin' out, huh.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_36:004",
   "jp": "グレイ：[n]オッドアイですか？[n]さっきまで格納庫で自分のWAPを[n]整備してましたよ。",
-  "en": "",
+  "en": "Oddeye? She was in the hangar until just now, doing maintenance on her WAP.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_36:005",
   "jp": "グレイ：[n]…任務了解。",
-  "en": "",
+  "en": "...Mission understood.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_36:006",
   "jp": "オッドアイ：[n]君も随分傷ついたね…。[n]よし、装甲の処理は終わりかな。[n]フレームも問題無しと。[n]あ、隊長。",
-  "en": "",
+  "en": "You got pretty hurt out there too, huh... Okay, I guess that's it for the armor. And no problems with the frame. Oh, Captain.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:007",
   "jp": "[v0]：[n]WAPの整備か。[n]熱心だな。",
-  "en": "",
+  "en": "Maintenance on your WAP? You are very diligent.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:008",
   "jp": "オッドアイ：[n]気分転換です。[n]何かをしていないと、[n]どんどん沈んでいきそうで。",
-  "en": "",
+  "en": "It takes my mind off things. If I'm not doing something, I feel like I'll just keep on sinking.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:009",
   "jp": "[v0]：[n]フェイスレスの事だな。",
-  "en": "",
+  "en": "This is about Faceless.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:010",
   "jp": "オッドアイ：[n]はい。[n]日防時代に付き合っていました。",
-  "en": "",
+  "en": "Yes. We were dating back when I was in the Japan Defense Force.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:011",
   "jp": "[v0]：[n]そのようだな。",
-  "en": "",
+  "en": "So it would seem.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_08:033"
@@ -87,249 +87,249 @@
  {
   "id": "station_36:012",
   "jp": "オッドアイ：[n]デビットが消息を絶った数日後、[n]軍のデータベースを調べたんです。[n]数日で不自然な死亡記録が書き込まれ、[n]さらには個人データそのものが[n]消失していきました。",
-  "en": "",
+  "en": "A few days after David disappeared, I looked through the military's database. Within days, an unnatural death record had been entered, and then his personal data itself started vanishing.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:013",
   "jp": "[v0]：[n]軍のデータを閲覧したのか。",
-  "en": "",
+  "en": "You accessed military data?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:014",
   "jp": "オッドアイ：[n]はい。[n]そういうセクションにいましたから[n]簡単でした。[n]でも、機密に触れていたので、閲覧が[n]ばれる前に除隊したんです。[n]それからいろんなツテで機密性の[n]高そうな特殊部隊を調べて…。[n]ガードが固くて隊員のデータまでは[n]無理でしたが、最近ハフマン島に[n]多くの特殊部隊が派遣されていること[n]までは突き止めました。[n]だから…[n]もしかしたら会えるかもと傭兵に[n]志願したんです。[n]元々WAPも好きですしね。",
-  "en": "",
+  "en": "Yes. I was in that kind of section, so it was easy. But it was classified material, so I left the service before anyone found out I'd seen it. After that, I used all sorts of contacts to look into special forces units that seemed highly classified... Their security was tight, so I couldn't get as far as data on the members, but I did find out that a lot of special forces units had been sent to Huffman Island lately. So... I volunteered as a mercenary, thinking maybe I'd get to see him. I've always liked WAPs, too, after all.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:015",
   "jp": "[v0]：[n]現に会えたな。",
-  "en": "",
+  "en": "And you did get to see him.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:016",
   "jp": "オッドアイ：[n]はい…。[n]会えました。[n]会えたのに…。[n]なぜ―言言ってくれなかったのかと…[n]その感情を抑えられなくなってしまい…。[n]あの人を傷つけたかもしれませんね。",
-  "en": "",
+  "en": "Yes... I did. I got to see him, and yet... Why hadn't he said even one word to me? I couldn't hold that feeling back anymore, and... I might have hurt him.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:017",
   "jp": "[v0]：[n]彼は特殊部隊の中でもエリート部隊の[n]隊長だ。[n]全てを捨てて任務を遂行する覚悟を[n]していたはずだ。[n]しかし、戦場で君に再会し、[n]言葉をもらえた。[n]それだけで人として幸せだったはずだ。",
-  "en": "",
+  "en": "He is the captain of a unit that is elite even among the special forces. He must have been prepared to give up everything to carry out his mission. But he met you again on the battlefield, and you had words for him. That alone must have made him happy, as a human being.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:018",
   "jp": "オッドアイ：[n]特殊部隊はあの人の目標でも[n]あったんです。[n]昔のわたしも―緒に応援していました…。[n]でも、あの―言でしか言えず…。[n]それなのに…。[n]幸せだったんでしょうか…。[n]生きていてくれてよかったと、[n]おかえりなさいって言って[n]あげたかったはずなのに…。",
-  "en": "",
+  "en": "The special forces were his dream, too. Back then, I was cheering him on... But that one thing was all I could say to him... And even so... Was he really happy, I wonder... I should have wanted to tell him I was glad he was alive. I should have wanted to say \"Welcome back\"...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:019",
   "jp": "[v0]：[n]もう―度会った時に、言えば良い。[n]想いは伝わるはずだ。",
-  "en": "",
+  "en": "You can say it when you meet him again. Your feelings will reach him.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:020",
   "jp": "オッドアイ：[n]え？[n]どういうことですか？",
-  "en": "",
+  "en": "Huh? What do you mean?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:021",
   "jp": "[v0]：[n]断定は出来ないが、[n]彼は生きているかもしれない。[n]オッドアイの戦闘記録にあった敵との[n]会話による推測だ。",
-  "en": "",
+  "en": "I cannot say for certain, but he may be alive. I am inferring that from the conversation with the enemy in your combat log, Oddeye.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:022",
   "jp": "オッドアイ：[n]敵との会話…。",
-  "en": "",
+  "en": "The conversation with the enemy...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:023",
   "jp": "残念だが、あの身体じゃもう[n]お前を抱く事なんかできそうにないわ。[n]…ほとんどの奴が途中で死んじまったが、[n]隊長らしき奴は、しぶとかったぞ。",
-  "en": "",
+  "en": "Too bad, but with that body of his, he won't be holding you in his arms anymore. ...Most of 'em croaked partway through, but the one who looked like their captain, he was a tough one.",
   "box": "station"
  },
  {
   "id": "station_36:024",
   "jp": "[v0]：[n]そうだ。[n]あのパイロットは異常な性格の[n]持ち主だったが、死んだとは[n]言っていない。[n]現にあの場所で遺体を[n]確認出来なかったしな。",
-  "en": "",
+  "en": "Yes. That pilot had an abnormal personality, but he never said that Faceless was dead. And in fact, we could not find his body there.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:025",
   "jp": "オッドアイ：[n]確かに…言えなかった言葉。[n]次に会う事ができたら、[n]がんばって伝えてみたいです。",
-  "en": "",
+  "en": "You're right... The words I couldn't say. If I get to see him again, I'm going to do my best to tell him.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:026",
   "jp": "[v0]：[n]さて、次のミッションの準備だ。[n]司令部に行ってくる。",
-  "en": "",
+  "en": "Now, it is time to prepare for the next mission. I am going to Headquarters.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:027",
   "jp": "オッドアイ：[n]了解です。[n]あ、隊長これ、あの人の手紙です。[n]敵の情報も書いてあるようですし、[n]隊長に預けます。",
-  "en": "",
+  "en": "Understood. Oh, Captain, here. It's his letter. There seems to be information about the enemy in it too, so I'll leave it with you.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:028",
   "jp": "[v0]：[n]…内容は把握した。[n]しかしオッドアイ、これは君宛ての手紙だ。[n]君が持っていたほうがいい。",
-  "en": "",
+  "en": "...I have grasped the contents. But Oddeye, this letter is addressed to you. You should be the one to keep it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:029",
   "jp": "オッドアイ：[n]…ありがとうございます…隊長。",
-  "en": "",
+  "en": "...Thank you... Captain.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:030",
   "jp": "オッドアイ：[n]…言えなかった言葉。[n]次に会う事ができたら、[n]がんばって伝えてみたいです。",
-  "en": "",
+  "en": "...The words I couldn't say. If I get to see him again, I'm going to do my best to tell him.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:031",
   "jp": "オッドアイ：[n]…出撃、了解です。",
-  "en": "",
+  "en": "...Sortie, understood.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_36:032",
   "jp": "太り気味のマット：[n]スレッシュの奴、まだいろいろ[n]考えてるみたいでな。[n]あんまり話してないんだ。",
-  "en": "",
+  "en": "Thresh still seems to have a lot on his mind. We haven't been talking much.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_36:033",
   "jp": "陰気なガブリエル：[n]…オッドアイ…声をかけるべきか…[n]遠慮するべきか…",
-  "en": "",
+  "en": "...Oddeye... Should I talk to her... or leave her be...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_36:034",
   "jp": "ファルコン：[n]武装ゲリラの本拠地が、[n]ペセタの南西の山岳地帯に[n]あるという情報が入った。",
-  "en": "",
+  "en": "We have received information that the armed guerrillas have their headquarters in the mountains southwest of Peseta.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_36:035",
   "jp": "[v0]：[n]今回はいきなり本拠地か。",
-  "en": "",
+  "en": "So this time we go straight for their headquarters.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:036",
   "jp": "ファルコン：[n]そこにある戦力を断てば、烏合の衆同然。[n]もはや目立った活動は不可能となるだろう。",
-  "en": "",
+  "en": "Cut off the forces there, and the rest will be no better than a rabble. Any significant activity will be beyond them.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_36:037",
   "jp": "[v0]：[n]これも例の部隊に関する作戦か？",
-  "en": "",
+  "en": "Is this operation also related to that unit?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:038",
   "jp": "ファルコン：[n]いや、今回は来たるべき大きな[n]作戦前にグレイロック周辺の[n]武装ゲリラ―掃を目的としている。",
-  "en": "",
+  "en": "No. The aim this time is to sweep the armed guerrillas from the area around Gray Rock before the major operation to come.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_36:039",
   "jp": "[v0]：[n]なるほど。[n]武装ゲリラの部隊構成は？",
-  "en": "",
+  "en": "I see. What is the makeup of the guerrilla unit?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:040",
   "jp": "ファルコン：[n]目立った性能の機体は、無いだろう。[n]しかし、寄せ集めの機体が[n]多数確認されている。",
-  "en": "",
+  "en": "I doubt they have any machines of notable performance. However, a large number of patchwork machines have been confirmed.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_36:041",
   "jp": "[v0]：[n]長期戦になりそうだな。",
-  "en": "",
+  "en": "It looks like this will be a long battle.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:042",
   "jp": "ファルコン：[n]それもあって、今回の任務から、[n]専属補給車輌を加える。[n]ドライバーのコードネームはヘパイスト。[n]やや性格にクセがあるが、[n]私の古い友人で頼りになる男だ。[n]彼と現地で合流し、任務を開始してくれ。",
-  "en": "",
+  "en": "That is one reason why, starting with this mission, I am assigning you a dedicated supply vehicle. The driver's codename is Hephaestus. He has his quirks, but he is an old friend of mine and a man you can rely on. Link up with him on site and begin the mission.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_36:043",
   "jp": "[v0]：[n]ヘパイスト…鍛冶の神か。[n]任務さえこなせば、性格のクセなど[n]どうでもいいことだ。[n]了解した。[n]直ちに出撃する。",
-  "en": "",
+  "en": "Hephaestus... The god of the forge. As long as he carries out his missions, his quirks do not matter. Understood. We will move out at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_36:044",
   "jp": "ファルコン：[n]今回の任務から、専属補給車輌を加える。[n]ドライバーのコードネームはヘパイスト。[n]やや性格にクセがあるが、私の[n]古い友人で頼りになる男だ。[n]彼と現地で合流し、任務を開始してくれ。",
-  "en": "",
+  "en": "Starting with this mission, I am assigning you a dedicated supply vehicle. The driver's codename is Hephaestus. He has his quirks, but he is an old friend of mine and a man you can rely on. Link up with him on site and begin the mission.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_36:045",
   "jp": "フェイスレスの手記[n]〇.C.U.独立傭兵部隊[v0]隊、[n]WAPパイロット、オッドアイ。[n]いや、親愛なるケイト･S･北条へ。[n][n]私は軍の内務調査任務のため、[n]記録上死亡したことにして、姿を隠した。[n]任務が終わった時、[n]事情を打ち明けようとしたが、今度は[n]君が除隊して姿をくらましていた。[n]君の友人のヒナタから、[n]「ケイトがひどく傷心していた」と[n]さんざん聞かされたよ。[n][n]その後デルタに入隊した私は、[n]仕事に没頭した。[n]君を捜そうとも考えたが、[n]どうやって君に謝れば良いのか…[n]そう考えているうちに月日が[n]経ってしまった。[n]まさか君がハフマンで、傭兵を[n]やっていたとは。[n]しかし、死ぬ前にまた会うことが[n]出来て良かった。",
-  "en": "",
+  "en": "Faceless's Note[n]To Oddeye, WAP pilot of [v0]'s unit, an independent O.C.U. mercenary unit. No. To my dear Kate S. Hojo.[n][n]For an internal investigation in the military, I had myself recorded as dead and went into hiding. When the mission was over, I meant to tell you everything, but by then you had left the service and disappeared. Your friend Hinata told me again and again how \"Kate was terribly heartbroken.\"[n][n]After that I joined Delta and buried myself in my work. I thought of searching for you, but I did not know how I could ever apologize... While I went on thinking about it, the months and years slipped by. I never imagined that you were on Huffman, working as a mercenary. But I am glad that I could see you again before I died.",
   "box": "station"
  },
  {
   "id": "station_36:046",
   "jp": "君がこの手記を見ることがあったら、[n]既に私はこの世に居ないだろう。[n]この作戦で、私の得た情報を書き残そう。[n]この情報のほとんどは親友ロイから[n]得たものだ。[n]彼に会う事があったら、[n]礼を言っていたと伝えて欲しい。[n]黒い部隊はサカタインダストリィ[n]私設傭兵部隊ヴァンパイアズ。[n]部隊の目的は優秀な[n]WAPパイロットを集める事。[n]主にWAP傭兵を敵前逃亡と[n]見せかけ捕獲する。[n]部隊の背後では、捕獲した傭兵に[n]なんらかの生体実験を施し、それを元に[n]次世代兵器の開発を行っている疑いがある。[n]もっとも傭兵達は、それ以上の話は[n]知らされていないようだ。[n][n]しかし、我々の情報でさえ[n]漏洩していたと言う事は、[n]軍上層部からの力添えがあると思う。[n]証拠は無いが、我々の想像以上に[n]強力な組織と言える。",
-  "en": "",
+  "en": "If you are reading this note, I am most likely no longer in this world. I will write down the information I gained in this operation. Most of it came from my best friend, Roy. If you ever meet him, please tell him that I thanked him. The black unit is the Vampires, a private mercenary unit of Sakata Industries. Its purpose is to collect skilled WAP pilots. Its main method is to capture WAP mercenaries and make it look as if they deserted in the face of the enemy. Behind the unit, someone is suspected of performing biological experiments of some kind on the captured mercenaries and using the results to develop next-generation weapons. The unit's own mercenaries, however, do not seem to have been told any more than that.[n][n]But if even our information was being leaked, I believe they have help from the military's top brass. I have no proof, but this organization is more powerful than we imagined.",
   "box": "station"
  },
  {
   "id": "station_36:047",
   "jp": "ケイト、こんな狂気の事件で[n]君を失いたくは無い。[n]君がアキバで買い物をしている時の[n]表情が大好きだった。[n]最後のわがままだ。[n]傭兵を辞め、国に帰ってくれ。[n]約束を守れなくてすまない。[n][n]ケイト愛している。",
-  "en": "",
+  "en": "Kate, I do not want to lose you to this insane affair. I loved the look on your face when you were shopping in Akihabara. This is my last selfish request. Quit being a mercenary and go home to your country. I am sorry that I could not keep our promise.[n][n]Kate, I love you.",
   "box": "station"
  }
 ]

@@ -2,49 +2,49 @@
  {
   "id": "tactics_12:000",
   "jp": "グレイ：[n]やけに静かだなぁ。",
-  "en": "",
+  "en": "It's awfully quiet.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_12:001",
   "jp": "チャンプ：[n]嵐の前の静けさってやつか。",
-  "en": "",
+  "en": "That's what they call the calm before the storm, huh?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_12:002",
   "jp": "グレイ：[n]敵が来なくても賞金は貰えるんですか？",
-  "en": "",
+  "en": "Do we still get the reward money if the enemy doesn't show up?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_12:003",
   "jp": "レイン：[n]残念ながらその心配は無用みたいね。[n]正面、ローター音多数！",
-  "en": "",
+  "en": "Unfortunately, it looks like you won't have to worry about that. Multiple rotor sounds, dead ahead!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_12:004",
   "jp": "オッドアイ：[n]ステルス仕様ですか…、[n]なかなか反応を拾えなかったです。",
-  "en": "",
+  "en": "So they're stealth models... I could barely pick up a reading on them.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_12:005",
   "jp": "[v0]：[n]機影確認。[n]各機、戦闘準備だ。",
-  "en": "",
+  "en": "Enemy machines in sight. All units, prepare for battle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_12:006",
   "jp": "チャンプ：[n]了解だ！",
-  "en": "",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_09:012"
@@ -52,14 +52,14 @@
  {
   "id": "tactics_12:007",
   "jp": "[v0]：[n]戦闘ヘリ部隊だけとは考えにくい。[n]WAP部隊も潜んでいるはずだ。[n]各機、十分警戒しろ。",
-  "en": "",
+  "en": "I doubt they sent only a combat helicopter unit. There must be a WAP unit lurking as well. All units, stay on full alert.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_12:008",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -73,70 +73,70 @@
  {
   "id": "tactics_12:010",
   "jp": "レイン：[n]隊長、敵の増援です！",
-  "en": "",
+  "en": "Captain, enemy reinforcements!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_12:011",
   "jp": "[v0]：[n]どこからだ？",
-  "en": "",
+  "en": "From where?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_12:012",
   "jp": "オッドアイ：[n]河ですね。[n]この移動速度は…ホバー装備です！",
-  "en": "",
+  "en": "From the river. At that speed... They've got hover gear!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_12:013",
   "jp": "グレイ：[n]…ヘリ部隊は囮だったのか。",
-  "en": "",
+  "en": "...So the helicopters were a decoy.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_12:014",
   "jp": "[v0]：[n]敵の狙いは輸送部隊だ。[n]各機、1台もやらせるな。",
-  "en": "",
+  "en": "The enemy is after the transport unit. All units, do not lose a single vehicle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_12:015",
   "jp": "レイン：[n]敵部隊、完全に沈黙しました。",
-  "en": "",
+  "en": "The enemy unit has gone completely silent.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_12:016",
   "jp": "グレイ：[n]今の部隊、良い連携でしたね。",
-  "en": "",
+  "en": "That unit just now had good teamwork, didn't they?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_12:017",
   "jp": "チャンプ：[n]あちらさんもベテランの[n]傭兵部隊なんだろう。",
-  "en": "",
+  "en": "Guess those guys were a veteran mercenary unit, too.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_12:018",
   "jp": "[v0]：[n]敵戦力はここまでのようだ。[n]我々の任務は完了だ。[n]基地へ帰投する。",
-  "en": "",
+  "en": "That seems to be all of the enemy's forces. Our mission is complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_12:019",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_01:022"
@@ -144,7 +144,7 @@
  {
   "id": "tactics_12:020",
   "jp": "レイン：[n]敵部隊、完全に沈黙しました。",
-  "en": "",
+  "en": "The enemy unit has gone completely silent.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_12:015"
@@ -152,28 +152,28 @@
  {
   "id": "tactics_12:021",
   "jp": "オッドアイ：[n]あ…輸送車輌が…。",
-  "en": "",
+  "en": "Oh, no... The transport vehicles...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_12:022",
   "jp": "チャンプ：[n]敵の奇襲にやられたな。",
-  "en": "",
+  "en": "The enemy's surprise attack got 'em.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_12:023",
   "jp": "レイン：[n]司令部より帰還命令が入りました。",
-  "en": "",
+  "en": "Headquarters has ordered us to return.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_12:024",
   "jp": "[v0]：[n]しかし敵戦力もここまでのようだ。[n]任務終了。基地へ帰投する。",
-  "en": "",
+  "en": "Still, that seems to be all of the enemy's forces. Mission over. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  }

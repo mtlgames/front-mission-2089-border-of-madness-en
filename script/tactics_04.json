@@ -2,49 +2,49 @@
  {
   "id": "tactics_04:000",
   "jp": "レイン：[n]敵偵察部隊を捕捉しました。[n]やはり敵部隊はポイントB︀に[n]向かっています。",
-  "en": "",
+  "en": "Enemy recon unit sighted. As expected, they are heading for Point B.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_04:001",
   "jp": "[v0]：[n]了解だ。[n]到達する前に撃破する。",
-  "en": "",
+  "en": "Roger. We destroy them before they get there.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_04:002",
   "jp": "チャンプ：[n]輸送車輌とジープだけか。[n]これは良いカモって奴だな。",
-  "en": "",
+  "en": "Just transports and jeeps? Talk about sittin' ducks.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_04:003",
   "jp": "[v0]：[n]車輌とはいえ油断はするな。[n]ジープの足は結構速い。[n]相手の移動力を見極め、[n]ポイントB︀との間に入るぞ。",
-  "en": "",
+  "en": "They may be only vehicles, but stay alert. Those jeeps are quite fast. Judge how far they can move, and get between them and Point B.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_04:004",
   "jp": "チャンプ：[n]こちらチャンプ、了解！",
-  "en": "",
+  "en": "Champ here, roger that!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_04:005",
   "jp": "[v0]：[n]作戦開始！",
-  "en": "",
+  "en": "Begin the operation!",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_04:006",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -58,84 +58,84 @@
  {
   "id": "tactics_04:008",
   "jp": "[v0]：[n]各機、ミサイルを装備した[n]ジープに注意しろ。[n]耐久力が落ちているところを狙われると、[n]WAPといえど無傷ではすまない。",
-  "en": "",
+  "en": "All units, watch for jeeps armed with missiles. If they hit you when your armor is worn down, even a WAP will not come away unharmed.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_04:009",
   "jp": "オッドアイ：[n]了解です。",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_04:010",
   "jp": "レイン：[n]ターゲット全てを撃破。",
-  "en": "",
+  "en": "All targets destroyed.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_04:011",
   "jp": "チャンプ：[n]ふう、これで終わりか。",
-  "en": "",
+  "en": "Phew. That the last of 'em?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_04:012",
   "jp": "オッドアイ：[n]所詮、旧世代の兵器じゃ、[n]WAPの敵では無いですね。",
-  "en": "",
+  "en": "Old-generation weapons are just no match for a WAP, are they?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_04:013",
   "jp": "[v0]：[n]そうかもしれないな。",
-  "en": "",
+  "en": "Perhaps not.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_04:014",
   "jp": "レイン：[n]しかし、こんな近くまで敵が[n]来ているということは、[n]なにか大きな作戦の前触れかも[n]しれませんね。",
-  "en": "",
+  "en": "Still, for the enemy to have come this close... It could be a sign that some major operation is about to begin.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_04:015",
   "jp": "[v0]：[n]そうだな。[n]帰投して次の作戦に備えた方がいいだろう。",
-  "en": "",
+  "en": "Agreed. We had better return to base and prepare for the next operation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_04:016",
   "jp": "レイン：[n]…敵、戦闘エリアから離脱。[n]間に合いません！",
-  "en": "",
+  "en": "...Enemy leaving the combat area. We won't make it!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_04:017",
   "jp": "チャンプ：[n]くっ！…追いつけないとは。",
-  "en": "",
+  "en": "Damn! ...Can't believe we couldn't catch 'em.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_04:018",
   "jp": "オッドアイ：[n]すみません。[n]私もこの機体にまだ慣れていないようです。",
-  "en": "",
+  "en": "Sorry, sir. Guess I'm not used to this machine yet.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_04:019",
   "jp": "[v0]：[n]やむをえまい。[n]ミッション失敗だ。[n]全機帰投する。",
-  "en": "",
+  "en": "It cannot be helped. Mission failed. All units, return to base.",
   "box": "tactics",
   "speaker": "[v0]"
  }

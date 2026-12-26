@@ -2,28 +2,28 @@
  {
   "id": "tactics_06:000",
   "jp": "[v0]：[n]要人襲撃とは、正規軍には[n]できない仕事だな。[n]とはいえ、護衛もなしに緩衝地帯に[n]出てくるとは考えにくいが…。",
-  "en": "",
+  "en": "An attack on a VIP. The regular army could never take a job like this. Still, it is hard to believe they would enter the buffer zone without an escort...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:001",
   "jp": "[v0]：[n]ターゲット確認。",
-  "en": "",
+  "en": "Target confirmed.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:002",
   "jp": "[v0]：[n]これより作戦を実行する。",
-  "en": "",
+  "en": "Commencing the operation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:003",
   "jp": "勝利条件：目標の破壊と脱出。[n]敗北条件：[v0]機の撃墜か[n]―定ターンの経過。",
-  "en": "",
+  "en": "Victory condition:[n]Destroy the target and escape.[n]Defeat condition:[n][v0] is shot down or time runs out.",
   "box": "tactics"
  },
  {
@@ -36,154 +36,154 @@
  {
   "id": "tactics_06:005",
   "jp": "[v0]：[n]狙撃ポイントに到達。",
-  "en": "",
+  "en": "Sniping point reached.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:006",
   "jp": "[v0]：[n]敵車輌破壊。",
-  "en": "",
+  "en": "Enemy vehicle destroyed.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:007",
   "jp": "[v0]：[n]はずしたか。",
-  "en": "",
+  "en": "Missed.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:008",
   "jp": "敵士官：[n]敵WAPを発見。",
-  "en": "",
+  "en": "Enemy WAP spotted.",
   "box": "tactics",
   "speaker": "敵士官"
  },
  {
   "id": "tactics_06:009",
   "jp": "[v0]：[n]見つかったか。",
-  "en": "",
+  "en": "They have found me.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:010",
   "jp": "敵士官：[n]かかったな！[n]逃がしはしないぞ！",
-  "en": "",
+  "en": "You took the bait! You're not getting away!",
   "box": "tactics",
   "speaker": "敵士官"
  },
  {
   "id": "tactics_06:011",
   "jp": "[v0]：[n]なるほどな。[n]やはり罠だったか。[n]こちら[v0]。[n]敵の待ち伏せにあった。[n]脱出の支援を要請する。",
-  "en": "",
+  "en": "I see. So it was a trap after all. This is [v0]. I have been ambushed by the enemy. Requesting support for my escape.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:012",
   "jp": "レイン：[n]こちらレイン。[n]これから脱出ルートを設定します。[n]隊長、もう少し待ってください。",
-  "en": "",
+  "en": "This is Rain. I'm setting up an escape route now. Hold on just a little longer, Captain.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_06:013",
   "jp": "[v0]：[n]あぁ、なるべく早く頼む。",
-  "en": "",
+  "en": "Yes. As quickly as you can, please.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:014",
   "jp": "レイン：[n]隊長、これから回収に向かいます！[n]脱出ポイントに向かってください。[n]敵の増援が近づいてきています。[n]急いでください。",
-  "en": "",
+  "en": "Captain, we're on our way to pick you up! Please head for the escape point. Enemy reinforcements are closing in. Hurry!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_06:015",
   "jp": "[v0]：[n]了解だ。[n]脱出ポイントは丘の上か…。[n]強行突破しかないな。",
-  "en": "",
+  "en": "Roger. The escape point is on top of the hill... I will have to force my way through.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:016",
   "jp": "ヘリパイロット：[n]もうこれ以上待てない。[n]帰投する。",
-  "en": "",
+  "en": "We can't wait any longer. Returning to base.",
   "box": "tactics",
   "speaker": "ヘリパイロット"
  },
  {
   "id": "tactics_06:017",
   "jp": "レイン：[n]待ちなさい！[n]まだ隊長を回収してない！",
-  "en": "",
+  "en": "Wait! We haven't picked up the captain yet!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_06:018",
   "jp": "ヘリパイロット：[n]だめだ、帰投せよとの命令だ。",
-  "en": "",
+  "en": "No can do. Our orders are to return to base.",
   "box": "tactics",
   "speaker": "ヘリパイロット"
  },
  {
   "id": "tactics_06:019",
   "jp": "[v0]：[n]レイン、そういう任務だ。[n]構わず帰投しろ。",
-  "en": "",
+  "en": "Rain, that is the nature of this mission. Go back to base. Do not worry about me.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:020",
   "jp": "レイン：[n]しかし、隊長！！",
-  "en": "",
+  "en": "But, Captain!!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_06:021",
   "jp": "[v0]：[n]捕虜の準備をする。[n]通信記録を破棄する。[n]…通信を切る。",
-  "en": "",
+  "en": "I will prepare to be taken prisoner. Destroying communication records. ...Cutting the line.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:022",
   "jp": "レイン：[n][v0]隊長！！",
-  "en": "",
+  "en": "Captain [v0]!!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_06:023",
   "jp": "レイン：[n]隊長、早く乗ってください！",
-  "en": "",
+  "en": "Captain, hurry and get on!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_06:024",
   "jp": "[v0]：[n]レインか。",
-  "en": "",
+  "en": "Is that you, Rain?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_06:025",
   "jp": "レイン：[n]すぐに敵の増援がやってきます。[n]恐らく今度はWAP隊もいるでしょう。[n]―刻も早く脱出を。",
-  "en": "",
+  "en": "Enemy reinforcements will be here any moment. This time they'll probably have a WAP unit, too. We have to get out of here, now.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_06:026",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_01:005"
@@ -191,68 +191,68 @@
  {
   "id": "tactics_06:027",
   "jp": "ヘリパイロット：[n]回収完了。[n]帰投します。",
-  "en": "",
+  "en": "Pickup complete. Returning to base.",
   "box": "tactics",
   "speaker": "ヘリパイロット"
  },
  {
   "id": "tactics_06:028",
   "jp": "回収ヘリ帰還まで残り1ターン。",
-  "en": "",
+  "en": "1 turn left until the pickup helicopter returns to base.",
   "box": "tactics"
  },
  {
   "id": "tactics_06:029",
   "jp": "回収ヘリ帰還まで残り2ターン。",
-  "en": "",
+  "en": "2 turns left until the pickup helicopter returns to base.",
   "box": "tactics"
  },
  {
   "id": "tactics_06:030",
   "jp": "回収ヘリ帰還まで残り3ターン。",
-  "en": "",
+  "en": "3 turns left until the pickup helicopter returns to base.",
   "box": "tactics"
  },
  {
   "id": "tactics_06:031",
   "jp": "回収ヘリ帰還まで残り4ターン。",
-  "en": "",
+  "en": "4 turns left until the pickup helicopter returns to base.",
   "box": "tactics"
  },
  {
   "id": "tactics_06:032",
   "jp": "回収ヘリ帰還まで残り5ターン。",
-  "en": "",
+  "en": "5 turns left until the pickup helicopter returns to base.",
   "box": "tactics"
  },
  {
   "id": "tactics_06:033",
   "jp": "回収ヘリ帰還まで残り6ターン。",
-  "en": "",
+  "en": "6 turns left until the pickup helicopter returns to base.",
   "box": "tactics"
  },
  {
   "id": "tactics_06:034",
   "jp": "回収ヘリ帰還まで残り7ターン。",
-  "en": "",
+  "en": "7 turns left until the pickup helicopter returns to base.",
   "box": "tactics"
  },
  {
   "id": "tactics_06:035",
   "jp": "回収ヘリ帰還まで残り8ターン。",
-  "en": "",
+  "en": "8 turns left until the pickup helicopter returns to base.",
   "box": "tactics"
  },
  {
   "id": "tactics_06:036",
   "jp": "回収ヘリ帰還まで残り9ターン。",
-  "en": "",
+  "en": "9 turns left until the pickup helicopter returns to base.",
   "box": "tactics"
  },
  {
   "id": "tactics_06:037",
   "jp": "回収ヘリ帰還まで残り10ターン。",
-  "en": "",
+  "en": "10 turns left until the pickup helicopter returns to base.",
   "box": "tactics"
  }
 ]

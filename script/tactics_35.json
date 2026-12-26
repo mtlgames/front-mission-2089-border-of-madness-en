@@ -2,49 +2,49 @@
  {
   "id": "tactics_35:000",
   "jp": "ナイトメア：[n]お前しつこいなぁ…。",
-  "en": "",
+  "en": "Man, you just don't give up, do ya...",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_35:001",
   "jp": "オッドアイ：[n]…ようやく見つけました！[n]自分が何をしたのか、[n]わかっているんですか！",
-  "en": "",
+  "en": "...I finally found you! Do you even understand what you've done!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_35:002",
   "jp": "ナイトメア：[n]ああ？[n]それが俺の任務だが？[n]っつーか、お前らも任務とかで[n]俺らの仲間を倒してきたんだ。[n]そういう仕事を好きでやってるんだろ？",
-  "en": "",
+  "en": "Huh? That's my mission, y'know? I mean, c'mon, you people have been takin' down our guys for your missions, too. You do this kinda work 'cause you like it, don'tcha?",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_35:003",
   "jp": "オッドアイ：[n]機械は好きでも、人を殺すのは[n]好きじゃありません！[n]あなたのやったことは…許されない！",
-  "en": "",
+  "en": "I like machines, but I don't like killing people! What you did... is unforgivable!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_35:004",
   "jp": "ナイトメア：[n]あーあー、都合が悪くなって逆ギレかよ。[n]金稼ぎで傭兵やってる奴の台詞には[n]聞こえねぇな。[n]まぁいいや、カレシに[n]会いたいんだったな？[n]残念だが、あの身体じゃもう[n]お前を抱く事なんかできそうにないわ。[n]あー、なんなら、代わりに俺が[n]慰めてやっても良いぜ？",
-  "en": "",
+  "en": "Oh, boy. Things don't go your way, so you blow up at me? Doesn't sound like a line from somebody who's a mercenary for the cash. Eh, whatever. You wanted to see your boyfriend, right? Too bad, but with that body of his, he won't be holding you in his arms anymore. Aw, tell you what, I could always comfort you in his place.",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_35:005",
   "jp": "オッドアイ：[n]…このっ！！",
-  "en": "",
+  "en": "...Why, you!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_35:006",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]オッドアイ機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Oddeye is shot down.",
   "box": "tactics",
   "dup": "tactics_33:009"
  },
@@ -58,14 +58,14 @@
  {
   "id": "tactics_35:008",
   "jp": "レイン：[n]オッドアイ機を発見。[n]オッドアイ！　︀大丈夫！？",
-  "en": "",
+  "en": "I've found Oddeye's machine. Oddeye! Are you all right!?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_35:009",
   "jp": "オッドアイ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_33:043"
@@ -73,98 +73,98 @@
  {
   "id": "tactics_35:010",
   "jp": "[v0]：[n]オッドアイ、単独で行動するな。[n]部隊を信じろ。[n]すぐに合流し、敵を攻撃する。[n]良いな？",
-  "en": "",
+  "en": "Oddeye, do not act alone. Trust in your unit. We will link up with you at once and attack the enemy. Is that clear?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_35:011",
   "jp": "オッドアイ：[n]…あ、隊長…。[n]ごめんなさい…。",
-  "en": "",
+  "en": "...Oh, Captain... I'm sorry...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_35:012",
   "jp": "[v0]：[n]オッドアイ、デルタの隊員は[n]見つかったか？",
-  "en": "",
+  "en": "Oddeye, did you find the Delta members?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_35:013",
   "jp": "オッドアイ：[n]…隊員達の死亡を確認しました。",
-  "en": "",
+  "en": "...I've confirmed that the members are dead.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_35:014",
   "jp": "[v0]：[n]すでに戦死したと言うことか…。",
-  "en": "",
+  "en": "So they had already been killed in action...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_35:015",
   "jp": "ナイトメア：[n]はぁ？　︀戦死だと？[n]それは違うな。[n]やつら拘束具を着けていても[n]反抗しやがるから、[n]俺が―人ずつ拷問してやったよ。",
-  "en": "",
+  "en": "Huh? Killed in action? Nah, that ain't it. They kept on fightin' back even in restraints, so I tortured 'em myself, one by one.",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_35:016",
   "jp": "グレイ：[n]なんて奴だ…。",
-  "en": "",
+  "en": "What kind of a person does that...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_35:017",
   "jp": "ナイトメア：[n]はっはっは！[n]足の指から―つずつ丁寧にな。[n]人間ってのは、端っこの方から[n]つぶして行くと、別な生き物みたいに[n]見えるって知ってたか？[n]それにしても、ほとんどの奴が[n]途中で死んじまったが、隊長らしき奴は、[n]しぶとかったぞ。",
-  "en": "",
+  "en": "Hahaha! Nice and careful, startin' with the toes, one at a time. Did ya know that when you crush a human bit by bit from the ends, it starts lookin' like some other creature? Anyway, most of 'em croaked partway through, but the one who looked like their captain, he was a tough one.",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_35:018",
   "jp": "チャンプ：[n]あいつ、正気じゃねぇ。",
-  "en": "",
+  "en": "That guy's outta his mind.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_35:019",
   "jp": "[v0]：[n]オッドアイ、奴の挑発に乗るな。[n]各機、オッドアイ機を援護する。",
-  "en": "",
+  "en": "Oddeye, do not let him provoke you. All units, we will support Oddeye's machine.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_35:020",
   "jp": "レイン：[n]はい！",
-  "en": "",
+  "en": "Yes, sir!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_35:021",
   "jp": "ナイトメア：[n]くそぉぉぉっ！[n]俺が、俺が悪かった…助けてっ！！[n]コクピットに…ひぃ、火が…！！[n]髪が、髪が燃えてやがる！[n]あがぁ…！！",
-  "en": "",
+  "en": "Dammiiit! I'm, I'm sorry, okay... Help me!! The cockpit... Eek, it's on fire...!! My hair, my hair's burnin'! Agaaah...!!",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_35:022",
   "jp": "レイン：[n]黒色の機体撃墜！",
-  "en": "",
+  "en": "Black machine shot down!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_35:023",
   "jp": "レイン：[n]全敵の沈黙を確認。",
-  "en": "",
+  "en": "All enemies confirmed silent.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_32:034"
@@ -172,28 +172,28 @@
  {
   "id": "tactics_35:024",
   "jp": "[v0]：[n]了解。[n]オッドアイ、隊員達の居る場所は[n]わかるか？",
-  "en": "",
+  "en": "Roger. Oddeye, do you know where the Delta members are?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_35:025",
   "jp": "オッドアイ：[n]…こっちです。",
-  "en": "",
+  "en": "...This way.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_35:026",
   "jp": "[v0]：[n]オッドアイ、私の大切な戦友達を[n]連れ帰るぞ…。[n]各機、デルタの痕跡は何も残すな。[n]全て持ち帰る。",
-  "en": "",
+  "en": "Oddeye, we are bringing my dear comrades home... All units, leave no trace of Delta behind. We take everything back with us.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_35:027",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -201,56 +201,56 @@
  {
   "id": "tactics_35:028",
   "jp": "オッドアイ：[n]隊長…、フェイスレスの遺体は、[n]どこを探しても発見できませんでした。[n]遺品はあるのに…。",
-  "en": "",
+  "en": "Captain... I looked everywhere, but I couldn't find Faceless's body. His belongings are here, but...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_35:029",
   "jp": "[v0]：[n]オッドアイ、もう良い。[n]私が捜索する。少し休め。",
-  "en": "",
+  "en": "Oddeye, that is enough. I will search for him. Get some rest.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_35:030",
   "jp": "レイン：[n]私達も探します。[n]グレイとチャンプは、北の建物をお願い。",
-  "en": "",
+  "en": "We'll look, too. Gray, Champ, take the building to the north, please.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_35:031",
   "jp": "オッドアイ：[n]無駄です。[n]全て確認しました…。[n]隊長、彼の認識章に私宛の[n]メッセージカプセルを見つけました。[n]…頂いてもいいですか？",
-  "en": "",
+  "en": "It's no use. I checked everything... Captain, I found a message capsule on his dog tag, addressed to me. ...May I keep it?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_35:032",
   "jp": "[v0]：[n]私はそんな物を見ていない。[n]好きにしろ。",
-  "en": "",
+  "en": "I have seen no such thing. Do as you like.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_35:033",
   "jp": "オッドアイ：[n]…ありがとうございます。",
-  "en": "",
+  "en": "...Thank you, sir.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_35:034",
   "jp": "レイン：[n]回収作業完了しました。",
-  "en": "",
+  "en": "The recovery work is finished.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_35:035",
   "jp": "[v0]：[n]任務…完了。",
-  "en": "",
+  "en": "Mission... complete.",
   "box": "tactics",
   "speaker": "[v0]"
  }

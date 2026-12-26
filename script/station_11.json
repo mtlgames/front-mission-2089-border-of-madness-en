@@ -2,35 +2,35 @@
  {
   "id": "station_11:000",
   "jp": "チャンプ：[n]お。隊長。",
-  "en": "",
+  "en": "Oh, hey, Captain.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_11:001",
   "jp": "[v0]：[n]レインとオッドアイが居ないようだが。",
-  "en": "",
+  "en": "Rain and Oddeye do not seem to be here.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:002",
   "jp": "チャンプ：[n]二人ならバーに行ったぜ。",
-  "en": "",
+  "en": "Those two went to the bar.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_11:003",
   "jp": "[v0]：[n]バーだな。[n]わかった。",
-  "en": "",
+  "en": "The bar. Understood.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:004",
   "jp": "チャンプ：[n]二人ならバーに行ったぜ。",
-  "en": "",
+  "en": "Those two went to the bar.",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_11:002"
@@ -38,7 +38,7 @@
  {
   "id": "station_11:005",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -46,189 +46,189 @@
  {
   "id": "station_11:006",
   "jp": "レイン：[n]…隊長。",
-  "en": "",
+  "en": "...Captain.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:007",
   "jp": "[v0]：[n]レイン、オッドアイ、[n]ここに居たのか。",
-  "en": "",
+  "en": "Rain, Oddeye. So this is where you were.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:008",
   "jp": "オッドアイ：[n]あい…。[n]たいちょーもなにか呑みますか？",
-  "en": "",
+  "en": "Yesh... You wanna drink shomething too, Cap'n?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_11:009",
   "jp": "[v0]：[n]そうだな。[n]それでは同じものをもらおう。",
-  "en": "",
+  "en": "Yes. I will have the same as you, then.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:010",
   "jp": "オッドアイ：[n]えー…。[n]さすがにやめておいた方がいいれすよ？[n]あたしもレインさんに合わせたら…[n]ぐらんぐらんれす！",
-  "en": "",
+  "en": "Whaaa...? I really don't think you should, y'know? I tried to keep up with Rain-san... and now everything'sh shpinning round and round!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_11:011",
   "jp": "[v0]：[n]酒ぐらい大したことは無い。[n]グビッ…。",
-  "en": "",
+  "en": "A little alcohol is nothing to me. *gulp*...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:012",
   "jp": "[v0]：[n]はうっ！…がはっ！…。[n]なんだこれは？[n]酒なのか？[n]消毒薬の類ではないのか？",
-  "en": "",
+  "en": "Hngh! ...Gahk! ... What is this? Is this alcohol? Is it not some kind of disinfectant?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:013",
   "jp": "オッドアイ：[n]あはは、レインさんのおさけムリ！[n]いくらなんれもつきあえません！",
-  "en": "",
+  "en": "Ahaha, Rain-san's drinksh are imposshible! There'sh jusht no way to keep up with her!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_11:014",
   "jp": "レイン：[n]スピリタス…ウォッカです。[n]ちょっと強めなお酒ですので、[n]隊長、無理なさらないで下さい。[n]さすがに酔ってみたい気分でしたので…。",
-  "en": "",
+  "en": "It's Spirytus... a vodka. It's a slightly strong drink, so please don't force yourself, Captain. Even I felt like getting drunk today...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:015",
   "jp": "[v0]：[n]強すぎると思うが…。[n]しかしレイン、[n]いつもと変わりは無いようだな…。[n]それに引き換え、オッドアイのほうは…。",
-  "en": "",
+  "en": "I would say it is too strong... And yet, Rain, you seem no different from usual... Oddeye, on the other hand...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:016",
   "jp": "オッドアイ：[n]なんすか？[n]まつりれすか？[n]たいちょーK︀ARA〇K︀Eいきましょうよー！[n]あ、でもねむい。[n]ねちゃいますね…。",
-  "en": "",
+  "en": "Whazzat? Ish it a feshtival? Cap'n, lesh go do KARAOKE! Oh, but I'm shleepy. I'm gonna fall ashleep...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_11:017",
   "jp": "レイン：[n]あらあら、オッドアイ…[n]自室に戻ろう？[n]あ、寝ちゃったみたいです…。[n]すみません隊長…。",
-  "en": "",
+  "en": "Oh dear, Oddeye... Shall we go back to your room? Ah, she seems to have fallen asleep... I'm sorry, Captain...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:018",
   "jp": "[v0]：[n]気にするな。[n]寝かせておこう。",
-  "en": "",
+  "en": "Do not worry about it. Let her sleep.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:019",
   "jp": "レイン：[n]このコなりに私を励まそうと[n]してくれていたようです。",
-  "en": "",
+  "en": "I think this was her own way of trying to cheer me up.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:020",
   "jp": "[v0]：[n]良い仲間じゃないか。[n]…バギーの事は残念だったな。",
-  "en": "",
+  "en": "She is a good comrade. ...I am sorry about Buggy.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:021",
   "jp": "レイン：[n]これで前部隊の生存者が[n]私だけになってしまいました。[n]…傭兵になってから覚悟しては[n]いたのですが、寂しいものですね。",
-  "en": "",
+  "en": "Now I'm the only survivor of my previous unit. ...I've been prepared for this ever since I became a mercenary, but it does feel lonely.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:022",
   "jp": "[v0]：[n]そうだな…。[n]我々は戦死者に対して[n]追悼してやる事くらいしか出来ない。",
-  "en": "",
+  "en": "Yes... All we can do for the fallen is to mourn them.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:023",
   "jp": "レイン：[n]きっと、隊長も経験があるんですね…。",
-  "en": "",
+  "en": "You must have been through this too, Captain...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:024",
   "jp": "[v0]：[n]…戦友の死。[n]記憶に鮮明に焼きついている。[n]だが、いつまでも悲しんではいられない。",
-  "en": "",
+  "en": "...The death of comrades. It is burned vividly into my memory. But we cannot grieve forever.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:025",
   "jp": "オッドアイ：[n]あれ？[n]たいちょーとレインさん？[n]何で私の部屋でお話ししてるですか？[n]…あれ？部屋じゃないみたい。",
-  "en": "",
+  "en": "Huh? Cap'n and Rain-san? Why're you two talking in my room? ...Huh? This doeshn't look like my room.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_11:026",
   "jp": "レイン：[n]あら、起きたのね。[n]隊長すみません。[n]オッドアイを自室に連れて行きます。",
-  "en": "",
+  "en": "Oh, you're awake. I'm sorry, Captain. I'll take Oddeye back to her room.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:027",
   "jp": "[v0]：[n]そうだな。[n]それが良い。",
-  "en": "",
+  "en": "Yes. That would be best.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:028",
   "jp": "レイン：[n]おかげで少し気持ちが落ち着きました。[n]ありがとうございます。[n]またご―緒してください。",
-  "en": "",
+  "en": "Thanks to you, I feel a little calmer now. Thank you very much. Please join me again sometime.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:029",
   "jp": "[v0]：[n]呑むのは構わないが、[n]スピリタスは勘弁してくれ…。",
-  "en": "",
+  "en": "I do not mind drinking with you, but please, no more Spirytus...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:030",
   "jp": "レイン：[n]はい。[n]了解です。",
-  "en": "",
+  "en": "Yes, sir. Understood.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:031",
   "jp": "レイン：[n]また―緒に呑んでくださいね。",
-  "en": "",
+  "en": "Please come drinking with me again, all right?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_11:032",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -236,133 +236,133 @@
  {
   "id": "station_11:033",
   "jp": "オッドアイ：[n]ふにゃふにゃーですよ。",
-  "en": "",
+  "en": "I'm all wibbly-wobblyyy.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_11:034",
   "jp": "オッドアイ：[n]しゅつげきですか…？[n]がんばります！　[n][n]あ、あたた…[n]その前に医務室で[n]アルコール分解薬もらってきます…。",
-  "en": "",
+  "en": "We're movin' out...? I'll do my besht![n]Ow, owww... Before that, I'm gonna go get something from the infirmary to break down the alcohol...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_11:035",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]バギーの件、聞いたよ。[n]あいつは残念だったけど…。[n]行方不明事件の手がかりになるかもな。[n]そういえば、新しいパーツが入ってるよ。[n]装備強化して、バギーの仇、[n]とってやれよ。",
-  "en": "",
+  "en": "Hey, [v0]. I heard about Buggy. It's a real shame about him... But maybe it'll turn out to be a lead on those disappearances. By the way, we've got new parts in. Beef up your gear and go get payback for Buggy.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_11:036",
   "jp": "太り気味のマット：[n]新兵のときは、[n]なんで基地にバーがあるのか[n]疑問に思ってたが…。[n]戦場にいると、酒に逃げたいときって[n]あるんだよな。[n]そういえば、ニューミルガンに[n]入植当時からやってる「ジイラ」って[n]バーがある。[n]良い雰囲気の店だから、[n]機会があったら行ってみてくれよ。",
-  "en": "",
+  "en": "Back when I was a rookie, I used to wonder why the base had a bar... But out on the battlefield, there are times you just want to run away into a bottle. Speaking of which, there's a bar called \"Giira\" in New Milgan that's been open since the first settlers came. It's got a nice atmosphere, so drop by if you get the chance.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_11:037",
   "jp": "陰気なガブリエル：[n]…バギーに借りてる金…[n]レインに…渡せばいいかな…",
-  "en": "",
+  "en": "...The money I owe Buggy... ...Should I... give it to Rain...?",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_11:038",
   "jp": "ファルコン：[n]今回の任務は正規軍との共同作戦だ。",
-  "en": "",
+  "en": "This mission is a joint operation with the regular army.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_11:039",
   "jp": "[v0]：[n]珍しいな。[n]作戦内容は？",
-  "en": "",
+  "en": "That is unusual. What does the operation involve?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:040",
   "jp": "ファルコン：[n]フリーダム市にある、[n]パシフィックハフマンホテルに潜伏中の[n]要人を特殊部隊が確保する。[n]彼らが撃破されないよう、[n]周辺の警戒と障害の掃討にあたってくれ。",
-  "en": "",
+  "en": "A special forces team will seize a VIP who is hiding in the Pacific Huffman Hotel in Freedom City. I want you to keep watch over the surrounding area and clear out any obstacles, so that the team is not destroyed.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_11:041",
   "jp": "[v0]：[n]そのエリアは非武装地帯のはずだが？",
-  "en": "",
+  "en": "That area is supposed to be a demilitarized zone, is it not?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:042",
   "jp": "ファルコン：[n]建前ではそうなっている。[n]だがそれをいいことに、武装ゲリラの[n]巣窟となってしまった。[n]わかっていると思うが、―般人への[n]攻撃は厳禁だ。",
-  "en": "",
+  "en": "Officially, yes. But armed guerrillas have taken advantage of that and turned it into their den. I am sure you know this, but attacking civilians is strictly forbidden.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_11:043",
   "jp": "[v0]：[n]武装ゲリラと―般人の区別は？",
-  "en": "",
+  "en": "How do we tell armed guerrillas from civilians?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:044",
   "jp": "ファルコン：[n]攻撃してきた者を敵対目標として[n]戦闘を行えば良い。[n]現場の判断は君に任せる。",
-  "en": "",
+  "en": "Treat anyone who attacks you as a hostile target and engage them. I leave the decisions in the field to you.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_11:045",
   "jp": "[v0]：[n]撃たれるまで攻撃は出来ない。[n]かといって誤って―般人を殺しても[n]正規軍の責任にはならないと。[n]まさしく傭兵向きの任務だな。",
-  "en": "",
+  "en": "We cannot attack until we are shot at. And if we kill a civilian by mistake, the regular army will not be held responsible. Truly a perfect mission for mercenaries.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:046",
   "jp": "ファルコン：[n]そう言うな。[n]今回から補充傭兵グレイを[n][v0]隊に配属する。[n]特殊部隊出身の傭兵だ。",
-  "en": "",
+  "en": "Don't put it like that. Starting with this mission, I'm assigning a replacement mercenary, Gray, to [v0]'s unit. He comes from the special forces.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_11:047",
   "jp": "[v0]：[n]特殊部隊…か。",
-  "en": "",
+  "en": "The special forces...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:048",
   "jp": "ファルコン：[n]資料には特殊部隊のスナイパーとしての[n]実戦経験はあるようだ。[n]WAP操縦技術については不明だが、[n]素質は十分だろう。",
-  "en": "",
+  "en": "According to his file, he has combat experience as a special forces sniper. How well he can pilot a WAP is unknown, but he should have more than enough aptitude.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_11:049",
   "jp": "[v0]：[n]了解、腕は期待できそうだな。[n]…敵増援の対応策は？",
-  "en": "",
+  "en": "Understood. It sounds like we can expect a skilled man. ...What is the plan if enemy reinforcements arrive?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_11:050",
   "jp": "ファルコン：[n]撃破が困難な場合はポイントB︀に向かえ。[n]回収ヘリが待っている。",
-  "en": "",
+  "en": "If they are too much for you to destroy, head for Point B. A pickup helicopter will be waiting.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_11:051",
   "jp": "[v0]：[n]了解。[n][v0]隊、出撃する。",
-  "en": "",
+  "en": "Understood. [v0]'s squad, moving out.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_07:075"
@@ -370,7 +370,7 @@
  {
   "id": "station_11:052",
   "jp": "ファルコン：[n]撃破が困難な場合はポイントB︀に向かえ。[n]回収ヘリが待っている。",
-  "en": "",
+  "en": "If they are too much for you to destroy, head for Point B. A pickup helicopter will be waiting.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_11:050"
@@ -378,28 +378,28 @@
  {
   "id": "station_11:053",
   "jp": "グリフォン：[n]申し訳ありません…。[n]ターゲットを取り逃がしました。",
-  "en": "",
+  "en": "My deepest apologies... I let the target get away.",
   "box": "station",
   "speaker": "グリフォン"
  },
  {
   "id": "station_11:054",
   "jp": "？？？：[n]ったく、なにやってんだか…。[n]あの部隊の生き残りは[n]最後の1人になったじゃないか。[n]まぁ良い。[n]死んじまったものはしょうがない。[n]グリフォンは帰還してくれ。",
-  "en": "",
+  "en": "Sheesh, what are you even doing...? Now there's only one survivor left from that unit. Well, whatever. What's dead is dead, no use crying about it. Come on back, Gryphon.",
   "box": "station",
   "speaker": "？？？"
  },
  {
   "id": "station_11:055",
   "jp": "グリフォン：[n]了解。これより帰還します。",
-  "en": "",
+  "en": "Roger. Returning to base now.",
   "box": "station",
   "speaker": "グリフォン"
  },
  {
   "id": "station_11:056",
   "jp": "？？？：[n]バレット[v0]…。[n]本物のようだな。[n]さて、面白くなりそうだ。",
-  "en": "",
+  "en": "Bullet [v0]... Looks like he's the real thing. Well now, this is gonna get interesting.",
   "box": "station",
   "speaker": "？？？"
  }

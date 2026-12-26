@@ -2,49 +2,49 @@
  {
   "id": "station_34:000",
   "jp": "グレイ：[n]なんだろう、この気まずい空気は…。",
-  "en": "",
+  "en": "What's with this awkward air in here...?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_34:001",
   "jp": "チャンプ：[n]あいつ、いつもと違うが…。",
-  "en": "",
+  "en": "She ain't her usual self...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_34:002",
   "jp": "レイン：[n]過去に何かあったようね…。",
-  "en": "",
+  "en": "Something must have happened between them in the past...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_34:003",
   "jp": "[v0]：[n]ほう、デルタがここに居るのか。[n]挨拶をしておくか。",
-  "en": "",
+  "en": "Oh, Delta is here? I should go and greet them.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_34:004",
   "jp": "レイン：[n]あ、隊長…。[n]今あの二人に話しかけない方が…。",
-  "en": "",
+  "en": "Ah, Captain... It might be better not to talk to those two right now...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_34:005",
   "jp": "[v0]：[n]挨拶だけだ。[n]問題あるまい。",
-  "en": "",
+  "en": "I will only greet them. It should not be a problem.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_34:006",
   "jp": "レイン：[n]あ、隊長…。[n]今あの二人に話しかけない方が…。",
-  "en": "",
+  "en": "Ah, Captain... It might be better not to talk to those two right now...",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_34:004"
@@ -52,7 +52,7 @@
  {
   "id": "station_34:007",
   "jp": "レイン：[n]任務ですね。[n]出撃準備します。",
-  "en": "",
+  "en": "A mission, sir? I'll prepare to sortie.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_05:008"
@@ -60,7 +60,7 @@
  {
   "id": "station_34:008",
   "jp": "チャンプ：[n]あいつ、いつもと違うが…。",
-  "en": "",
+  "en": "She ain't her usual self...",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_34:001"
@@ -68,7 +68,7 @@
  {
   "id": "station_34:009",
   "jp": "チャンプ：[n]出撃か。[n]よし、今日も暴れるぞ！",
-  "en": "",
+  "en": "We headin' out? Alright, let's raise some hell again today!",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_05:020"
@@ -76,7 +76,7 @@
  {
   "id": "station_34:010",
   "jp": "グレイ：[n]なんだろう、この気まずい空気は…。",
-  "en": "",
+  "en": "What's with this awkward air in here...?",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_34:000"
@@ -84,7 +84,7 @@
  {
   "id": "station_34:011",
   "jp": "グレイ：[n]任務了解。[n]出撃準備をします。",
-  "en": "",
+  "en": "Mission understood. I'll get ready to sortie.",
   "box": "station",
   "speaker": "グレイ",
   "dup": "station_12:073"
@@ -92,84 +92,84 @@
  {
   "id": "station_34:012",
   "jp": "オッドアイ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_34:013",
   "jp": "フェイスレス：[n]…2年半か。",
-  "en": "",
+  "en": "...Two and a half years.",
   "box": "station",
   "speaker": "フェイスレス"
  },
  {
   "id": "station_34:014",
   "jp": "オッドアイ：[n]…3年と2ヶ月。[n]閲覧可能なデータベースの記録は[n]全て戦死。[n]しかも、ほとんどの活動記録が[n]消えていました。",
-  "en": "",
+  "en": "...Three years and two months. Every record in the databases I could get into said killed in action. And nearly all of the activity logs had been wiped.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_34:015",
   "jp": "フェイスレス：[n]その間軍には居た。[n]すまないがそれ以上は話せない…。",
-  "en": "",
+  "en": "I was in the military all that time. I am sorry, but I cannot say more than that...",
   "box": "station",
   "speaker": "フェイスレス"
  },
  {
   "id": "station_34:016",
   "jp": "オッドアイ：[n]…それも特殊部隊のルールとかですよね。[n]記録が不自然に抹消されていましたから、[n]私にはわかりました…。[n]…そういうの、かっこいいつもりですか？[n]…どうせまた何も言わないまま[n]居なくなるんですよね？[n]…私との約束は忘れたんですか！？",
-  "en": "",
+  "en": "...That's another one of those special forces rules, right? The records were erased so unnaturally, I could tell... ...Do you think that makes you look cool? ...You're just going to disappear without a word again, aren't you? ...Did you forget your promise to me!?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_34:017",
   "jp": "フェイスレス：[n]ケイト…。すまない。[n]そろそろ任務の時間だ。[n]もし、君の気持ちがあのときのままなら…[n]…ん。[n][v0]隊長だな？",
-  "en": "",
+  "en": "Kate... I am sorry. It is almost time for my mission. If you still feel the way you did back then... ...Hm. You are Captain [v0], correct?",
   "box": "station",
   "speaker": "フェイスレス"
  },
  {
   "id": "station_34:018",
   "jp": "[v0]：[n]すまんが、挨拶だけさせてくれ。",
-  "en": "",
+  "en": "Pardon me. I only wish to give you my greetings.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_34:019",
   "jp": "フェイスレス：[n]この隊は良いチームだな。[n]本来ならこちらから挨拶をすべきだが、[n]昔の知人との挨拶に時間を使ってしまった。",
-  "en": "",
+  "en": "This unit is a good team. I should have been the one to greet you, but I spent the time greeting an old acquaintance.",
   "box": "station",
   "speaker": "フェイスレス"
  },
  {
   "id": "station_34:020",
   "jp": "オッドアイ：[n]昔の知人…。",
-  "en": "",
+  "en": "An old acquaintance...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_34:021",
   "jp": "[v0]：[n]気にする必要は無い。[n]任務の時間じゃないのか？[n]また戦場でな。",
-  "en": "",
+  "en": "You need not worry about it. Is it not time for your mission? We will meet again on the battlefield.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_34:022",
   "jp": "フェイスレス：[n][v0]隊長、すまなかった。[n]私はここに来るべきではなかったようだ。",
-  "en": "",
+  "en": "Captain [v0], I apologize. It seems I should not have come here.",
   "box": "station",
   "speaker": "フェイスレス"
  },
  {
   "id": "station_34:023",
   "jp": "オッドアイ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_34:012"
@@ -177,98 +177,98 @@
  {
   "id": "station_34:024",
   "jp": "フェイスレス：[n]ケイト、この任務が終わったら、[n]今度こそ、約束を果たすつもりだ。[n]…時間だ、このまま出撃する。",
-  "en": "",
+  "en": "Kate, when this mission is over, I intend to keep my promise. This time for certain. ...It is time. I am moving out.",
   "box": "station",
   "speaker": "フェイスレス"
  },
  {
   "id": "station_34:025",
   "jp": "オッドアイ：[n]…ばか。",
-  "en": "",
+  "en": "...Idiot.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_34:026",
   "jp": "オッドアイ：[n]え、任務ですよね。[n]もちろん行きますよ。",
-  "en": "",
+  "en": "Huh? The mission, right? Of course I'm going.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_34:027",
   "jp": "汗かきのスレッシュ：[n]あの黒いヴァンツァー部隊が[n]キッカケを作るのかな…。",
-  "en": "",
+  "en": "Maybe those black wanzer guys are the ones who'll set it all off...",
   "box": "station",
   "speaker": "汗かきのスレッシュ"
  },
  {
   "id": "station_34:028",
   "jp": "太り気味のマット：[n]最近、スレッシュの奴、陰謀論とか[n]そういう本ばかり読んでるらしいんだ。[n]仕事に影響が無ければ良いが…。",
-  "en": "",
+  "en": "Word is Thresh reads nothing but conspiracy theories and stuff like that these days. Just hope it doesn't get in the way of his work...",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_34:029",
   "jp": "陰気なガブリエル：[n]…オッドアイ[n]…デルタと知り合いだったか……",
-  "en": "",
+  "en": "...So Oddeye... ...knew someone in Delta...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_34:030",
   "jp": "ファルコン：[n]軍上層部からの要請で、[n]特殊部隊との合同作戦だ。",
-  "en": "",
+  "en": "At the request of the military's top brass, this will be a joint operation with special forces.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_34:031",
   "jp": "[v0]：[n]デルタか。[n]それでこの基地で補給を受けていたのか。",
-  "en": "",
+  "en": "Delta. So that is why they were resupplying at this base.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_34:032",
   "jp": "ファルコン：[n]うむ。[n]君達は例の黒色の部隊と[n]何度か戦ってきた。[n]その経験を評価され、軍部より[n]直接作戦依頼があったと言うわけだ。",
-  "en": "",
+  "en": "Indeed. You have fought the black unit in question several times now. That experience was recognized, and the request for this operation came directly from the military.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_34:033",
   "jp": "[v0]：[n]ようやく軍部も重い腰を上げたのか。",
-  "en": "",
+  "en": "So the military has finally decided to move.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_34:034",
   "jp": "ファルコン：[n]すでに特殊部隊は傭兵に成りすまし、[n]作戦エリアに先に潜入している。[n]理由はわからんが、黒色の部隊は、[n]優秀な傭兵を狙っているのでな。",
-  "en": "",
+  "en": "The special forces are already posing as mercenaries and have infiltrated the operation area ahead of us. The reason is unknown, but the black unit targets skilled mercenaries.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_34:035",
   "jp": "[v0]：[n]なるほど、この作戦が成功すれば、[n]行方不明となった傭兵の手がかりも[n]掴めるかもしれないと言う事か。",
-  "en": "",
+  "en": "I see. If this operation succeeds, we may also find a lead on the mercenaries who went missing.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_34:036",
   "jp": "ファルコン：[n]しかし正規軍が介入していると[n]知れ渡れば、この緊迫した時期、[n]国家間の問題にもつながる恐れもある。[n]その為の傭兵偽装と言う事だ。[n]しかも、特殊部隊の腕前なら、[n]パイロット能力を欲している奴らも[n]黙ってはいないだろう。[n]直ちに現地に行って特殊部隊に[n]作戦指示を受けてくれ。",
-  "en": "",
+  "en": "However, if it became known that the regular army was involved, it could turn into a problem between nations in these tense times. That is why they are disguised as mercenaries. Moreover, with skill like theirs, the enemy, who hunger for piloting ability, will hardly sit still. Head to the site at once and take your orders for the operation from the special forces.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_34:037",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Understood.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_01:036"
@@ -276,7 +276,7 @@
  {
   "id": "station_34:038",
   "jp": "ファルコン：[n]すでに特殊部隊は傭兵に成りすまし、[n]作戦エリアに先に潜入している。[n]直ちに現地に行って特殊部隊の[n]作戦指示を受けてくれ。",
-  "en": "",
+  "en": "The special forces are already posing as mercenaries and have infiltrated the operation area ahead of us. Head to the site at once and take your orders for the operation from the special forces.",
   "box": "station",
   "speaker": "ファルコン"
  }

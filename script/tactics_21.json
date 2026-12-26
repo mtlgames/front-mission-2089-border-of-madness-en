@@ -2,91 +2,91 @@
  {
   "id": "tactics_21:000",
   "jp": "[v0]：[n]ヴァンツァーに異常はないか？",
-  "en": "",
+  "en": "Is anything wrong with your wanzers?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_21:001",
   "jp": "オッドアイ：[n]大丈夫です！",
-  "en": "",
+  "en": "I'm all good, sir!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_21:002",
   "jp": "チャンプ：[n]こっちも問題無い。",
-  "en": "",
+  "en": "No problems here, either.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_21:003",
   "jp": "グレイ：[n]あれだけの砲撃で、ここだけ無傷ってのも[n]気味が悪いな。",
-  "en": "",
+  "en": "All that shelling, and this is the only place without a scratch. It's kind of creepy.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_21:004",
   "jp": "オッドアイ：[n]と言うより、わざと狙いを外したようにも[n]見えますね。",
-  "en": "",
+  "en": "It's more like they missed us on purpose, if you ask me.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_21:005",
   "jp": "[v0]：[n]そうだろうな。",
-  "en": "",
+  "en": "I believe so.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_21:006",
   "jp": "チャンプ：[n]って事は…。",
-  "en": "",
+  "en": "Which means...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_21:007",
   "jp": "[v0]：[n]我が隊に対する宣戦布告とみて[n]間違いない。[n]恐らく、例の部隊だ。[n]各機、迎撃態勢をとるぞ。",
-  "en": "",
+  "en": "There is no doubt that this is a declaration of war against our squad. It is most likely that unit. All units, take up intercept positions.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_21:008",
   "jp": "オッドアイ：[n]敵はあの部隊ですね…。[n]こっちもパーツが強化されています。[n]今度は逃がしません！",
-  "en": "",
+  "en": "So the enemy's that unit again... Well, our parts have been powered up, too. This time they're not getting away!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_21:009",
   "jp": "レイン：[n]うちの隊の格納庫の位置まで[n]知られていたなんて…。",
-  "en": "",
+  "en": "To think they even knew where our squad's hangar was...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_21:010",
   "jp": "グレイ：[n]ずいぶん情報が漏れたみたいだな…。",
-  "en": "",
+  "en": "Looks like an awful lot of information got leaked...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_21:011",
   "jp": "チャンプ：[n]ちっ、アルケミスト…[n]あの野郎…。",
-  "en": "",
+  "en": "Tch, Alchemist... That bastard...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_21:012",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -100,84 +100,84 @@
  {
   "id": "tactics_21:014",
   "jp": "キマイラ：[n]B︀ブロックの格納庫以外を砲撃した。[n]計算通り、動けるのはあの部隊だけだ。",
-  "en": "",
+  "en": "We shelled every hangar except Block B's. As calculated, that squad is the only one able to move.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_21:015",
   "jp": "ゴーレム：[n]正確な情報ね。[n]全く…優秀なナンバーズを失ったわ。",
-  "en": "",
+  "en": "The information was accurate. Honestly... We lost one of our best Numbers in him.",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_21:016",
   "jp": "バーサーカー：[n]アルケミストか…。",
-  "en": "",
+  "en": "Alchemist, you mean...",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_21:017",
   "jp": "ゴーレム：[n]それと、ウィザード…。[n]あの部隊は許さない。",
-  "en": "",
+  "en": "And then there's Wizard... I won't forgive that squad.",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_21:018",
   "jp": "バーサーカー：[n]これは弔い合戦では無い。[n]感情に流されるなよ？[n]ゴーレム。",
-  "en": "",
+  "en": "This is not a battle to avenge the dead. Do not be swept away by your emotions, Golem.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_21:019",
   "jp": "ゴーレム：[n]わかってるわ。[n]敵基地を強襲し、傭兵部隊を誘導。[n]そしてターゲットの捕獲を優先。[n]その後証拠を消滅させる。[n]なかなか厳しい仕事ね…。",
-  "en": "",
+  "en": "I know that. Raid the enemy base and draw out the mercenary squad. Make capturing the target the priority. After that, get rid of the evidence. It's a pretty tough job, isn't it...?",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_21:020",
   "jp": "バーサーカー：[n]しかし、これ以上失態は許されない。",
-  "en": "",
+  "en": "Even so, no further failure will be tolerated.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_21:021",
   "jp": "キマイラ：[n]…わかっている。[n]私の身体には資金が必要だ。[n]契約を破棄されては困る…。",
-  "en": "",
+  "en": "...I know. My body requires funds. I cannot have them cancel the contract...",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_21:022",
   "jp": "ゴーレム：[n]私も、この任務が終わったら、[n]ヨーロッパに居る弟に会いに行く予定よ。[n]お土産も買っちゃったし、失敗できないわ。",
-  "en": "",
+  "en": "Me too. Once this mission's over, I'm going to Europe to see my little brother. I've already bought him a present, so I can't afford to fail.",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_21:023",
   "jp": "バーサーカー：[n]さて、仕事にかかろう。[n]X︀ｰ01バーサーカー。[n]参る…！",
-  "en": "",
+  "en": "Now, let us get to work. X-01, Berserker. Here I come...!",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_21:024",
   "jp": "[v0]：[n]機影確認。[n]各機、ウェポンセイフティ解除。[n]基地を死守する。",
-  "en": "",
+  "en": "Enemy machines confirmed. All units, weapon safeties off. We defend this base to the death.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_21:025",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -185,91 +185,91 @@
  {
   "id": "tactics_21:026",
   "jp": "バーサーカー：[n]敗北…。[n]私が墜ちるか…。",
-  "en": "",
+  "en": "Defeated... So it is I who fall...",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_21:027",
   "jp": "ゴーレム：[n]ダメか…。[n]もう動けないな。",
-  "en": "",
+  "en": "No good, huh... I can't move anymore.",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_21:028",
   "jp": "キマイラ：[n]…出力低下…動力部融解。[n]…人工皮膚80%焼失。",
-  "en": "",
+  "en": "...Losing power... Power unit melting down. ...Artificial skin 80 percent burned away.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_21:029",
   "jp": "バーサーカー：[n]…傭兵部隊。[n]…実力はナンバーズレベルか。",
-  "en": "",
+  "en": "...That mercenary squad. ...Their skill is on the level of the Numbers.",
   "box": "tactics",
   "speaker": "バーサーカー"
  },
  {
   "id": "tactics_21:030",
   "jp": "ゴーレム：[n]…悔しいけど、その上かもね。",
-  "en": "",
+  "en": "...I hate to admit it, but maybe even above it.",
   "box": "tactics",
   "speaker": "ゴーレム"
  },
  {
   "id": "tactics_21:031",
   "jp": "キマイラ：[n]…悔いは無い。",
-  "en": "",
+  "en": "...No regrets.",
   "box": "tactics",
   "speaker": "キマイラ"
  },
  {
   "id": "tactics_21:032",
   "jp": "レイン：[n]3機大破…。[n]衝撃波、来ます！",
-  "en": "",
+  "en": "Three machines wrecked... Shock wave incoming!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_21:033",
   "jp": "[v0]：[n]了解。[n]任務完了。",
-  "en": "",
+  "en": "Roger. Mission complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_21:034",
   "jp": "チャンプ：[n]やっと終わったか…。",
-  "en": "",
+  "en": "So it's finally over...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_21:035",
   "jp": "グレイ：[n]…そうは思えないけど。",
-  "en": "",
+  "en": "...It doesn't feel that way to me.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_21:036",
   "jp": "オッドアイ：[n]わざわざ狙って襲ってくるなんて…。[n]それに、あの見たことの無い機体…[n]―体どこのモノなの？　︀",
-  "en": "",
+  "en": "They went out of their way to come after us... And those machines I've never seen before... Just whose ARE they?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_21:037",
   "jp": "レイン：[n]私達、知らぬ間に、傭兵として[n]踏み込んではならないところに[n]立ち入ってしまったのかもしれない…。[n]そんな気がします。",
-  "en": "",
+  "en": "Perhaps, without knowing it, we have set foot somewhere that mercenaries never should... That is the feeling I have.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_21:038",
   "jp": "[v0]：[n]少なくとも、何かに巻き込まれたのは[n]間違いないな…。",
-  "en": "",
+  "en": "At the very least, there is no doubt that we have been drawn into something...",
   "box": "tactics",
   "speaker": "[v0]"
  }

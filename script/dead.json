@@ -2,175 +2,175 @@
  {
   "id": "dead:000",
   "jp": "[v0]：[n]任務…失敗か…。",
-  "en": "",
+  "en": "Mission... failed...",
   "box": "dead",
   "speaker": "[v0]"
  },
  {
   "id": "dead:001",
   "jp": "[v0]：[n]これまでか…。",
-  "en": "",
+  "en": "So this is as far as I go...",
   "box": "dead",
   "speaker": "[v0]"
  },
  {
   "id": "dead:002",
   "jp": "[v0]：[n]むぅ…機体を捨てて脱出する。",
-  "en": "",
+  "en": "Mm... Abandoning my machine. I am ejecting.",
   "box": "dead",
   "speaker": "[v0]"
  },
  {
   "id": "dead:003",
   "jp": "[v0]：[n]機体停止…。[n]これまでか…。",
-  "en": "",
+  "en": "Machine disabled... This is the end of the line...",
   "box": "dead",
   "speaker": "[v0]"
  },
  {
   "id": "dead:004",
   "jp": "[v0]：[n]任務続行不能…。",
-  "en": "",
+  "en": "Unable to continue the mission...",
   "box": "dead",
   "speaker": "[v0]"
  },
  {
   "id": "dead:005",
   "jp": "レイン：[n]すみません。[n]撤退します。",
-  "en": "",
+  "en": "I'm sorry. I'm withdrawing.",
   "box": "dead",
   "speaker": "レイン"
  },
  {
   "id": "dead:006",
   "jp": "レイン：[n]直撃っ！？",
-  "en": "",
+  "en": "A direct hit!?",
   "box": "dead",
   "speaker": "レイン"
  },
  {
   "id": "dead:007",
   "jp": "レイン：[n]えっ…？",
-  "en": "",
+  "en": "What...?",
   "box": "dead",
   "speaker": "レイン"
  },
  {
   "id": "dead:008",
   "jp": "レイン：[n]すみません。[n]隊長…。",
-  "en": "",
+  "en": "I'm sorry, Captain...",
   "box": "dead",
   "speaker": "レイン"
  },
  {
   "id": "dead:009",
   "jp": "レイン：[n]機体停止…。[n]ここまでね…。",
-  "en": "",
+  "en": "My machine's stopped... This is it for me...",
   "box": "dead",
   "speaker": "レイン"
  },
  {
   "id": "dead:010",
   "jp": "チャンプ：[n]ぬぅ、やるな！！",
-  "en": "",
+  "en": "Ngh, you ain't half bad!!",
   "box": "dead",
   "speaker": "チャンプ"
  },
  {
   "id": "dead:011",
   "jp": "チャンプ：[n]これまでかっ！",
-  "en": "",
+  "en": "That's all I got!",
   "box": "dead",
   "speaker": "チャンプ"
  },
  {
   "id": "dead:012",
   "jp": "チャンプ：[n]悪いっ、後は頼むぞっ！",
-  "en": "",
+  "en": "Sorry! Gotta leave the rest to you!",
   "box": "dead",
   "speaker": "チャンプ"
  },
  {
   "id": "dead:013",
   "jp": "チャンプ：[n]しくじったか…。",
-  "en": "",
+  "en": "Guess I blew it...",
   "box": "dead",
   "speaker": "チャンプ"
  },
  {
   "id": "dead:014",
   "jp": "チャンプ：[n]くそっ！[n]俺様とした事がっ！！",
-  "en": "",
+  "en": "Damn it! How could I screw up like this!!",
   "box": "dead",
   "speaker": "チャンプ"
  },
  {
   "id": "dead:015",
   "jp": "オッドアイ：[n]そんな！？[n]きゃぁぁぁっ！！！",
-  "en": "",
+  "en": "No way!? Kyaaaaah!!!",
   "box": "dead",
   "speaker": "オッドアイ"
  },
  {
   "id": "dead:016",
   "jp": "オッドアイ：[n]私のヴァンツァーがっ！！",
-  "en": "",
+  "en": "My wanzer!! No!!",
   "box": "dead",
   "speaker": "オッドアイ"
  },
  {
   "id": "dead:017",
   "jp": "オッドアイ：[n]ごめんなさいっ！[n]―度退きますっ！！",
-  "en": "",
+  "en": "I'm sorry! I'm falling back for now!!",
   "box": "dead",
   "speaker": "オッドアイ"
  },
  {
   "id": "dead:018",
   "jp": "オッドアイ：[n]隊長、ごめんなさーいっ！",
-  "en": "",
+  "en": "Captain, I'm so sorryyy!",
   "box": "dead",
   "speaker": "オッドアイ"
  },
  {
   "id": "dead:019",
   "jp": "オッドアイ：[n]機体停止…。[n]再起動できません…・。",
-  "en": "",
+  "en": "It stopped... It totally won't restart...",
   "box": "dead",
   "speaker": "オッドアイ"
  },
  {
   "id": "dead:020",
   "jp": "グレイ：[n]これまでか…！",
-  "en": "",
+  "en": "So this is it...!",
   "box": "dead",
   "speaker": "グレイ"
  },
  {
   "id": "dead:021",
   "jp": "グレイ：[n]ちぃっ！[n]出過ぎたか…！",
-  "en": "",
+  "en": "Tch! Pushed up too far...!",
   "box": "dead",
   "speaker": "グレイ"
  },
  {
   "id": "dead:022",
   "jp": "グレイ：[n]まずいっ！！",
-  "en": "",
+  "en": "This is bad!!",
   "box": "dead",
   "speaker": "グレイ"
  },
  {
   "id": "dead:023",
   "jp": "グレイ：[n]ぐっ！[n]退却するか…。",
-  "en": "",
+  "en": "Guh! Time to retreat, I guess...",
   "box": "dead",
   "speaker": "グレイ"
  },
  {
   "id": "dead:024",
   "jp": "グレイ：[n]ヤバっ！[n]ミスった！！",
-  "en": "",
+  "en": "Oh, crap! I messed up!!",
   "box": "dead",
   "speaker": "グレイ"
  }

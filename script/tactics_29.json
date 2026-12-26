@@ -2,98 +2,98 @@
  {
   "id": "tactics_29:000",
   "jp": "レイン：[n]大型機発見！",
-  "en": "",
+  "en": "Heavy machine spotted!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_29:001",
   "jp": "チャンプ：[n]オックスを撃った奴…。[n]仇討ちってやつか…。",
-  "en": "",
+  "en": "The one that shot Ox... So this is what they call revenge, huh...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_29:002",
   "jp": "グレイ：[n]チャンプ、冷静にな。",
-  "en": "",
+  "en": "Champ, keep a cool head.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_29:003",
   "jp": "チャンプ：[n]心配すんな。[n]俺も傭兵だ。[n]きっちり働くぜ！",
-  "en": "",
+  "en": "Don't worry about me. I'm a mercenary, too. I'll do the job right!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_29:004",
   "jp": "レイン：[n]みんな、無茶は禁物よ。",
-  "en": "",
+  "en": "Everyone, nothing reckless, all right?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_29:005",
   "jp": "オッドアイ：[n]もちろんです！",
-  "en": "",
+  "en": "Of course!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_29:006",
   "jp": "グレイ：[n]さっさと任務終わらせて、[n]たまにはみんなでビーチにでも[n]行くってのはどうです？",
-  "en": "",
+  "en": "How about we wrap this mission up quick and all go to the beach for once?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_29:007",
   "jp": "レイン：[n]それも良いわね。",
-  "en": "",
+  "en": "That does sound nice.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_29:008",
   "jp": "[v0]：[n]そうだな。[n]せっかくの南の島だ。[n]後で部隊の休暇を申請しておく。",
-  "en": "",
+  "en": "Indeed. We are on a southern island, after all. I will apply for leave for the squad later.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_29:009",
   "jp": "オッドアイ：[n]あ、新しい水着でも買いに[n]行っちゃおうかな。[n]レインさんも―緒に買い物に[n]行きましょー！",
-  "en": "",
+  "en": "Ooh, maybe I'll go buy a new swimsuit. Come shopping with me, Rain-san! Let's gooo!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_29:010",
   "jp": "レイン：[n]ふふ、考えておくわ。",
-  "en": "",
+  "en": "Hehe, I'll think about it.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_29:011",
   "jp": "チャンプ：[n]二人の水着姿か…。[n]おいおい、こりゃ簡単に死ねねぇぞ。",
-  "en": "",
+  "en": "Those two in swimsuits... Whoa, now I really can't go dyin' so easy.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_29:012",
   "jp": "[v0]：[n]よし、ターゲット捕捉。[n]任務開始だ。",
-  "en": "",
+  "en": "All right, target acquired. Begin the mission.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_29:013",
   "jp": "チャンプ：[n]了解だ！",
-  "en": "",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_09:012"
@@ -101,7 +101,7 @@
  {
   "id": "tactics_29:014",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -115,42 +115,42 @@
  {
   "id": "tactics_29:016",
   "jp": "マンティコア：[n]何っ…。[n]機体操作不能…。",
-  "en": "",
+  "en": "What...? I have lost control of the machine...",
   "box": "tactics",
   "speaker": "マンティコア"
  },
  {
   "id": "tactics_29:017",
   "jp": "チャンプ：[n]あっちでオックスに詫びるんだな。",
-  "en": "",
+  "en": "Go say you're sorry to Ox on the other side.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_29:018",
   "jp": "マンティコア：[n]こんな兵として未熟な連中に…。[n]この私が、優秀な素材を[n]見誤ったという事なのか…。",
-  "en": "",
+  "en": "Beaten by such immature soldiers... Can it be that I, of all people, misjudged superior material...?",
   "box": "tactics",
   "speaker": "マンティコア"
  },
  {
   "id": "tactics_29:019",
   "jp": "レイン：[n]大型機沈黙。[n]さらに敵の増援…[n]大型機６機です。",
-  "en": "",
+  "en": "Heavy machine silenced. And more enemy reinforcements... Six heavy machines.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_29:020",
   "jp": "[v0]：[n]大型機の増援を確認。[n]これより残りの敵増援部隊を迎撃する。",
-  "en": "",
+  "en": "Heavy machine reinforcements confirmed. We will now intercept the remaining enemy reinforcements.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_29:021",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -158,28 +158,28 @@
  {
   "id": "tactics_29:022",
   "jp": "マンティコア：[n]よし…なんとか持ちこたえたか。[n]大型機動部隊、奴らを撃墜しろ。",
-  "en": "",
+  "en": "Good... I managed to hold out. Heavy mobile unit, shoot them down.",
   "box": "tactics",
   "speaker": "マンティコア"
  },
  {
   "id": "tactics_29:023",
   "jp": "レイン：[n]敵の増援…[n]大型機６機です。",
-  "en": "",
+  "en": "Enemy reinforcements... Six heavy machines.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_29:024",
   "jp": "[v0]：[n]大型機の増援を確認。[n]これより特殊機の追撃、ならびに[n]敵増援部隊を迎撃する。",
-  "en": "",
+  "en": "Heavy machine reinforcements confirmed. We will now pursue the special unit and intercept the enemy reinforcements.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_29:025",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -187,7 +187,7 @@
  {
   "id": "tactics_29:026",
   "jp": "レイン：[n]敵部隊完全に沈黙しました。",
-  "en": "",
+  "en": "The enemy unit has been completely silenced.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_07:017"
@@ -195,119 +195,119 @@
  {
   "id": "tactics_29:027",
   "jp": "[v0]：[n]激しい戦闘だったな。[n]みんなご苦労。[n]これで任務は完了だ。",
-  "en": "",
+  "en": "That was a fierce battle. Well done, everyone. This mission is now complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_29:028",
   "jp": "オッドアイ：[n]隊長、休暇の件…[n]大丈夫ですよね？",
-  "en": "",
+  "en": "Captain, about our leave... We're still good, right?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_29:029",
   "jp": "[v0]：[n]連日の戦闘だったしな。[n]司令も嫌とは言えないだろう。",
-  "en": "",
+  "en": "We have been fighting day after day. Even the Commander can hardly say no.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_29:030",
   "jp": "グレイ：[n]ならチャンプ、ビーチで―杯やるかい？",
-  "en": "",
+  "en": "So, Champ, how about a drink on the beach?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_29:031",
   "jp": "チャンプ：[n]グレイ、お前から誘ってくるとは[n]珍しいじゃねぇか？[n]もちろんお前のおごりだよな？",
-  "en": "",
+  "en": "Well, look at you, Gray, invitin' me for once. And you're buyin', of course, right?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_29:032",
   "jp": "グレイ：[n]そう来るのか…。",
-  "en": "",
+  "en": "So that's how you're going to play it...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_29:033",
   "jp": "オッドアイ：[n]レインさん、さっきの水着の話、[n]良いですよね？",
-  "en": "",
+  "en": "Rain-san, about those swimsuits we were talking about. We're on, right?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_29:034",
   "jp": "レイン：[n]はいはい、帰投したら支度するから…。",
-  "en": "",
+  "en": "Yes, yes, I'll get ready once we're back at base...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_29:035",
   "jp": "オッドアイ：[n]じゃ、隊長も私達のお買い物に[n]付き合ってください。[n]たまには良いですよね？",
-  "en": "",
+  "en": "Then you come shopping with us, too, Captain. It's okay once in a while, right?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_29:036",
   "jp": "[v0]：[n]ああ、構わないが…。[n]そう来るとは思わなかったな…。",
-  "en": "",
+  "en": "I do not mind, but... I did not expect it to go that way...",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_29:037",
   "jp": "オッドアイ：[n]ん～。[n]セクシー系、キュート系…[n]隊長どっちがお好みですか？[n]あ、レインさんはセクシー系が[n]似合いそうですね！",
-  "en": "",
+  "en": "Hmmm. Sexy or cute... Which do you like better, Captain? Ooh, I bet sexy would look great on Rain-san!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_29:038",
   "jp": "チャンプ：[n]レ、レインのセクシー系…！！[n]た、た、隊長…俺もお供します！",
-  "en": "",
+  "en": "R-Rain in somethin' sexy...!! C-C-Captain... Permission to come along, sir!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_29:039",
   "jp": "オッドアイ：[n]チャンプはだめでーす。[n]グレイと仲良く―杯やってて下さいね。",
-  "en": "",
+  "en": "No Champs allowed! You go have a nice friendly drink with Gray, okay?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_29:040",
   "jp": "チャンプ：[n]待てオッドアイ…。[n]話を聞け！[n]グレイ、さっきの話は無しだ！[n]良いな？",
-  "en": "",
+  "en": "Wait, Oddeye... Hear me out! Gray, forget what we said about that drink! Got it?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_29:041",
   "jp": "グレイ：[n]僕は構わないけど、どうせチャンプは[n]仲間に入れてもらえないと思うけど？",
-  "en": "",
+  "en": "Fine by me, but I don't think they'll let you tag along either way, Champ.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_29:042",
   "jp": "レイン：[n]良くおわかりで。",
-  "en": "",
+  "en": "How well you know us.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_29:043",
   "jp": "チャンプ：[n]そ、そんな…。[n]グレイ…こうなったらとことん呑むぞ！",
-  "en": "",
+  "en": "Th-That's cold... Gray... That settles it, we're drinkin' till we drop!",
   "box": "tactics",
   "speaker": "チャンプ"
  }

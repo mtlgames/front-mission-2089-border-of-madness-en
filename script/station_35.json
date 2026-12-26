@@ -2,84 +2,84 @@
  {
   "id": "station_35:000",
   "jp": "レイン：[n]隊長、オッドアイが単身で偵察に[n]出掛けてしまったようです。",
-  "en": "",
+  "en": "Captain, it seems Oddeye went out on recon all by herself.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_35:001",
   "jp": "[v0]：[n]なんだと？",
-  "en": "",
+  "en": "What did you say?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_35:002",
   "jp": "チャンプ：[n]すまん隊長…。[n]俺も引き止めたんだが…。",
-  "en": "",
+  "en": "Sorry, Captain... I tried to stop her, but...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_35:003",
   "jp": "レイン：[n]あのコ、大丈夫でしょうか…。",
-  "en": "",
+  "en": "I hope she'll be all right...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_35:004",
   "jp": "[v0]：[n]…デルタ1。[n]フェイスレスか。",
-  "en": "",
+  "en": "...Delta 1. Faceless.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_35:005",
   "jp": "レイン：[n]過去に恋人同士だったとか、[n]そのくらい親密な関係に見えましたね。",
-  "en": "",
+  "en": "They looked so close, as if they used to be lovers or something like that.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_35:006",
   "jp": "グレイ：[n]デルタの隊長とは…。",
-  "en": "",
+  "en": "With the captain of Delta, of all people...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_35:007",
   "jp": "[v0]：[n]まずいな、軍の情報が漏洩している[n]この状況で、単身偵察とは…。",
-  "en": "",
+  "en": "This is bad. Military information is being leaked. To go scouting alone in such a situation...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_35:008",
   "jp": "レイン：[n]私達もすぐに追ったほうが良いですね。",
-  "en": "",
+  "en": "We should go after her right away.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_35:009",
   "jp": "チャンプ：[n]ち、この時間、俺達の帰還直後で[n]整備班は休憩してるか…。[n]俺達だけでも装備を整えておこう。",
-  "en": "",
+  "en": "Tch, we only just got back, so the maintenance crew's on break at this hour... Let's at least get our own gear in order.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_35:010",
   "jp": "[v0]：[n]うむ、司令に話を聞いてくる。",
-  "en": "",
+  "en": "Yes. I will go and speak with the commander.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_35:011",
   "jp": "レイン：[n]私達もすぐに追ったほうが良いですね。",
-  "en": "",
+  "en": "We should go after her right away.",
   "box": "station",
   "speaker": "レイン",
   "dup": "station_35:008"
@@ -87,14 +87,14 @@
  {
   "id": "station_35:012",
   "jp": "レイン：[n]急ぎましょう。",
-  "en": "",
+  "en": "Let's hurry.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_35:013",
   "jp": "チャンプ：[n]ち、この時間、俺達の帰還直後で[n]整備班は休憩してるか…。[n]俺達だけでも装備を整えておこう。",
-  "en": "",
+  "en": "Tch, we only just got back, so the maintenance crew's on break at this hour... Let's at least get our own gear in order.",
   "box": "station",
   "speaker": "チャンプ",
   "dup": "station_35:009"
@@ -102,91 +102,91 @@
  {
   "id": "station_35:014",
   "jp": "チャンプ：[n]オッドアイ、俺らが行くまで[n]無茶するなよ…。",
-  "en": "",
+  "en": "Oddeye, don't you go doin' anything crazy before we get there...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_35:015",
   "jp": "グレイ：[n]僕も出撃の準備しておきます。",
-  "en": "",
+  "en": "I'll get ready to sortie, too.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_35:016",
   "jp": "グレイ：[n]急いだ方が良いですね…。",
-  "en": "",
+  "en": "We'd better hurry...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_35:017",
   "jp": "太り気味のマット：[n]あれ？[n]オッドアイが出撃したから、[n]てっきりみんな―緒かと思ってたよ。[n]スレッシュとか、整備班はもう宿舎に[n]戻ったみたいだ。[n]俺もそろそろ戻るかな…。",
-  "en": "",
+  "en": "Huh? Oddeye sortied, so I figured you were all out there with her. Looks like Thresh and the rest of the maintenance crew already went back to the barracks. Maybe I should be heading back soon, too...",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_35:018",
   "jp": "陰気なガブリエル：[n]…オッドアイ…―人で出撃した…[n]…新しい武器…入ってるぞって…[n]教えたけど…装備も変えずに…",
-  "en": "",
+  "en": "...Oddeye... went out alone... ...Told her... new weapons came in... but she didn't even... change her gear...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_35:019",
   "jp": "ファルコン：[n]軍上層部よりデルタ隊員の[n]救出依頼が発せられている。[n]既にこの任務を知ったオッドアイには[n]偵察を許可した。",
-  "en": "",
+  "en": "The top brass has issued a request to rescue the Delta members. Oddeye had already learned of the mission, so I gave her permission to scout ahead.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_35:020",
   "jp": "[v0]：[n]それで出撃したのか…。[n]ファルコン、報告書を読んでいないのか？[n]なぜ単身出撃を許可したのだ。[n]情報の漏洩を前提に行動しなければ、[n]単独行動は死を意味する事になる。",
-  "en": "",
+  "en": "So that is why she sortied... Falcon, have you not read the report? Why did you permit her to sortie alone? Unless we act on the assumption that information is being leaked, going out alone means death.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_35:021",
   "jp": "ファルコン：[n]報告書はすでに上層部に転送済みだ。[n]だが、その上層部が情報漏洩を[n]認めていないのだ…！",
-  "en": "",
+  "en": "I have already forwarded the report to the top brass. But the top brass refuses to acknowledge that there is a leak...!",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_35:022",
   "jp": "[v0]：[n]通常の任務であれば、デルタクラスの[n]部隊がミスを犯すはずが無い。[n]機密情報が敵に伝わっている可能性は[n]高い。",
-  "en": "",
+  "en": "On an ordinary mission, a unit of Delta's class would never make a mistake. It is highly likely that classified information has reached the enemy.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_35:023",
   "jp": "ファルコン：[n]ああ、確かに君の言うとおりだ。[n]ただ救出を急げとも言われていてな…[n]出撃させろという彼女の迫力にも負けて、[n]つい許可してしまった…[n]すまなかった。",
-  "en": "",
+  "en": "Yes, you are quite right. But I was also being told to hurry with the rescue... And she was so fierce about being allowed to go that I gave in and let her... I am sorry.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_35:024",
   "jp": "[v0]：[n]―刻を争う事態だ。[n]整備の連中を叩き起こしてくれ。[n]…直ちに出撃する。",
-  "en": "",
+  "en": "Every second counts. Get the maintenance crew out of bed. ...We are moving out at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_35:025",
   "jp": "ファルコン：[n]本当に特殊部隊の情報が[n]漏洩しているのか？[n]だとしたら、この基地の情報も危ない…。",
-  "en": "",
+  "en": "Is information on the special forces really being leaked? If so, then this base's information is in danger, too...",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_35:026",
   "jp": "ファルコン：[n]本当に特殊部隊の情報が[n]漏洩しているのか？[n]だとしたら、この基地の情報も危ない…。",
-  "en": "",
+  "en": "Is information on the special forces really being leaked? If so, then this base's information is in danger, too...",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_35:025"

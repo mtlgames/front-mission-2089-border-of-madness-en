@@ -2,126 +2,126 @@
  {
   "id": "station_50:000",
   "jp": "レイン：[n]そう…。[n]デビットさんが…。",
-  "en": "",
+  "en": "I see... So David-san is...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_50:001",
   "jp": "オッドアイ：[n]でも、ちゃんとお別れも出来ました。[n]みんなのおかげです。",
-  "en": "",
+  "en": "But I got to say a proper goodbye. It's thanks to all of you.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:002",
   "jp": "レイン：[n]オッドアイ…強いね。",
-  "en": "",
+  "en": "Oddeye... You're so strong.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_50:003",
   "jp": "オッドアイ：[n]ううん。[n]…―人でいっぱい泣きました。[n]でもあの人に誓ったんです。[n]これ以上、あの事件のような犠牲者を[n]増やしたくないんです…[n]今はそれで戦えます。[n]あ、隊長！[n]アイシャ見ませんでした？",
-  "en": "",
+  "en": "Uh-uh. ...I cried lots and lots, all alone. But I made him a promise. I don't want there to be any more victims like in that incident... That's what lets me fight now. Oh, Captain! Have you seen Aisha?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:004",
   "jp": "[v0]：[n]いや、詰所に居ると思ったのだが。[n]来ていないようだな。",
-  "en": "",
+  "en": "No. I thought she was in the quarters, but it seems she has not come here.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:005",
   "jp": "オッドアイ：[n]ん～。[n]どこいっちゃったのかなぁ。[n]せっかく徹夜して白猫バージョンを[n]作ったのに…。",
-  "en": "",
+  "en": "Hmmm. Where could she have gone? And after I stayed up all night making the white cat version...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:006",
   "jp": "[v0]：[n]白猫バージョン？",
-  "en": "",
+  "en": "The white cat version?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:007",
   "jp": "オッドアイ：[n]はい、アイシャがこの黒猫ペンダントを[n]見て欲しがったので、アイシャを[n]イメージして白猫バージョンを[n]作ってみました！",
-  "en": "",
+  "en": "Yes, sir! Aisha really wanted to see this black cat pendant of mine, so I made a white cat version with Aisha in mind!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:008",
   "jp": "レイン：[n]前から気になっていたけど、[n]そのアクセサリーって、自作だったのね…。",
-  "en": "",
+  "en": "I've been wondering about those accessories of yours. So you make them yourself...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_50:009",
   "jp": "オッドアイ：[n]これはＰＣのメモリになったり、[n]音楽も聴けたり、[n]いろんな機能が入っているのです！",
-  "en": "",
+  "en": "This one works as computer memory, it plays music, and it's got all kinds of other functions packed inside!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:010",
   "jp": "レイン：[n]さすが器用ね…。",
-  "en": "",
+  "en": "You really are good with your hands...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_50:011",
   "jp": "オッドアイ：[n]ふふふっ、さらに白猫のシシさんには[n]秘密兵器が入っているのです！！",
-  "en": "",
+  "en": "Hehehe, and that's not all! Shishi-san the white cat has a secret weapon inside!!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:012",
   "jp": "レイン：[n]秘密兵器…[n]オッドアイはなんでもありね。",
-  "en": "",
+  "en": "A secret weapon... With you, Oddeye, anything goes.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_50:013",
   "jp": "オッドアイ：[n]隊長、アイシャを見つけたら[n]教えてくださーい！",
-  "en": "",
+  "en": "Captain, if you find Aisha, please let me know, okaaay?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:014",
   "jp": "[v0]：[n]わかった。[n]知らせよう。",
-  "en": "",
+  "en": "Understood. I will tell you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:015",
   "jp": "レイン：[n]私も何か作ってもらおうかしら…。",
-  "en": "",
+  "en": "Maybe I should have her make something for me, too...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_50:016",
   "jp": "レイン：[n]アイシャさんの護衛任務ですね。[n]了解です。[n]でも、出発まで少し時間がありますね…。[n]あ、紅茶でも淹れて来ますね。",
-  "en": "",
+  "en": "We're to escort Aisha-san, then. Understood. We do have a little time before we leave, though... Oh, I'll go and make us some tea.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_50:017",
   "jp": "オッドアイ：[n]隊長、アイシャを見つけたら[n]教えてくださーい！",
-  "en": "",
+  "en": "Captain, if you find Aisha, please let me know, okaaay?",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_50:013"
@@ -129,272 +129,272 @@
  {
   "id": "station_50:018",
   "jp": "オッドアイ：[n]あーアイシャ、司令部に居たんですね。",
-  "en": "",
+  "en": "Ohh, Aisha, you were in Headquarters all along.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:019",
   "jp": "アイシャ：[n]うん、オッドアイ。[n]捜したって聞いたけど？",
-  "en": "",
+  "en": "Yeah. Oddeye, I heard you were looking for me?",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:020",
   "jp": "オッドアイ：[n]はい、これ！",
-  "en": "",
+  "en": "Yep! Here, this is for you!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:021",
   "jp": "アイシャ：[n]わ、白ネコだ。",
-  "en": "",
+  "en": "Wow, a white kitty.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:022",
   "jp": "オッドアイ：[n]シシさんです。[n]アイシャをイメージして作ってみました！",
-  "en": "",
+  "en": "This is Shishi-san. I made it with you in mind, Aisha!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:023",
   "jp": "アイシャ：[n]シシさん？[n]黒ネコもカワイイけど、こっちもカワイイね。[n]オッドアイ、ありがとー。",
-  "en": "",
+  "en": "Shishi-san? The black kitty's cute, but this one's cute, too. Thank you, Oddeye!",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:024",
   "jp": "オッドアイ：[n]喜んでもらえてよかったです～。[n]あ、隊長、時間まだありますよね？",
-  "en": "",
+  "en": "Yaaay, I'm so glad you like it. Oh, Captain, we've still got time, right?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:025",
   "jp": "[v0]：[n]ああ。[n]時間までくつろいでいて構わない。",
-  "en": "",
+  "en": "Yes. You are free to relax until then.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:026",
   "jp": "オッドアイ：[n]そだ、アイシャ、何か食べましょう！",
-  "en": "",
+  "en": "I know! Aisha, let's go eat something!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:027",
   "jp": "アイシャ：[n]あ、そうえいばお腹すいてた…。",
-  "en": "",
+  "en": "Oh, now that you mention it, I was getting hungry...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:028",
   "jp": "オッドアイ：[n]じゃ、レーションのフルコースですよ！[n]行きましょう、アイシャ！",
-  "en": "",
+  "en": "Then it's a full-course dinner of rations! Come on, Aisha, let's go!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_50:029",
   "jp": "アイシャ：[n]え？[n]あ、すみません隊長、[n]行ってきますね…。",
-  "en": "",
+  "en": "Huh? Oh, excuse us, Captain. We'll be back...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:030",
   "jp": "[v0]：[n]ああ。[n]時間が来たら声をかけよう。",
-  "en": "",
+  "en": "Very well. I will call you when it is time.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:031",
   "jp": "チャンプ：[n]オッドアイ、立ち直ったように見えるが、[n]そうとうきつかっただろうな…。[n]ま、オッドアイが元気になってくれれば、[n]この隊もまた活気が戻るな。",
-  "en": "",
+  "en": "Oddeye looks like she's back on her feet, but it must've hit her real hard... Well, once she's her cheerful self again, this squad's gonna liven right back up, too.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_50:032",
   "jp": "チャンプ：[n]任務には時間があるな。[n]…よし、温泉にでも行ってくるか。[n]おーい、グレ～～イ？　︀温泉行くぞ～！",
-  "en": "",
+  "en": "Still some time before the mission, huh. ...Alright, guess I'll go hit the hot spring. Heeey, Graaay? We're goin' to the hot spring!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_50:033",
   "jp": "グレイ：[n]実行部隊と言っても、[n]今までとさほど変わらないですね。[n]それにしてもファルコン司令は[n]軍を除隊して何処にいったんでしょうね…。",
-  "en": "",
+  "en": "They call us an action unit, but it's not much different from before, is it? Still, I wonder where Commander Falcon went after he left the military...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_50:034",
   "jp": "グレイ：[n]エスコート任務ですね。[n]了解です。[n]まだ時間あるけど、[n]先に準備しておこうかな。",
-  "en": "",
+  "en": "An escort mission, right? Got it. There's still time, but maybe I'll go and get things ready early.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_50:035",
   "jp": "チャンプ：[n]おーい、グレ～～イ？[n]温泉行くぞ～！",
-  "en": "",
+  "en": "Heeey, Graaay? We're goin' to the hot spring!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_50:036",
   "jp": "グレイ：[n]…。[n]また温泉か…。[n]チャンプと温泉に行くと、[n]筋肉自慢されるんですよ…。",
-  "en": "",
+  "en": "... The hot spring again... Whenever I go to the hot spring with Champ, he just shows off his muscles at me...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_50:037",
   "jp": "堅物のサム：[n]あれ？　︀[n]基地に―般人を入れちゃダメだよ。[n]とくに子供なんて…[n]ちょっとオッドアイ聞いてる？",
-  "en": "",
+  "en": "Hey, now. You can't bring civilians into the base. And a child, of all things... Oddeye, are you even listening?",
   "box": "station",
   "speaker": "堅物のサム"
  },
  {
   "id": "station_50:038",
   "jp": "賭け事好きのディーン：[n]そういえば、ミスターキノシタが[n]戻って来てるよ。[n]ちょっとでも君達の役に立ちたいそうだ。[n]慕われてるな。",
-  "en": "",
+  "en": "By the way, Mr. Kinoshita's back. Says he wants to be of use to you guys, even if it's just a little. That's some fan you've got there.",
   "box": "station",
   "speaker": "賭け事好きのディーン"
  },
  {
   "id": "station_50:039",
   "jp": "物知り顔のジョン：[n]やあ。俺はジョン。[n]C.Ⅰ.S.U.情報部隊の人間だ。[n]ハフマン島の情報を集めてる。[n]え？　︀この格好かい？[n]これはわざと着てるんだ。[n]現場の人間に馴染むには[n]同じ格好するのが―番なんだ。",
-  "en": "",
+  "en": "Hey there. I'm John, from C.I.S.U. intelligence. I'm gathering information on Huffman Island. Hm? What's with the outfit? Oh, I'm wearing this on purpose. If you want to blend in with the guys on the ground, the best way is to dress just like them.",
   "box": "station",
   "speaker": "物知り顔のジョン"
  },
  {
   "id": "station_50:040",
   "jp": "ロイ：[n]なるほど。[n]追っ手は組織残党の戦闘部隊か。",
-  "en": "",
+  "en": "I see. So the ones chasing you were a combat unit from the organization's remnants.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_50:041",
   "jp": "アイシャ：[n]でも私、組織の戦闘部隊を[n]見るのは初めてで…。",
-  "en": "",
+  "en": "But I had never seen any of the organization's combat units before...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:042",
   "jp": "[v0]：[n]アイシャ、ここに居たのか。[n]オッドアイが捜していた。",
-  "en": "",
+  "en": "Aisha, so this is where you were. Oddeye is looking for you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:043",
   "jp": "アイシャ：[n]はい、すぐに行きます。",
-  "en": "",
+  "en": "Okay, I'll go right away.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:044",
   "jp": "ロイ：[n]すまんな[v0]、[n]先に事情を聞いていた。",
-  "en": "",
+  "en": "Sorry, [v0]. I went ahead and started hearing her account.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_50:045",
   "jp": "[v0]：[n]相変わらず仕事熱心だな。[n]で、何か進展は？",
-  "en": "",
+  "en": "As devoted to your work as ever. So, have you made any progress?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:046",
   "jp": "ロイ：[n]ドクターアイシャ。[n]彼女はザーフトラ人で、[n]脳神経学の天才だ。[n]どうやら彼女はヴァンパイアズ研究機関で、[n]例の実験機の研究を強いられていたようだ。",
-  "en": "",
+  "en": "This is Dr. Aisha. She is from Zaftra, and a genius in the field of neurology. It appears she was being forced to work at the Vampires' research institute, on that experimental machine.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_50:047",
   "jp": "[v0]：[n]フェイスレスのアレか…。",
-  "en": "",
+  "en": "Faceless's machine, you mean...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:048",
   "jp": "アイシャ：[n]私が行っていたのは、主に制御システムの[n]研究でした。[n]B︀1実装後の事故で、避難した後、[n]完成体を見ていませんが…。[n]それから、組織が解体された後、[n]研究スタッフの大勢が[n]どこかに移送されて…。",
-  "en": "",
+  "en": "My work was mainly research on the control system. There was an accident after B1 was fitted, and I was evacuated, so I never saw the finished unit... Then, after the organization was dissolved, most of the research staff were transferred off somewhere...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:049",
   "jp": "[v0]：[n]よく逃げられたものだ。",
-  "en": "",
+  "en": "I am impressed that you managed to escape.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:050",
   "jp": "アイシャ：[n]…移送の際にスキを見て逃げました。[n]でも、ハフマンに連れて来られてから[n]研究室にこもりっぱなしだったので…。[n]どこに逃げれば良いのか全くわからず、[n]すぐに追っ手がきました…。",
-  "en": "",
+  "en": "...I saw an opening during the transfer and ran. But I had been shut up in a laboratory ever since they brought me to Huffman... I had no idea where to run, and they were after me almost at once...",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:051",
   "jp": "[v0]：[n]逃げようが無かった。[n]そこをオッドアイに救われたのだな。",
-  "en": "",
+  "en": "You had nowhere to run. And that is when Oddeye rescued you.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:052",
   "jp": "アイシャ：[n]はい。[n]でもまったくの偶然では無くて、[n]私がオッドアイを見かけて、[n]駆け寄ったのです。",
-  "en": "",
+  "en": "Yes. But it was not entirely a coincidence. I saw Oddeye, and I ran to her.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:053",
   "jp": "[v0]：　[n]ん？[n]オッドアイを知っていたのか？",
-  "en": "",
+  "en": "[v0]: Hm? You already knew of Oddeye?",
   "box": "station"
  },
  {
   "id": "station_50:054",
   "jp": "アイシャ：[n]ええ、次の実験に使う人間と言うことで、[n]写真付きの書類が回って来ていたので…[n]もう藁にもすがる思いでした。",
-  "en": "",
+  "en": "Yes. Documents with her photograph had come around, saying she was the person to be used in the next experiment... I was clutching at straws by then.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:055",
   "jp": "ロイ：[n]すまないが、その辺りの話は[n]後にしてもらおうか。[n]本部と話をしたのだが、彼女の身柄を[n]保護する事を決定した。[n]本国では両親も待っているらしい。[n]彼女を無事空港まで送り届けて欲しい。",
-  "en": "",
+  "en": "I'm sorry, but let us leave that part of the story for later. I have spoken with headquarters, and it's been decided that we will take her into protection. I'm told her parents are waiting for her in her home country. I want you to deliver her safely to the airport.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_50:056",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Understood.",
   "box": "station",
   "speaker": "[v0]",
   "dup": "station_01:036"
@@ -402,35 +402,35 @@
  {
   "id": "station_50:057",
   "jp": "アイシャ：[n]ではみなさんに挨拶してきても良いですか？",
-  "en": "",
+  "en": "Then may I go and say goodbye to everyone?",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:058",
   "jp": "ロイ：[n]許可しよう。[n]出発まで3時間はある。",
-  "en": "",
+  "en": "Permission granted. You have three hours until departure.",
   "box": "station",
   "speaker": "ロイ"
  },
  {
   "id": "station_50:059",
   "jp": "[v0]：[n]任務は了解だ。[n]エスコートは慣れている。[n][v0]隊のみんなで見送るとしよう。",
-  "en": "",
+  "en": "Mission understood. We are used to escort duty. All of [v0]'s squad will be there to see her off.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_50:060",
   "jp": "アイシャ：[n]はい、色々ありがとうございます。",
-  "en": "",
+  "en": "Yes. Thank you for everything.",
   "box": "station",
   "speaker": "アイシャ"
  },
  {
   "id": "station_50:061",
   "jp": "ロイ：[n]本部と話をしたのだが、[n]彼女の身柄を保護する事を決定した。[n]本国では両親も待っているらしい。[n]彼女を無事空港まで送り届けて欲しい。",
-  "en": "",
+  "en": "I have spoken with headquarters, and it's been decided that we will take her into protection. I'm told her parents are waiting for her in her home country. I want you to deliver her safely to the airport.",
   "box": "station",
   "speaker": "ロイ"
  }

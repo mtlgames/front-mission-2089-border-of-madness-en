@@ -2,48 +2,48 @@
  {
   "id": "tactics_60:000",
   "jp": "…そして3年の月日が流れた。[n][n]第2次ハフマン紛争はすでに[n]終結していた。[n]この紛争で、過去に[v0]隊が[n]目撃したPSプランは、B︀.D︀.という[n]兵器に結実し、多くの命を奪ったが、[n]それもまた過去のシステムに[n]なっていった。[n][n]2093年。[n][v0]達は[n]C.Ⅰ.S.U.実行部隊から、[n]凍結されていた[n]陸防軍第2軍機動部特殊部隊デルタへと[n]移籍。[n]新たなる任務を遂行していた…。",
-  "en": "",
+  "en": "...And so three years went by.[n][n]The Second Huffman Conflict was already over. In that conflict, the PS Plan that [v0]'s squad had once witnessed bore fruit as a weapon called B.D. It took many lives, but it, too, was becoming a system of the past.[n][n]The year is 2093. [v0] and the others have transferred from the C.I.S.U. action unit to the previously suspended special forces unit Delta in the Mobile Division of the Ground Defense Force's 2nd Army, and are carrying out new missions...",
   "box": "tactics"
  },
  {
   "id": "tactics_60:001",
   "jp": "オッドアイ：[n]敵機確認。[n]目標座標を各機に転送します。[n]グレイ隊、チャンプ隊、予定通りに[n]展開して。[n]遅れないでね。",
-  "en": "",
+  "en": "Enemy machines confirmed. Transferring target coordinates to all units. Gray's squad, Champ's squad, deploy as planned. And don't be late.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_60:002",
   "jp": "チャンプ：[n]ふっ、ウチの隊が遅れるわけねぇだろ？[n]グレイ隊、タイミング合わせろよ？[n]チャンプ隊行くぜ！",
-  "en": "",
+  "en": "Heh, like my squad would ever be late! Gray's squad, you match your timing to us, got it? Champ's squad, movin' out!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_60:003",
   "jp": "グレイ：[n]なんだよチャンプ。[n]誰が道を作ってやったと思ってるんだ…。[n]グレイ隊、狙撃を開始する。",
-  "en": "",
+  "en": "Oh, come on, Champ. Who do you think cleared the way for you...? Gray's squad, commencing sniping.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_60:004",
   "jp": "オッドアイ：[n]了解。[n]各隊準備完了です。[n]アサルト部隊は予定通りポイントに[n]向かって下さい。",
-  "en": "",
+  "en": "Roger. All squads are ready. Assault unit, please proceed to the point as planned.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_60:005",
   "jp": "[v0]：[n]了解。[n]アサルト部隊進軍する。[n]レイン、トーネード、私に続け。",
-  "en": "",
+  "en": "Roger. Assault unit advancing. Rain, Tornado, follow me.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_60:006",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_01:022"
@@ -51,14 +51,14 @@
  {
   "id": "tactics_60:007",
   "jp": "[v0]：[n]全隊強襲開始。",
-  "en": "",
+  "en": "All squads, begin the assault.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_60:008",
   "jp": "勝利条件：全敵の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.",
   "box": "tactics"
  },
  {
@@ -71,160 +71,160 @@
  {
   "id": "tactics_60:010",
   "jp": "[v0]：[n]アサルト部隊、ポイントに到達。",
-  "en": "",
+  "en": "Assault unit has reached the point.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_60:011",
   "jp": "オッドアイ：[n]了解。[n]さぁて、ボスキャラのお出ましよ。[n]全隊、気をつけてね。",
-  "en": "",
+  "en": "Roger. And here come the bosses. All squads, be careful.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_60:012",
   "jp": "グレイ：[n]ほう、珍しい特殊機だな。",
-  "en": "",
+  "en": "Huh, special units. You don't see those every day.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_60:013",
   "jp": "チャンプ：[n]5機も居やがるぜ…。[n]どうする少佐？",
-  "en": "",
+  "en": "There's five of the damn things... What do we do, Major?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_60:014",
   "jp": "[v0]：[n]問題無い。[n]掃討する。",
-  "en": "",
+  "en": "No problem. We will clear them out.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_60:015",
   "jp": "オッドアイ：[n]全敵部隊の沈黙を確認しました。",
-  "en": "",
+  "en": "All enemy units have gone silent.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_60:016",
   "jp": "[v0]：[n]（ん？このコクピットは[n]B︀.D︀.機に似ているが。）[n]…オッドアイ、本部に連絡を。",
-  "en": "",
+  "en": "(Hm? This cockpit resembles that of a B.D. machine.) ...Oddeye, contact HQ.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_60:017",
   "jp": "オッドアイ：[n]了解。[n]アイシャ聞こえる？",
-  "en": "",
+  "en": "Roger. Aisha, can you hear me?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_60:018",
   "jp": "アイシャ：[n]あら、早いわね、もう終わり？",
-  "en": "",
+  "en": "Oh, that was quick. Finished already?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_60:019",
   "jp": "オッドアイ：[n]そうなんだけど…[n]少佐がとんでもないモノ[n]見つけちゃったみたいよ。[n]今データを転送するね。",
-  "en": "",
+  "en": "Yes, but... it looks like the Major's gone and found something outrageous. I'm sending you the data now.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_60:020",
   "jp": "アイシャ：[n]えーと、どれどれ…[n]あれ？[n]これって、まさかB︀.D︀.？[n]でも流通してたのとは微妙に違う…[n]でも医療目的以外の研究は[n]禁じられてるはずだし…[n]これは…ホントにとんでもないかも。[n]とりあえず鹵獲して調べられないかしら？",
-  "en": "",
+  "en": "Let's see, what have we here... Huh? Don't tell me this is a B.D.? But it's slightly different from the ones that were in circulation... And any research that isn't for medical purposes is supposed to be banned... This... really might be outrageous. For now, could you capture it so we can examine it?",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_60:021",
   "jp": "レイン：[n]2～3機のコクピットなら、[n]何とかなりそうね。",
-  "en": "",
+  "en": "If it's just two or three cockpits, I think we can manage.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_60:022",
   "jp": "グレイ：[n]ちょっと派手にやりすぎたかな…。",
-  "en": "",
+  "en": "Maybe we went a little too wild...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_60:023",
   "jp": "チャンプ：　[n]また始末書か…。[n]溜まってるんだよなぁ。",
-  "en": "",
+  "en": "Champ:[n]Another written apology, huh... I got a whole pile of those waitin' already.",
   "box": "tactics"
  },
  {
   "id": "tactics_60:024",
   "jp": "オッドアイ：[n]〇K︀、じゃレインさんお願いね。[n]アイシャ聞こえた？",
-  "en": "",
+  "en": "Okay, then it's all yours, Rain-san. Did you hear that, Aisha?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_60:025",
   "jp": "アイシャ：[n]聞いてるわよ。[n]今回のお土産、もしかしたら勲章モノかも[n]しれないわね。[n]でも、B︀.D︀.が再び戦争に[n]使われるなんて…。",
-  "en": "",
+  "en": "I heard. This little souvenir of yours might just be worth a medal. But to think of B.D. being used in war again...",
   "box": "tactics",
   "speaker": "アイシャ"
  },
  {
   "id": "tactics_60:026",
   "jp": "オッドアイ：[n]そうさせないのが私達の仕事よ。",
-  "en": "",
+  "en": "It's our job to make sure that doesn't happen.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_60:027",
   "jp": "[v0]：[n]ミッション終了。[n]全隊帰投せよ。",
-  "en": "",
+  "en": "Mission complete. All squads, return to base.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_60:028",
   "jp": "チャンプ：[n]了解。[n]チャンプ隊帰るぜ。[n]あーあ、しかしハフマンのときみてーな、[n]張り合いのある敵は出てこないのかねぇ。",
-  "en": "",
+  "en": "Roger. Champ's squad, headin' home. Man, ain't we ever gonna get enemies worth fightin', like back on Huffman?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_60:029",
   "jp": "グレイ：[n]グレイ隊も帰投だ。[n]チャンプ、余計なこと言うと…",
-  "en": "",
+  "en": "Gray's squad is returning, too. Champ, if you go saying things like that...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_60:030",
   "jp": "レイン：[n]チャンプ！[n]私達が戦う必要の無い世界が[n]―番良いでしょうっ！[n]もう基地に帰ったら、また少佐に[n]関節技かけてもらわないと。",
-  "en": "",
+  "en": "Champ! The best world is one where we don't need to fight! Honestly, when we get back to base, I'm having the Major put you in another joint lock.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_60:031",
   "jp": "チャンプ：[n]うわわ、少佐の関節技は絶対外せない！[n]悪かった、謝ります。[n]平和が―番です。[n]すいませーん。",
-  "en": "",
+  "en": "Whoa, whoa, nobody gets outta the Major's joint locks! My bad, I apologize. Peace is best, ma'am. I'm sorryyy.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_60:032",
   "jp": "アイシャ：[n]ふふふ。[n]みんな、おつかれさま。[n]さぁて、今日は徹夜ね…。",
-  "en": "",
+  "en": "Heehee. Good work, everyone. Well now, looks like I'm up all night tonight...",
   "box": "tactics",
   "speaker": "アイシャ"
  }

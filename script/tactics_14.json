@@ -2,42 +2,42 @@
  {
   "id": "tactics_14:000",
   "jp": "チャンプ：[n]戦車戦か。[n]楽に稼がせてもらうぜ。",
-  "en": "",
+  "en": "A tank battle, huh? This is gonna be easy money.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_14:001",
   "jp": "オッドアイ：[n]対WAP砲さえ気をつければ、[n]良いカモですね。",
-  "en": "",
+  "en": "As long as we watch out for the anti-WAP guns, they're total sitting ducks!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_14:002",
   "jp": "グレイ：[n]確かにWAPなら有利な任務だな。",
-  "en": "",
+  "en": "True, a mission like this does favor WAPs.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_14:003",
   "jp": "レイン：[n]みんな、油断は禁物よ。",
-  "en": "",
+  "en": "Don't let your guard down, everyone.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_14:004",
   "jp": "[v0]：[n]楽な敵に対しても気を抜くものではない。[n]指揮車が居るはずだ。[n]探し出して優先的に攻撃する。",
-  "en": "",
+  "en": "We do not relax, even against an easy enemy. There should be a command car. Find it and make it the priority target.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_14:005",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -45,14 +45,14 @@
  {
   "id": "tactics_14:006",
   "jp": "[v0]：[n]全機、作戦開始。",
-  "en": "",
+  "en": "All units, begin the operation.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_14:007",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -66,28 +66,28 @@
  {
   "id": "tactics_14:009",
   "jp": "敵兵：[n]指揮車がやられた！[n]くそっ！[n]どっちへ逃げれば良いんだ！？",
-  "en": "",
+  "en": "They got the command car! Damn it! Which way are we supposed to run!?",
   "box": "tactics",
   "speaker": "敵兵"
  },
  {
   "id": "tactics_14:010",
   "jp": "オッドアイ：[n]指揮車を失って、[n]指揮系統が混乱してますね。[n]隊長、この事だったんですね！",
-  "en": "",
+  "en": "They've lost their command car, and now their chain of command's a total mess. So this is what you meant, Captain!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_14:011",
   "jp": "[v0]：[n]そうだ。[n]この隙に叩く。",
-  "en": "",
+  "en": "Correct. We strike while they are in disorder.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_14:012",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -95,7 +95,7 @@
  {
   "id": "tactics_14:013",
   "jp": "レイン：[n]敵部隊、完全に沈黙しました。",
-  "en": "",
+  "en": "The enemy unit has gone completely silent.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_12:015"
@@ -103,91 +103,91 @@
  {
   "id": "tactics_14:014",
   "jp": "チャンプ：[n]まぁ、そこそこ稼げたな。[n]グレイ帰って乾杯でもするぞ！",
-  "en": "",
+  "en": "Well, that was decent money. Gray, let's head back and raise a glass!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_14:015",
   "jp": "グレイ：[n]また呑み…。[n]はいはい、付き合うよ…。",
-  "en": "",
+  "en": "Drinking again... Yeah, yeah, I'll keep you company...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_14:016",
   "jp": "オッドアイ：[n]あ、帰ったらレインさんの[n]部屋行きますね。",
-  "en": "",
+  "en": "Oh, Rain-san, I'll come by your room when we get back, okay?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_14:017",
   "jp": "レイン：[n]ああ、パソコンの修理ね。[n]宜しくオッドアイ。",
-  "en": "",
+  "en": "Ah, to fix my computer, right? Thanks, Oddeye.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_14:018",
   "jp": "グレイ：[n]あ、僕に支給されたパソコンも[n]調子悪いんだった、[n]後でお願いできるかな？",
-  "en": "",
+  "en": "Oh, that reminds me, the computer they issued me is acting up too. Could you take a look at it later?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_14:019",
   "jp": "チャンプ：[n]グレイ？[n]てめ、呑みはどうすんだよ？[n]じゃ、今日はレインの部屋で呑むか！",
-  "en": "",
+  "en": "Gray? Hey, what about our drinks, you jerk? Fine, then tonight we're drinking in Rain's room!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_14:020",
   "jp": "レイン：[n]…くるな。",
-  "en": "",
+  "en": "...Don't you dare.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_14:021",
   "jp": "[v0]：[n]任務完了。[n]周囲に警戒しつつ、帰投する。",
-  "en": "",
+  "en": "Mission complete. We return to base. Stay alert to your surroundings.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_14:022",
   "jp": "チャンプ：[n]結構手間取ったな…。",
-  "en": "",
+  "en": "That took a lot more work than I figured...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_14:023",
   "jp": "オッドアイ：[n]急造とはいっても、[n]対WAP砲は侮れませんね。",
-  "en": "",
+  "en": "They may be rush jobs, but those anti-WAP guns are no joke, huh?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_14:024",
   "jp": "グレイ：[n]こっちの弾薬も残りわずかです。",
-  "en": "",
+  "en": "I'm almost out of ammo over here, too.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_14:025",
   "jp": "レイン：[n]思った以上に車輌の性能が[n]高かったようですね。",
-  "en": "",
+  "en": "Those vehicles seem to have performed better than we expected.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_14:026",
   "jp": "[v0]：[n]見た目で敵を判断しては[n]いけないと言う事だ。[n]各機破損状況をチェック。[n]任務完了。[n]これより帰投する。",
-  "en": "",
+  "en": "The lesson is not to judge an enemy by appearance. All units, check your damage. Mission complete. We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  }

@@ -2,35 +2,35 @@
  {
   "id": "tactics_34:000",
   "jp": "[v0]：[n]ここが作戦エリアだな。[n]レイン、デルタからの通信は？",
-  "en": "",
+  "en": "This is the operation area. Rain, any word from Delta?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:001",
   "jp": "レイン：[n]まだです。[n]連絡ありません。",
-  "en": "",
+  "en": "Not yet. No contact.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_34:002",
   "jp": "チャンプ：[n]またデルタと合同作戦か。[n]なんだかんだ言って、縁があるよな。",
-  "en": "",
+  "en": "Another joint op with Delta, huh? Say what you want, we keep runnin' into those guys.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_34:003",
   "jp": "グレイ：[n]彼らとの共闘なら心強いなぁ。",
-  "en": "",
+  "en": "It's reassuring to have them fighting alongside us.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_34:004",
   "jp": "オッドアイ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_33:043"
@@ -38,84 +38,84 @@
  {
   "id": "tactics_34:005",
   "jp": "レイン：[n]オッドアイ、大丈夫？",
-  "en": "",
+  "en": "Oddeye, are you all right?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_34:006",
   "jp": "オッドアイ：[n]え？[n]はい、大丈夫です。",
-  "en": "",
+  "en": "Huh? Yes, I'm fine.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:007",
   "jp": "[v0]：[n]オッドアイ、傭兵と同じように[n]特殊部隊隊員も過去を捨てている。[n]そのためのコードネームだ。[n]今は過去を振り返るな。",
-  "en": "",
+  "en": "Oddeye, special forces members have thrown away their pasts, just as mercenaries have. That is what the codenames are for. Do not look back on the past now.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:008",
   "jp": "オッドアイ：[n]はい。[n]わかっています…。",
-  "en": "",
+  "en": "Yes, sir. I know that...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:009",
   "jp": "レイン：[n]オッドアイ？[n]心配する気持ちは解るわ。[n]でも、相手は黒色の部隊よ。[n]今は作戦に集中して。",
-  "en": "",
+  "en": "Oddeye? I understand why you're worried. But we're up against the black unit. Focus on the operation for now.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_34:010",
   "jp": "オッドアイ：[n]…ふぅ。[n]了解です！[n]私もプロの傭兵ですよ。[n]もう大丈夫です！",
-  "en": "",
+  "en": "...Phew. Roger that! I'm a professional mercenary too, you know. I'm totally fine now!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:011",
   "jp": "レイン：[n]それなら良いけど…。[n]隊長！[n]敵の反応を確認しました。",
-  "en": "",
+  "en": "Well, if you say so... Captain! I've picked up enemy readings.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_34:012",
   "jp": "[v0]：[n]デルタの連絡が無いままにか。",
-  "en": "",
+  "en": "And still no word from Delta.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:013",
   "jp": "レイン：[n]オッドアイ、ソナーは使える？",
-  "en": "",
+  "en": "Oddeye, can you use your sonar?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_34:014",
   "jp": "オッドアイ：[n]ダメです。[n]雑音が酷くて…。[n]集音できません。[n]なにかあったんでしょうか？[n]やけに戦場が混沌としています…。",
-  "en": "",
+  "en": "No good. The noise is awful... I can't pick up any sound. Did something happen? The battlefield is weirdly chaotic...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:015",
   "jp": "[v0]：[n]仕方がない。[n]敵と交戦する。[n]各機、迎撃態勢をとれ。",
-  "en": "",
+  "en": "It cannot be helped. We will engage the enemy. All units, take up intercept positions.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:016",
   "jp": "チャンプ：[n]了解だ！",
-  "en": "",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_09:012"
@@ -123,7 +123,7 @@
  {
   "id": "tactics_34:017",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]オッドアイ機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Oddeye is shot down.",
   "box": "tactics",
   "dup": "tactics_33:009"
  },
@@ -137,28 +137,28 @@
  {
   "id": "tactics_34:019",
   "jp": "ナイトメア：[n]なんだよ？[n]今度はあの傭兵部隊か…。[n]おい、傭兵部隊聞こえてるだろ！？[n]傭兵になりすました特殊部隊の[n]奴らは手応え無かったんだよなぁ。",
-  "en": "",
+  "en": "What's this? Now it's those mercenaries... Hey, mercenary unit, I know you can hear me! Those special forces boys playing mercenary didn't put up much of a fight, y'know.",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_34:020",
   "jp": "グレイ：[n]なに！？[n]我々が来る前にデルタが[n]全滅したと言うのか…。",
-  "en": "",
+  "en": "What!? You're saying Delta was wiped out before we even got here...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_34:021",
   "jp": "ナイトメア：[n]はぁ？[n]聞こえなかったのか？[n]お前らは俺の狩りを楽しませて[n]くれよなっ！",
-  "en": "",
+  "en": "Huh? Didn't you hear me? You guys better make this hunt fun for me!",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_34:022",
   "jp": "オッドアイ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_33:043"
@@ -166,210 +166,210 @@
  {
   "id": "tactics_34:023",
   "jp": "チャンプ：[n]こ、こいつ、いかれてやがる…。",
-  "en": "",
+  "en": "Th-This guy's outta his friggin' mind...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_34:024",
   "jp": "フェイスレス：[n]…こちら…デルタ1…[n]フェイスレス…。",
-  "en": "",
+  "en": "...This is... Delta 1... Faceless...",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_34:025",
   "jp": "オッドアイ：[n]デビット！？[n]隊長、デルタ1から通信です。[n]微弱な信号です。[n]やっと受信できました！",
-  "en": "",
+  "en": "David!? Captain, we have a transmission from Delta 1! The signal's faint, but I finally got it!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:026",
   "jp": "フェイスレス：[n]すまない、作戦内容がばれて[n]チームは壊滅した…。[n]信じがたい事に…軍の機密が[n]漏洩していたらしい。",
-  "en": "",
+  "en": "I am sorry. The operation was compromised, and my team has been destroyed... It is hard to believe, but... military secrets appear to have been leaked.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_34:027",
   "jp": "[v0]：[n]了解。[n]後は良い。[n]我々に任せて撤退しろ。[n]態勢を立て直せ。",
-  "en": "",
+  "en": "Roger. That is enough. Leave the rest to us and withdraw. Regroup your forces.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:028",
   "jp": "フェイスレス：[n]しかし、そうもいかない。[n]この機体で任務を果たしてみせる。",
-  "en": "",
+  "en": "That is not an option. I will complete the mission in this machine.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_34:029",
   "jp": "オッドアイ：[n]…。[n]あなたは…、そうやって…。[n]自己犠牲なんかで英雄気取りして…。[n]あなたの帰りを待っている人のこと[n]考えて！！",
-  "en": "",
+  "en": "... You're always... always like this... Sacrificing yourself and acting like some big hero... Think about the person waiting for you to come home!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:030",
   "jp": "レイン：[n]オッドアイ…。",
-  "en": "",
+  "en": "Oddeye...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_34:031",
   "jp": "[v0]：[n]オッドアイやめろ。[n]彼は特殊部隊。[n]…ミッションを遂行することに[n]誇りをかけている軍人なんだ。",
-  "en": "",
+  "en": "Oddeye, stop. He is special forces. ...He is a soldier whose pride lies in carrying out his mission.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:032",
   "jp": "フェイスレス：[n]…ケイト、私は特殊部隊に志願した時から[n]過去を捨てた。[n][v0]隊長の言う通り、任務を[n]遂行するために生きているんだ…。",
-  "en": "",
+  "en": "...Kate, I threw away my past the moment I volunteered for special forces. It is as Captain [v0] says. I live to carry out my mission...",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_34:033",
   "jp": "オッドアイ：[n]…なぜだまって、[n]居なくなったんですか！？[n]…それだけの関係だったんですか！？",
-  "en": "",
+  "en": "...Why did you leave without saying anything!? ...Is that all we were to each other!?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:034",
   "jp": "フェイスレス：[n]…すまない。[n]君に迷惑をかけたくなかったんだ。[n]こちらデルタ1。[n]任務を続行する！",
-  "en": "",
+  "en": "...I am sorry. I did not want to cause you trouble. This is Delta 1. Continuing the mission!",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_34:035",
   "jp": "オッドアイ：[n]…ばか。[n]もう知らない。",
-  "en": "",
+  "en": "...Idiot. I don't care anymore.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:036",
   "jp": "[v0]：[n]…各機、フェイスレス機を援護する。[n]良いな？",
-  "en": "",
+  "en": "...All units, we will support Faceless. Is that clear?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:037",
   "jp": "フェイスレス：[n]…任務…失敗。",
-  "en": "",
+  "en": "...Mission... failed.",
   "box": "tactics",
   "speaker": "フェイスレス"
  },
  {
   "id": "tactics_34:038",
   "jp": "オッドアイ：[n]そ、そんな…。[n]デビット！！",
-  "en": "",
+  "en": "N-No... David!!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:039",
   "jp": "ナイトメア：[n]はぁ、はぁ…、やっと沈んだが…[n]くそっ、サイトシステムに異常だ…。[n]ちっ、しかたねぇ、このタフな奴を[n]持って帰るか…[n]まだかろうじて生きてるみたいだしな！！",
-  "en": "",
+  "en": "*pant* *pant*... Finally went down... Damn it, my sight system's on the fritz... Tch, oh well. Guess I'll take this tough guy home with me... Looks like he's still alive, just barely!!",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_34:040",
   "jp": "オッドアイ：[n]そうはさせない！",
-  "en": "",
+  "en": "I won't let you!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:041",
   "jp": "ナイトメア：[n]ん、女？[n]可愛い声じゃないか。[n]でも俺は逃げるよ？[n]今度遊んでやるからよ！[n]ハーッハッハ！",
-  "en": "",
+  "en": "Hm, a woman? What a cute voice. Sorry, but I'm outta here, see? I'll play with you next time! Haaahahaha!",
   "box": "tactics",
   "speaker": "ナイトメア"
  },
  {
   "id": "tactics_34:042",
   "jp": "[v0]：[n]…残存戦力を掃討し、奴を追う。",
-  "en": "",
+  "en": "...We will mop up the remaining forces, then go after him.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:043",
   "jp": "レイン：[n]全敵の沈黙を確認…。",
-  "en": "",
+  "en": "All enemies confirmed silent...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_34:044",
   "jp": "チャンプ：[n]残念だが…消耗しすぎたようだ。[n]奴を追う体力は残ってねぇな…。",
-  "en": "",
+  "en": "I hate to say it, but... looks like we're worn too thin. We ain't got the strength left to chase him...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_34:045",
   "jp": "グレイ：[n]それに今からでは追跡は困難だな。",
-  "en": "",
+  "en": "Besides, tracking him now would be difficult.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_34:046",
   "jp": "[v0]：[n]デルタの搭乗していたWAPは[n]傭兵部隊のものだ。[n]ならば発信機が装備されているはずだ。[n]―度補給に戻り、すぐに捜索できるよう[n]司令に話しておく。[n]それから各自、オッドアイと[n]フェイスレスとの会話記録を消しておけ。",
-  "en": "",
+  "en": "The WAPs Delta was piloting belong to the mercenary unit. They should therefore be fitted with transmitters. We will return once to resupply. I will speak to the commander so that we can begin the search at once. And all of you, erase the record of Oddeye's conversation with Faceless.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:047",
   "jp": "オッドアイ：[n]すいません、隊長…。",
-  "en": "",
+  "en": "I'm sorry, Captain...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_34:048",
   "jp": "レイン：[n]オッドアイ、彼ならきっと大丈夫よ。",
-  "en": "",
+  "en": "Oddeye, I'm sure he'll be all right.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_34:049",
   "jp": "グレイ：[n]ああ。[n]特殊部隊の中でも、デルタは別格だ。[n]兵士としても、次元そのものが[n]違うんだよなぁ。",
-  "en": "",
+  "en": "Yeah. Even among special forces, Delta's in a class of its own. As soldiers, they're on a whole different level.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_34:050",
   "jp": "チャンプ：[n]そんな部隊の隊長が、[n]簡単にやられるわけねぇよ。",
-  "en": "",
+  "en": "No way the captain of a unit like that goes down so easy.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_34:051",
   "jp": "[v0]：[n]そうだな。[n]フェイスレスは並みの兵では無い。[n]よし、速やかに帰投し、[n]再戦の準備にかかる。",
-  "en": "",
+  "en": "Indeed. Faceless is no ordinary soldier. Very well, we will return to base quickly and prepare for the next battle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_34:052",
   "jp": "オッドアイ：[n]みんな、ありがとうございます…。",
-  "en": "",
+  "en": "Thank you, everyone...",
   "box": "tactics",
   "speaker": "オッドアイ"
  }

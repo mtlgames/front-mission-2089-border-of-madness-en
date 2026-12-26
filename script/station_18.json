@@ -2,35 +2,35 @@
  {
   "id": "station_18:000",
   "jp": "チャンプ：[n]それにしても、アルケミストめ…。[n]",
-  "en": "",
+  "en": "Still, that damn Alchemist...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_18:001",
   "jp": "レイン：[n]チャンプに助けられなければ、[n]私は人質になっていたかもしれないわね。[n]しかし、どれだけの情報が[n]伝わったのかしら…。",
-  "en": "",
+  "en": "If Champ hadn't saved me, I might have ended up a hostage. But I wonder just how much information got out...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:002",
   "jp": "オッドアイ：[n]んー、なぜ傭兵基地なんかに[n]潜入してたんでしょう？[n]戦略的な情報なんか何も無いと[n]思いますけど。",
-  "en": "",
+  "en": "Hmm, why would anybody sneak into a mercenary base, of all places? I don't think we've got any strategic info or anything like that.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:003",
   "jp": "グレイ：[n]たしかに…。[n]でも、傭兵を装うのは[n]簡単かもしれないな。",
-  "en": "",
+  "en": "True... But then, maybe it's easy to pass yourself off as a mercenary.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_18:004",
   "jp": "オッドアイ：[n]あ、隊長…。",
-  "en": "",
+  "en": "Oh, Captain...",
   "box": "station",
   "speaker": "オッドアイ",
   "dup": "station_10:014"
@@ -38,371 +38,371 @@
  {
   "id": "station_18:005",
   "jp": "[v0]：[n]アルケミストの件か。",
-  "en": "",
+  "en": "Is this about Alchemist?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:006",
   "jp": "レイン：[n]彼とはあまり交流が無かったとは言え、[n]複雑な心境です。",
-  "en": "",
+  "en": "We never had much to do with him, but even so, I have mixed feelings about it.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:007",
   "jp": "[v0]：[n]そうだな。[n]私ももう少し早く気付けば良かった[n]のだが…。",
-  "en": "",
+  "en": "Yes. If only I had noticed a little sooner myself...",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:008",
   "jp": "オッドアイ：[n]隊長、アルケミストはなぜこの基地に[n]潜入してたんでしょう？",
-  "en": "",
+  "en": "Captain, why do you think Alchemist snuck into this base?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:009",
   "jp": "[v0]：[n]…不明だ。[n]しかし、腕はかなりのものだった。[n]そんな男が所属する部隊が[n]相手なのかもしれないな。",
-  "en": "",
+  "en": "...Unknown. However, he was very skilled. We may be up against a unit made up of men like him.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:010",
   "jp": "オッドアイ：[n]傭兵基地にスパイ…。[n]傭兵がいなくなっている事件と[n]何か関係があるんでしょうか…。",
-  "en": "",
+  "en": "A spy in a mercenary base... Could it have something to do with all those mercenaries going missing...?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:011",
   "jp": "レイン：[n]…そういえば、格納庫で[n]アルケミストが、前の隊長は[n]生きている…。[n]と言っていたわ。[n]…その言葉に驚いて、[n]捕らわれかけたのよね。",
-  "en": "",
+  "en": "...Come to think of it, in the Hangar, Alchemist told me that my former captain is alive... ...I was so startled to hear it that he nearly caught me.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:012",
   "jp": "グレイ：[n]前の隊長の話をしっているのか…[n]怪しいな…。",
-  "en": "",
+  "en": "So he knew about your former captain... That's suspicious...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_18:013",
   "jp": "オッドアイ：[n]それにしてもチャンプ、[n]なぜアルケミストがスパイだって[n]わかったんですか？[n]出会い頭にいきなり殴り倒して[n]ましたけど…。",
-  "en": "",
+  "en": "By the way, Champ, how did you know Alchemist was a spy? I mean, you just walked up and knocked him flat, no warning...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:014",
   "jp": "チャンプ：[n]あの野郎、レインに無理やり抱きつこうと[n]していたんだ。[n]それを見て反射的に殴っただけだ…。",
-  "en": "",
+  "en": "That bastard was tryin' to force his arms around Rain. I saw it, and I just slugged him on reflex, that's all...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_18:015",
   "jp": "オッドアイ：[n]短絡的だけど、結果オーライですね…。[n]ん…？[n]前の隊長の話をしてたってことは、[n]もしかして今回のスパイは前の隊の[n]何かを調べてたんですかねぇ？　︀[n]…レインさんが前隊で生還した時って、[n]どんな状況だったんですか？",
-  "en": "",
+  "en": "Not a whole lot of thinking there, but all's well that ends well, I guess... Hm...? If he was talking about your former captain, then maybe this spy was looking into something about your previous unit? ...Rain-san, when you made it back alive from your previous unit, what was going on?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:016",
   "jp": "レイン：[n]あれは…仕事としては普通の[n]ミッションだったわ。[n]ただ目的地付近に到着した時、[n]おかしな事に私とバギーが同時に[n]激しい頭痛に襲われたの…。[n]当時隊長だったランサーに離脱しろと[n]言われて、戦場から脱出したけど、[n]彼らは戻らなかった…。[n]その後、任務報告も無く消息不明よ。[n]離脱の際に、バギーは被弾して[n]重傷を負ったの。[n]ランサー達は脱走するような人達では[n]無いはずだけど…。",
-  "en": "",
+  "en": "That was... a perfectly ordinary mission, as jobs go. Only, when we got close to the destination, something strange happened. Buggy and I were both hit by a violent headache at the same moment... Lancer, our captain at the time, told us to withdraw, so we got away from the battlefield, but the others never came back... There was no mission report after that, and they've been missing ever since. Buggy took fire while we were withdrawing and was badly wounded. Lancer and the others aren't the kind of people who would desert, but...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:017",
   "jp": "グレイ：[n]傭兵基地のスパイ、未帰還傭兵、[n]所属不明大型機…。[n]すべて繋がっているとしたら、[n]このハフマンに何が起こっているのだろう。",
-  "en": "",
+  "en": "A spy in a mercenary base, mercenaries who never came back, a large machine nobody can identify... If it's all connected, then what on earth is happening here on Huffman?",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_18:018",
   "jp": "[v0]：[n]…何にせよ、今は傭兵の仕事に[n]戻るまでだ。[n]この件は公式に事件として[n]取り扱われてはいない。[n]我々は任務に備えて、機体の修復を[n]急ごう。",
-  "en": "",
+  "en": "...Whatever it may be, for now we simply return to our work as mercenaries. Officially, this matter is not being treated as an incident. We should hurry with the repairs to our machines and be ready for the next mission.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:019",
   "jp": "レイン：[n]確かにそうですね…。[n]みんな、アルケミストの事は[n]忘れましょう。",
-  "en": "",
+  "en": "You're certainly right... Everyone, let's forget about Alchemist.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:020",
   "jp": "レイン：[n]それにしてもアルケミストの台詞、[n]きになるわね…。",
-  "en": "",
+  "en": "Still, what Alchemist said does bother me...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:021",
   "jp": "レイン：[n]任務ですか？[n]WAPが支給されているなら、[n]大丈夫ですね。[n]すぐに準備します。",
-  "en": "",
+  "en": "A mission? If we've been issued WAPs, there shouldn't be a problem. I'll get ready right away.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:022",
   "jp": "チャンプ：[n]…ややこしい事は考えない！",
-  "en": "",
+  "en": "...I ain't gonna think about the complicated stuff!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_18:023",
   "jp": "チャンプ：[n]はえー！[n]俺のWAPもう直ってるぜ！[n]いつでも行けるぜ！",
-  "en": "",
+  "en": "Whoa, that was quick! My WAP's already fixed! I'm ready to go anytime!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_18:024",
   "jp": "オッドアイ：[n]レインさん…。[n]前の隊が無くなった上に[n]自分まで襲われるなんて…。",
-  "en": "",
+  "en": "Poor Rain-san... First she loses her previous unit, and then she gets attacked herself...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:025",
   "jp": "オッドアイ：[n]スタッフがWAPを復元して[n]くれたんですね。[n]パーツが新しくなってます。[n]いつでも出撃可能です！",
-  "en": "",
+  "en": "The staff put our WAPs back together for us! They've got shiny new parts and everything. I'm ready to sortie anytime!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:026",
   "jp": "グレイ：[n]これだけ事件性があるのに、[n]公式に扱われないとはなぁ…。",
-  "en": "",
+  "en": "There's this much that points to foul play, and they still won't treat it officially...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_18:027",
   "jp": "グレイ：[n]破壊されたWAP、完全に[n]復元されていますね。[n]任務了解です。",
-  "en": "",
+  "en": "The WAPs that were wrecked are completely restored. Mission understood.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_18:028",
   "jp": "[v0]：[n]頭痛…か。",
-  "en": "",
+  "en": "A headache... is it.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:029",
   "jp": "チャンプ：[n]そういえば隊長も頭痛の話をしてたな。",
-  "en": "",
+  "en": "Come to think of it, you were talkin' about headaches too, Captain.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_18:030",
   "jp": "[v0]：[n]この頭痛は発作的におきるものだが…。[n]恐らく昔の戦闘による後遺症だ。",
-  "en": "",
+  "en": "These headaches come on in sudden attacks... They are most likely the aftereffects of an old battle.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:031",
   "jp": "オッドアイ：[n]戦闘の後遺症…[n]よほど激しい戦闘だったんですね…。[n]いったい何があったんですか？",
-  "en": "",
+  "en": "Aftereffects of a battle... That must've been one seriously intense battle... What in the world happened?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:032",
   "jp": "[v0]：[n]私の判断ミスで、部隊を壊滅させた。[n]その当時の事を思い出そうとすると[n]激しい頭痛に襲われる事がある。[n]まあレインの件とは関係ない話だ。",
-  "en": "",
+  "en": "I made an error of judgment, and my unit was wiped out. When I try to recall that time, I am sometimes struck by a violent headache. Well, it has nothing to do with Rain's case.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:033",
   "jp": "[v0]：[n](今日は頭痛は無いようだな…。）︀",
-  "en": "",
+  "en": "(It seems I have no headache today...)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:034",
   "jp": "[v0]：[n]（私の機体はそのままのようだ…[n]出撃準備をするか。）",
-  "en": "",
+  "en": "(My machine appears to be just as I left it... I should prepare to sortie.)",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:035",
   "jp": "エレン：[n]基地にスパイが侵入したんですってね。[n]あなた方に事情を聞いて来いって[n]言われたんだけど。",
-  "en": "",
+  "en": "I hear a spy got into the base. They told me to go and get the story from you people.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_18:036",
   "jp": "チャンプ：[n]事情も何もなあ…。",
-  "en": "",
+  "en": "Story? Ain't much of a story to tell...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_18:037",
   "jp": "レイン：[n]彼の書類関係は、正規の書式で[n]全部揃ってましたし、[n]腕も隊長並となると、傭兵として[n]断る理由は無かったと思いますが…。",
-  "en": "",
+  "en": "His paperwork was all in order and in the proper format, and he was nearly as skilled as the Captain. I don't think there was any reason to turn him down as a mercenary...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:038",
   "jp": "エレン：[n]何か怪しい行動はしてなかった？",
-  "en": "",
+  "en": "Did he do anything suspicious?",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_18:039",
   "jp": "[v0]：[n]スパイと発覚する直前だが、[n]私の過去について、皆に[n]聞き回っていたようだ。",
-  "en": "",
+  "en": "It was just before he was exposed as a spy, but it seems he had been asking everyone about my past.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:040",
   "jp": "オッドアイ：[n]あ、そうですよ。[n]私も聞かれました！",
-  "en": "",
+  "en": "Oh, that's right! He asked me, too!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_18:041",
   "jp": "エレン：[n]それは…[n][v0]は何か心当たりはあるの？",
-  "en": "",
+  "en": "Well, now... [v0], does anything come to mind?",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_18:042",
   "jp": "[v0]：[n]もしかすると、以前所属していた[n]特殊部隊について探って[n]いたのかもしれない。[n]軍でも公にされていないはずだ。",
-  "en": "",
+  "en": "It is possible that he was looking into the special forces unit I once belonged to. Even within the military, its existence should not have been made public.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:043",
   "jp": "エレン：[n]なるほど…。[n]それは報告しておくわ。[n]特殊部隊の情報ともなれば、[n]陸軍特殊情報部が動くと思うけど。",
-  "en": "",
+  "en": "I see... I'll put that in my report. If special forces information is involved, I expect Army Special Intelligence will make a move.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_18:044",
   "jp": "レイン：[n]あのエレンさん…[n]良かったら行方不明の件も…。",
-  "en": "",
+  "en": "Um, Ellen-san... If it's not too much trouble, about the missing mercenaries, too...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:045",
   "jp": "エレン：[n]その件は…もう聞いてみたんだけど、[n]やっぱり何も教えてもらえなかったの。",
-  "en": "",
+  "en": "About that... I did already ask, but they wouldn't tell me a thing, just like before.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_18:046",
   "jp": "レイン：[n]そうですか…。[n]ありがとうございました。",
-  "en": "",
+  "en": "I see... Thank you for trying.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_18:047",
   "jp": "エレン：[n]気を落とさないでね、レイン。",
-  "en": "",
+  "en": "Chin up, all right, Rain?",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_18:048",
   "jp": "エレン：[n]他の傭兵基地にもスパイが潜入している[n]可能性があるわね。",
-  "en": "",
+  "en": "There could be spies in the other mercenary bases, too.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_18:049",
   "jp": "きさくなピーター：[n]よぉ、[v0]。[n]壊されたヴァンツァーは修理したり、[n]新しいパーツつけたりで、[n]出撃できるようにしといたぞ。[n]おかげで徹夜なんだ…[n]ふぁーあ。",
-  "en": "",
+  "en": "Hey, [v0]. Those wrecked wanzers, we patched them up, put new parts on them, and got them all ready to sortie for you. Had to pull an all-nighter to do it... *Yaaawn*.",
   "box": "station",
   "speaker": "きさくなピーター"
  },
  {
   "id": "station_18:050",
   "jp": "太り気味のマット：[n]アルケミストめ、スパイだったとは…。[n]目的は―体なんだったんだ？　︀[n]…[v0]のことを聞いてたのも、[n]なんかの狙いがあったのかもな。",
-  "en": "",
+  "en": "That damn Alchemist, a spy all along... What the heck was he after? ...Maybe he had some kind of scheme going when he was asking about [v0], too.",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_18:051",
   "jp": "ファルコン：[n]緊急ミッションだ。[n]敵側をバックアップしていると[n]噂の企業の輸送ヘリが、[n]ウェイン山岳地帯に[n]墜落した。[n]ただちに現地に向かい、積荷を[n]回収して欲しい。",
-  "en": "",
+  "en": "This is an emergency mission. A transport helicopter has crashed in the Wayne mountains. It belongs to a company rumored to be backing the enemy. Head to the site at once and recover its cargo.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_18:052",
   "jp": "[v0]：[n]了解。[n]墜落からどれくらいの時間が[n]経過している？",
-  "en": "",
+  "en": "Understood. How much time has passed since the crash?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:053",
   "jp": "ファルコン：[n]状況からすると、すでに3時間が[n]経過したと思われる。[n]おそらく敵も回収部隊を[n]派遣しているだろう。",
-  "en": "",
+  "en": "From what we can tell, 3 hours have already gone by. The enemy has most likely sent out a recovery team as well.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_18:054",
   "jp": "[v0]：[n]敵部隊との競争になるな。[n]しかし、先の事件で隊のWAPが[n]深刻なダメージを受けている。[n]出撃準備には時間がかかるな。",
-  "en": "",
+  "en": "Then it will be a race against the enemy. However, the squad's WAPs took serious damage in the recent incident. It will take time to prepare for a sortie.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:055",
   "jp": "ファルコン：[n]それについては問題無い。[n]基地内で起こったトラブルだ。[n]新規にWAPをくみ上げておくよう、[n]格納庫スタッフに指示をしておいた。[n]コンテナを奪われた時は、[n]実力で対応してくれ。",
-  "en": "",
+  "en": "That will not be a problem. The trouble occurred inside our own base, so I have instructed the Hangar staff to assemble new WAPs for you. If the containers are taken from you, respond with force.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_18:056",
   "jp": "[v0]：[n]了解。[n]直ちに現場に向かう。",
-  "en": "",
+  "en": "Understood. We are heading to the site at once.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_18:057",
   "jp": "ファルコン：[n]敵の回収部隊との交戦が予想される。[n]コンテナを奪われた時は、[n]実力で対応してくれ。",
-  "en": "",
+  "en": "I expect you will have to fight the enemy's recovery team. If the containers are taken from you, respond with force.",
   "box": "station",
   "speaker": "ファルコン"
  }

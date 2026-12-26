@@ -2,77 +2,77 @@
  {
   "id": "tactics_28:000",
   "jp": "マンティコア：[n]…どうしたモンク？[n]トラブルか？",
-  "en": "",
+  "en": "...What is it, Monk? Trouble?",
   "box": "tactics",
   "speaker": "マンティコア"
  },
  {
   "id": "tactics_28:001",
   "jp": "モンク：[n]何でもねぇよ。[n]お前は引き続き待機してろ。[n]通信を切るぞ。",
-  "en": "",
+  "en": "It's nothin'. You just stay on standby. I'm cuttin' the line.",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:002",
   "jp": "マンティコア：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "マンティコア"
  },
  {
   "id": "tactics_28:003",
   "jp": "モンク：[n]さてと…おい、そこのヴァンツァー！[n]さっきアリーナで試合に出てたよなあ。[n]乗ってるのはチャンピオン様だろうが？",
-  "en": "",
+  "en": "Now then... Hey, you in the wanzer! You were just fightin' in the Arena, weren'tcha? That's the great champion in there, ain't it?",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:004",
   "jp": "チャンプ：[n]やっぱ気づかれてたか…[n]アリーナで見かけたと思ったら…[n]よりによって黒色の部隊かよ！",
-  "en": "",
+  "en": "So you did spot me... I thought I saw you at the Arena... And you're with the black unit, of all things!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:005",
   "jp": "モンク：[n]こっちはどこかのチャンピオン様が[n]勝手に引退して、…あげくに興行も[n]落ちぶれてリストラだ。[n]せっかく俺がお前を倒して[n]盛り上がるとこだったのによ！[n]なぁ、スタン！！",
-  "en": "",
+  "en": "Some great champion up and retired on us... then business went down the drain and I got laid off. And there I was, all set to beat you and bring the house down! Right, Stan!!",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:006",
   "jp": "チャンプ：[n]ふん、お前ごとき、俺に試合で[n]勝てるわけ無かろう！",
-  "en": "",
+  "en": "Hmph! Like a guy like you could ever beat me in a match!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:007",
   "jp": "モンク：[n]全部昔話だ！[n]今ここで敵として再会できたんだ。[n]WAPで決着をつけてやるぜ！",
-  "en": "",
+  "en": "That's all ancient history! We've met again, right here, as enemies. Let's settle this with our WAPs!",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:008",
   "jp": "チャンプ：[n]…それもお前には無理だ。[n]とっとと戦闘を終わらせて、[n]色々聞かせてもらわんとな！",
-  "en": "",
+  "en": "...You ain't got a chance at that, either. I'm gonna finish this quick and make you tell me a thing or two!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:009",
   "jp": "モンク：[n]マイクパフォーマンスは[n]相変わらずじゃねーか！[n]しかしそんなんじゃ笑いがとれねーぞ。[n]それとな、この試作型ナックル、[n]デストロイヤーは並みじゃねーぜ！　︀",
-  "en": "",
+  "en": "Still the same old showman on the mic, huh! But you ain't gettin' any laughs with stuff like that. And let me tell ya, these prototype knuckles, the DESTROYERS, ain't your average pair!",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:010",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -86,216 +86,216 @@
  {
   "id": "tactics_28:012",
   "jp": "レイン：[n]チャンプ機発見。[n]…黒色の機体と交戦しているようです。",
-  "en": "",
+  "en": "Champ's machine spotted. ...He appears to be fighting a black machine.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_28:013",
   "jp": "グレイ：[n]おい、チャンプ何やってるんだ！",
-  "en": "",
+  "en": "Hey, Champ, what are you doing!",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_28:014",
   "jp": "モンク：[n]くっ、邪魔が入ったか…。[n]（ん？どうやら上の連中を[n]騒がしている部隊のようだな…。[n]スタンもその仲間ってわけか…。）[n]おいスタン、シングルバトルに[n]水差すようなことするなよ？",
-  "en": "",
+  "en": "Ngh, we got company... (Hm? Looks like this is the unit that's got the guys upstairs in a fuss... So Stan's one of 'em, huh...) Hey, Stan, you wouldn't let anyone spoil our one-on-one match, would ya?",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:015",
   "jp": "チャンプ：[n]隊のみんなが俺を捜してたのか…。[n]って当たり前だよな…。[n]隊長すまん！[n]ちょっと知り合いに会っちまってな…。[n]しかもそいつが黒色の機体に[n]乗ってやがった。",
-  "en": "",
+  "en": "The whole squad came lookin' for me...? Well, 'course you did... Sorry, Captain! I kinda ran into an old acquaintance... And on top of that, he was ridin' one of those black machines.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:016",
   "jp": "[v0]：[n]了解。[n]詳しい話は後で聞く。[n]それで助けはいりそうか？",
-  "en": "",
+  "en": "Roger. I will hear the details later. So, do you need help?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_28:017",
   "jp": "チャンプ：[n]いや、大丈夫だ。[n]こいつには俺が直接コブシで[n]わからせなきゃならん！",
-  "en": "",
+  "en": "Nah, I'm fine. This guy, I gotta teach a lesson with my own two fists!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:018",
   "jp": "モンク：[n]ふん、サービスしてくれるってか？[n]なら代わりといってはなんだが、[n]お前の仲間には、俺が雇った[n]アリーナWAPでもあてがってやるぜ。　︀",
-  "en": "",
+  "en": "Hmph, so you're gonna give me special service? Then lemme return the favor. Your buddies can play with the Arena WAPs I hired.",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:019",
   "jp": "[v0]：[n]なるほど。[n]事情は把握した。[n]本隊は抵抗する機体を駆除する。[n]チャンプは思う存分戦闘に集中しろ。",
-  "en": "",
+  "en": "I see. I understand the situation. The rest of us will clear out any machines that resist. Champ, concentrate on your fight to your heart's content.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_28:020",
   "jp": "レイン：[n]えっ…はい。",
-  "en": "",
+  "en": "What...? Y-Yes, sir.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_28:021",
   "jp": "チャンプ：[n]さすが隊長…恩にきる。[n]チャンプ機行くぜ！",
-  "en": "",
+  "en": "That's our Captain... I owe you one. Champ, movin' in!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:022",
   "jp": "モンク：[n]WAPでもあんたに勝てないのか…[n]俺は…。",
-  "en": "",
+  "en": "So I can't beat you even in a WAP... Damn...",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:023",
   "jp": "チャンプ：[n]…コクピットは外してやった。[n]動けるよな？オックス。",
-  "en": "",
+  "en": "...I missed the cockpit on purpose. You can move, right, Ox?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:024",
   "jp": "モンク：[n]ああ、大丈夫だ。[n]しかし、素性がばれちまったな。[n]これじゃ組織に戻っても命は無ぇか…。",
-  "en": "",
+  "en": "Yeah, I'm fine. But now my cover's blown. If I go back to the organization like this, I'm a dead man...",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:025",
   "jp": "チャンプ：[n]ふん。[n]心配するな。ウチなら悪いようにはせん。[n]―緒に来い。[n]お前も傭兵なんだろ？[n]新しいボスを紹介するぜ？",
-  "en": "",
+  "en": "Hmph. Don't worry. We'll treat you right. Come with us. You're a mercenary too, ain't ya? I'll introduce you to your new boss.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:026",
   "jp": "モンク：[n]うれしい事を言ってくれるじゃねーか。[n]でも俺の契約金は高いぞ？",
-  "en": "",
+  "en": "Now that's music to my ears. But my signing fee don't come cheap, y'know?",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:027",
   "jp": "チャンプ：[n]おい、オックス、[n]調子にのってんじゃねーよ！[n]ったく…相変わらずな奴だ。",
-  "en": "",
+  "en": "Hey, Ox, don't push your luck! Sheesh... you never change.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:028",
   "jp": "モンク：[n]…ま、今回はチャンプに免じて[n]バーゲン価格だ。",
-  "en": "",
+  "en": "...Well, just this once, for Champ's sake, I'll give ya a bargain price.",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:029",
   "jp": "グレイ：[n]オックス…！？[n]あのオックスウォーリアか…。[n]すごいカードじゃないか。",
-  "en": "",
+  "en": "Ox...!? You mean the Ox Warrior...? Wow, now that's a dream card.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_28:030",
   "jp": "オッドアイ：[n]あ、前にチャンプの試合映像に[n]でてた人ですか？",
-  "en": "",
+  "en": "Oh, is he the guy who was in that video of Champ's match?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_28:031",
   "jp": "レイン：　[n]そのようね。",
-  "en": "",
+  "en": "Rain:[n]So it would seem.",
   "box": "tactics"
  },
  {
   "id": "tactics_28:032",
   "jp": "チャンプ：[n]よし、オックス。[n]基地に帰って呑むぞ？",
-  "en": "",
+  "en": "Alright, Ox. Let's head back to base and get drinkin'!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:033",
   "jp": "モンク：[n]ったく、酒好きも相変わらずかよ…。",
-  "en": "",
+  "en": "Sheesh, still a boozer, too, I see...",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:034",
   "jp": "モンク：[n]はぁ、はぁ。[n]やっとあんたに勝てたのか…。[n]しかし、こっちの機体も限界だ…。",
-  "en": "",
+  "en": "Hah, hah... Did I finally beat you...? But my machine's at its limit, too...",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:035",
   "jp": "チャンプ：[n]…いい腕じゃねーか。[n]お前こっちのほうが向いていたんだな。",
-  "en": "",
+  "en": "...Not bad at all. So this is what you were really cut out for.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:036",
   "jp": "モンク：[n]おいスタン？[n]脱出できるよな？",
-  "en": "",
+  "en": "Hey, Stan? You can get out of there, right?",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:037",
   "jp": "チャンプ：[n]ああ、問題無い。[n]仲間もいるしな。",
-  "en": "",
+  "en": "Yeah, no problem. My buddies are here, too.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:038",
   "jp": "モンク：[n]しかし、素性がばれちまったな。[n]これじゃ組織に戻っても命は無ぇか…。",
-  "en": "",
+  "en": "But now my cover's blown. If I go back to the organization like this, I'm a dead man...",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:039",
   "jp": "チャンプ：[n]悪いようにはせん。[n]―緒に来いよ。",
-  "en": "",
+  "en": "We'll treat you right. Come with us.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:040",
   "jp": "モンク：[n]俺も命は惜しい。[n]あんたの言う通りにするぜ。",
-  "en": "",
+  "en": "I value my life, too. I'll do like you say.",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:041",
   "jp": "チャンプ：[n]了解だ。",
-  "en": "",
+  "en": "Roger that.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:042",
   "jp": "モンク：[n]しかし、素性がばれちまったな。[n]これじゃ組織に戻っても命は無ぇか…。",
-  "en": "",
+  "en": "But now my cover's blown. If I go back to the organization like this, I'm a dead man...",
   "box": "tactics",
   "speaker": "モンク",
   "dup": "tactics_28:038"
@@ -303,14 +303,14 @@
  {
   "id": "tactics_28:043",
   "jp": "チャンプ：[n]ふん。心配するな。[n]ウチなら悪いようにはせん。[n]―緒に来い。[n]お前も傭兵なんだろ？[n]新しいボスを紹介するぜ？",
-  "en": "",
+  "en": "Hmph. Don't worry. We'll treat you right. Come with us. You're a mercenary too, ain't ya? I'll introduce you to your new boss.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:044",
   "jp": "モンク：[n]うれしい事を言ってくれるじゃねーか。[n]でも俺の契約金は高いぞ？",
-  "en": "",
+  "en": "Now that's music to my ears. But my signing fee don't come cheap, y'know?",
   "box": "tactics",
   "speaker": "モンク",
   "dup": "tactics_28:026"
@@ -318,7 +318,7 @@
  {
   "id": "tactics_28:045",
   "jp": "チャンプ：[n]おい、オックス、[n]調子にのってんじゃねーよ！[n]ったく…相変わらずな奴だ。",
-  "en": "",
+  "en": "Hey, Ox, don't push your luck! Sheesh... you never change.",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_28:027"
@@ -326,7 +326,7 @@
  {
   "id": "tactics_28:046",
   "jp": "モンク：[n]…ま、今回はチャンプに免じて[n]バーゲン価格だ。",
-  "en": "",
+  "en": "...Well, just this once, for Champ's sake, I'll give ya a bargain price.",
   "box": "tactics",
   "speaker": "モンク",
   "dup": "tactics_28:028"
@@ -334,7 +334,7 @@
  {
   "id": "tactics_28:047",
   "jp": "グレイ：[n]オックス…！？[n]あのオックスウォーリアか…。[n]すごいカードじゃないか。",
-  "en": "",
+  "en": "Ox...!? You mean the Ox Warrior...? Wow, now that's a dream card.",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_28:029"
@@ -342,7 +342,7 @@
  {
   "id": "tactics_28:048",
   "jp": "オッドアイ：[n]あ、前にチャンプの試合映像に[n]でてた人ですか？",
-  "en": "",
+  "en": "Oh, is he the guy who was in that video of Champ's match?",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_28:030"
@@ -350,14 +350,14 @@
  {
   "id": "tactics_28:049",
   "jp": "レイン：　[n]そのようね。",
-  "en": "",
+  "en": "Rain:[n]So it would seem.",
   "box": "tactics",
   "dup": "tactics_28:031"
  },
  {
   "id": "tactics_28:050",
   "jp": "チャンプ：[n]よし、オックス。[n]基地に帰って呑むぞ？",
-  "en": "",
+  "en": "Alright, Ox. Let's head back to base and get drinkin'!",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_28:032"
@@ -365,7 +365,7 @@
  {
   "id": "tactics_28:051",
   "jp": "モンク：[n]ったく、酒好きも相変わらずかよ…。",
-  "en": "",
+  "en": "Sheesh, still a boozer, too, I see...",
   "box": "tactics",
   "speaker": "モンク",
   "dup": "tactics_28:033"
@@ -373,231 +373,231 @@
  {
   "id": "tactics_28:052",
   "jp": "マンティコア：[n]やはり裏切りか…。[n]始末する。",
-  "en": "",
+  "en": "A betrayal, just as I expected... Disposing of him.",
   "box": "tactics",
   "speaker": "マンティコア"
  },
  {
   "id": "tactics_28:053",
   "jp": "モンク：[n]ぐわぁぁぁっ！",
-  "en": "",
+  "en": "Gwaaaaagh!",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:054",
   "jp": "チャンプ：[n]おい！　なんだよ！？[n]…オックスっ！！",
-  "en": "",
+  "en": "Hey! What the hell!? ...Ox!!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:055",
   "jp": "レイン：[n]隊長！[n]チャンプの対戦相手が[n]仲間に攻撃されました…。[n]コクピットに直撃！",
-  "en": "",
+  "en": "Captain! Champ's opponent was attacked by one of his own... A direct hit to the cockpit!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_28:056",
   "jp": "グレイ：[n]オックスが…！？[n]そ、そんな…。",
-  "en": "",
+  "en": "Ox is...!? N-No way...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_28:057",
   "jp": "マンティコア：[n]こちら、X︀ｰ17マンティコア。[n]X︀ｰ12は不穏な動きを見せた。[n]裏切り行為と見てこれを排除。[n]X︀ｰ12の残骸を回収し帰還する。",
-  "en": "",
+  "en": "This is X-17, Manticore. X-12 displayed suspicious behavior. I judged it treason and eliminated him. I will recover the wreckage of X-12 and return.",
   "box": "tactics",
   "speaker": "マンティコア"
  },
  {
   "id": "tactics_28:058",
   "jp": "チャンプ：[n]…こ、こんな[n]…色んな奴と戦ってきたが…[n]きさまらは…仲間まで撃つのかよ！！",
-  "en": "",
+  "en": "...H-How could... ...I've fought all kinds of guys, but... you bastards... you'd even shoot your own!!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:059",
   "jp": "マンティコア：[n]…これが例の部隊なのか？[n]感情も制御できないとはな。[n]…言うほどの素材では無いようだ。[n]この程度の素材ならば必要ない。[n]消えてもらう。",
-  "en": "",
+  "en": "...So this is the unit in question? They cannot even control their emotions. ...Hardly the material they were made out to be. If this is all they amount to, they are not needed. You will disappear.",
   "box": "tactics",
   "speaker": "マンティコア"
  },
  {
   "id": "tactics_28:060",
   "jp": "オッドアイ：[n]隊長、この大型機は以前戦闘した機体と[n]同じタイプみたいです。[n]火力に注意です！",
-  "en": "",
+  "en": "Captain, this heavy machine looks like the same type as the one we fought before. Watch out for its firepower!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_28:061",
   "jp": "[v0]：[n]了解。[n]各機、ターゲットを大型機に変更。[n]チャンプ、はやまるな。[n]合流して応戦する。",
-  "en": "",
+  "en": "Roger. All units, switch targets to the heavy machine. Champ, do not be rash. Link up with us and we will fight it together.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_28:062",
   "jp": "チャンプ：[n]…了解。",
-  "en": "",
+  "en": "...Roger.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:063",
   "jp": "マンティコア：[n]出力低下…。[n]本機は戦線を離脱する…。",
-  "en": "",
+  "en": "Output falling... This machine is withdrawing from the battle...",
   "box": "tactics",
   "speaker": "マンティコア"
  },
  {
   "id": "tactics_28:064",
   "jp": "レイン：[n]敵大型WAP撤退を開始。",
-  "en": "",
+  "en": "The enemy heavy WAP has begun to withdraw.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_28:065",
   "jp": "グレイ：[n]…チャンプ。",
-  "en": "",
+  "en": "...Champ.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_28:066",
   "jp": "[v0]：[n]チャンプ機、動けるか？",
-  "en": "",
+  "en": "Champ, can your machine move?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_28:067",
   "jp": "チャンプ：[n]なんとか動けそうだ。[n]でも隊長…。[n]帰る前に奴の機体、拾ってやって良いか？",
-  "en": "",
+  "en": "Yeah, I think it'll manage. But, Captain... Before we go, mind if I pick up his machine?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:068",
   "jp": "レイン：[n]残骸に生体反応が！[n]パイロットはまだ生存しています！",
-  "en": "",
+  "en": "I'm reading life signs in the wreckage! The pilot is still alive!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_28:069",
   "jp": "[v0]：[n]生存者の救出と、回収作業を急げ。",
-  "en": "",
+  "en": "Rescue the survivor and recover the machine, quickly.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_28:070",
   "jp": "グレイ：[n]チャンプ、手を貸すぞ。",
-  "en": "",
+  "en": "Champ, I'll give you a hand.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_28:071",
   "jp": "チャンプ：[n]すまんなグレイ。[n]助かるぜ。",
-  "en": "",
+  "en": "Thanks, Gray. I appreciate it.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:072",
   "jp": "モンク：[n]うう…。",
-  "en": "",
+  "en": "Ugh...",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:073",
   "jp": "チャンプ：[n]オックス…！？",
-  "en": "",
+  "en": "Ox...!?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:074",
   "jp": "モンク：[n]よ…ぉ…スタン。",
-  "en": "",
+  "en": "H-Hey... Stan.",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:075",
   "jp": "チャンプ：[n]お前…その体…。",
-  "en": "",
+  "en": "Ox... Your body...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:076",
   "jp": "モンク：[n]なんだよ…その泣きそうなツラ…[n]今日は…やけに寒いな…。[n]…あれ？[n]…俺の…腹から下…知らねぇか？",
-  "en": "",
+  "en": "What's with... that face...? You look like... you're gonna cry... Sure is... cold today... ...Huh? ...You seen... the rest of me...? From the belly down...?",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:077",
   "jp": "チャンプ：[n]待ってろ。[n]探してやる。[n]喋るんじゃねぇ。",
-  "en": "",
+  "en": "Hang on. I'll find it for ya. Don't talk.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:078",
   "jp": "モンク：[n]へっへっへ…ゴホッ。[n]あんたに…[n]チャンピオンベルトの代わりに…[n]この機体のデスト…ロイヤー…。",
-  "en": "",
+  "en": "Heh heh heh... *cough*. For you... instead of a champion's belt... this machine's DEST... ROYERS...",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:079",
   "jp": "チャンプ：[n]…ああ、ありがたく貰ってやるぜ。[n]…まったくタフな野郎だぜ。",
-  "en": "",
+  "en": "...Yeah. I'll take 'em, and gladly. ...Man, you're one tough bastard.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:080",
   "jp": "モンク：[n]俺は…お前に…。　︀",
-  "en": "",
+  "en": "I... wanted you... to...",
   "box": "tactics",
   "speaker": "モンク"
  },
  {
   "id": "tactics_28:081",
   "jp": "チャンプ：[n]おい、オックス…！！",
-  "en": "",
+  "en": "Hey, Ox...!!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:082",
   "jp": "グレイ：[n]…オックスウォーリア。[n]こんな事って…。",
-  "en": "",
+  "en": "...Ox Warrior. It can't end like this...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_28:083",
   "jp": "チャンプ：[n]知り合いが敵で…。[n]敵も傭兵で…。[n]傭兵って辛い仕事だな…。",
-  "en": "",
+  "en": "A guy I knew was the enemy... And the enemy's mercenaries, too... It's a rough job, bein' a mercenary...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:084",
   "jp": "[v0]：[n]そうだな。",
-  "en": "",
+  "en": "That is true.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_25:020"
@@ -605,35 +605,35 @@
  {
   "id": "tactics_28:085",
   "jp": "グレイ：[n]…。",
-  "en": "",
+  "en": "...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_28:086",
   "jp": "オッドアイ：[n]…知っている人が、簡単に死んでいく…[n]バギーも…[n]これが戦場なんですね…。",
-  "en": "",
+  "en": "...People we know just die, so easily... Buggy did, too... This is what a battlefield is, isn't it...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_28:087",
   "jp": "チャンプ：[n]…それでも俺達はこの道を選んだ。[n]このハフマンで生き抜くしか道は無い。",
-  "en": "",
+  "en": "...Even so, we chose this road. All we can do is keep on survivin' here on Huffman.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_28:088",
   "jp": "グレイ：[n]パーツの残骸、遺体共に回収完了…。",
-  "en": "",
+  "en": "The wreckage and the body... Recovery complete...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_28:089",
   "jp": "[v0]：[n]任務完了…。[n]これより帰投する。",
-  "en": "",
+  "en": "Mission complete... We are returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  }

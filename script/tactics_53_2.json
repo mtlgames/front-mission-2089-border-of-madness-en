@@ -2,7 +2,7 @@
  {
   "id": "tactics_53_2:000",
   "jp": "[v0]：[n]あの建物がその施設か。",
-  "en": "",
+  "en": "So that building is the facility.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_53_1:000"
@@ -10,105 +10,105 @@
  {
   "id": "tactics_53_2:001",
   "jp": "レイン：[n]隊長その服なら、上の方のボタンは[n]外しておいた方が自然です。",
-  "en": "",
+  "en": "Captain, with those clothes, it would look more natural to leave the top buttons undone.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:002",
   "jp": "[v0]：[n]そうか、確かにこの方が首が苦しくは[n]ないな。",
-  "en": "",
+  "en": "I see. It is certainly less tight around the neck this way.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:003",
   "jp": "レイン：[n]あーもう、隊長…[n]ホルスターやナイフを[n]隠し持たないで下さい…。",
-  "en": "",
+  "en": "Oh, for heaven's sake, Captain... Please don't try to hide a holster and a knife under there...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:004",
   "jp": "オッドアイ：[n]ん～。[n]こう見ると二人とも新婚さんみたいですね！",
-  "en": "",
+  "en": "Hmmm. When I see you two like this, you look just like newlyweds!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_2:005",
   "jp": "グレイ：[n]言われてみると、そう見えなくもないな。[n]でも、何かぎこちないと言うか…。",
-  "en": "",
+  "en": "Now that you mention it, they sort of do. But there's something a bit stiff about them...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_53_2:006",
   "jp": "チャンプ：[n]カップルにしては、[n]よそよそしいんだよな。",
-  "en": "",
+  "en": "For a couple, they're actin' like strangers.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_53_2:007",
   "jp": "オッドアイ：[n]確かに不自然なんですよね。[n]もっとこう演出しないと…。",
-  "en": "",
+  "en": "Yeah, it really isn't natural. We need to stage it better...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_2:008",
   "jp": "レイン：[n]オッドアイ、演出って…。",
-  "en": "",
+  "en": "Oddeye, what do you mean, \"stage\" it...?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:009",
   "jp": "オッドアイ：[n]あ、腕を組んでみてください！[n]その方が自然です！",
-  "en": "",
+  "en": "Oh, try linking arms! That's more natural!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_2:010",
   "jp": "レイン：[n]ちょっと、そこまでしなくても…。",
-  "en": "",
+  "en": "Now wait, we don't have to go that far...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:011",
   "jp": "オッドアイ：[n]レインさん、これは潜入任務です。[n]失敗は許されません！[n]レインさん、隊長と腕を[n]組んでみてください！",
-  "en": "",
+  "en": "Rain-san, this is an undercover mission. Failure is not an option! Rain-san, please link arms with the captain!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_2:012",
   "jp": "[v0]：[n]レイン、組んでみてくれ。",
-  "en": "",
+  "en": "Rain, try taking my arm.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:013",
   "jp": "レイン：[n]え、あっ、はい！",
-  "en": "",
+  "en": "Huh? Ah, y-yes, sir!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:014",
   "jp": "オッドアイ：[n]うんうん、自然です！[n]それなら怪しまれないと思います！",
-  "en": "",
+  "en": "Yep, yep, so natural! Nobody's gonna suspect you like that!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_2:015",
   "jp": "[v0]：[n]戦闘にはならないと思うが、念のため[n]我々のWAPもすぐに起動できるように[n]準備しておいてくれ。",
-  "en": "",
+  "en": "I do not expect combat, but as a precaution, have our WAPs ready to start up at any moment as well.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_53_1:012"
@@ -116,7 +116,7 @@
  {
   "id": "tactics_53_2:016",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -124,7 +124,7 @@
  {
   "id": "tactics_53_2:017",
   "jp": "[v0]：[n]よし、任務を開始する。",
-  "en": "",
+  "en": "Very well. Commencing the mission.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_53_1:015"
@@ -132,14 +132,14 @@
  {
   "id": "tactics_53_2:018",
   "jp": "レイン：[n]は、はい、了解です！",
-  "en": "",
+  "en": "Y-Yes, sir, understood!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:019",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -153,56 +153,56 @@
  {
   "id": "tactics_53_2:021",
   "jp": "[v0]：[n]警備兵Aは居ないようだな。",
-  "en": "",
+  "en": "Guard A does not appear to be here.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:022",
   "jp": "レイン：[n]は、はい…人影、確認できません。",
-  "en": "",
+  "en": "N-No, sir... I don't see anyone.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:023",
   "jp": "[v0]：[n]レイン、もう少し自然に歩けないのか？",
-  "en": "",
+  "en": "Rain, can you not walk a little more naturally?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:024",
   "jp": "レイン：[n]あ、すみません。[n]隊長…随分足が速いんですね。",
-  "en": "",
+  "en": "Oh, I'm sorry. Captain... you certainly walk fast, don't you?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:025",
   "jp": "[v0]：[n]…そうか、歩き辛かったようだな。[n]敵地だと思うと、ついな。",
-  "en": "",
+  "en": "...I see. I was making it hard for you to walk. When I know I am in enemy territory, I cannot help it.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:026",
   "jp": "レイン：[n]大丈夫です。[n]歩調を合わせてみます。",
-  "en": "",
+  "en": "It's all right. I'll try to match your pace.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:027",
   "jp": "[v0]：[n]あそこに警備詰所がある。[n]何か手がかりがあるかもしれない。[n]潜入してみよう。",
-  "en": "",
+  "en": "There is a guard post over there. We may find some clue in it. Let us slip inside.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:028",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_01:022"
@@ -210,126 +210,126 @@
  {
   "id": "tactics_53_2:029",
   "jp": "[v0]：[n]…特に何も無いようだな。[n]レインそっちはどうだ？",
-  "en": "",
+  "en": "...There seems to be nothing of note. Rain, how is it over there?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:030",
   "jp": "レイン：[n]…施設内の地図かしら。[n]…B︀棟増設工事？[n]随分大きな建物ね…[n]工事は既に完了している。[n]隊ち…うっ。",
-  "en": "",
+  "en": "...Is this a map of the facility? ...Building B extension work? That's quite a large building... The work has already been completed. Capt-- Mmph!",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:031",
   "jp": "[v0]：[n]（静かに…警備が戻ってきたようだ。）",
-  "en": "",
+  "en": "(Quiet... The guard seems to have come back.)",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:032",
   "jp": "レイン：[n]（う、うう…。）",
-  "en": "",
+  "en": "(M-Mmmph...)",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:033",
   "jp": "警備兵A：[n]まったく、急に30人以上のスタッフを[n]増やすんじゃないっての。[n]見回りの身にもなってみろよな。",
-  "en": "",
+  "en": "Sheesh, they can't just go and add thirty-plus staff out of nowhere. They oughta try being the guy who does the rounds.",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_2:034",
   "jp": "[v0]：[n]（30人以上のスタッフ…？）",
-  "en": "",
+  "en": "(More than thirty staff...?)",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:035",
   "jp": "WAPパイロット：[n]…所属不明WAP3機侵入。[n]…警備兵Aは所定の場所へ。[n]…繰り返す…。",
-  "en": "",
+  "en": "...Three unidentified WAPs have entered the area. ...Guard A, to your post. ...I repeat...",
   "box": "tactics",
   "speaker": "WAPパイロット"
  },
  {
   "id": "tactics_53_2:036",
   "jp": "警備兵A：[n]なんでこんな所に敵なんか来るんだろ？[n]…どいつもこいつも人騒がせだよ[n]まったく。",
-  "en": "",
+  "en": "Why would an enemy come to a place like this? ...Nothing but trouble, the whole lot of them. Sheesh.",
   "box": "tactics",
   "speaker": "警備兵A"
  },
  {
   "id": "tactics_53_2:037",
   "jp": "レイン：[n]（…う、うう。）",
-  "en": "",
+  "en": "(...M-Mmmph.)",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:038",
   "jp": "[v0]：[n]…すまないレイン、[n]つい反射的に□を押さえてしまった。[n]苦しくはなかったか？",
-  "en": "",
+  "en": "...I am sorry, Rain. I covered your mouth by reflex. Could you breathe?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:039",
   "jp": "レイン：[n]あ、いえ、大丈夫です。[n]ちょっと驚きましたが…。",
-  "en": "",
+  "en": "Oh, no, I'm fine. It did startle me a little, though...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:040",
   "jp": "[v0]：[n]警備兵Aは何処かへ行ったようだな。[n]…レイン？",
-  "en": "",
+  "en": "Guard A seems to have gone off somewhere. ...Rain?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:041",
   "jp": "レイン：[n]…え？はい。[n]あ、チャンプ達が見つかったんで[n]しょうか？",
-  "en": "",
+  "en": "...Hm? Yes, sir. Oh, do you suppose Champ and the others have been spotted?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:042",
   "jp": "[v0]：[n]そのようだな。[n]ランデブーポイントに向かう。",
-  "en": "",
+  "en": "So it would seem. We will head for the rendezvous point.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:043",
   "jp": "[v0]：[n]チャンプ、オッドアイ、グレイ、[n]状況は？",
-  "en": "",
+  "en": "Champ, Oddeye, Gray, what is your status?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:044",
   "jp": "オッドアイ：[n]隊長、この施設の周りに、[n]数十個のセンサーが設置されています！",
-  "en": "",
+  "en": "Captain, there are dozens of sensors set up all around this facility!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_2:045",
   "jp": "チャンプ：[n]みんなすまん。[n]うっかり掛かっちまったぜ…。",
-  "en": "",
+  "en": "Sorry, everybody. I went and tripped one...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_53_2:046",
   "jp": "[v0]：[n]了解。[n]こちらも有益な情報を入手した。[n]すぐに合流する。",
-  "en": "",
+  "en": "Roger. We have obtained useful information as well. We will join you at once.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_53_1:055"
@@ -337,7 +337,7 @@
  {
   "id": "tactics_53_2:047",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -345,7 +345,7 @@
  {
   "id": "tactics_53_2:048",
   "jp": "[v0]：[n]敵の数は？",
-  "en": "",
+  "en": "How many enemies?",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_53_1:057"
@@ -353,14 +353,14 @@
  {
   "id": "tactics_53_2:049",
   "jp": "レイン：[n]…はい、警備用のWAPが8機です。",
-  "en": "",
+  "en": "...Yes, sir. Eight security WAPs.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:050",
   "jp": "[v0]：[n]よし、応戦しつつ離脱する。",
-  "en": "",
+  "en": "Very well. We will return fire and withdraw.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_53_1:059"
@@ -368,7 +368,7 @@
  {
   "id": "tactics_53_2:051",
   "jp": "オッドアイ：[n]了解です！",
-  "en": "",
+  "en": "Roger, sir!",
   "box": "tactics",
   "speaker": "オッドアイ",
   "dup": "tactics_05:021"
@@ -376,63 +376,63 @@
  {
   "id": "tactics_53_2:052",
   "jp": "レイン：[n]…全敵機の沈黙を確認。",
-  "en": "",
+  "en": "...All enemy machines confirmed silent.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:053",
   "jp": "[v0]：[n]…やはりWAPに乗っている方が[n]しっくりするな。",
-  "en": "",
+  "en": "...As I thought, being in a WAP feels more natural.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_53_2:054",
   "jp": "グレイ：[n]おや？[n]レインさん、顔が赤いけど[n]熱でもあるのかな？",
-  "en": "",
+  "en": "Oh? Rain-san, your face is red. Do you have a fever or something?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_53_2:055",
   "jp": "レイン：[n]え？そんな事ないわよ…。",
-  "en": "",
+  "en": "What? No, of course not...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:056",
   "jp": "オッドアイ：[n]あら、レインさん風邪ですか？[n]基地に戻ったら、ミルクたまご酒でも[n]飲んで寝たほうが良いですよ？",
-  "en": "",
+  "en": "Oh my, have you caught a cold, Rain-san? When we get back to base, you should drink some milk-and-egg sake and go to bed, okay?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_2:057",
   "jp": "チャンプ：[n]うへっ、なんだよその飲み物は…。",
-  "en": "",
+  "en": "Yuck, what the heck kinda drink is that...?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_53_2:058",
   "jp": "オッドアイ：[n]えぇ、知らないんですか？[n]風邪に良く効く飲み物ですよ。",
-  "en": "",
+  "en": "Whaaat, you've never heard of it? It works wonders on a cold.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_53_2:059",
   "jp": "レイン：[n]もう、大丈夫だから…。",
-  "en": "",
+  "en": "Honestly, I'm fine...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_53_2:060",
   "jp": "[v0]：[n]そうか、無理はするな。[n]任務は完了だ。[n]基地に帰投する。",
-  "en": "",
+  "en": "I see. Do not overdo it. The mission is complete. Returning to base.",
   "box": "tactics",
   "speaker": "[v0]"
  }

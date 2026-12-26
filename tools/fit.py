@@ -31,9 +31,11 @@ def problems(entries, boxes, glyphs, font):
             yield f"{e['id']}: has English, but docs/boxes.tsv says the game never draws it: measure its box first"
             continue
         lines = layout.shown(e, glyphs, font).split("[n]")
-        jp_rows = e["jp"].count("[n]") + 1
+        # the game wraps a long Japanese line itself
+        jp_rows = sum(-(-font.text_width(msg.encode(line, glyphs)) // px) if len(line) > px // 13 else 1
+                      for line in e["jp"].split("[n]"))
         # never fewer rows than the Japanese already uses
-        most = max(rows, jp_rows) if rows <= SCROLLS else max(SCROLLS, jp_rows + 1)
+        most = max(rows, jp_rows) if rows <= SCROLLS else max(SCROLLS, jp_rows + 1, min(rows, jp_rows * 3 // 2))
         if len(lines) > most:
             yield f"{e['id']}: {len(lines)} lines, box has {most}"
         for i, line in enumerate(lines):

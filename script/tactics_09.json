@@ -2,63 +2,63 @@
  {
   "id": "tactics_09:000",
   "jp": "チャンプ：[n]このはぐれ狩りっていうのは、[n]嫌なミッションだな…。",
-  "en": "",
+  "en": "Huntin' down strays... I hate this kinda mission...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_09:001",
   "jp": "バギー：[n]ま、キツイ仕事だし、[n]逃げたい気持ちもわかるがね…。",
-  "en": "",
+  "en": "Well, it's a tough job. Can't say I don't get why they'd want to run...",
   "box": "tactics",
   "speaker": "バギー"
  },
  {
   "id": "tactics_09:002",
   "jp": "オッドアイ：[n]傭兵達の共食いみたいなものですよね？[n]こちらも腕試しをされてるみたいで[n]嫌な感じです。",
-  "en": "",
+  "en": "It's like mercenaries eating each other, isn't it? And it kind of feels like we're being tested, too. I don't like it.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_09:003",
   "jp": "レイン：[n]気持ちはわかるけど、参加したくない者は、[n]このまま基地へ帰還したほうが良いわね。",
-  "en": "",
+  "en": "I know how you feel, but anyone who doesn't want to take part should go back to base now.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_09:004",
   "jp": "チャンプ：[n]いや、参加だ。[n]他の奴が行ったら、[n]ただの殺し合いになるしな。",
-  "en": "",
+  "en": "Nah, I'm in. If somebody else goes, it's just gonna turn into a killin' match.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_09:005",
   "jp": "オッドアイ：[n]私ももちろん行きますよ。[n]うちの隊なら被害を出さずに[n]済むかもしれないです。",
-  "en": "",
+  "en": "I'm going too, of course! If it's our squad, maybe we can get through this without anyone getting hurt.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_09:006",
   "jp": "レイン：[n]わかったわ。[n]隊長、行きましょう。",
-  "en": "",
+  "en": "All right. Let's go, Captain.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_09:007",
   "jp": "[v0]：[n]よし、各機索敵行動開始。",
-  "en": "",
+  "en": "Good. All units, begin searching for the enemy.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_09:008",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -72,84 +72,84 @@
  {
   "id": "tactics_09:010",
   "jp": "レイン：[n]脱走兵を発見。",
-  "en": "",
+  "en": "Deserter spotted.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_09:011",
   "jp": "[v0]：[n]逃げようとする相手も必死だ。[n]各機、十分警戒せよ。",
-  "en": "",
+  "en": "They are desperate to escape. All units, stay on full alert.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_09:012",
   "jp": "チャンプ：[n]了解だ！",
-  "en": "",
+  "en": "Roger that!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_09:013",
   "jp": "チャンプ：[n]2機目を発見した！",
-  "en": "",
+  "en": "Found the second one!",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_09:014",
   "jp": "[v0]：[n]残りは1機だ。[n]無理に―対―を挑まず、[n]僚機と連携して対処せよ。",
-  "en": "",
+  "en": "One machine left. Do not force a one-on-one fight. Work together with your wingmates.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_09:015",
   "jp": "オッドアイ：[n]任せてください。",
-  "en": "",
+  "en": "Leave it to me, sir.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_09:016",
   "jp": "オッドアイ：[n]最後の1機を発見しました！",
-  "en": "",
+  "en": "I found the last one!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_09:017",
   "jp": "[v0]：[n]各機、最後まで気を抜くな。",
-  "en": "",
+  "en": "All units, stay focused until the very end.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_09:018",
   "jp": "バギー：[n]ああ、もちろんだ！",
-  "en": "",
+  "en": "Yeah, sure thing!",
   "box": "tactics",
   "speaker": "バギー"
  },
  {
   "id": "tactics_09:019",
   "jp": "レイン：[n]逃亡WAP全機、無力化させました。[n]投降シグナルを受信。",
-  "en": "",
+  "en": "All fleeing WAPs have been neutralized. Receiving a surrender signal.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_09:020",
   "jp": "[v0]：[n]任務完了。[n]待機中の輸送ヘリに連絡だ。",
-  "en": "",
+  "en": "Mission complete. Contact the transport helicopter on standby.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_09:021",
   "jp": "レイン：[n]了解。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_01:022"
@@ -157,14 +157,14 @@
  {
   "id": "tactics_09:022",
   "jp": "チャンプ：[n]奴ら、戻ったら本国へ強制送還か…。",
-  "en": "",
+  "en": "So once they're back, they get deported home, huh...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_09:023",
   "jp": "バギー：[n]生きて帰れるだけマシなのかもな…。",
-  "en": "",
+  "en": "Maybe they're better off just getting to go back alive, y'know...",
   "box": "tactics",
   "speaker": "バギー"
  }

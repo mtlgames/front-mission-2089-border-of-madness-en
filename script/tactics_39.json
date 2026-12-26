@@ -2,14 +2,14 @@
  {
   "id": "tactics_39:000",
   "jp": "ライコフ：[n]みなさん準備はよろしいでしょうか？[n]仮想敵機に装備したパーツには[n]時間制限があります。[n]気をつけて下さい。",
-  "en": "",
+  "en": "Is everyone ready? There is a time limit on the parts fitted to the mock enemies. Please be careful.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:001",
   "jp": "[v0]：[n]了解だ。",
-  "en": "",
+  "en": "Roger.",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_01:005"
@@ -17,84 +17,84 @@
  {
   "id": "tactics_39:002",
   "jp": "レイン：[n]それにしても…。[n]ライコフさん、よくこんな[n]WAP組みましたね…。",
-  "en": "",
+  "en": "Still... Raikov-san, I'm amazed you managed to put together WAPs like these...",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_39:003",
   "jp": "チャンプ：[n]ああ。[n]なんというか…。",
-  "en": "",
+  "en": "Yeah. How do I put it...",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_39:004",
   "jp": "グレイ：[n]そんな戦力があったら、[n]こっちに回せと言うか…。",
-  "en": "",
+  "en": "If you've got that much firepower, I'd kind of like to say, send some our way...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_39:005",
   "jp": "ライコフ：[n]ふむ。[n]おっしゃりたい事はわかります。[n]これは私の私物というか、趣味で[n]組み上げたものでして…。",
-  "en": "",
+  "en": "Hmm. I understand what you would like to say. These are, how shall I put it, my personal property. I put them together as a hobby, you see...",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:006",
   "jp": "オッドアイ：[n]マニアックすぎですね。",
-  "en": "",
+  "en": "Wow, that's way too geeky.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_39:007",
   "jp": "ライコフ：[n]あなたに言われてしまうとは！",
-  "en": "",
+  "en": "To think I would hear that from you, of all people!",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:008",
   "jp": "オッドアイ：[n]わ、わたしは…[n]そんな趣味無いですよ！",
-  "en": "",
+  "en": "M-me...? I'm not into that kind of thing!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_39:009",
   "jp": "ライコフ：[n]ふふふ。[n]この仮想敵は見た目だけでは[n]無いのですっ！[n]心して下さい！",
-  "en": "",
+  "en": "Heh heh heh. These mock enemies are not just for show! Do prepare yourselves!",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:010",
   "jp": "グレイ：[n]あんたラスボスか…。",
-  "en": "",
+  "en": "What are you, the final boss...?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_39:011",
   "jp": "ライコフ：[n]こほん…。[n]それでは模擬戦闘を開始します。",
-  "en": "",
+  "en": "Ahem... Now then, let us commence the mock battle.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:012",
   "jp": "[v0]：[n]了解だ。[n]仮想敵を殲滅する。",
-  "en": "",
+  "en": "Roger. We will annihilate the mock enemy.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_39:013",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -108,182 +108,182 @@
  {
   "id": "tactics_39:015",
   "jp": "ライコフ：[n]やはりあなた達は強いですね。[n]それでは本命と行きましょうか！",
-  "en": "",
+  "en": "You are every bit as strong as I expected. Well then, shall we move on to the main attraction!",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:016",
   "jp": "オッドアイ：[n]え？[n]大型機まで！",
-  "en": "",
+  "en": "Huh? He's even got heavy machines!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_39:017",
   "jp": "グレイ：[n]ライコフのりのりだな…。",
-  "en": "",
+  "en": "Raikov's really getting into this...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_39:018",
   "jp": "レイン：[n]本当に私物…？",
-  "en": "",
+  "en": "Are those honestly his personal property...?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_39:019",
   "jp": "[v0]：[n]気にせず叩くぞ。",
-  "en": "",
+  "en": "Pay it no mind. Strike them down.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_39:020",
   "jp": "レイン：[n]仮想敵の反応消えました。",
-  "en": "",
+  "en": "The mock enemies are gone from radar.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_39:021",
   "jp": "[v0]：[n]模擬戦闘は順調だったようだ。",
-  "en": "",
+  "en": "It seems the mock battle went smoothly.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_39:022",
   "jp": "オッドアイ：[n]ライコフさ～ん？[n]模擬戦、終わりましたよ～？",
-  "en": "",
+  "en": "Raikov-saaan? The mock battle's over, you knooow?",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_39:023",
   "jp": "ライコフ：[n]…鬼だ。",
-  "en": "",
+  "en": "...You people are demons.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:024",
   "jp": "[v0]：[n]どうかしたか？",
-  "en": "",
+  "en": "Is something wrong?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_39:025",
   "jp": "ライコフ：[n]いえ…なんでもありません…。",
-  "en": "",
+  "en": "No... It is nothing at all...",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:026",
   "jp": "[v0]：[n]任務終了。[n]で、良いな？",
-  "en": "",
+  "en": "Mission complete. Is that acceptable?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_39:027",
   "jp": "ライコフ：[n]い、良いですよ…。[n]任務終了です。",
-  "en": "",
+  "en": "Y-yes, that is acceptable... Mission complete.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:028",
   "jp": "グレイ：[n]報酬貰っちゃって良いんだよな？",
-  "en": "",
+  "en": "So we really get to keep the pay for this, right?",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_39:029",
   "jp": "ライコフ：[n]貰っちゃって下さい。",
-  "en": "",
+  "en": "Please, just take it.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:030",
   "jp": "オッドアイ：[n]あーあ、ライコフさん…、[n]ちょっと可哀想。",
-  "en": "",
+  "en": "Aww, poor Raikov-san... I feel kinda bad for him.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_39:031",
   "jp": "ライコフ：[n]そろそろタイムリミットです。",
-  "en": "",
+  "en": "You are almost at the time limit.",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:032",
   "jp": "オッドアイ：[n]ふう、やっぱり慎重すぎちゃいましたね。",
-  "en": "",
+  "en": "Phew, guess we really were too careful.",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_39:033",
   "jp": "ライコフ：[n]どうですか？[n]私の特殊機の力は！",
-  "en": "",
+  "en": "Well? What do you think of the power of my special units!",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:034",
   "jp": "[v0]：[n]操縦に迷いがあったようだ。",
-  "en": "",
+  "en": "There seems to have been some hesitation in our piloting.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_39:035",
   "jp": "グレイ：[n]…私物って聞いて、遠慮がありましたね。",
-  "en": "",
+  "en": "...We heard they were your own property, so we went easy on them.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_39:036",
   "jp": "チャンプ：[n]ま、実戦ならこんな事は無いがな。",
-  "en": "",
+  "en": "Well, this sorta thing ain't gonna happen in real combat.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_39:037",
   "jp": "ライコフ：[n]で、私の特殊機は…。",
-  "en": "",
+  "en": "So, about my special units...",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:038",
   "jp": "レイン：[n]ライコフさん…[n]模擬戦のデータは取れたんですよね？",
-  "en": "",
+  "en": "Raikov-san... You did get your data from the mock battle, didn't you?",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_39:039",
   "jp": "ライコフ：[n]あ、はい…。[n]データは取れました。[n]テストは終了です…。",
-  "en": "",
+  "en": "Ah, yes... I have the data. The test is concluded...",
   "box": "tactics",
   "speaker": "ライコフ"
  },
  {
   "id": "tactics_39:040",
   "jp": "[v0]：[n]どうかしたか？",
-  "en": "",
+  "en": "Is something wrong?",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_39:024"
@@ -291,7 +291,7 @@
  {
   "id": "tactics_39:041",
   "jp": "ライコフ：[n]いえ…なんでもありません…。",
-  "en": "",
+  "en": "No... It is nothing at all...",
   "box": "tactics",
   "speaker": "ライコフ",
   "dup": "tactics_39:025"
@@ -299,7 +299,7 @@
  {
   "id": "tactics_39:042",
   "jp": "[v0]：[n]任務終了。[n]で、良いな？",
-  "en": "",
+  "en": "Mission complete. Is that acceptable?",
   "box": "tactics",
   "speaker": "[v0]",
   "dup": "tactics_39:026"
@@ -307,7 +307,7 @@
  {
   "id": "tactics_39:043",
   "jp": "ライコフ：[n]い、良いですよ…。[n]任務終了です。",
-  "en": "",
+  "en": "Y-yes, that is acceptable... Mission complete.",
   "box": "tactics",
   "speaker": "ライコフ",
   "dup": "tactics_39:027"

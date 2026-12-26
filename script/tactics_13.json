@@ -2,28 +2,28 @@
  {
   "id": "tactics_13:000",
   "jp": "レイン：[n]パルンタ砂漠西渓谷エリアに[n]到着しました。",
-  "en": "",
+  "en": "We've arrived in the West Valley area of the Parunta Desert.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_13:001",
   "jp": "オッドアイ：[n]話には聞いていましたけど、[n]兵器の残骸が山のようにありますね。[n]使えるパーツがいっぱい[n]ありそうだけど…。",
-  "en": "",
+  "en": "I'd heard the stories, but there really are mountains of wrecked weapons here. I bet there are tons of parts we could still use...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_13:002",
   "jp": "[v0]：[n]これが鉄屑の谷と呼ばれている所以だ。[n]立ち止まっていては流れ弾を[n]くらう可能性がある。[n]各機、速やかに作戦を開始する。",
-  "en": "",
+  "en": "This is why it is called the Valley of Scrap Iron. If we stand still, we may be hit by stray bullets. All units, begin the operation without delay.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_13:003",
   "jp": "グレイ：[n]了解！",
-  "en": "",
+  "en": "Roger!",
   "box": "tactics",
   "speaker": "グレイ",
   "dup": "tactics_11:034"
@@ -31,56 +31,56 @@
  {
   "id": "tactics_13:004",
   "jp": "レイン：[n]隊長！[n]ローター音感知。[n]戦闘ヘリです。",
-  "en": "",
+  "en": "Captain! I'm picking up rotor noise. It's combat helicopters.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_13:005",
   "jp": "チャンプ：[n]敵の反応が早いな。[n]隊長どうする？",
-  "en": "",
+  "en": "They're quick to react. What do we do, Captain?",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_13:006",
   "jp": "[v0]：[n]ヘリを先に墜とす。[n]各機、連携する事を忘れるな。",
-  "en": "",
+  "en": "We shoot down the helicopters first. All units, do not forget to work together.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_13:007",
   "jp": "レイン：[n]了解、陣形に注意します。",
-  "en": "",
+  "en": "Roger. I'll watch our formation.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_13:008",
   "jp": "補給部隊：[n]消耗したら補給車輌の隣に来てくれ。[n]弾薬の補給と修理を行う。",
-  "en": "",
+  "en": "If you're worn down, pull up next to the supply vehicle. We'll restock your ammo and make repairs.",
   "box": "tactics",
   "speaker": "補給部隊"
  },
  {
   "id": "tactics_13:009",
   "jp": "オッドアイ：[n]了解です、頼りにしてます！",
-  "en": "",
+  "en": "Roger that! We're counting on you!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_13:010",
   "jp": "[v0]：[n]戦闘開始だ。",
-  "en": "",
+  "en": "Commence battle.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_13:011",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜。",
-  "en": "",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] is shot down.",
   "box": "tactics",
   "dup": "tactics_01:012"
  },
@@ -94,56 +94,56 @@
  {
   "id": "tactics_13:013",
   "jp": "レイン：[n]敵WAPを確認。",
-  "en": "",
+  "en": "Enemy WAPs confirmed.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_13:014",
   "jp": "チャンプ：[n]来やがった。",
-  "en": "",
+  "en": "Here they come, damn 'em.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_13:015",
   "jp": "グレイ：[n]敵の数が多いな。",
-  "en": "",
+  "en": "There sure are a lot of them.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_13:016",
   "jp": "[v0]：[n]各機、補給車輌を守れ。[n]補給が絶たれると、我々も鉄屑になる。",
-  "en": "",
+  "en": "All units, protect the supply vehicle. If our supplies are cut off, we will end up as scrap iron, too.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_13:017",
   "jp": "レイン：[n]さらに敵WAPの反応…。[n]4機です。",
-  "en": "",
+  "en": "I'm picking up more enemy WAPs... Four of them.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_13:018",
   "jp": "オッドアイ：[n]もう、次から次へと…。",
-  "en": "",
+  "en": "Oh, come on, they just keep coming...",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_13:019",
   "jp": "グレイ：[n]これが鉄屑の谷…。",
-  "en": "",
+  "en": "So this is the Valley of Scrap Iron...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_13:020",
   "jp": "レイン：[n]敵部隊完全に沈黙しました。",
-  "en": "",
+  "en": "The enemy unit has been completely silenced.",
   "box": "tactics",
   "speaker": "レイン",
   "dup": "tactics_07:017"
@@ -151,77 +151,77 @@
  {
   "id": "tactics_13:021",
   "jp": "チャンプ：[n]さすがにこれ以上敵の増援は無さそうだ。",
-  "en": "",
+  "en": "Even these guys can't have any more reinforcements comin'.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_13:022",
   "jp": "グレイ：[n]なんとか片付きましたね。",
-  "en": "",
+  "en": "We managed to clean them up somehow.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_13:023",
   "jp": "チャンプ：[n]グレイ、特殊部隊は[n]伊達じゃないようだな。",
-  "en": "",
+  "en": "Gray, looks like that special forces stuff ain't just for show.",
   "box": "tactics",
   "speaker": "チャンプ"
  },
  {
   "id": "tactics_13:024",
   "jp": "グレイ：[n]この程度ならなんとか…。",
-  "en": "",
+  "en": "I can just about manage if it's only this much...",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_13:025",
   "jp": "レイン：[n]隊長。[n]司令部より帰還命令が入りました。",
-  "en": "",
+  "en": "Captain. Headquarters has ordered us to return.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_13:026",
   "jp": "[v0]：[n]よし、任務完了だ。",
-  "en": "",
+  "en": "Good. Mission complete.",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_13:027",
   "jp": "レイン：[n]周囲に敵の反応ありません。",
-  "en": "",
+  "en": "No enemy readings in the area.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_13:028",
   "jp": "[v0]：[n]これだけの戦闘は久しぶりだ。[n]各機異常はないか。",
-  "en": "",
+  "en": "It has been a long time since I was in a battle like that. All units, any problems?",
   "box": "tactics",
   "speaker": "[v0]"
  },
  {
   "id": "tactics_13:029",
   "jp": "オッドアイ：[n]装甲は穴だらけですが大丈夫です。",
-  "en": "",
+  "en": "My armor's full of holes, but I'm okay!",
   "box": "tactics",
   "speaker": "オッドアイ"
  },
  {
   "id": "tactics_13:030",
   "jp": "グレイ：[n]…なんとか生きてます。",
-  "en": "",
+  "en": "...I'm alive. Somehow.",
   "box": "tactics",
   "speaker": "グレイ"
  },
  {
   "id": "tactics_13:031",
   "jp": "チャンプ：[n]グレイ、特殊部隊は[n]伊達じゃないようだな。",
-  "en": "",
+  "en": "Gray, looks like that special forces stuff ain't just for show.",
   "box": "tactics",
   "speaker": "チャンプ",
   "dup": "tactics_13:023"
@@ -229,14 +229,14 @@
  {
   "id": "tactics_13:032",
   "jp": "レイン：[n]みんなおつかれさま。[n]丁度、司令部より帰還命令が入りました。",
-  "en": "",
+  "en": "Good work, everyone. Headquarters has just ordered us to return.",
   "box": "tactics",
   "speaker": "レイン"
  },
  {
   "id": "tactics_13:033",
   "jp": "[v0]：[n]まだ運には見放されていないようだ。[n]よし、任務完了だ。",
-  "en": "",
+  "en": "It seems our luck has not abandoned us yet. Good. Mission complete.",
   "box": "tactics",
   "speaker": "[v0]"
  }

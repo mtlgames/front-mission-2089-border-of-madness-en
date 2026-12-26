@@ -2,398 +2,398 @@
  {
   "id": "station_22:000",
   "jp": "チャンプ：[n]ほらグレイ、そっちだ。[n]持ったか？",
-  "en": "",
+  "en": "C'mon, Gray, get that side. Got it?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_22:001",
   "jp": "グレイ：[n]いいぞチャンプ。[n]あ、まった、上げすぎだ。",
-  "en": "",
+  "en": "Okay, Champ. Oh, wait, that's too high.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_22:002",
   "jp": "チャンプ：[n]すまん。[n]力が入りすぎた。[n]しかしよぉ、この爆撃された跡を[n]片付けるのは、ヴァンツァーで[n]やったほうが早くねぇか？",
-  "en": "",
+  "en": "Sorry. Guess I put too much muscle into it. But hey, wouldn't it be quicker to clean up after this bombing with wanzers?",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_22:003",
   "jp": "レイン：[n]ヴァンツァーだと、使えるものまで[n]壊してしまうでしょう？[n]あ、隊長すみません、次はそこの机[n]―緒に持ってください。",
-  "en": "",
+  "en": "With wanzers, we'd end up breaking the things we can still use, wouldn't we? Oh, excuse me, Captain, could you help me carry that desk there next?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:004",
   "jp": "[v0]：[n]わかった。[n]で、何処に運べば良い？",
-  "en": "",
+  "en": "Understood. So, where should we carry it?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:005",
   "jp": "レイン：[n]いったん外ですね。[n]建物自体は、すでに業者に[n]改築を頼んでるみたいです。",
-  "en": "",
+  "en": "Outside for the time being. As for the building itself, it seems they have already asked a contractor to do the renovation.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:006",
   "jp": "オッドアイ：[n]このエアコンもだめですね。[n]そもそも型が古いんですよ…。",
-  "en": "",
+  "en": "This air conditioner's a goner, too. I mean, the model's ancient to begin with...",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_22:007",
   "jp": "レイン：[n]元が古い建物だったしね。[n]どうせなら新築してくれないかしら…。",
-  "en": "",
+  "en": "Well, it was an old building in the first place. If they're going to all this trouble, I wish they'd just build us a new one...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:008",
   "jp": "オッドアイ：[n]いいですね。[n]司令に頼んでください！",
-  "en": "",
+  "en": "Ooh, I like that. Please ask the Commander for us!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_22:009",
   "jp": "[v0]：[n]建物を豪華にするぐらいなら、[n]まずWAPの強化パーツを依頼した方が[n]現実的だろうな。",
-  "en": "",
+  "en": "Rather than making the building more luxurious, it would be more realistic to request enhanced parts for our WAPs first.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:010",
   "jp": "レイン：[n]たしかに。[n]あの謎のヴァンツァーがさらに[n]強化して襲ってきたら、今の装備では[n]歯が立ちませんね…。[n]次があればの話ですが。",
-  "en": "",
+  "en": "That is true. If those mystery wanzers come back even stronger than before, we won't stand a chance with our present equipment... If there is a next time, that is.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:011",
   "jp": "オッドアイ：　[n]あ、私はWAPパーツのほうが良いかも！",
-  "en": "",
+  "en": "Oddeye:[n]Oh, I think I'd rather have the WAP parts, too!",
   "box": "station"
  },
  {
   "id": "station_22:012",
   "jp": "チャンプ：[n]あのなあ、寝床でさえ被害受けて[n]るんだぞ？[n]WAPどころじゃないだろ…。",
-  "en": "",
+  "en": "C'mon, you know even our bunks got hit, right? This ain't the time to be thinkin' about WAPs...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_22:013",
   "jp": "オッドアイ：[n]えぇー。[n]私はWAPで寝るから平気ですよ？",
-  "en": "",
+  "en": "Awww. But I can just sleep in my WAP, so I'm fine, you know?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_22:014",
   "jp": "チャンプ：[n]シャワーはどうすんだ？[n]しばらく食事だってろくなもん食えねーぞ？",
-  "en": "",
+  "en": "And what're you gonna do about showers? You ain't gettin' any decent food for a while, either.",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_22:015",
   "jp": "オッドアイ：[n]レーションならあるし、シャワーは海岸で[n]借りるから平気です。[n]しかもWAPで行けば―石二鳥です！",
-  "en": "",
+  "en": "We've got rations, and I'll just borrow a shower down at the beach, so I'm fine. And if I go by WAP, that's two birds with one stone!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_22:016",
   "jp": "グレイ：[n]こんないつ戦争が起こるかわからないのに、[n]海の家なんてやってないんじゃ…？",
-  "en": "",
+  "en": "War could break out any day now. I doubt the beach huts are even open...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_22:017",
   "jp": "オッドアイ：[n]あーそっか…[n]でも水道の設備は残ってるはずだから[n]きっと使えますよ！",
-  "en": "",
+  "en": "Ohhh, right... But the plumbing's got to still be there, so I bet it works!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_22:018",
   "jp": "グレイ：[n]勝手に使うのかい？　︀[n]それはそれで、モラルの問題が…。",
-  "en": "",
+  "en": "You'd use it without asking? That's kind of a moral issue in itself...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_22:019",
   "jp": "レイン：[n]その問題もあるけど、そもそも基地から[n]ヴァンツァーを出すなら司令の許可が[n]いるわよ。",
-  "en": "",
+  "en": "There's that, too, but in the first place, you'd need the Commander's permission to take a wanzer off the base.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:020",
   "jp": "オッドアイ：[n]んー。[n]許可出ないですかねぇ？",
-  "en": "",
+  "en": "Hmmm. You don't think he'd give me permission?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_22:021",
   "jp": "レイン：[n]隊長、どう思います？",
-  "en": "",
+  "en": "Captain, what do you think?",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:022",
   "jp": "[v0]：[n]そうだな。[n]私からも交渉してはみるが、[n]期待しない方が良い。[n]むしろ、各自で申請してみてはどうだ？",
-  "en": "",
+  "en": "Let me see. I will try to negotiate as well, but do not expect too much. Rather, why not each submit a request of your own?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:023",
   "jp": "レイン：[n]申請ね…。[n]確かにWAPパーツの発注が[n]先かもしれないわ。",
-  "en": "",
+  "en": "A request, hm... Ordering WAP parts may indeed have to come first.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:024",
   "jp": "レイン：[n]また襲撃ですか！？[n]わかりました、出撃準備します。",
-  "en": "",
+  "en": "Another raid!? Understood, I will prepare to sortie.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:025",
   "jp": "チャンプ：[n]傭兵の給料あげてくれねぇかなぁ…。",
-  "en": "",
+  "en": "Wish they'd bump up our mercenary pay...",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_22:026",
   "jp": "チャンプ：[n]便乗で敵軍傭兵部隊か…。[n]よし、準備する！",
-  "en": "",
+  "en": "So an enemy mercenary unit's cashin' in on our mess... Alright, I'll get ready!",
   "box": "station",
   "speaker": "チャンプ"
  },
  {
   "id": "station_22:027",
   "jp": "オッドアイ：[n]ヴァンツァーの使用許可か、新パーツか…[n]どっちも頼めないかなぁ。",
-  "en": "",
+  "en": "Permission to use my wanzer, or new parts... Can't I ask for both?",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_22:028",
   "jp": "オッドアイ：[n]え？今度は違う部隊ですか？[n]怨まれてますねウチの基地…。[n]すぐに準備します！",
-  "en": "",
+  "en": "Huh? It's a different unit this time? Our base has sure made a lot of enemies... I'll get ready right away!",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_22:029",
   "jp": "グレイ：[n]みんなで頼めば何か許可して[n]もらえるんだろうか…。",
-  "en": "",
+  "en": "If we all asked together, I wonder if they'd approve something for us...",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_22:030",
   "jp": "グレイ：[n]泣きっ面に蜂ってやつですね…。[n]出撃準備をします。",
-  "en": "",
+  "en": "When it rains, it pours, huh... I'll prepare to sortie.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_22:031",
   "jp": "エレン：[n]これはまあ、派手にやられたわね…。",
-  "en": "",
+  "en": "Well, well, they sure did a number on this place...",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_22:032",
   "jp": "レイン：[n]あ、エレンさん…。",
-  "en": "",
+  "en": "Oh, Ellen-san...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:033",
   "jp": "エレン：[n]基地が襲撃されたって聞いたから、[n]見に来たけど、これはひどいわね。",
-  "en": "",
+  "en": "I heard the base had been raided, so I came to take a look, but this is awful.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_22:034",
   "jp": "[v0]：[n]敵の情報などは、[n]すでに司令に報告しておいた。[n]明らかに、この基地を狙ってきた様子を[n]見ると、アルケミストとの関係を[n]疑うべきだろう。",
-  "en": "",
+  "en": "I have already reported what we know of the enemy to the Commander. Seeing how clearly they were after this base, we should suspect a connection with Alchemist.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:035",
   "jp": "エレン：[n]ええ、報告はしておいたわ。[n]ただ私達の国境調査任務は終了になったの。[n]だからファルコン司令に挨拶に寄ったのよ。",
-  "en": "",
+  "en": "Yes, I've put in my report, too. But our border investigation assignment has been ended. That's why I stopped by, to say goodbye to Commander Falcon.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_22:036",
   "jp": "レイン：[n]え、どうしてですか？[n]国境警備隊の傭兵基地まで襲われて[n]いるのに…。",
-  "en": "",
+  "en": "What? But why? Even a mercenary base of the border guard has been attacked...",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:037",
   "jp": "エレン：[n]ここからは正規軍の仕事だって、[n]言われてね…。[n]でも…今までの様子だと、あまり[n]期待しないほうが良いかもね。",
-  "en": "",
+  "en": "They told me it's a job for the regular army from here on... But... going by how they've been so far, you're better off not expecting too much.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_22:038",
   "jp": "オッドアイ：[n]なーんか、イヤな感じですね。[n]わたし、軍が嫌いになりそうです。",
-  "en": "",
+  "en": "I dunno, something about this feels icky. I think I'm starting to hate the army.",
   "box": "station",
   "speaker": "オッドアイ"
  },
  {
   "id": "station_22:039",
   "jp": "グレイ：[n]機密に関わる部署にいれば、[n]みんな同じようになるさ。[n]あまり気にしないほうが良いと思うよ。",
-  "en": "",
+  "en": "Anyone who works in a department that deals with secrets ends up like that. I think you're better off not letting it bother you.",
   "box": "station",
   "speaker": "グレイ"
  },
  {
   "id": "station_22:040",
   "jp": "エレン：[n]グレイの言うとおりよ、レイン。[n]あまり気にしないでね。[n]また会いましょう。",
-  "en": "",
+  "en": "It's just like Gray says, Rain. Don't let it get to you, okay? Let's meet again.",
   "box": "station",
   "speaker": "エレン"
  },
  {
   "id": "station_22:041",
   "jp": "レイン：[n]あ、はい。[n]大丈夫です。[n]ありがとうございます。",
-  "en": "",
+  "en": "Oh, yes. I'm all right. Thank you very much.",
   "box": "station",
   "speaker": "レイン"
  },
  {
   "id": "station_22:042",
   "jp": "太り気味のマット：[n]ピーターの件、聞いたか？[n]ミサイルが降ってきたとき、たまたま[n]レーダーの点検中で…[n]直撃だったらしい。[n]死体も残らなかったそうだ…くそっ！",
-  "en": "",
+  "en": "You heard about Peter? When the missiles came down, he just happened to be out checking the radar... They say it was a direct hit. Didn't even leave a body... Damn it!",
   "box": "station",
   "speaker": "太り気味のマット"
  },
  {
   "id": "station_22:043",
   "jp": "陰気なガブリエル：[n]…ユウジは…休暇に入った…[n]整備班は…こんなときに新製品が届いて[n]おおわらわだ…[n]そりゃあ…愚痴も出るよ…",
-  "en": "",
+  "en": "...Yuji's... gone on leave... Maintenance crew... new products came in, now of all times... it's chaos... Yeah... no wonder they gripe...",
   "box": "station",
   "speaker": "陰気なガブリエル"
  },
  {
   "id": "station_22:044",
   "jp": "ファルコン：[n]現在、我が基地は先日の戦いで[n]破壊された設備の修復、人員及び装備の[n]再配備を進めている。",
-  "en": "",
+  "en": "At present, our base is repairing the facilities destroyed in the recent battle, and reassigning personnel and equipment.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_22:045",
   "jp": "[v0]：[n]パイロットや整備兵たちまで駆り出しての[n]作業だ。[n]スタッフのぼやきが聞こえるほどのな。",
-  "en": "",
+  "en": "You have even the pilots and the mechanics working on it. Enough that one can hear the staff grumbling.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:046",
   "jp": "ファルコン：[n]そんな忙しい中、君達のWAPを優先して[n]整備しておいたという事は感謝して[n]欲しいものだ。",
-  "en": "",
+  "en": "Busy as we all are, I would like you to appreciate that we gave priority to the maintenance of your WAPs.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_22:047",
   "jp": "[v0]：[n]考えあってのことだろう。",
-  "en": "",
+  "en": "I imagine you had something in mind.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:048",
   "jp": "ファルコン：[n]まぁ、当然だな。[n]現在、この基地の近くに小規模ながら[n]敵の部隊が展開中との情報が入った。",
-  "en": "",
+  "en": "Well, naturally. We have just received word that an enemy unit, albeit a small one, is deploying near this base.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_22:049",
   "jp": "[v0]：[n]このタイミングで仕掛ける…[n]例の部隊か？",
-  "en": "",
+  "en": "To strike at a time like this... Is it that unit?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:050",
   "jp": "ファルコン：[n]違うようだ。[n]基地修復の隙に、攻撃を仕掛ける[n]敵軍傭兵部隊だな。[n]基地の兵装及び設備は修復中のため[n]使用不能だ。[n]君達の部隊だけが、唯―の戦力と[n]言っていいだろう。[n]そこで、修復中の基地の警護を[n]してもらいたい。",
-  "en": "",
+  "en": "It seems not. It is an enemy mercenary unit, launching an attack while the base is under repair. The base's armaments and facilities are being repaired and cannot be used. It is fair to say your squad is the only fighting force we have. I therefore want you to guard the base while the repairs are underway.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_22:051",
   "jp": "[v0]：[n]それで、考えられる敵戦力は？",
-  "en": "",
+  "en": "So, what enemy forces can we expect?",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:052",
   "jp": "ファルコン：[n]この状況、このタイミングで攻撃を[n]仕掛けてくるとなると、[n]前線に配備されつつある拠点制圧用の[n]大型WAPを中心とする部隊だと思われる。",
-  "en": "",
+  "en": "If they are attacking in this situation, at this moment, I believe it is a unit built around the heavy WAPs for seizing bases that are now being deployed to the front.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_22:053",
   "jp": "[v0]：[n]厄介だな。",
-  "en": "",
+  "en": "That is trouble.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:054",
   "jp": "ファルコン：[n]今回は私も作戦指揮に入る。[n]大型WAPの実戦配備については、[n]まだ日が浅い。[n]君達の実戦データを参考に作戦稼動時間を[n]推定すると、大型WAPは10ターンを[n]目処に攻撃を打ち切り撤退行動に[n]移るだろう。[n]それまでなんとしても防衛してくれ。",
-  "en": "",
+  "en": "This time I will take part in commanding the operation as well. Heavy WAPs have only recently been deployed in combat. Estimating their operating time from your combat data, they should break off the attack at around 10 turns and begin to withdraw. Defend the base until then, whatever it takes.",
   "box": "station",
   "speaker": "ファルコン"
  },
  {
   "id": "station_22:055",
   "jp": "[v0]：[n]大型WAPのスタミナ切れを作戦に[n]組み込むと言うことか。[n]了解だ。[n]出撃準備にかかる。",
-  "en": "",
+  "en": "So we will work the heavy WAPs' lack of stamina into our plan. Understood. We will prepare to sortie.",
   "box": "station",
   "speaker": "[v0]"
  },
  {
   "id": "station_22:056",
   "jp": "ファルコン：[n]今回は私も作戦指揮に入る。[n]大型WAPの実戦配備については、[n]まだ日が浅い。[n]君達の実戦データを参考に作戦稼動時間を[n]推定すると、大型WAPは10ターンを[n]目処に攻撃を打ち切り撤退行動に[n]移るだろう。[n]それまでなんとしても防衛してくれ。",
-  "en": "",
+  "en": "This time I will take part in commanding the operation as well. Heavy WAPs have only recently been deployed in combat. Estimating their operating time from your combat data, they should break off the attack at around 10 turns and begin to withdraw. Defend the base until then, whatever it takes.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_22:054"
@@ -401,7 +401,7 @@
  {
   "id": "station_22:057",
   "jp": "？？？：[n]…バーサーカー隊も失敗か。[n]ナンバーズの頂点の[n]部隊だったはずだが…。[n]仕方がない。[n]あの隊にはしばらく関わらない方が正解だ。[n]ちっ、バレット[v0]め…[n]まだ俺の邪魔をするのか…。",
-  "en": "",
+  "en": "...So Berserker's team blew it too, huh. And they were supposed to be the very top of the Numbers... Oh well. Smart move's to steer clear of that squad for a while. Tch, damn you, Bullet [v0]... Still getting in my way, are you...?",
   "box": "station",
   "speaker": "？？？"
  }
