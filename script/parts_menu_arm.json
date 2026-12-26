@@ -2638,13 +2638,13 @@
  {
   "id": "parts_menu_arm:410",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_menu_arm"
  },
  {
   "id": "parts_menu_arm:411",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_menu_arm",
   "dup": "parts_menu_arm:410"
  }

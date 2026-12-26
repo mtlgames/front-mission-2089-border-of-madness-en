@@ -2,307 +2,307 @@
  {
   "id": "parts_help_cp:000",
   "jp": "クロックダブラー：ＣＯＭ[n]格闘　７　　　近　７　　　遠　７　　　回避　７",
-  "en": "",
+  "en": "Clock Doubler M: Computer[n]Fight 7  Short 7[n]Long 7  Agility 7",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:001",
   "jp": "アエス　︀SⅠｰ053：ＣＯＭ[n]格闘　０　　　近　３０　　　遠　２　　　回避　０",
-  "en": "",
+  "en": "AДC: Computer[n]Fight 0  Short 30[n]Long 2  Agility 0",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:002",
   "jp": "ゼラ　︀Z︀Rｰ06St︀：ＣＯＭ[n]格闘　８　　　近　８　　　遠　８　　　回避　８",
-  "en": "",
+  "en": "Zera: Computer[n]Fight 8  Short 8[n]Long 8  Agility 8",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:003",
   "jp": "ロゴス　︀RGｰ0404：ＣＯＭ[n]格闘　１４　　　近　７　　　遠　９　　　回避　２",
-  "en": "",
+  "en": "PHЁHC: Computer[n]Fight 14  Short 7[n]Long 9  Agility 2",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:004",
   "jp": "リコル又　︀AX︀ｰ7：ＣＯＭ[n]格闘　１０　　　近　１０　　　遠　１０　　　回避　１０",
-  "en": "",
+  "en": "Licorne: Computer[n]Fight 10  Short 10[n]Long 10  Agility 10",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:005",
   "jp": "レヨン　︀ELｰ002：ＣＯＭ[n]格闘　２　　　近　３０　　　遠　８　　　回避　０",
-  "en": "",
+  "en": "Rayon: Computer[n]Fight 2  Short 30[n]Long 8  Agility 0",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:006",
   "jp": "ピューラ　︀HRｰB︀L：ＣＯＭ[n]格闘　１４　　　近　８　　　遠　１０　　　回避　８",
-  "en": "",
+  "en": "OЧPA: Computer[n]Fight 14  Short 8[n]Long 10  Agility 8",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:007",
   "jp": "ミーティアV︀Gｰ15PR：ＣＯＭ[n]格闘　６　　　近　３６　　　遠　１６　　　回避　１６",
-  "en": "",
+  "en": "Meteor: Computer[n]Fight 6  Short 36[n]Long 16  Agility 16",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:008",
   "jp": "ゼヒフィーWSTｰ288：ＣＯＭ[n]格闘　０　　　近　４０　　　遠　８　　　回避　１６",
-  "en": "",
+  "en": "Sechvie: Computer[n]Fight 0  Short 40[n]Long 8  Agility 16",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:009",
   "jp": "カルディア　︀K︀GｰA2：ＣＯＭ[n]格闘　２２　　　近　１０　　　遠　１０　　　回避　２２",
-  "en": "",
+  "en": "ØAPГ3A: Computer[n]Fight 22  Short 10[n]Long 10  Agility 22",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:010",
   "jp": "カロル　︀SⅠｰ088：ＣＯＭ[n]格闘　２０　　　近　２０　　　遠　２０　　　回避　２０",
-  "en": "",
+  "en": "Calor: Computer[n]Fight 20  Short 20[n]Long 20  Agility 20",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:011",
   "jp": "クリエ　︀NCｰ168：ＣＯＭ[n]格闘　２８　　　近　２８　　　遠　２８　　　回避　２８",
-  "en": "",
+  "en": "Crier: Computer[n]Fight 28  Short 28[n]Long 28  Agility 28",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:012",
   "jp": "エスカトン　︀Z︀Rｰ15：ＣＯＭ[n]格闘　３４　　　近　３４　　　遠　３４　　　回避　３４",
-  "en": "",
+  "en": "Esxaton: Computer[n]Fight 34  Short 34[n]Long 34  Agility 34",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:013",
   "jp": "ギガス　︀RGｰ0433：ＣＯＭ[n]格闘　３０　　　近　３８　　　遠　３８　　　回避　３０",
-  "en": "",
+  "en": "Gigas: Computer[n]Fight 30  Short 38[n]Long 38  Agility 30",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:014",
   "jp": "アクシオーマ　︀AX︀ｰ5：ＣＯＭ[n]格闘　３８　　　近　３０　　　遠　３０　　　回避　３８",
-  "en": "",
+  "en": "AЛТØΠHA: Computer[n]Fight 38  Short 30[n]Long 30  Agility 38",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:015",
   "jp": "アルジェントAGTｰ44：ＣＯＭ[n]格闘　３８　　　近　４０　　　遠　４２　　　回避　４０",
-  "en": "",
+  "en": "Argento: Computer[n]Fight 38  Short 40[n]Long 42  Agility 40",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:016",
   "jp": "ルイード　︀ELｰ007：ＣＯＭ[n]格闘　４４　　　近　３８　　　遠　３８　　　回避　４０",
-  "en": "",
+  "en": "Ruido: Computer[n]Fight 44  Short 38[n]Long 38  Agility 40",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:017",
   "jp": "スパイラ　︀HRｰRD︀：ＣＯＭ[n]格闘　４６　　　近　４６　　　遠　４６　　　回避　４６",
-  "en": "",
+  "en": "COA3PA: Computer[n]Fight 46  Short 46[n]Long 46  Agility 46",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:018",
   "jp": "アルテア　︀V︀Gｰ15T〇：ＣＯＭ[n]格闘　５０　　　近　４２　　　遠　４２　　　回避　５０",
-  "en": "",
+  "en": "AMЭЧAØC: Computer[n]Fight 50  Short 42[n]Long 42  Agility 50",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:019",
   "jp": "テロスWSTｰ28Ex︀x︀：ＣＯＭ[n]格闘　４２　　　近　５０　　　遠　５０　　　回避　４２",
-  "en": "",
+  "en": "Teros: Computer[n]Fight 42  Short 50[n]Long 50  Agility 42",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:020",
   "jp": "リピス　︀K︀GｰE6：ＣＯＭ[n]格闘　５４　　　近　４６　　　遠　４６　　　回避　５４",
-  "en": "",
+  "en": "Ripis: Computer[n]Fight 54  Short 46[n]Long 46  Agility 54",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:021",
   "jp": "キュオ　︀NCｰ268：ＣＯＭ[n]格闘　４６　　　近　５４　　　遠　５４　　　回避　４６",
-  "en": "",
+  "en": "Quo: Computer[n]Fight 46  Short 54[n]Long 54  Agility 46",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:022",
   "jp": "パライオン　︀Z︀Rｰ28：ＣＯＭ[n]格闘　３８　　　近　６０　　　遠　８４　　　回避　４２",
-  "en": "",
+  "en": "OAPA3HM: Computer[n]Fight 38  Short 60[n]Long 84  Agility 42",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:023",
   "jp": "スファンクスRGｰ067：ＣＯＭ[n]格闘　７２　　　近　４０　　　遠　４６　　　回避　６６",
-  "en": "",
+  "en": "Shinx: Computer[n]Fight 72  Short 40[n]Long 46  Agility 66",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:024",
   "jp": "ヴァーゴ　︀AX︀ｰ3：ＣＯＭ[n]格闘　５４　　　近　７０　　　遠　６０　　　回避　５６",
-  "en": "",
+  "en": "Virgo: Computer[n]Fight 54  Short 70[n]Long 60  Agility 56",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:025",
   "jp": "サフィール　︀AGTｰ88：ＣＯＭ[n]格闘　６０　　　近　７２　　　遠　６８　　　回避　６４",
-  "en": "",
+  "en": "Saphir: Computer[n]Fight 60  Short 72[n]Long 68  Agility 64",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:026",
   "jp": "エクレール　︀ELｰ009：ＣＯＭ[n]格闘　７０　　　近　６６　　　遠　６６　　　回避　７０",
-  "en": "",
+  "en": "Eclair: Computer[n]Fight 70  Short 66[n]Long 66  Agility 70",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:027",
   "jp": "コスタ　︀HRｰB︀R：ＣＯＭ[n]格闘　６４　　　近　７０　　　遠　７２　　　回避　６６",
-  "en": "",
+  "en": "BHCТA: Computer[n]Fight 64  Short 70[n]Long 72  Agility 66",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:028",
   "jp": "ヴィーガ　︀V︀Gｰ15CH：ＣＯＭ[n]格闘　７２　　　近　６８　　　遠　６８　　　回避　７２",
-  "en": "",
+  "en": "BЁГA: Computer[n]Fight 72  Short 68[n]Long 68  Agility 72",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:029",
   "jp": "エアフォルクWSTｰ48：ＣＯＭ[n]格闘　６８　　　近　７２　　　遠　７２　　　回避　６８",
-  "en": "",
+  "en": "Erfolg: Computer[n]Fight 68  Short 72[n]Long 72  Agility 68",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:030",
   "jp": "ハプシス　︀K︀GｰX︀8：ＣＯＭ[n]格闘　７２　　　近　７２　　　遠　７２　　　回避　７２",
-  "en": "",
+  "en": "Hapsis: Computer[n]Fight 72  Short 72[n]Long 72  Agility 72",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:031",
   "jp": "フラクシオンNCｰ368：ＣＯＭ[n]格闘　７６　　　近　７４　　　遠　７０　　　回避　６８",
-  "en": "",
+  "en": "Fraxion: Computer[n]Fight 76  Short 74[n]Long 70  Agility 68",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:032",
   "jp": "オルディナ　︀Z︀Rｰ46：ＣＯＭ[n]格闘　７０　　　近　７４　　　遠　７４　　　回避　７０",
-  "en": "",
+  "en": "Ordeina: Computer[n]Fight 70  Short 74[n]Long 74  Agility 70",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:033",
   "jp": "ヴェルソーRGｰ04z︀z︀：ＣＯＭ[n]格闘　７２　　　近　７８　　　遠　７６　　　回避　７０",
-  "en": "",
+  "en": "Verseau: Computer[n]Fight 72  Short 78[n]Long 76  Agility 70",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:034",
   "jp": "グランス　︀AX︀ｰ1：ＣＯＭ[n]格闘　９９　　　近　５３　　　遠　９９　　　回避　５３",
-  "en": "",
+  "en": "Glans: Computer[n]Fight 99  Short 53[n]Long 99  Agility 53",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:035",
   "jp": "ポテンシア　︀HRｰY︀L：ＣＯＭ[n]格闘　５３　　　近　９９　　　遠　５３　　　回避　９９",
-  "en": "",
+  "en": "Potencia: Computer[n]Fight 53  Short 99[n]Long 53  Agility 99",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:036",
   "jp": "メッゾ　︀V︀Gｰ15LL：ＣＯＭ[n]格闘　９６　　　近　７２　　　遠　７２　　　回避　７２",
-  "en": "",
+  "en": "Mezzo: Computer[n]Fight 96  Short 72[n]Long 72  Agility 72",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:037",
   "jp": "エイコス　︀WSTｰ489：ＣＯＭ[n]格闘　７２　　　近　９６　　　遠　７２　　　回避　７２",
-  "en": "",
+  "en": "Eicos: Computer[n]Fight 72  Short 96[n]Long 72  Agility 72",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:038",
   "jp": "エルワクトNCｰ548ｌ︁：ＣＯＭ[n]格闘　７２　　　近　７２　　　遠　９６　　　回避　７２",
-  "en": "",
+  "en": "Elwakt: Computer[n]Fight 72  Short 72[n]Long 96  Agility 72",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:039",
   "jp": "アルガ　︀AX︀ｰ0：ＣＯＭ[n]格闘　７２　　　近　７２　　　遠　７２　　　回避　９６",
-  "en": "",
+  "en": "Alga: Computer[n]Fight 72  Short 72[n]Long 72  Agility 96",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:040",
   "jp": "プロキシモV︀Gｰ15K︀Y︀：ＣＯＭ[n]格闘　８０　　　近　８０　　　遠　８０　　　回避　８０",
-  "en": "",
+  "en": "Proximo: Computer[n]Fight 80  Short 80[n]Long 80  Agility 80",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:041",
   "jp": "ガンツェ　︀WSTｰ982：ＣＯＭ[n]格闘　８２　　　近　８２　　　遠　８２　　　回避　８２",
-  "en": "",
+  "en": "Gange: Computer[n]Fight 82  Short 82[n]Long 82  Agility 82",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:042",
   "jp": "カイノン　︀NCｰ862：ＣＯＭ[n]格闘　８４　　　近　８０　　　遠　８０　　　回避　８４",
-  "en": "",
+  "en": "Kainon: Computer[n]Fight 84  Short 80[n]Long 80  Agility 84",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:043",
   "jp": "ターナ　︀RGｰ0645：ＣＯＭ[n]格闘　８０　　　近　８４　　　遠　８４　　　回避　８０",
-  "en": "",
+  "en": "Terna: Computer[n]Fight 80  Short 84[n]Long 84  Agility 80",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:044",
   "jp": "ヴィレンスWSTｰ98x︀：ＣＯＭ[n]格闘　９８　　　近　８２　　　遠　８２　　　回避　８２",
-  "en": "",
+  "en": "Willens: Computer[n]Fight 98  Short 82[n]Long 82  Agility 82",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:045",
   "jp": "オイスト　︀RGｰ0689：ＣＯＭ[n]格闘　８２　　　近　９８　　　遠　８２　　　回避　８２",
-  "en": "",
+  "en": "Oysto: Computer[n]Fight 82  Short 98[n]Long 82  Agility 82",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:046",
   "jp": "ドライファン　︀WWｰ4：ＣＯＭ[n]格闘　８２　　　近　８２　　　遠　９８　　　回避　８２",
-  "en": "",
+  "en": "Dreifachn: Computer[n]Fight 82  Short 82[n]Long 98  Agility 82",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:047",
   "jp": "ヘルゼーエン　︀WWｰ66：ＣＯＭ[n]格闘　８２　　　近　８２　　　遠　８２　　　回避　９８",
-  "en": "",
+  "en": "Hellsehen: Computer[n]Fight 82  Short 82[n]Long 82  Agility 98",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:048",
   "jp": "エボルシオン　︀WWｰ87：ＣＯＭ[n]格闘　９８　　　近　８２　　　遠　８２　　　回避　９８",
-  "en": "",
+  "en": "Evolocion: Computer[n]Fight 98  Short 82[n]Long 82  Agility 98",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:049",
   "jp": "ファータRGｰ0624z︀：ＣＯＭ[n]格闘　８１　　　近　９９　　　遠　９９　　　回避　８１",
-  "en": "",
+  "en": "EAТA: Computer[n]Fight 81  Short 99[n]Long 99  Agility 81",
   "box": "parts_help_cp"
  },
  {
   "id": "parts_help_cp:050",
   "jp": "プロトタイプ　︀V︀Pｰ6Gr︀：ＣＯＭ[n]格闘　９８　　　近　９７　　　遠　９９　　　回避　９９",
-  "en": "",
+  "en": "Sl Prototype: Computer[n]Fight 98  Short 97[n]Long 99  Agility 99",
   "box": "parts_help_cp"
  }
 ]

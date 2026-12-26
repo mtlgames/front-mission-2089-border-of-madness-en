@@ -2,283 +2,283 @@
  {
   "id": "mission_name:000",
   "jp": "Ｍ-０１　︀実戦訓練1",
-  "en": "",
+  "en": "M-01 Live Combat Training 1",
   "box": "mission_name"
  },
  {
   "id": "mission_name:001",
   "jp": "Ｍ-０２　︀実戦訓練2",
-  "en": "",
+  "en": "M-02 Live Combat Training 2",
   "box": "mission_name"
  },
  {
   "id": "mission_name:002",
   "jp": "Ｍ-０３　︀実戦訓練3",
-  "en": "",
+  "en": "M-03 Live Combat Training 3",
   "box": "mission_name"
  },
  {
   "id": "mission_name:003",
   "jp": "Ｍ-０４　︀偵察部隊強襲",
-  "en": "",
+  "en": "M-04 Raid on the Recon Unit",
   "box": "mission_name"
  },
  {
   "id": "mission_name:004",
   "jp": "Ｍ-０５　︀輸送車追撃",
-  "en": "",
+  "en": "M-05 Convoy Pursuit",
   "box": "mission_name"
  },
  {
   "id": "mission_name:005",
   "jp": "Ｍ-０４　︀狙撃作戦",
-  "en": "",
+  "en": "M-04 Sniping Operation",
   "box": "mission_name"
  },
  {
   "id": "mission_name:006",
   "jp": "Ｍ-０５　︀補給路分断",
-  "en": "",
+  "en": "M-05 Cutting the Supply Line",
   "box": "mission_name"
  },
  {
   "id": "mission_name:007",
   "jp": "Ｍ-０６　︀兵器工場防衛任務",
-  "en": "",
+  "en": "M-06 Weapons Factory Defense",
   "box": "mission_name"
  },
  {
   "id": "mission_name:008",
   "jp": "Ｍ-０７　︀狩り",
-  "en": "",
+  "en": "M-07 The Hunt",
   "box": "mission_name"
  },
  {
   "id": "mission_name:009",
   "jp": "Ｍ-０８　︀疑惑",
-  "en": "",
+  "en": "M-08 Suspicion",
   "box": "mission_name"
  },
  {
   "id": "mission_name:010",
   "jp": "Ｍ-０９　︀市街地強襲作戦",
-  "en": "",
+  "en": "M-09 Urban Assault",
   "box": "mission_name"
  },
  {
   "id": "mission_name:011",
   "jp": "Ｍ-１０　︀メール河橋梁の攻防",
-  "en": "",
+  "en": "M-10 Battle for the Mail River Bridge",
   "box": "mission_name"
  },
  {
   "id": "mission_name:012",
   "jp": "Ｍ-１１　︀渓谷の激戦",
-  "en": "",
+  "en": "M-11 Fierce Battle in the Valley",
   "box": "mission_name"
  },
  {
   "id": "mission_name:013",
   "jp": "Ｍ-１０　︀戦車狩り",
-  "en": "",
+  "en": "M-10 Tank Hunt",
   "box": "mission_name"
  },
  {
   "id": "mission_name:014",
   "jp": "Ｍ-１１　︀補給物資破壊",
-  "en": "",
+  "en": "M-11 Destroying the Supplies",
   "box": "mission_name"
  },
  {
   "id": "mission_name:015",
   "jp": "Ｍ-１２　︀新型",
-  "en": "",
+  "en": "M-12 New Model",
   "box": "mission_name"
  },
  {
   "id": "mission_name:016",
   "jp": "Ｍ-１３　︀スパイ逮捕",
-  "en": "",
+  "en": "M-13 Arresting the Spy",
   "box": "mission_name"
  },
  {
   "id": "mission_name:017",
   "jp": "Ｍ-１４　︀墜落現場調査",
-  "en": "",
+  "en": "M-14 Crash Site Investigation",
   "box": "mission_name"
  },
  {
   "id": "mission_name:018",
   "jp": "Ｍ-１５　︀乱入",
-  "en": "",
+  "en": "M-15 Intrusion",
   "box": "mission_name"
  },
  {
   "id": "mission_name:019",
   "jp": "Ｍ-１６　︀砂漠の奇襲作戦",
-  "en": "",
+  "en": "M-16 Desert Ambush",
   "box": "mission_name"
  },
  {
   "id": "mission_name:020",
   "jp": "Ｍ-１７　︀傭兵基地防衛",
-  "en": "",
+  "en": "M-17 Defending the Mercenary Base",
   "box": "mission_name"
  },
  {
   "id": "mission_name:021",
   "jp": "Ｍ-１８　︀修復作業",
-  "en": "",
+  "en": "M-18 Repair Work",
   "box": "mission_name"
  },
  {
   "id": "mission_name:022",
   "jp": "Ｍ-１９　︀新兵器テスト1",
-  "en": "",
+  "en": "M-19 New Weapon Test 1",
   "box": "mission_name"
  },
  {
   "id": "mission_name:023",
   "jp": "Ｍ-２０　︀新兵器テスト2",
-  "en": "",
+  "en": "M-20 New Weapon Test 2",
   "box": "mission_name"
  },
  {
   "id": "mission_name:024",
   "jp": "Ｍ-２１　︀砂塵を抜けて",
-  "en": "",
+  "en": "M-21 Through the Sandstorm",
   "box": "mission_name"
  },
  {
   "id": "mission_name:025",
   "jp": "Ｍ-２２　︀アリーナ警護",
-  "en": "",
+  "en": "M-22 Arena Security",
   "box": "mission_name"
  },
  {
   "id": "mission_name:026",
   "jp": "Ｍ-２３　︀アリーナ爆破予告",
-  "en": "",
+  "en": "M-23 Arena Bomb Threat",
   "box": "mission_name"
  },
  {
   "id": "mission_name:027",
   "jp": "Ｍ-２４　︀チャンプ",
-  "en": "",
+  "en": "M-24 Champ",
   "box": "mission_name"
  },
  {
   "id": "mission_name:028",
   "jp": "Ｍ-２５　︀大型機動兵器の群れ",
-  "en": "",
+  "en": "M-25 Swarm of Heavy Mobile Weapons",
   "box": "mission_name"
  },
  {
   "id": "mission_name:029",
   "jp": "Ｍ-２３　︀ジャーナリスト",
-  "en": "",
+  "en": "M-23 The Journalist",
   "box": "mission_name"
  },
  {
   "id": "mission_name:030",
   "jp": "Ｍ-２４　︀取材協力",
-  "en": "",
+  "en": "M-24 Helping with the Story",
   "box": "mission_name"
  },
  {
   "id": "mission_name:031",
   "jp": "Ｍ-２５　︀エスコート",
-  "en": "",
+  "en": "M-25 Escort",
   "box": "mission_name"
  },
  {
   "id": "mission_name:032",
   "jp": "Ｍ-２６　︀再会",
-  "en": "",
+  "en": "M-26 Reunion",
   "box": "mission_name"
  },
  {
   "id": "mission_name:033",
   "jp": "Ｍ-２７　︀コードネーム",
-  "en": "",
+  "en": "M-27 Codename",
   "box": "mission_name"
  },
  {
   "id": "mission_name:034",
   "jp": "Ｍ-２８　︀オッドアイ",
-  "en": "",
+  "en": "M-28 Oddeye",
   "box": "mission_name"
  },
  {
   "id": "mission_name:035",
   "jp": "Ｍ-２９　︀武装ゲリラ掃討作戦",
-  "en": "",
+  "en": "M-29 Sweeping Out the Armed Guerrillas",
   "box": "mission_name"
  },
  {
   "id": "mission_name:036",
   "jp": "Ｍ-３０　︀仲間",
-  "en": "",
+  "en": "M-30 Comrades",
   "box": "mission_name"
  },
  {
   "id": "mission_name:037",
   "jp": "Ｍ-３１　︀対吸血部隊",
-  "en": "",
+  "en": "M-31 Anti-Vampire Unit",
   "box": "mission_name"
  },
  {
   "id": "mission_name:038",
   "jp": "Ｍ-３２　︀対吸血部隊試作兵器試用",
-  "en": "",
+  "en": "M-32 Anti-Vampire Prototype Trial",
   "box": "mission_name"
  },
  {
   "id": "mission_name:039",
   "jp": "Ｍ-３３　︀空挺基地強襲",
-  "en": "",
+  "en": "M-33 Assault on the Airborne Base",
   "box": "mission_name"
  },
  {
   "id": "mission_name:040",
   "jp": "Ｍ-３４　︀要塞",
-  "en": "",
+  "en": "M-34 Fortress",
   "box": "mission_name"
  },
  {
   "id": "mission_name:041",
   "jp": "Ｍ-３５　︀地獄の橋",
-  "en": "",
+  "en": "M-35 Bridge from Hell",
   "box": "mission_name"
  },
  {
   "id": "mission_name:042",
   "jp": "Ｍ-３６　︀ヴァンパイア",
-  "en": "",
+  "en": "M-36 Vampire",
   "box": "mission_name"
  },
  {
   "id": "mission_name:043",
   "jp": "Ｍ-３７　︀魔道士隊",
-  "en": "",
+  "en": "M-37 Mage Squad",
   "box": "mission_name"
  },
  {
   "id": "mission_name:044",
   "jp": "Ｍ-３８　︀救出",
-  "en": "",
+  "en": "M-38 Rescue",
   "box": "mission_name"
  },
  {
   "id": "mission_name:045",
   "jp": "Ｍ-３９　︀錯綜",
-  "en": "",
+  "en": "M-39 Entanglement",
   "box": "mission_name"
  },
  {
   "id": "mission_name:046",
   "jp": "Ｍ-４０　︀記憶",
-  "en": "",
+  "en": "M-40 Memory",
   "box": "mission_name"
  },
  {
@@ -290,73 +290,73 @@
  {
   "id": "mission_name:048",
   "jp": "Ｍ-４１　︀残党排除",
-  "en": "",
+  "en": "M-41 Clearing Out the Remnants",
   "box": "mission_name"
  },
  {
   "id": "mission_name:049",
   "jp": "Ｍ-４２　︀アイシャ",
-  "en": "",
+  "en": "M-42 Aisha",
   "box": "mission_name"
  },
  {
   "id": "mission_name:050",
   "jp": "Ｍ-４３　︀深夜の救出任務",
-  "en": "",
+  "en": "M-43 Midnight Rescue Mission",
   "box": "mission_name"
  },
  {
   "id": "mission_name:051",
   "jp": "Ｍ-４４　︀捜索",
-  "en": "",
+  "en": "M-44 The Search",
   "box": "mission_name"
  },
  {
   "id": "mission_name:052",
   "jp": "Ｍ-４５　︀情報収集",
-  "en": "",
+  "en": "M-45 Gathering Information",
   "box": "mission_name"
  },
  {
   "id": "mission_name:053",
   "jp": "Ｍ-４６　︀B棟強襲",
-  "en": "",
+  "en": "M-46 Assault on Building B",
   "box": "mission_name"
  },
  {
   "id": "mission_name:054",
   "jp": "Ｍ-４７　︀悪魔の種子",
-  "en": "",
+  "en": "M-47 Seeds of the Devil",
   "box": "mission_name"
  },
  {
   "id": "mission_name:055",
   "jp": "Ｍ-４８　︀逃亡部隊",
-  "en": "",
+  "en": "M-48 The Fleeing Unit",
   "box": "mission_name"
  },
  {
   "id": "mission_name:056",
   "jp": "Ｍ-４９　︀ラーカスの惨劇",
-  "en": "",
+  "en": "M-49 The Larcus Tragedy",
   "box": "mission_name"
  },
  {
   "id": "mission_name:057",
   "jp": "Ｍ-５０　︀実験機",
-  "en": "",
+  "en": "M-50 Experimental Machine",
   "box": "mission_name"
  },
  {
   "id": "mission_name:058",
   "jp": "Ｍ-５１　︀開戦",
-  "en": "",
+  "en": "M-51 Outbreak of War",
   "box": "mission_name"
  },
  {
   "id": "mission_name:059",
   "jp": "Ｅpiｌ︀og　︀そして…",
-  "en": "",
+  "en": "Epilogue: And Then...",
   "box": "mission_name"
  }
 ]

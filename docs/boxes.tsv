@@ -3,6 +3,7 @@
 # wrap: px = drawn with stored breaks, the engine breaks mid-word past the budget; "-" = never drawn, needs no English.
 # List rows end at the right screen edge and the OK tag covers their last 27 px, so budget = surface - 29. A row that
 # passes its SURFACE wraps onto rows that don't exist and corrupts memory (black screen), so these are hard limits.
+# Descriptions (parts_help_*) use all 3 rows of the message bar; the Japanese used 2.
 # Kept: parts_menu_* names are already English in the original; keep them (their px = the original's widest).
 # group	wrap	px	shot	lines	ids	note
 station	px	228	work/qa/shots/story_torture_b.png	24	-	story dialogue, surface 240x80. engine wraps mid-word past 228 (torture shot: 232, 234, 236 px lines all spill); 3 rows show, longer text scrolls row by row
@@ -27,17 +28,17 @@ GeInfo	px	228	work/qa/shots/geinfo.png	4	-	terrain panel: line 1 is the title in
 Result	px	228	work/qa/shots/bar_battle.png	2	-	mission result: NOT reached itself. Inferred: it is typed text ([se1] per character) and all 640 logged typed runs use this surface
 mission_name	px	228	work/qa/shots/mission_name.png	1	-	second line of the message bar on the base screen
 name	px	92	work/qa/shots/name.png	1	-	name plate in the hangar, surface 96x16; also inserted into the message bar
-parts_help_arm	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_body	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_bp	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_cp	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_d	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_grip	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_ig	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_ip	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_item	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_leg	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
-parts_help_shoulder	px	228	work/qa/shots/parts_help.png	2	-	part description on the message bar
+parts_help_arm	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_body	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_bp	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_cp	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_d	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_grip	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_ig	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_ip	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_item	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_leg	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
+parts_help_shoulder	px	228	work/qa/shots/parts_help.png	3	-	part description on the message bar
 parts_menu_arm	px	149	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
 parts_menu_body	px	149	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original
 parts_menu_bp	px	65	work/qa/shots/parts_menu.png	1	-	part list (surface 248x80), weapons also in battle (120 px): keep the original

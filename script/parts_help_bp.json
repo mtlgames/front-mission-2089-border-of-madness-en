@@ -2,61 +2,61 @@
  {
   "id": "parts_help_bp:000",
   "jp": "チップマンク：背部[n]アイテム　０　　　射程　０　　　出　２０　　　重　１０",
-  "en": "",
+  "en": "Chipmunk: Backpack[n]Items 0  Range 0[n]Power 20  Weight 10",
   "box": "parts_help_bp"
  },
  {
   "id": "parts_help_bp:001",
   "jp": "レイスホース：背部[n]アイテム　１　　　射程　０　　　出　３０　　　重　１０",
-  "en": "",
+  "en": "Race Horse: Backpack[n]Items 1  Range 0[n]Power 30  Weight 10",
   "box": "parts_help_bp"
  },
  {
   "id": "parts_help_bp:002",
   "jp": "ケルウス：背部[n]アイテム　２　　　射程　１　　　出　４０　　　重　１０",
-  "en": "",
+  "en": "Cervus: Backpack[n]Items 2  Range 1[n]Power 40  Weight 10",
   "box": "parts_help_bp"
  },
  {
   "id": "parts_help_bp:003",
   "jp": "ティグレ：背部[n]アイテム　２　　　射程　１　　　出　５０　　　重　１０",
-  "en": "",
+  "en": "Tigre: Backpack[n]Items 2  Range 1[n]Power 50  Weight 10",
   "box": "parts_help_bp"
  },
  {
   "id": "parts_help_bp:004",
   "jp": "エレパース：背部[n]アイテム　３　　　射程　１　　　出　６０　　　重　１０",
-  "en": "",
+  "en": "Elephas: Backpack[n]Items 3  Range 1[n]Power 60  Weight 10",
   "box": "parts_help_bp"
  },
  {
   "id": "parts_help_bp:005",
   "jp": "ビゾン：背部[n]アイテム　３　　　射程　２　　　出　７０　　　重　１０",
-  "en": "",
+  "en": "Bison: Backpack[n]Items 3  Range 2[n]Power 70  Weight 10",
   "box": "parts_help_bp"
  },
  {
   "id": "parts_help_bp:006",
   "jp": "スクアーロ：背部[n]アイテム　４　　　射程　２　　　出　８０　　　重　１０",
-  "en": "",
+  "en": "Squalo: Backpack[n]Items 4  Range 2[n]Power 80  Weight 10",
   "box": "parts_help_bp"
  },
  {
   "id": "parts_help_bp:007",
   "jp": "バッグワーム：背部[n]アイテム　４　　　射程　２　　　出　９０　　　重　１０",
-  "en": "",
+  "en": "Bag Worm: Backpack[n]Items 4  Range 2[n]Power 90  Weight 10",
   "box": "parts_help_bp"
  },
  {
   "id": "parts_help_bp:008",
   "jp": "リフ：背部／リペア機能[n]アイテム　０　　　射程　０　　　出　０　　　重　２０",
-  "en": "",
+  "en": "Riff: Backpack/Repair function[n]Items 0  Range 0[n]Power 0  Weight 20",
   "box": "parts_help_bp"
  },
  {
   "id": "parts_help_bp:009",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_bp"
  }
 ]

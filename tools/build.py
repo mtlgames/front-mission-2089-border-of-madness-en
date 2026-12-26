@@ -129,7 +129,12 @@ def main():
     check_rom.check()
     orig = ROM.read_bytes()
     rom, entries = ndspy.rom.NintendoDSRom(orig), script()
-    texts = markers(rom, entries) if a.marker else {e["id"]: e["en"] for e in entries if e["en"]}
+    if a.marker:
+        texts = markers(rom, entries)
+    else:
+        import layout  # it imports this module
+        glyphs, font = msg.table(), msg.Font(msg.font_en(rom.getFileByName(FONT)))
+        texts = {e["id"]: layout.shown(e, glyphs, font) for e in entries if e["en"]}
     if a.marker:
         texts = {k: v for k, v in texts.items() if any(fnmatch.fnmatch(k, p) for p in a.marker.split(","))}
     over = dict(t.split("=", 1) for t in a.text)

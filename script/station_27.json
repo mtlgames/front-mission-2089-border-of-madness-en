@@ -251,68 +251,68 @@
  {
   "id": "station_27:035",
   "jp": "アリーナ爆破阻止",
-  "en": "",
+  "en": "Arena bombing",
   "box": "station"
  },
  {
   "id": "station_27:036",
   "jp": "ジャーナリスト救助",
-  "en": "",
+  "en": "Rescue reporter",
   "box": "station"
  },
  {
   "id": "station_27:037",
   "jp": "請ける",
-  "en": "",
+  "en": "Accept",
   "box": "station",
   "dup": "station_04:048"
  },
  {
   "id": "station_27:038",
   "jp": "別の作戦を聞く",
-  "en": "",
+  "en": "Other mission",
   "box": "station",
   "dup": "station_04:049"
  },
  {
   "id": "station_27:039",
   "jp": "ジャーナリスト救助",
-  "en": "",
+  "en": "Rescue reporter",
   "box": "station",
   "dup": "station_27:036"
  },
  {
   "id": "station_27:040",
   "jp": "請ける",
-  "en": "",
+  "en": "Accept",
   "box": "station",
   "dup": "station_04:048"
  },
  {
   "id": "station_27:041",
   "jp": "別の作戦を聞く",
-  "en": "",
+  "en": "Other mission",
   "box": "station",
   "dup": "station_04:049"
  },
  {
   "id": "station_27:042",
   "jp": "アリーナ爆破阻止",
-  "en": "",
+  "en": "Arena bombing",
   "box": "station",
   "dup": "station_27:035"
  },
  {
   "id": "station_27:043",
   "jp": "アリーナ爆破阻止",
-  "en": "",
+  "en": "Arena bombing",
   "box": "station",
   "dup": "station_27:035"
  },
  {
   "id": "station_27:044",
   "jp": "ジャーナリスト救助",
-  "en": "",
+  "en": "Rescue reporter",
   "box": "station",
   "dup": "station_27:036"
  },

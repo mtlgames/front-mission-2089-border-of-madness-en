@@ -2,55 +2,55 @@
  {
   "id": "parts_help_item:000",
   "jp": "リペアS　：アイテム[n]パーツ１部分のＨＰを５０回復。",
-  "en": "",
+  "en": "Repair S: Item[n]Restores 50 HP to one part.",
   "box": "parts_help_item"
  },
  {
   "id": "parts_help_item:001",
   "jp": "リペアM　：アイテム[n]パーツ１部分のＨＰを１００回復。",
-  "en": "",
+  "en": "Repair M: Item[n]Restores 100 HP to one part.",
   "box": "parts_help_item"
  },
  {
   "id": "parts_help_item:002",
   "jp": "リペアL　：アイテム[n]パーツ１部分のＨＰを２００回復。",
-  "en": "",
+  "en": "Repair L: Item[n]Restores 200 HP to one part.",
   "box": "parts_help_item"
  },
  {
   "id": "parts_help_item:003",
   "jp": "リペアSP　：アイテム[n]パーツ１部分のＨＰを４００回復。",
-  "en": "",
+  "en": "Repair SP: Item[n]Restores 400 HP to one part.",
   "box": "parts_help_item"
  },
  {
   "id": "parts_help_item:004",
   "jp": "スモークグレネード　：アイテム[n]敵の攻撃命中率を下げる。",
-  "en": "",
+  "en": "Smoke Grenade: Item[n]Lowers the enemy's chance to hit.",
   "box": "parts_help_item"
  },
  {
   "id": "parts_help_item:005",
   "jp": "チャフグレネード　：アイテム[n]遠距離攻撃の回避率を上げる。",
-  "en": "",
+  "en": "Chaff Grenade: Item[n]Raises evasion against long-range attacks.",
   "box": "parts_help_item"
  },
  {
   "id": "parts_help_item:006",
   "jp": "フラッシュグレネード　：アイテム[n]最大3ターン、敵をスタン状態にする。",
-  "en": "",
+  "en": "Flash Grenade: Item[n]Stuns an enemy for up to 3 turns.",
   "box": "parts_help_item"
  },
  {
   "id": "parts_help_item:007",
   "jp": "アシッドボム　：アイテム[n]敵1体の全パーツのDFを下げる。",
-  "en": "",
+  "en": "Acid Bomb: Item[n]Lowers the Defense of every part of one enemy.",
   "box": "parts_help_item"
  },
  {
   "id": "parts_help_item:008",
   "jp": "マイン　：アイテム[n]ダメージ効果のある地雷を仕掛ける。",
-  "en": "",
+  "en": "Mine: Item[n]Plants a mine that deals damage.",
   "box": "parts_help_item"
  },
  {

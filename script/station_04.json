@@ -326,52 +326,52 @@
  {
   "id": "station_04:046",
   "jp": "偵察部隊襲撃",
-  "en": "",
+  "en": "Raid recon unit",
   "box": "station"
  },
  {
   "id": "station_04:047",
   "jp": "狙撃任務",
-  "en": "",
+  "en": "Sniping mission",
   "box": "station"
  },
  {
   "id": "station_04:048",
   "jp": "請ける",
-  "en": "",
+  "en": "Accept",
   "box": "station"
  },
  {
   "id": "station_04:049",
   "jp": "別の作戦を聞く",
-  "en": "",
+  "en": "Other mission",
   "box": "station"
  },
  {
   "id": "station_04:050",
   "jp": "請ける",
-  "en": "",
+  "en": "Accept",
   "box": "station",
   "dup": "station_04:048"
  },
  {
   "id": "station_04:051",
   "jp": "別の作戦を聞く",
-  "en": "",
+  "en": "Other mission",
   "box": "station",
   "dup": "station_04:049"
  },
  {
   "id": "station_04:052",
   "jp": "偵察部隊襲撃",
-  "en": "",
+  "en": "Raid recon unit",
   "box": "station",
   "dup": "station_04:046"
  },
  {
   "id": "station_04:053",
   "jp": "狙撃任務",
-  "en": "",
+  "en": "Sniping mission",
   "box": "station",
   "dup": "station_04:047"
  },

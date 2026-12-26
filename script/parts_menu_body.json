@@ -2,13 +2,13 @@
  {
   "id": "parts_menu_body:000",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_menu_body"
  },
  {
   "id": "parts_menu_body:001",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_menu_body",
   "dup": "parts_menu_body:000"
  },
@@ -1461,21 +1461,21 @@
  {
   "id": "parts_menu_body:244",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_menu_body",
   "dup": "parts_menu_body:000"
  },
  {
   "id": "parts_menu_body:245",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_menu_body",
   "dup": "parts_menu_body:000"
  },
  {
   "id": "parts_menu_body:246",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_menu_body",
   "dup": "parts_menu_body:000"
  }

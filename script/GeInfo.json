@@ -2,283 +2,283 @@
  {
   "id": "GeInfo:000",
   "jp": "[c5]ダミー[n][y16][c9]ダミー",
-  "en": "",
+  "en": "[c5]Dummy[n][y16][c9]Dummy",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:001",
   "jp": "[c5]荒地「昼」[n][y16][c9]比較的移動しやすい地形。",
-  "en": "",
+  "en": "[c5]Wasteland (Day)[n][y16][c9]Fairly easy terrain to move through.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:002",
   "jp": "[c5]荒地「夕」[n][y16][c9]比較的移動しやすい地形。",
-  "en": "",
+  "en": "[c5]Wasteland (Dusk)[n][y16][c9]Fairly easy terrain to move through.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:003",
   "jp": "[c5]荒地「夜」[n][y16][c9]比較的移動しやすい地形。[n]夜のため地形効果が高い。",
-  "en": "",
+  "en": "[c5]Wasteland (Night)[n][y16][c9]Fairly easy terrain to move through.[n]Night gives it a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:004",
   "jp": "[c5]荒地（道）「昼」[n][y16][c9]比較的移動しやすい地形。",
-  "en": "",
+  "en": "[c5]Wasteland Road (Day)[n][y16][c9]Fairly easy terrain to move through.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:005",
   "jp": "[c5]荒地（道）「夕」[n][y16][c9]比較的移動しやすい地形。",
-  "en": "",
+  "en": "[c5]Wasteland Road (Dusk)[n][y16][c9]Fairly easy terrain to move through.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:006",
   "jp": "[c5]荒地（道）「夜」[n][y16][c9]比較的移動しやすい地形。[n]夜のため地形効果が高い。",
-  "en": "",
+  "en": "[c5]Wasteland Road (Night)[n][y16][c9]Fairly easy terrain to move through.[n]Night gives it a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:007",
   "jp": "[c5]草地「昼」[n][y16][c9]移動しやすい地形。",
-  "en": "",
+  "en": "[c5]Grassland (Day)[n][y16][c9]Easy terrain to move through.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:008",
   "jp": "[c5]草地「夕」[n][y16][c9]移動しやすい地形。",
-  "en": "",
+  "en": "[c5]Grassland (Dusk)[n][y16][c9]Easy terrain to move through.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:009",
   "jp": "[c5]草地「夜」[n][y16][c9]移動しやすい地形。[n]夜のため地形効果が高い。",
-  "en": "",
+  "en": "[c5]Grassland (Night)[n][y16][c9]Easy terrain to move through.[n]Night gives it a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:010",
   "jp": "[c5]草地（道）「昼」[n][y16][c9]移動しやすい地形。",
-  "en": "",
+  "en": "[c5]Grassland Road (Day)[n][y16][c9]Easy terrain to move through.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:011",
   "jp": "[c5]草地（道）「夕」[n][y16][c9]移動しやすい地形。",
-  "en": "",
+  "en": "[c5]Grassland Road (Dusk)[n][y16][c9]Easy terrain to move through.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:012",
   "jp": "[c5]草地（道）「夜」[n][y16][c9]移動しやすい地形。[n]夜のため地形効果が高い。",
-  "en": "",
+  "en": "[c5]Grassland Road (Night)[n][y16][c9]Easy terrain to move through.[n]Night gives it a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:013",
   "jp": "[c5]砂漠「昼」[n][y16][c9]地形効果が低く、ノーマルタイプによる[n]移動が不利になる地形。",
-  "en": "",
+  "en": "[c5]Desert (Day)[n][y16][c9]Low terrain effect. Normal-type legs are slowed down here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:014",
   "jp": "[c5]砂漠「夕」[n][y16][c9]地形効果が低く、ノーマルタイプによる[n]移動が不利になる地形。",
-  "en": "",
+  "en": "[c5]Desert (Dusk)[n][y16][c9]Low terrain effect. Normal-type legs are slowed down here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:015",
   "jp": "[c5]進入不可[n][y16][c9]移動できません。",
-  "en": "",
+  "en": "[c5]Off Limits[n][y16][c9]You cannot move here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:016",
   "jp": "[c5]砂漠「夜」[n][y16][c9]地形効果が低く、ノーマルタイプによる[n]移動が不利になる地形。",
-  "en": "",
+  "en": "[c5]Desert (Night)[n][y16][c9]Low terrain effect. Normal-type legs are slowed down here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:017",
   "jp": "[c5]砂漠（道）「昼」[n][y16][c9]地形効果が低く、ノーマルタイプによる[n]移動が不利になる地形。",
-  "en": "",
+  "en": "[c5]Desert Road (Day)[n][y16][c9]Low terrain effect. Normal-type legs are slowed down here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:018",
   "jp": "[c5]砂漠（道）「夕」[n][y16][c9]地形効果が低く、ノーマルタイプによる[n]移動が不利になる地形。",
-  "en": "",
+  "en": "[c5]Desert Road (Dusk)[n][y16][c9]Low terrain effect. Normal-type legs are slowed down here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:019",
   "jp": "[c5]砂漠（道）「夜」[n][y16][c9]夜のため地形効果が若干高くなっている。[n]ノーマルタイプによる移動が[n]不利になる地形。",
-  "en": "",
+  "en": "[c5]Desert Road (Night)[n][y16][c9]Night raises the terrain effect slightly.[n]Normal-type legs are slowed down here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:020",
   "jp": "[c5]工場「昼」[n][y16][c9]遮蔽物が多く、地形効果が高い地形。",
-  "en": "",
+  "en": "[c5]Factory (Day)[n][y16][c9]Plenty of cover and a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:021",
   "jp": "[c5]工場「夕」[n][y16][c9]遮蔽物が多く、地形効果が高い地形。",
-  "en": "",
+  "en": "[c5]Factory (Dusk)[n][y16][c9]Plenty of cover and a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:022",
   "jp": "[c5]工場「夜」[n][y16][c9]遮蔽物が多く、地形効果が高い地形。",
-  "en": "",
+  "en": "[c5]Factory (Night)[n][y16][c9]Plenty of cover and a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:023",
   "jp": "[c5]河川「昼」[n][y16][c9]ホバータイプ以外の移動が不利になる地形。",
-  "en": "",
+  "en": "[c5]River (Day)[n][y16][c9]Everything but hover-type legs is slowed down here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:024",
   "jp": "[c5]河川「夜」[n][y16][c9]ホバータイプ以外の移動が不利になる地形。[n]夜のため、地形効果が高くなっている。",
-  "en": "",
+  "en": "[c5]River (Night)[n][y16][c9]Slows all but hover-type legs.[n]Night gives it a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:025",
   "jp": "[c5]河川（草）「昼」[n][y16][c9]ホバータイプ以外の移動が不利になる地形。",
-  "en": "",
+  "en": "[c5]Grassy River (Day)[n][y16][c9]Everything but hover-type legs is slowed down here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:026",
   "jp": "[c5]河川（草）「夜」[n][y16][c9]ホバータイプ以外の移動が不利になる地形。[n]夜のため、地形効果が高くなっている。",
-  "en": "",
+  "en": "[c5]Grassy River (Night)[n][y16][c9]Slows all but hover-type legs.[n]Night gives it a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:027",
   "jp": "[c5]市街地「夕」[n][y16][c9]比較的移動しやすく、[n]地形効果も高い地形。",
-  "en": "",
+  "en": "[c5]City (Dusk)[n][y16][c9]Fairly easy to move through, with a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:028",
   "jp": "[c5]市街地「夜」[n][y16][c9]比較的移動しやすく、[n]地形効果も高い地形。",
-  "en": "",
+  "en": "[c5]City (Night)[n][y16][c9]Fairly easy to move through, with a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:029",
   "jp": "[c5]橋「昼」[n][y16][c9]地形効果が高い地形。",
-  "en": "",
+  "en": "[c5]Bridge (Day)[n][y16][c9]Terrain with a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:030",
   "jp": "[c5]水辺「昼」[n][y16][c9]タイヤタイプやノーマルタイプの[n]移動が困難。[n]地形効果には期待できない。",
-  "en": "",
+  "en": "[c5]Waterside (Day)[n][y16][c9]Hard going for wheeled and normal-type legs.[n]Do not count on the terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:031",
   "jp": "[c5]港「昼」[n][y16][c9]移動しやすく、地形効果も高い地形。",
-  "en": "",
+  "en": "[c5]Harbor (Day)[n][y16][c9]Easy to move through, with a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:032",
   "jp": "[c5]港「夜」[n][y16][c9]移動しやすい上、夜のため[n]地形効果が高くなっている地形。",
-  "en": "",
+  "en": "[c5]Harbor (Night)[n][y16][c9]Easy to move through, and night gives it a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:033",
   "jp": "[c5]基地「昼」[n][y16][c9]遮蔽物が多く、地形効果が高い地形。",
-  "en": "",
+  "en": "[c5]Base (Day)[n][y16][c9]Plenty of cover and a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:034",
   "jp": "[c5]基地「夜」[n][y16][c9]遮蔽物が多く、さらに夜のため[n]地形効果が高くなっている地形。",
-  "en": "",
+  "en": "[c5]Base (Night)[n][y16][c9]Plenty of cover, and night raises the terrain effect further.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:035",
   "jp": "[c5]森「夕」[n][y16][c9]木々に身を隠すことで地形効果が高くなる。[n]ノーマルタイプによる移動が不利な地形。",
-  "en": "",
+  "en": "[c5]Forest (Dusk)[n][y16][c9]The trees hide you: high terrain effect.[n]Normal-type legs are slowed down here.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:036",
   "jp": "[c5]空挺基地、前線基地「昼」[n][y16][c9]移動しやすく、地形効果も高い地形。",
-  "en": "",
+  "en": "[c5]Airbase/Front (Day)[n][y16][c9]Easy to move through, with a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:037",
   "jp": "[c5]空挺基地、前線基地「夜」[n][y16][c9]移動しやすい上、夜のため[n]地形効果が高くなっている地形。",
-  "en": "",
+  "en": "[c5]Airbase/Front (Night)[n][y16][c9]Easy to move through, and night gives it a high terrain effect.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:038",
   "jp": "[c5]山岳、前線「昼」[n][y16][c9]舗装されていないため、[n]タイヤタイプによる移動が困難。",
-  "en": "",
+  "en": "[c5]Mountain/Front (Day)[n][y16][c9]Unpaved ground: hard going for wheeled legs.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:039",
   "jp": "[c5]山岳、前線「夜」[n][y16][c9]舗装されていないため、[n]タイヤタイプによる移動が困難。",
-  "en": "",
+  "en": "[c5]Mountain/Front (Night)[n][y16][c9]Unpaved ground: hard going for wheeled legs.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:040",
   "jp": "[c5]山岳、前線（道）「昼」[n][y16][c9]舗装されていないため、[n]タイヤタイプによる移動が困難。",
-  "en": "",
+  "en": "[c5]Mountain Road (Day)[n][y16][c9]Unpaved ground: hard going for wheeled legs.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:041",
   "jp": "[c5]山岳、前線（道）「夜」[n][y16][c9]舗装されていないため、[n]タイヤタイプによる移動が困難。",
-  "en": "",
+  "en": "[c5]Mountain Road (Night)[n][y16][c9]Unpaved ground: hard going for wheeled legs.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:042",
   "jp": "[c5]闘技場「昼」[n][y16][c9]昼夜問わず、明かりがともされているため[n]地形効果が変化しない地形。",
-  "en": "",
+  "en": "[c5]Colosseum (Day)[n][y16][c9]Lit day and night, so the terrain effect never changes.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:043",
   "jp": "[c5]闘技場「夕」[n][y16][c9]昼夜問わず、明かりがともされているため[n]地形効果が変化しない地形。",
-  "en": "",
+  "en": "[c5]Colosseum (Dusk)[n][y16][c9]Lit day and night, so the terrain effect never changes.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:044",
   "jp": "[c5]闘技場「夜」[n][y16][c9]昼夜問わず、明かりがともされているため[n]地形効果が変化しない地形。",
-  "en": "",
+  "en": "[c5]Colosseum (Night)[n][y16][c9]Lit day and night, so the terrain effect never changes.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:045",
   "jp": "[c5]要塞「夜」[n][y16][c9]地形効果が高く、移動にも適した地形。",
-  "en": "",
+  "en": "[c5]Fortress (Night)[n][y16][c9]High terrain effect, and easy to move through.",
   "box": "GeInfo"
  },
  {
   "id": "GeInfo:046",
   "jp": "[c5]雪「夜」[n][y16][c9]舗装された道に雪が積もった地形。[n]移動しやすいが、地形効果には期待できない。",
-  "en": "",
+  "en": "[c5]Snow (Night)[n][y16][c9]A paved road under snow. Easy to move through, but the terrain effect is poor.",
   "box": "GeInfo"
  }
 ]

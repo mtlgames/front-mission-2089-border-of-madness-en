@@ -2,1530 +2,1530 @@
  {
   "id": "parts_help_body:000",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:001",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:003",
   "jp": "ガルボ　︀ボディ：胴体[n]防　１３　　　ＨＰ　４２　　　出　１３０　　　重　２８",
-  "en": "",
+  "en": "GALVO Body[n]Defense 13  HP 42[n]Power 130  Weight 28",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:004",
   "jp": "ゼニス　︀ボディ：胴体[n]防　１１　　　ＨＰ　３３　　　出　１３０　　　重　２４",
-  "en": "",
+  "en": "ZENITH Body[n]Defense 11  HP 33[n]Power 130  Weight 24",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:005",
   "jp": "ガスト　︀ボディ：胴体[n]防　７　　　ＨＰ　２１　　　出　１５０　　　重　２４",
-  "en": "",
+  "en": "GUST Body[n]Defense 7  HP 21[n]Power 150  Weight 24",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:006",
   "jp": "カーム　︀ボディ：胴体[n]防　８　　　ＨＰ　２４　　　出　５５　　　重　１２",
-  "en": "",
+  "en": "CALM Body[n]Defense 8  HP 24[n]Power 55  Weight 12",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:007",
   "jp": "ゾラ3Ａ　︀ボディ：胴体[n]防　１１　　　ＨＰ　３０　　　出　１４０　　　重　２２",
-  "en": "",
+  "en": "ZOLA-3A Body[n]Defense 11  HP 30[n]Power 140  Weight 22",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:008",
   "jp": "ビザント　︀ボディ：胴体[n]防　３０　　　ＨＰ　７２　　　出　２６０　　　重　４４",
-  "en": "",
+  "en": "BIZANT Body[n]Defense 30  HP 72[n]Power 260  Weight 44",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:009",
   "jp": "ギザ　︀ボディ：胴体[n]防　１３　　　ＨＰ　４５　　　出　１２０　　　重　３０",
-  "en": "",
+  "en": "GIZEH Body[n]Defense 13  HP 45[n]Power 120  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:010",
   "jp": "サカタ90X︀式　︀ボディ：胴体[n]防　３４　　　ＨＰ　１４０　　　出　２００　　　重　５０",
-  "en": "",
+  "en": "TYPE 90X Body[n]Defense 34  HP 140[n]Power 200  Weight 50",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:011",
   "jp": "ハスキーMk︀.︀Ⅲ　︀ボディ：胴体[n]防　１３　　　ＨＰ　３９　　　出　１４０　　　重　２６",
-  "en": "",
+  "en": "HUSKY Mk.III Body[n]Defense 13  HP 39[n]Power 140  Weight 26",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:012",
   "jp": "モスV︀R.︀5　︀ボディ：胴体[n]防　２６　　　ＨＰ　６６　　　出　２２０　　　重　４０",
-  "en": "",
+  "en": "MOTH VR.5 Body[n]Defense 26  HP 66[n]Power 220  Weight 40",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:013",
   "jp": "グロップ　︀ボディ：胴体[n]防　２４　　　ＨＰ　５４　　　出　２２０　　　重　３２",
-  "en": "",
+  "en": "GROPPE Body[n]Defense 24  HP 54[n]Power 220  Weight 32",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:014",
   "jp": "パボット　︀ボディ：胴体[n]防　１１　　　ＨＰ　３６　　　出　１２０　　　重　２６",
-  "en": "",
+  "en": "PABOTTE Body[n]Defense 11  HP 36[n]Power 120  Weight 26",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:015",
   "jp": "パボットⅡ　︀ボディ：胴体[n]防　１８　　　ＨＰ　５４　　　出　１４０　　　重　３４",
-  "en": "",
+  "en": "PABOTTE II Body[n]Defense 18  HP 54[n]Power 140  Weight 34",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:016",
   "jp": "クラブサン　︀ボディ：胴体[n]防　２４　　　ＨＰ　６０　　　出　２００　　　重　３６",
-  "en": "",
+  "en": "CRABESANT Body[n]Defense 24  HP 60[n]Power 200  Weight 36",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:017",
   "jp": "クラブサンⅡ　︀ボディ：胴体[n]防　３０　　　ＨＰ　６６　　　出　２４０　　　重　４０",
-  "en": "",
+  "en": "CRABESANT II Body[n]Defense 30  HP 66[n]Power 240  Weight 40",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:018",
   "jp": "ゼアレイド　︀ボディ：胴体[n]防　３２　　　ＨＰ　８４　　　出　２２０　　　重　４０",
-  "en": "",
+  "en": "ZEARAID Body[n]Defense 32  HP 84[n]Power 220  Weight 40",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:019",
   "jp": "プリソメア　︀ボディ：胴体[n]防　４０　　　ＨＰ　１３２　　　出　３６０　　　重　６０",
-  "en": "",
+  "en": "PRISOMEA Body[n]Defense 40  HP 132[n]Power 360  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:020",
   "jp": "オルクス　︀ボディ：胴体[n]防　２８　　　ＨＰ　６０　　　出　２４０　　　重　４５",
-  "en": "",
+  "en": "ORCUS Body[n]Defense 28  HP 60[n]Power 240  Weight 45",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:021",
   "jp": "テンダス　︀ボディ：胴体[n]防　１０　　　ＨＰ　２７　　　出　１１０　　　重　２０",
-  "en": "",
+  "en": "TENDUS Body[n]Defense 10  HP 27[n]Power 110  Weight 20",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:022",
   "jp": "テラーン　︀ボディ：胴体[n]防　５０　　　ＨＰ　２０４　　　出　４４０　　　重　８０",
-  "en": "",
+  "en": "ТИPAH Body[n]Defense 50  HP 204[n]Power 440  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:023",
   "jp": "ストーク　︀ボディ：胴体[n]防　２８　　　ＨＰ　７２　　　出　２２０　　　重　５０",
-  "en": "",
+  "en": "STORK Body[n]Defense 28  HP 72[n]Power 220  Weight 50",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:024",
   "jp": "アルペジオ　︀ボディ：胴体[n]防　４０　　　ＨＰ　１４４　　　出　３００　　　重　７０",
-  "en": "",
+  "en": "ARPEGGIO Body[n]Defense 40  HP 144[n]Power 300  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:025",
   "jp": "ペガース　︀ボディ：胴体[n]防　５０　　　ＨＰ　２２８　　　出　３４０　　　重　９６",
-  "en": "",
+  "en": "PEGASE Body[n]Defense 50  HP 228[n]Power 340  Weight 96",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:026",
   "jp": "アブニール　︀ボディ：胴体[n]防　２８　　　ＨＰ　８４　　　出　２００　　　重　５５",
-  "en": "",
+  "en": "AVENIR Body[n]Defense 28  HP 84[n]Power 200  Weight 55",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:027",
   "jp": "ジンク　︀ボディ：胴体[n]防　４２　　　ＨＰ　１６２　　　出　３００　　　重　８０",
-  "en": "",
+  "en": "ZINC Body[n]Defense 42  HP 162[n]Power 300  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:028",
   "jp": "バルス　︀ボディ：胴体[n]防　５２　　　ＨＰ　２４０　　　出　３８０　　　重　８８",
-  "en": "",
+  "en": "VALS Body[n]Defense 52  HP 240[n]Power 380  Weight 88",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:029",
   "jp": "フロスト　︀ボディ：胴体[n]防　３２　　　ＨＰ　１０８　　　出　２００　　　重　６０",
-  "en": "",
+  "en": "FROST Body[n]Defense 32  HP 108[n]Power 200  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:030",
   "jp": "サカタ103式　︀ボディ：胴体[n]防　５０　　　ＨＰ　１９２　　　出　４２０　　　重　７４",
-  "en": "",
+  "en": "TYPE 103 Body[n]Defense 50  HP 192[n]Power 420  Weight 74",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:031",
   "jp": "サカタ65式　︀ボディ：胴体[n]防　４０　　　ＨＰ　１３２　　　出　３００　　　重　６６",
-  "en": "",
+  "en": "TYPE 65 Body[n]Defense 40  HP 132[n]Power 300  Weight 66",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:032",
   "jp": "サカタ150式　︀　︀ボディ：胴体[n]防　５２　　　ＨＰ　１９２　　　出　４４０　　　重　７４",
-  "en": "",
+  "en": "TYPE 150 Body[n]Defense 52  HP 192[n]Power 440  Weight 74",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:033",
   "jp": "ワイルドゴート　︀ボディ：胴体[n]防　４０　　　ＨＰ　１５６　　　出　３２０　　　重　７６",
-  "en": "",
+  "en": "WILD GOAT Body[n]Defense 40  HP 156[n]Power 320  Weight 76",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:034",
   "jp": "ヴェイパー　︀ボディ：胴体[n]防　１６　　　ＨＰ　４８　　　出　１２０　　　重　２４",
-  "en": "",
+  "en": "VAPOR Body[n]Defense 16  HP 48[n]Power 120  Weight 24",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:035",
   "jp": "テンペスト　︀ボディ：胴体[n]防　２０　　　ＨＰ　３６　　　出　１８０　　　重　３２",
-  "en": "",
+  "en": "TEMPEST Body[n]Defense 20  HP 36[n]Power 180  Weight 32",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:036",
   "jp": "ジグル6B︀　︀ボディ：胴体[n]防　１８　　　ＨＰ　４２　　　出　１８０　　　重　２６",
-  "en": "",
+  "en": "ZIGLE-6B Body[n]Defense 18  HP 42[n]Power 180  Weight 26",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:037",
   "jp": "ジグル11A　︀ボディ：胴体[n]防　２２　　　ＨＰ　４８　　　出　２００　　　重　３０",
-  "en": "",
+  "en": "ZIGLE-11A Body[n]Defense 22  HP 48[n]Power 200  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:038",
   "jp": "ゼリア　︀ボディ：胴体[n]防　５２　　　ＨＰ　２０４　　　出　４００　　　重　７８",
-  "en": "",
+  "en": "ZELIA Body[n]Defense 52  HP 204[n]Power 400  Weight 78",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:039",
   "jp": "ゼニスV︀　︀ボディ：胴体[n]防　５８　　　ＨＰ　２４０　　　出　４６０　　　重　７０",
-  "en": "",
+  "en": "ZENITH V Body[n]Defense 58  HP 240[n]Power 460  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:040",
   "jp": "ガルボSV︀　︀ボディ：胴体[n]防　１８　　　ＨＰ　４８　　　出　１６０　　　重　３０",
-  "en": "",
+  "en": "GALVO SV Body[n]Defense 18  HP 48[n]Power 160  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:041",
   "jp": "ガルボMRX︀　︀ボディ：胴体[n]防　２２　　　ＨＰ　５４　　　出　１８０　　　重　３４",
-  "en": "",
+  "en": "GALVO MRX Body[n]Defense 22  HP 54[n]Power 180  Weight 34",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:042",
   "jp": "ハスキーMk︀.︀Ⅳ　︀ボディ：胴体[n]防　２０　　　ＨＰ　５１　　　出　１６５　　　重　３０",
-  "en": "",
+  "en": "HUSKY Mk.IV Body[n]Defense 20  HP 51[n]Power 165  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:043",
   "jp": "ゲイン　︀ボディ：胴体[n]防　２２　　　ＨＰ　６０　　　出　１７０　　　重　３８",
-  "en": "",
+  "en": "GEIN Body[n]Defense 22  HP 60[n]Power 170  Weight 38",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:044",
   "jp": "ゲネム　︀ボディ：胴体[n]防　２４　　　ＨＰ　６６　　　出　１８０　　　重　４０",
-  "en": "",
+  "en": "GENEM Body[n]Defense 24  HP 66[n]Power 180  Weight 40",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:045",
   "jp": "ペレグリン　︀ボディ：胴体[n]防　３２　　　ＨＰ　８４　　　出　２４０　　　重　４５",
-  "en": "",
+  "en": "PEREGRINE Body[n]Defense 32  HP 84[n]Power 240  Weight 45",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:046",
   "jp": "グロップSPｰV︀　︀ボディ：胴体[n]防　３４　　　ＨＰ　１２０　　　出　２２０　　　重　７０",
-  "en": "",
+  "en": "GROPPE SPV Body[n]Defense 34  HP 120[n]Power 220  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:047",
   "jp": "ツィカーデ　︀ボディ：胴体[n]防　３４　　　ＨＰ　９６　　　出　２６０　　　重　４８",
-  "en": "",
+  "en": "ZIKADE Body[n]Defense 34  HP 96[n]Power 260  Weight 48",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:048",
   "jp": "シケイダⅡ　︀ボディ：胴体[n]防　３６　　　ＨＰ　１４４　　　出　２６０　　　重　８０",
-  "en": "",
+  "en": "CICADA II Body[n]Defense 36  HP 144[n]Power 260  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:049",
   "jp": "クロフ　︀ボディ：胴体[n]防　３０　　　ＨＰ　９６　　　出　２２０　　　重　５０",
-  "en": "",
+  "en": "CROF Body[n]Defense 30  HP 96[n]Power 220  Weight 50",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:050",
   "jp": "インドス　︀ボディ：胴体[n]防　４０　　　ＨＰ　１４４　　　出　３００　　　重　７０",
-  "en": "",
+  "en": "INDOS Body[n]Defense 40  HP 144[n]Power 300  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:051",
   "jp": "ボナート　︀ボディ：胴体[n]防　３０　　　ＨＰ　１０８　　　出　２１０　　　重　６５",
-  "en": "",
+  "en": "BONART Body[n]Defense 30  HP 108[n]Power 210  Weight 65",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:052",
   "jp": "ヴァーサ　︀ボディ：胴体[n]防　３２　　　ＨＰ　１２０　　　出　２２０　　　重　６０",
-  "en": "",
+  "en": "VASA Body[n]Defense 32  HP 120[n]Power 220  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:053",
   "jp": "ストークMk︀.︀Ⅳ　︀ボディ：胴体[n]防　３４　　　ＨＰ　１０８　　　出　２４０　　　重　６４",
-  "en": "",
+  "en": "STORK Mk.IV Body[n]Defense 34  HP 108[n]Power 240  Weight 64",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:054",
   "jp": "メアレイド　︀ボディ：胴体[n]防　３６　　　ＨＰ　１２０　　　出　２８０　　　重　６４",
-  "en": "",
+  "en": "MEARAID Body[n]Defense 36  HP 120[n]Power 280  Weight 64",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:055",
   "jp": "ノヴァレイド　︀ボディ：胴体[n]防　３８　　　ＨＰ　１２６　　　出　３００　　　重　６４",
-  "en": "",
+  "en": "NOVARAID Body[n]Defense 38  HP 126[n]Power 300  Weight 64",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:056",
   "jp": "オルクスⅡ　︀ボディ：胴体[n]防　３４　　　ＨＰ　９６　　　出　２６０　　　重　６０",
-  "en": "",
+  "en": "ORCUS II Body[n]Defense 34  HP 96[n]Power 260  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:057",
   "jp": "Sオルクス　︀ボディ：胴体[n]防　３８　　　ＨＰ　１３２　　　出　２８０　　　重　６８",
-  "en": "",
+  "en": "S-ORCUS Body[n]Defense 38  HP 132[n]Power 280  Weight 68",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:058",
   "jp": "ブリザイア　︀ボディ：胴体[n]防　４６　　　ＨＰ　１８０　　　出　３００　　　重　８０",
-  "en": "",
+  "en": "BLIZZAIA Body[n]Defense 46  HP 180[n]Power 300  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:059",
   "jp": "ブリザイアⅡ　︀ボディ：胴体[n]防　４８　　　ＨＰ　２０４　　　出　３２０　　　重　９０",
-  "en": "",
+  "en": "BLIZZAIA II Body[n]Defense 48  HP 204[n]Power 320  Weight 90",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:060",
   "jp": "プロジオン　︀ボディ：胴体[n]防　４４　　　ＨＰ　１２０　　　出　４００　　　重　７０",
-  "en": "",
+  "en": "PROZION Body[n]Defense 44  HP 120[n]Power 400  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:061",
   "jp": "ペルゼア　︀ボディ：胴体[n]防　４８　　　ＨＰ　１５６　　　出　４２０　　　重　７４",
-  "en": "",
+  "en": "PERZEA Body[n]Defense 48  HP 156[n]Power 420  Weight 74",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:062",
   "jp": "サカタ67式　︀ボディ：胴体[n]防　４２　　　ＨＰ　１３２　　　出　３６０　　　重　７０",
-  "en": "",
+  "en": "TYPE 67 Body[n]Defense 42  HP 132[n]Power 360  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:063",
   "jp": "サカタ67式改　︀ボディ：胴体[n]防　４６　　　ＨＰ　１６８　　　出　３３０　　　重　７８",
-  "en": "",
+  "en": "TYPE 67C Body[n]Defense 46  HP 168[n]Power 330  Weight 78",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:064",
   "jp": "ラットマウント　︀ボディ：胴体[n]防　４２　　　ＨＰ　１６８　　　出　３００　　　重　８２",
-  "en": "",
+  "en": "RATMOUNT Body[n]Defense 42  HP 168[n]Power 300  Weight 82",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:065",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:066",
   "jp": "フリューゲル　︀ボディ：胴体[n]防　４６　　　ＨＰ　１７４　　　出　３２０　　　重　８０",
-  "en": "",
+  "en": "FLUGEL Body[n]Defense 46  HP 174[n]Power 320  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:067",
   "jp": "ゼロア　︀ボディ：胴体[n]防　４４　　　ＨＰ　１５６　　　出　３６０　　　重　７５",
-  "en": "",
+  "en": "ZEROA Body[n]Defense 44  HP 156[n]Power 360  Weight 75",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:068",
   "jp": "サカタ90式　︀ボディ：胴体[n]防　４２　　　ＨＰ　１６８　　　出　３００　　　重　７０",
-  "en": "",
+  "en": "TYPE 90 Body[n]Defense 42  HP 168[n]Power 300  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:069",
   "jp": "サカタ105式　︀ボディ：胴体[n]防　５２　　　ＨＰ　２１６　　　出　４００　　　重　７８",
-  "en": "",
+  "en": "TYPE 105 Body[n]Defense 52  HP 216[n]Power 400  Weight 78",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:070",
   "jp": "ヴァリアント　︀ボディ：胴体[n]防　５４　　　ＨＰ　３２４　　　出　４００　　　重　９２",
-  "en": "",
+  "en": "VALIANT Body[n]Defense 54  HP 324[n]Power 400  Weight 92",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:071",
   "jp": "エルドス　︀ボディ：胴体[n]防　５４　　　ＨＰ　２２８　　　出　４２０　　　重　８０",
-  "en": "",
+  "en": "ELDOS Body[n]Defense 54  HP 228[n]Power 420  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:072",
   "jp": "カローク　︀ボディ：胴体[n]防　５２　　　ＨＰ　２２８　　　出　４００　　　重　９０",
-  "en": "",
+  "en": "KOPOЛД Body[n]Defense 52  HP 228[n]Power 400  Weight 90",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:073",
   "jp": "オルゲル　︀ボディ：胴体[n]防　４２　　　ＨＰ　１５０　　　出　３４０　　　重　７６",
-  "en": "",
+  "en": "ORGEL Body[n]Defense 42  HP 150[n]Power 340  Weight 76",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:074",
   "jp": "レイヴン　︀ボディ：胴体[n]防　９９　　　ＨＰ　２５０　　　出　１８０　　　重　７０",
-  "en": "",
+  "en": "RAVEN Body[n]Defense 99  HP 250[n]Power 180  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:075",
   "jp": "グロスター　︀ボディ：胴体[n]防　４３　　　ＨＰ　１２０　　　出　５５０　　　重　８０",
-  "en": "",
+  "en": "GLOSTER Body[n]Defense 43  HP 120[n]Power 550  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:076",
   "jp": "アルゲム　︀ボディ：胴体[n]防　６５　　　ＨＰ　３００　　　出　７５０　　　重　１００",
-  "en": "",
+  "en": "ALGEM Body[n]Defense 65  HP 300[n]Power 750  Weight 100",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:077",
   "jp": "グローウィング　︀ボディ：胴体[n]防　９０　　　ＨＰ　３４５　　　出　３５０　　　重　９６",
-  "en": "",
+  "en": "GROWNING Body[n]Defense 90  HP 345[n]Power 350  Weight 96",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:078",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:079",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:080",
   "jp": "バンヤン　︀ボディ：胴体[n]防　６５　　　ＨＰ　４５０　　　出　１２５０　　　重　２５０",
-  "en": "",
+  "en": "BANYAN Body[n]Defense 65  HP 450[n]Power 1250  Weight 250",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:081",
   "jp": "イノーヴァ　︀ボディ：胴体[n]防　７５　　　ＨＰ　６００　　　出　１４００　　　重　２７０",
-  "en": "",
+  "en": "INNOVA Body[n]Defense 75  HP 600[n]Power 1400  Weight 270",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:082",
   "jp": "シーキング　︀ボディ：胴体[n]防　５４　　　ＨＰ　５８０　　　出　１０００　　　重　２５０",
-  "en": "",
+  "en": "SEAKING Body[n]Defense 54  HP 580[n]Power 1000  Weight 250",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:083",
   "jp": "ガベル　︀ボディ：胴体[n]防　６３　　　ＨＰ　８００　　　出　１５００　　　重　２８０",
-  "en": "",
+  "en": "GAVEL Body[n]Defense 63  HP 800[n]Power 1500  Weight 280",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:084",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:085",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:086",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:087",
   "jp": "イーゲルアインＨ　︀ボディ：胴体[n]防　６０　　　ＨＰ　２５０　　　出　４４０　　　重　７５",
-  "en": "",
+  "en": "IGEL EINS H Body[n]Defense 60  HP 250[n]Power 440  Weight 75",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:088",
   "jp": "ヴァジェ　︀ボディ：胴体[n]防　１５　　　ＨＰ　４０　　　出　１９０　　　重　３０",
-  "en": "",
+  "en": "VAJE Body[n]Defense 15  HP 40[n]Power 190  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:089",
   "jp": "ゼルト　︀ボディ：胴体[n]防　２５　　　ＨＰ　９０　　　出　２４０　　　重　５５",
-  "en": "",
+  "en": "ZELT Body[n]Defense 25  HP 90[n]Power 240  Weight 55",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:090",
   "jp": "ナムスカル　︀ボディ：胴体[n]防　６０　　　ＨＰ　２２０　　　出　３２０　　　重　８５",
-  "en": "",
+  "en": "NUMSEKAR Body[n]Defense 60  HP 220[n]Power 320  Weight 85",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:091",
   "jp": "ストレーガ　︀ボディ：胴体[n]防　３８　　　ＨＰ　１５０　　　出　３２０　　　重　７５",
-  "en": "",
+  "en": "STREGA Body[n]Defense 38  HP 150[n]Power 320  Weight 75",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:092",
   "jp": "パイウス　︀ボディ：胴体[n]防　４０　　　ＨＰ　１２０　　　出　４４０　　　重　６０",
-  "en": "",
+  "en": "PIOUS Body[n]Defense 40  HP 120[n]Power 440  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:093",
   "jp": "フロストＨW︀　︀ボディ：胴体[n]防　４２　　　ＨＰ　１２８　　　出　２６０　　　重　８０",
-  "en": "",
+  "en": "FROST HW Body[n]Defense 42  HP 128[n]Power 260  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:094",
   "jp": "クリントンタイプ　︀ボディ：胴体[n]防　２８　　　ＨＰ　３１０　　　出　９５０　　　重　２２０",
-  "en": "",
+  "en": "CLINTON Body[n]Defense 28  HP 310[n]Power 950  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:095",
   "jp": "ギガス　︀ボディ：胴体[n]防　４０　　　ＨＰ　６００　　　出　２０００　　　重　２６０",
-  "en": "",
+  "en": "GIGAS Body[n]Defense 40  HP 600[n]Power 2000  Weight 260",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:096",
   "jp": "コング　︀ボディ：胴体[n]防　３０　　　ＨＰ　５００　　　出　８００　　　重　１００",
-  "en": "",
+  "en": "K.O.N.G. Body[n]Defense 30  HP 500[n]Power 800  Weight 100",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:097",
   "jp": "プロトタイプ　︀ボディ：胴体[n]防　３０　　　ＨＰ　２００　　　出　４００　　　重　１５０",
-  "en": "",
+  "en": "PROTOTYPE Body[n]Defense 30  HP 200[n]Power 400  Weight 150",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:098",
   "jp": "ビューレン　︀ボディ：胴体[n]防　７０　　　ＨＰ　９９９　　　出　１５００　　　重　３００",
-  "en": "",
+  "en": "BUREN Body[n]Defense 70  HP 999[n]Power 1500  Weight 300",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:099",
   "jp": "Ｔ.Ｃ.K.アサルト　︀ボディ：胴体[n]防　６５　　　ＨＰ　３００　　　出　８００　　　重　１５０",
-  "en": "",
+  "en": "T.C.K. ASSAULT Body[n]Defense 65  HP 300[n]Power 800  Weight 150",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:100",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:101",
   "jp": "フェザント　︀ボディ：胴体[n]防　２４　　　ＨＰ　４０　　　出　２００　　　重　３０",
-  "en": "",
+  "en": "PHEASANT Body[n]Defense 24  HP 40[n]Power 200  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:102",
   "jp": "ファントム　︀ボディ：胴体[n]防　４８　　　ＨＰ　２２０　　　出　５００　　　重　６４",
-  "en": "",
+  "en": "PHANTOM Body[n]Defense 48  HP 220[n]Power 500  Weight 64",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:103",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:104",
   "jp": "コンラード　︀ボディ：胴体[n]防　１０　　　ＨＰ　３００　　　出　４５０　　　重　２２０",
-  "en": "",
+  "en": "CONRADO Body[n]Defense 10  HP 300[n]Power 450  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:105",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:106",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:107",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:108",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:109",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:110",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:111",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:112",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:113",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:114",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:115",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:116",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:117",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:118",
   "jp": "X-００　︀v.a.m.p　︀ボディ：胴体[n]防　７０　　　ＨＰ　３００　　　出　１０００　　　重　９０",
-  "en": "",
+  "en": "X-00 v.a.m.p Body[n]Defense 70  HP 300[n]Power 1000  Weight 90",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:119",
   "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ　　　ボディ：胴体[n]防　５０　　　ＨＰ　５００　　　出　１０００　　　重　２２０",
-  "en": "",
+  "en": "TYPE301 GOUSAI XM Body[n]Defense 50  HP 500[n]Power 1000  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:120",
   "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ　　︀ボディ：胴体[n]防　４０　　　ＨＰ　３００　　　出　５５０　　　重　２２０",
-  "en": "",
+  "en": "TYPE301 GOUSAI XN Body[n]Defense 40  HP 300[n]Power 550  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:121",
   "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ　　︀ボディ：胴体[n]防　５０　　　ＨＰ　４５０　　　出　１５００　　　重　２２０",
-  "en": "",
+  "en": "TYPE301 GOUSAI RS Body[n]Defense 50  HP 450[n]Power 1500  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:122",
   "jp": "ＴYＰＥ-X　︀ボディ：胴体[n]防　４０　　　ＨＰ　１２０　　　出　５００　　　重　５０",
-  "en": "",
+  "en": "TYPE-X Body[n]Defense 40  HP 120[n]Power 500  Weight 50",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:123",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:124",
   "jp": "ガルボ　︀ボディ＋１：胴体[n]防　１８　　　ＨＰ　４２　　　出　１３０　　　重　２８",
-  "en": "",
+  "en": "GALVO Body +1[n]Defense 18  HP 42[n]Power 130  Weight 28",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:125",
   "jp": "ゼニス　︀ボディ＋１：胴体[n]防　１６　　　ＨＰ　３３　　　出　１３０　　　重　２４",
-  "en": "",
+  "en": "ZENITH Body +1[n]Defense 16  HP 33[n]Power 130  Weight 24",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:126",
   "jp": "ガスト　︀ボディ＋１：胴体[n]防　１２　　　ＨＰ　２１　　　出　１５０　　　重　２４",
-  "en": "",
+  "en": "GUST Body +1[n]Defense 12  HP 21[n]Power 150  Weight 24",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:127",
   "jp": "カーム　︀ボディ＋１：胴体[n]防　１３　　　ＨＰ　２４　　　出　５５　　　重　１２",
-  "en": "",
+  "en": "CALM Body +1[n]Defense 13  HP 24[n]Power 55  Weight 12",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:128",
   "jp": "ゾラ3Ａ　︀ボディ＋１：胴体[n]防　１６　　　ＨＰ　３０　　　出　１４０　　　重　２２",
-  "en": "",
+  "en": "ZOLA-3A Body +1[n]Defense 16  HP 30[n]Power 140  Weight 22",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:129",
   "jp": "ビザント　︀ボディ＋１：胴体[n]防　３５　　　ＨＰ　７２　　　出　２６０　　　重　４４",
-  "en": "",
+  "en": "BIZANT Body +1[n]Defense 35  HP 72[n]Power 260  Weight 44",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:130",
   "jp": "ギザ　︀ボディ＋１：胴体[n]防　１８　　　ＨＰ　４５　　　出　１２０　　　重　３０",
-  "en": "",
+  "en": "GIZEH Body +1[n]Defense 18  HP 45[n]Power 120  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:131",
   "jp": "サカタ90X︀式　︀ボディ＋１：胴体[n]防　３９　　　ＨＰ　１４０　　　出　２００　　　重　５０",
-  "en": "",
+  "en": "TYPE 90X Body +1[n]Defense 39  HP 140[n]Power 200  Weight 50",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:132",
   "jp": "ハスキーMk︀.︀Ⅲ　︀ボディ＋１：胴体[n]防　１８　　　ＨＰ　３９　　　出　１４０　　　重　２６",
-  "en": "",
+  "en": "HUSKY Mk.III Body +1[n]Defense 18  HP 39[n]Power 140  Weight 26",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:133",
   "jp": "モスV︀R.︀5　︀ボディ＋１：胴体[n]防　３１　　　ＨＰ　６６　　　出　２２０　　　重　４０",
-  "en": "",
+  "en": "MOTH VR.5 Body +1[n]Defense 31  HP 66[n]Power 220  Weight 40",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:134",
   "jp": "グロップ　︀ボディ＋１：胴体[n]防　２９　　　ＨＰ　５４　　　出　２２０　　　重　３２",
-  "en": "",
+  "en": "GROPPE Body +1[n]Defense 29  HP 54[n]Power 220  Weight 32",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:135",
   "jp": "パボット　︀ボディ＋１：胴体[n]防　１６　　　ＨＰ　３６　　　出　１２０　　　重　２６",
-  "en": "",
+  "en": "PABOTTE Body +1[n]Defense 16  HP 36[n]Power 120  Weight 26",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:136",
   "jp": "パボットⅡ　︀ボディ＋１：胴体[n]防　２３　　　ＨＰ　５４　　　出　１４０　　　重　３４",
-  "en": "",
+  "en": "PABOTTE II Body +1[n]Defense 23  HP 54[n]Power 140  Weight 34",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:137",
   "jp": "クラブサン　︀ボディ＋１：胴体[n]防　２９　　　ＨＰ　６０　　　出　２００　　　重　３６",
-  "en": "",
+  "en": "CRABESANT Body +1[n]Defense 29  HP 60[n]Power 200  Weight 36",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:138",
   "jp": "クラブサンⅡ　︀ボディ＋１：胴体[n]防　３５　　　ＨＰ　６６　　　出　２４０　　　重　４０",
-  "en": "",
+  "en": "CRABESANT II Body +1[n]Defense 35  HP 66[n]Power 240  Weight 40",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:139",
   "jp": "ゼアレイド　︀ボディ＋１：胴体[n]防　３７　　　ＨＰ　８４　　　出　２２０　　　重　４０",
-  "en": "",
+  "en": "ZEARAID Body +1[n]Defense 37  HP 84[n]Power 220  Weight 40",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:140",
   "jp": "プリソメア　︀ボディ＋１：胴体[n]防　４５　　　ＨＰ　１３２　　　出　３６０　　　重　６０",
-  "en": "",
+  "en": "PRISOMEA Body +1[n]Defense 45  HP 132[n]Power 360  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:141",
   "jp": "オルクス　︀ボディ＋１：胴体[n]防　３３　　　ＨＰ　６０　　　出　２４０　　　重　４５",
-  "en": "",
+  "en": "ORCUS Body +1[n]Defense 33  HP 60[n]Power 240  Weight 45",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:142",
   "jp": "テンダス　︀ボディ＋１：胴体[n]防　１５　　　ＨＰ　２７　　　出　１１０　　　重　２０",
-  "en": "",
+  "en": "TENDUS Body +1[n]Defense 15  HP 27[n]Power 110  Weight 20",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:143",
   "jp": "テラーン　︀ボディ＋１：胴体[n]防　５５　　　ＨＰ　２０４　　　出　４４０　　　重　８０",
-  "en": "",
+  "en": "ТИPAH Body +1[n]Defense 55  HP 204[n]Power 440  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:144",
   "jp": "ストーク　︀ボディ＋１：胴体[n]防　３３　　　ＨＰ　７２　　　出　２２０　　　重　５０",
-  "en": "",
+  "en": "STORK Body +1[n]Defense 33  HP 72[n]Power 220  Weight 50",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:145",
   "jp": "アルペジオ　︀ボディ＋１：胴体[n]防　４５　　　ＨＰ　１４４　　　出　３００　　　重　７０",
-  "en": "",
+  "en": "ARPEGGIO Body +1[n]Defense 45  HP 144[n]Power 300  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:146",
   "jp": "ペガース　︀ボディ＋１：胴体[n]防　５５　　　ＨＰ　２２８　　　出　３４０　　　重　９６",
-  "en": "",
+  "en": "PEGASE Body +1[n]Defense 55  HP 228[n]Power 340  Weight 96",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:147",
   "jp": "アブニール　︀ボディ＋１：胴体[n]防　３３　　　ＨＰ　８４　　　出　２００　　　重　５５",
-  "en": "",
+  "en": "AVENIR Body +1[n]Defense 33  HP 84[n]Power 200  Weight 55",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:148",
   "jp": "ジンク　︀ボディ＋１：胴体[n]防　４７　　　ＨＰ　１６２　　　出　３００　　　重　８０",
-  "en": "",
+  "en": "ZINC Body +1[n]Defense 47  HP 162[n]Power 300  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:149",
   "jp": "バルス　︀ボディ＋１：胴体[n]防　５７　　　ＨＰ　２４０　　　出　３８０　　　重　８８",
-  "en": "",
+  "en": "VALS Body +1[n]Defense 57  HP 240[n]Power 380  Weight 88",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:150",
   "jp": "フロスト　︀ボディ＋１：胴体[n]防　３７　　　ＨＰ　１０８　　　出　２００　　　重　６０",
-  "en": "",
+  "en": "FROST Body +1[n]Defense 37  HP 108[n]Power 200  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:151",
   "jp": "サカタ103式　︀ボディ＋１：胴体[n]防　５５　　　ＨＰ　１９２　　　出　４２０　　　重　７４",
-  "en": "",
+  "en": "TYPE 103 Body +1[n]Defense 55  HP 192[n]Power 420  Weight 74",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:152",
   "jp": "サカタ65式　︀ボディ＋１：胴体[n]防　４５　　　ＨＰ　１３２　　　出　３００　　　重　６６",
-  "en": "",
+  "en": "TYPE 65 Body +1[n]Defense 45  HP 132[n]Power 300  Weight 66",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:153",
   "jp": "サカタ150式　︀　︀ボディ＋１：胴体[n]防　５７　　　ＨＰ　１９２　　　出　４４０　　　重　７４",
-  "en": "",
+  "en": "TYPE 150 Body +1[n]Defense 57  HP 192[n]Power 440  Weight 74",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:154",
   "jp": "ワイルドゴート　︀ボディ＋１：胴体[n]防　４５　　　ＨＰ　１５６　　　出　３２０　　　重　７６",
-  "en": "",
+  "en": "WILD GOAT Body +1[n]Defense 45  HP 156[n]Power 320  Weight 76",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:155",
   "jp": "ヴェイパー　︀ボディ＋１：胴体[n]防　２１　　　ＨＰ　４８　　　出　１２０　　　重　２４",
-  "en": "",
+  "en": "VAPOR Body +1[n]Defense 21  HP 48[n]Power 120  Weight 24",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:156",
   "jp": "テンペスト　︀ボディ＋１：胴体[n]防　２５　　　ＨＰ　３６　　　出　１８０　　　重　３２",
-  "en": "",
+  "en": "TEMPEST Body +1[n]Defense 25  HP 36[n]Power 180  Weight 32",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:157",
   "jp": "ジグル6B︀　︀ボディ＋１：胴体[n]防　２３　　　ＨＰ　４２　　　出　１８０　　　重　２６",
-  "en": "",
+  "en": "ZIGLE-6B Body +1[n]Defense 23  HP 42[n]Power 180  Weight 26",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:158",
   "jp": "ジグル11A　︀ボディ＋１：胴体[n]防　２７　　　ＨＰ　４８　　　出　２００　　　重　３０",
-  "en": "",
+  "en": "ZIGLE-11A Body +1[n]Defense 27  HP 48[n]Power 200  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:159",
   "jp": "ゼリア　︀ボディ＋１：胴体[n]防　５７　　　ＨＰ　２０４　　　出　４００　　　重　７８",
-  "en": "",
+  "en": "ZELIA Body +1[n]Defense 57  HP 204[n]Power 400  Weight 78",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:160",
   "jp": "ゼニスV︀　︀ボディ＋１：胴体[n]防　６３　　　ＨＰ　２４０　　　出　４６０　　　重　７０",
-  "en": "",
+  "en": "ZENITH V Body +1[n]Defense 63  HP 240[n]Power 460  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:161",
   "jp": "ガルボSV︀　︀ボディ＋１：胴体[n]防　２３　　　ＨＰ　４８　　　出　１６０　　　重　３０",
-  "en": "",
+  "en": "GALVO SV Body +1[n]Defense 23  HP 48[n]Power 160  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:162",
   "jp": "ガルボMRX︀　︀ボディ＋１：胴体[n]防　２７　　　ＨＰ　５４　　　出　１８０　　　重　３４",
-  "en": "",
+  "en": "GALVO MRX Body +1[n]Defense 27  HP 54[n]Power 180  Weight 34",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:163",
   "jp": "ハスキーMk︀.︀Ⅳ　︀ボディ＋１：胴体[n]防　２５　　　ＨＰ　５１　　　出　１６５　　　重　３０",
-  "en": "",
+  "en": "HUSKY Mk.IV Body +1[n]Defense 25  HP 51[n]Power 165  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:164",
   "jp": "ゲイン　︀ボディ＋１：胴体[n]防　２７　　　ＨＰ　６０　　　出　１７０　　　重　３８",
-  "en": "",
+  "en": "GEIN Body +1[n]Defense 27  HP 60[n]Power 170  Weight 38",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:165",
   "jp": "ゲネム　︀ボディ＋１：胴体[n]防　２９　　　ＨＰ　６６　　　出　１８０　　　重　４０",
-  "en": "",
+  "en": "GENEM Body +1[n]Defense 29  HP 66[n]Power 180  Weight 40",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:166",
   "jp": "ペレグリン　︀ボディ＋１：胴体[n]防　３７　　　ＨＰ　８４　　　出　２４０　　　重　４５",
-  "en": "",
+  "en": "PEREGRINE Body +1[n]Defense 37  HP 84[n]Power 240  Weight 45",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:167",
   "jp": "グロップSPｰV︀　︀ボディ＋１：胴体[n]防　３９　　　ＨＰ　１２０　　　出　２２０　　　重　７０",
-  "en": "",
+  "en": "GROPPE SPV Body +1[n]Defense 39  HP 120[n]Power 220  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:168",
   "jp": "ツィカーデ　︀ボディ＋１：胴体[n]防　３９　　　ＨＰ　９６　　　出　２６０　　　重　４８",
-  "en": "",
+  "en": "ZIKADE Body +1[n]Defense 39  HP 96[n]Power 260  Weight 48",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:169",
   "jp": "シケイダⅡ　︀ボディ＋１：胴体[n]防　４１　　　ＨＰ　１４４　　　出　２６０　　　重　８０",
-  "en": "",
+  "en": "CICADA II Body +1[n]Defense 41  HP 144[n]Power 260  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:170",
   "jp": "クロフ　︀ボディ＋１：胴体[n]防　３５　　　ＨＰ　９６　　　出　２２０　　　重　５０",
-  "en": "",
+  "en": "CROF Body +1[n]Defense 35  HP 96[n]Power 220  Weight 50",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:171",
   "jp": "インドス　︀ボディ＋１：胴体[n]防　４５　　　ＨＰ　１４４　　　出　３００　　　重　７０",
-  "en": "",
+  "en": "INDOS Body +1[n]Defense 45  HP 144[n]Power 300  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:172",
   "jp": "ボナート　︀ボディ＋１：胴体[n]防　３５　　　ＨＰ　１０８　　　出　２１０　　　重　６５",
-  "en": "",
+  "en": "BONART Body +1[n]Defense 35  HP 108[n]Power 210  Weight 65",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:173",
   "jp": "ヴァーサ　︀ボディ＋１：胴体[n]防　３７　　　ＨＰ　１２０　　　出　２２０　　　重　６０",
-  "en": "",
+  "en": "VASA Body +1[n]Defense 37  HP 120[n]Power 220  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:174",
   "jp": "ストークMk︀.︀Ⅳ　︀ボディ＋１：胴体[n]防　３９　　　ＨＰ　１０８　　　出　２４０　　　重　６４",
-  "en": "",
+  "en": "STORK Mk.IV Body +1[n]Defense 39  HP 108[n]Power 240  Weight 64",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:175",
   "jp": "メアレイド　︀ボディ＋１：胴体[n]防　４１　　　ＨＰ　１２０　　　出　２８０　　　重　６４",
-  "en": "",
+  "en": "MEARAID Body +1[n]Defense 41  HP 120[n]Power 280  Weight 64",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:176",
   "jp": "ノヴァレイド　︀ボディ＋１：胴体[n]防　４３　　　ＨＰ　１２６　　　出　３００　　　重　６４",
-  "en": "",
+  "en": "NOVARAID Body +1[n]Defense 43  HP 126[n]Power 300  Weight 64",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:177",
   "jp": "オルクスⅡ　︀ボディ＋１：胴体[n]防　３９　　　ＨＰ　９６　　　出　２６０　　　重　６０",
-  "en": "",
+  "en": "ORCUS II Body +1[n]Defense 39  HP 96[n]Power 260  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:178",
   "jp": "Sオルクス　︀ボディ＋１：胴体[n]防　４３　　　ＨＰ　１３２　　　出　２８０　　　重　６８",
-  "en": "",
+  "en": "S-ORCUS Body +1[n]Defense 43  HP 132[n]Power 280  Weight 68",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:179",
   "jp": "ブリザイア　︀ボディ＋１：胴体[n]防　５１　　　ＨＰ　１８０　　　出　３００　　　重　８０",
-  "en": "",
+  "en": "BLIZZAIA Body +1[n]Defense 51  HP 180[n]Power 300  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:180",
   "jp": "ブリザイアⅡ　︀ボディ＋１：胴体[n]防　５３　　　ＨＰ　２０４　　　出　３２０　　　重　９０",
-  "en": "",
+  "en": "BLIZZAIA II Body +1[n]Defense 53  HP 204[n]Power 320  Weight 90",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:181",
   "jp": "プロジオン　︀ボディ＋１：胴体[n]防　４９　　　ＨＰ　１２０　　　出　４００　　　重　７０",
-  "en": "",
+  "en": "PROZION Body +1[n]Defense 49  HP 120[n]Power 400  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:182",
   "jp": "ペルゼア　︀ボディ＋１：胴体[n]防　５３　　　ＨＰ　１５６　　　出　４２０　　　重　７４",
-  "en": "",
+  "en": "PERZEA Body +1[n]Defense 53  HP 156[n]Power 420  Weight 74",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:183",
   "jp": "サカタ67式　︀ボディ＋１：胴体[n]防　４７　　　ＨＰ　１３２　　　出　３６０　　　重　７０",
-  "en": "",
+  "en": "TYPE 67 Body +1[n]Defense 47  HP 132[n]Power 360  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:184",
   "jp": "サカタ67式改　︀ボディ＋１：胴体[n]防　５１　　　ＨＰ　１６８　　　出　３３０　　　重　７８",
-  "en": "",
+  "en": "TYPE 67C Body +1[n]Defense 51  HP 168[n]Power 330  Weight 78",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:185",
   "jp": "ラットマウント　︀ボディ＋１：胴体[n]防　４７　　　ＨＰ　１６８　　　出　３００　　　重　８２",
-  "en": "",
+  "en": "RATMOUNT Body +1[n]Defense 47  HP 168[n]Power 300  Weight 82",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:186",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:187",
   "jp": "フリューゲル　︀ボディ＋１：胴体[n]防　５１　　　ＨＰ　１７４　　　出　３２０　　　重　８０",
-  "en": "",
+  "en": "FLUGEL Body +1[n]Defense 51  HP 174[n]Power 320  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:188",
   "jp": "ゼロア　︀ボディ＋１：胴体[n]防　４９　　　ＨＰ　１５６　　　出　３６０　　　重　７５",
-  "en": "",
+  "en": "ZEROA Body +1[n]Defense 49  HP 156[n]Power 360  Weight 75",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:189",
   "jp": "サカタ90式　︀ボディ＋１：胴体[n]防　４７　　　ＨＰ　１６８　　　出　３００　　　重　７０",
-  "en": "",
+  "en": "TYPE 90 Body +1[n]Defense 47  HP 168[n]Power 300  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:190",
   "jp": "サカタ105式　︀ボディ＋１：胴体[n]防　５７　　　ＨＰ　２１６　　　出　４００　　　重　７８",
-  "en": "",
+  "en": "TYPE 105 Body +1[n]Defense 57  HP 216[n]Power 400  Weight 78",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:191",
   "jp": "ヴァリアント　︀ボディ＋１：胴体[n]防　５９　　　ＨＰ　３２４　　　出　４００　　　重　９２",
-  "en": "",
+  "en": "VALIANT Body +1[n]Defense 59  HP 324[n]Power 400  Weight 92",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:192",
   "jp": "エルドス　︀ボディ＋１：胴体[n]防　５９　　　ＨＰ　２２８　　　出　４２０　　　重　８０",
-  "en": "",
+  "en": "ELDOS Body +1[n]Defense 59  HP 228[n]Power 420  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:193",
   "jp": "カローク　︀ボディ＋１：胴体[n]防　５７　　　ＨＰ　２２８　　　出　４００　　　重　９０",
-  "en": "",
+  "en": "KOPOЛД Body +1[n]Defense 57  HP 228[n]Power 400  Weight 90",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:194",
   "jp": "オルゲル　︀ボディ＋１：胴体[n]防　４７　　　ＨＰ　１５０　　　出　３４０　　　重　７６",
-  "en": "",
+  "en": "ORGEL Body +1[n]Defense 47  HP 150[n]Power 340  Weight 76",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:195",
   "jp": "レイヴン　︀ボディ＋１：胴体[n]防　１０４　　　ＨＰ　２５０　　　出　１８０　　　重　７０",
-  "en": "",
+  "en": "RAVEN Body +1[n]Defense 104  HP 250[n]Power 180  Weight 70",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:196",
   "jp": "グロスター　︀ボディ＋１：胴体[n]防　４８　　　ＨＰ　１２０　　　出　５５０　　　重　８０",
-  "en": "",
+  "en": "GLOSTER Body +1[n]Defense 48  HP 120[n]Power 550  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:197",
   "jp": "アルゲム　︀ボディ＋１：胴体[n]防　７０　　　ＨＰ　３００　　　出　７５０　　　重　１００",
-  "en": "",
+  "en": "ALGEM Body +1[n]Defense 70  HP 300[n]Power 750  Weight 100",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:198",
   "jp": "グローウィング　︀ボディ＋１：胴体[n]防　９５　　　ＨＰ　３４５　　　出　３５０　　　重　９６",
-  "en": "",
+  "en": "GROWNING Body +1[n]Defense 95  HP 345[n]Power 350  Weight 96",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:199",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:200",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:201",
   "jp": "バンヤン　︀ボディ＋１：胴体[n]防　７０　　　ＨＰ　４５０　　　出　１２５０　　　重　２５０",
-  "en": "",
+  "en": "BANYAN Body +1[n]Defense 70  HP 450[n]Power 1250  Weight 250",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:202",
   "jp": "イノーヴァ　︀ボディ＋１：胴体[n]防　８０　　　ＨＰ　６００　　　出　１４００　　　重　２７０",
-  "en": "",
+  "en": "INNOVA Body +1[n]Defense 80  HP 600[n]Power 1400  Weight 270",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:203",
   "jp": "シーキング　︀ボディ＋１：胴体[n]防　５９　　　ＨＰ　５８０　　　出　１０００　　　重　２５０",
-  "en": "",
+  "en": "SEAKING Body +1[n]Defense 59  HP 580[n]Power 1000  Weight 250",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:204",
   "jp": "ガベル　︀ボディ＋１：胴体[n]防　６８　　　ＨＰ　８００　　　出　１５００　　　重　２８０",
-  "en": "",
+  "en": "GAVEL Body +1[n]Defense 68  HP 800[n]Power 1500  Weight 280",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:205",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:206",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:207",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:208",
   "jp": "イーゲルアインＨ　︀ボディ＋１：胴体[n]防　６５　　　ＨＰ　２５０　　　出　４４０　　　重　７５",
-  "en": "",
+  "en": "IGEL EINS H Body +1[n]Defense 65  HP 250[n]Power 440  Weight 75",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:209",
   "jp": "ヴァジェ　︀ボディ＋１：胴体[n]防　２０　　　ＨＰ　４０　　　出　１９０　　　重　３０",
-  "en": "",
+  "en": "VAJE Body +1[n]Defense 20  HP 40[n]Power 190  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:210",
   "jp": "ゼルト　︀ボディ＋１：胴体[n]防　３０　　　ＨＰ　９０　　　出　２４０　　　重　５５",
-  "en": "",
+  "en": "ZELT Body +1[n]Defense 30  HP 90[n]Power 240  Weight 55",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:211",
   "jp": "ナムスカル　︀ボディ＋１：胴体[n]防　６５　　　ＨＰ　２２０　　　出　３２０　　　重　８５",
-  "en": "",
+  "en": "NUMSEKAR Body +1[n]Defense 65  HP 220[n]Power 320  Weight 85",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:212",
   "jp": "ストレーガ　︀ボディ＋１：胴体[n]防　４３　　　ＨＰ　１５０　　　出　３２０　　　重　７５",
-  "en": "",
+  "en": "STREGA Body +1[n]Defense 43  HP 150[n]Power 320  Weight 75",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:213",
   "jp": "パイウス　︀ボディ＋１：胴体[n]防　４５　　　ＨＰ　１２０　　　出　４４０　　　重　６０",
-  "en": "",
+  "en": "PIOUS Body +1[n]Defense 45  HP 120[n]Power 440  Weight 60",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:214",
   "jp": "フロストＨW︀　︀ボディ＋１：胴体[n]防　４７　　　ＨＰ　１２８　　　出　２６０　　　重　８０",
-  "en": "",
+  "en": "FROST HW Body +1[n]Defense 47  HP 128[n]Power 260  Weight 80",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:215",
   "jp": "クリントンタイプ　︀ボディ＋１：胴体[n]防　３３　　　ＨＰ　３１０　　　出　９５０　　　重　２２０",
-  "en": "",
+  "en": "CLINTON Body +1[n]Defense 33  HP 310[n]Power 950  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:216",
   "jp": "ギガス　︀ボディ＋１：胴体[n]防　４５　　　ＨＰ　６００　　　出　２０００　　　重　２６０",
-  "en": "",
+  "en": "GIGAS Body +1[n]Defense 45  HP 600[n]Power 2000  Weight 260",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:217",
   "jp": "コング　︀ボディ＋１：胴体[n]防　３５　　　ＨＰ　５００　　　出　８００　　　重　１００",
-  "en": "",
+  "en": "K.O.N.G. Body +1[n]Defense 35  HP 500[n]Power 800  Weight 100",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:218",
   "jp": "プロトタイプ　︀ボディ＋１：胴体[n]防　３５　　　ＨＰ　２００　　　出　４００　　　重　１５０",
-  "en": "",
+  "en": "PROTOTYPE Body +1[n]Defense 35  HP 200[n]Power 400  Weight 150",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:219",
   "jp": "ビューレン　︀ボディ＋１：胴体[n]防　７５　　　ＨＰ　９９９　　　出　１５００　　　重　３００",
-  "en": "",
+  "en": "BUREN Body +1[n]Defense 75  HP 999[n]Power 1500  Weight 300",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:220",
   "jp": "Ｔ.Ｃ.K.アサルト　︀ボディ＋１：胴体[n]防　７０　　　ＨＰ　３００　　　出　８００　　　重　１５０",
-  "en": "",
+  "en": "T.C.K. ASSAULT Body +1[n]Defense 70  HP 300[n]Power 800  Weight 150",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:221",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:222",
   "jp": "フェザント　︀ボディ＋１：胴体[n]防　２９　　　ＨＰ　４０　　　出　２００　　　重　３０",
-  "en": "",
+  "en": "PHEASANT Body +1[n]Defense 29  HP 40[n]Power 200  Weight 30",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:223",
   "jp": "ファントム　︀ボディ＋１：胴体[n]防　５３　　　ＨＰ　２２０　　　出　５００　　　重　６４",
-  "en": "",
+  "en": "PHANTOM Body +1[n]Defense 53  HP 220[n]Power 500  Weight 64",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:224",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:225",
   "jp": "コンラード　︀ボディ＋１：胴体[n]防　１５　　　ＨＰ　３００　　　出　４５０　　　重　２２０",
-  "en": "",
+  "en": "CONRADO Body +1[n]Defense 15  HP 300[n]Power 450  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:226",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:227",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:228",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:229",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:230",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:231",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:232",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:233",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:234",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:235",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:236",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:237",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:238",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:239",
   "jp": "X-００　︀v.a.m.p　︀ボディ＋１：胴体[n]防　７５　　　ＨＰ　３００　　　出　１０００　　　重　９０",
-  "en": "",
+  "en": "X-00 v.a.m.p Body +1[n]Defense 75  HP 300[n]Power 1000  Weight 90",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:240",
   "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＭ　　　ボディ＋１：胴体[n]防　５５　　　ＨＰ　５００　　　出　１０００　　　重　２２０",
-  "en": "",
+  "en": "TYPE301 GOUSAI XM Body +1[n]Defense 55  HP 500[n]Power 1000  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:241",
   "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　XＮ　　︀ボディ＋１：胴体[n]防　４５　　　ＨＰ　３００　　　出　５５０　　　重　２２０",
-  "en": "",
+  "en": "TYPE301 GOUSAI XN Body +1[n]Defense 45  HP 300[n]Power 550  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:242",
   "jp": "ＴYＰＥ３０１　ＧＯＵＳＡｌ　ＲＳ　　︀ボディ＋１：胴体[n]防　５５　　　ＨＰ　４５０　　　出　１５００　　　重　２２０",
-  "en": "",
+  "en": "TYPE301 GOUSAI RS Body +1[n]Defense 55  HP 450[n]Power 1500  Weight 220",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:243",
   "jp": "ＴYＰＥ-X　︀ボディ＋１：胴体[n]防　４５　　　ＨＰ　１２０　　　出　５００　　　重　５０",
-  "en": "",
+  "en": "TYPE-X Body +1[n]Defense 45  HP 120[n]Power 500  Weight 50",
   "box": "parts_help_body"
  },
  {
   "id": "parts_help_body:244",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:245",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:246",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  },
  {
   "id": "parts_help_body:247",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_body",
   "dup": "parts_help_body:000"
  }

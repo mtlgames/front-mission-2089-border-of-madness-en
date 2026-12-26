@@ -8,127 +8,127 @@
  {
   "id": "common:010",
   "jp": "施設について",
-  "en": "",
+  "en": "Facilities",
   "box": "common"
  },
  {
   "id": "common:011",
   "jp": "戦闘について",
-  "en": "",
+  "en": "Battle",
   "box": "common"
  },
  {
   "id": "common:012",
   "jp": "特に無い",
-  "en": "",
+  "en": "Nothing",
   "box": "common"
  },
  {
   "id": "common:013",
   "jp": "司令部と傭兵詰所",
-  "en": "",
+  "en": "HQ and quarters",
   "box": "common"
  },
  {
   "id": "common:014",
   "jp": "格納庫",
-  "en": "",
+  "en": "The hangar",
   "box": "common"
  },
  {
   "id": "common:015",
   "jp": "その他",
-  "en": "",
+  "en": "Other",
   "box": "common"
  },
  {
   "id": "common:016",
   "jp": "移動と攻撃",
-  "en": "",
+  "en": "Move and attack",
   "box": "common"
  },
  {
   "id": "common:017",
   "jp": "アイテム",
-  "en": "",
+  "en": "Items",
   "box": "common"
  },
  {
   "id": "common:018",
   "jp": "特に無い",
-  "en": "",
+  "en": "Nothing",
   "box": "common",
   "dup": "common:012"
  },
  {
   "id": "common:019",
   "jp": "属性防御選択",
-  "en": "",
+  "en": "Resistances",
   "box": "common"
  },
  {
   "id": "common:020",
   "jp": "機体色選択",
-  "en": "",
+  "en": "WAP colors",
   "box": "common"
  },
  {
   "id": "common:021",
   "jp": "把握した",
-  "en": "",
+  "en": "Got it",
   "box": "common"
  },
  {
   "id": "common:022",
   "jp": "把握した",
-  "en": "",
+  "en": "Got it",
   "box": "common",
   "dup": "common:021"
  },
  {
   "id": "common:023",
   "jp": "他の質問",
-  "en": "",
+  "en": "Other topics",
   "box": "common"
  },
  {
   "id": "common:024",
   "jp": "施設について",
-  "en": "",
+  "en": "Facilities",
   "box": "common",
   "dup": "common:010"
  },
  {
   "id": "common:025",
   "jp": "戦闘について",
-  "en": "",
+  "en": "Battle",
   "box": "common",
   "dup": "common:011"
  },
  {
   "id": "common:026",
   "jp": "リンク攻撃について",
-  "en": "",
+  "en": "Link Attacks",
   "box": "common"
  },
  {
   "id": "common:027",
   "jp": "特に無い",
-  "en": "",
+  "en": "Nothing",
   "box": "common",
   "dup": "common:012"
  },
  {
   "id": "common:028",
   "jp": "特に無い",
-  "en": "",
+  "en": "Nothing",
   "box": "common",
   "dup": "common:012"
  },
  {
   "id": "common:029",
   "jp": "格納庫の使い方",
-  "en": "",
+  "en": "Hangar help",
   "box": "common"
  },
  {

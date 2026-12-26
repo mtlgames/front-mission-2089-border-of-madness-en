@@ -2,37 +2,37 @@
  {
   "id": "game:000",
   "jp": "ニューゲーム",
-  "en": "",
+  "en": "New Game",
   "box": "game"
  },
  {
   "id": "game:001",
   "jp": "ロードゲーム",
-  "en": "",
+  "en": "Load Game",
   "box": "game"
  },
  {
   "id": "game:002",
   "jp": "コンフィグ",
-  "en": "",
+  "en": "Settings",
   "box": "game"
  },
  {
   "id": "game:003",
   "jp": "ネクストニューゲーム",
-  "en": "",
+  "en": "New Game Plus",
   "box": "game"
  },
  {
   "id": "game:004",
   "jp": "サウンドテスト",
-  "en": "",
+  "en": "Sound Test",
   "box": "game"
  },
  {
   "id": "game:005",
   "jp": "ネクストニューゲーム",
-  "en": "",
+  "en": "New Game Plus",
   "box": "game",
   "dup": "game:003"
  },
@@ -91,225 +91,225 @@
  {
   "id": "game:018",
   "jp": "新しくゲームを始めます。",
-  "en": "",
+  "en": "Start a new game.",
   "box": "game"
  },
  {
   "id": "game:019",
   "jp": "セーブデータをロードします。",
-  "en": "",
+  "en": "Load saved data.",
   "box": "game"
  },
  {
   "id": "game:020",
   "jp": "ゲーム設定を変更します。",
-  "en": "",
+  "en": "Change the game settings.",
   "box": "game"
  },
  {
   "id": "game:021",
   "jp": "クリアデータを引き継いで、[n]新しくゲームを始めます。",
-  "en": "",
+  "en": "Start a new game that carries over your clear data.",
   "box": "game"
  },
  {
   "id": "game:022",
   "jp": "サウンドを鑑賞します。",
-  "en": "",
+  "en": "Listen to the game's sounds.",
   "box": "game"
  },
  {
   "id": "game:023",
   "jp": "クリアデータを引き継いで、[n]新しくゲームを始めます。",
-  "en": "",
+  "en": "Start a new game that carries over your clear data.",
   "box": "game",
   "dup": "game:021"
  },
  {
   "id": "game:024",
   "jp": "難易度を設定できます。[n]通常通りの難易度でプレイします。",
-  "en": "",
+  "en": "Choose a difficulty.[n]Play at the normal difficulty.",
   "box": "game"
  },
  {
   "id": "game:025",
   "jp": "難易度を設定できます。[n]敵の耐久力が２倍になり、[n]攻撃力が１.５倍になります。",
-  "en": "",
+  "en": "Choose a difficulty.[n]Enemies have 2 times the HP and 1.5 times the attack power.",
   "box": "game"
  },
  {
   "id": "game:026",
   "jp": "難易度を設定できます。[n]敵の耐久力が５倍になり、[n]攻撃力が１.８倍になります。",
-  "en": "",
+  "en": "Choose a difficulty.[n]Enemies have 5 times the HP and 1.8 times the attack power.",
   "box": "game"
  },
  {
   "id": "game:027",
   "jp": "難易度を設定できます。[n]敵の耐久力が１０倍になり、[n]攻撃力が２倍になります。",
-  "en": "",
+  "en": "Choose a difficulty.[n]Enemies have 10 times the HP and 2 times the attack power.",
   "box": "game"
  },
  {
   "id": "game:028",
   "jp": "難易度：[v6][n]この設定でプレイしますか？",
-  "en": "",
+  "en": "Difficulty: [v6][n]Play with this setting?",
   "box": "game"
  },
  {
   "id": "game:029",
   "jp": "クリアデータを引き継いでプレイする[n]ファイルを選んでください。",
-  "en": "",
+  "en": "Choose the file whose clear data you want to carry over.",
   "box": "game"
  },
  {
   "id": "game:030",
   "jp": "クリアデータがありません。",
-  "en": "",
+  "en": "There is no clear data.",
   "box": "game"
  },
  {
   "id": "game:031",
   "jp": "難易度を設定できます。[n]通常通りの難易度でプレイします。",
-  "en": "",
+  "en": "Choose a difficulty.[n]Play at the normal difficulty.",
   "box": "game",
   "dup": "game:024"
  },
  {
   "id": "game:032",
   "jp": "難易度を設定できます。[n]敵の耐久力が２倍になり、[n]攻撃力も増加します。",
-  "en": "",
+  "en": "Choose a difficulty.[n]Enemies have 2 times the HP and more attack power.",
   "box": "game"
  },
  {
   "id": "game:033",
   "jp": "難易度を設定できます。[n]敵の耐久力が５倍になり、[n]攻撃力も増加します。",
-  "en": "",
+  "en": "Choose a difficulty.[n]Enemies have 5 times the HP and more attack power.",
   "box": "game"
  },
  {
   "id": "game:034",
   "jp": "難易度を設定できます。[n]敵の耐久力が１０倍になり、[n]攻撃力がかなり増加します。",
-  "en": "",
+  "en": "Choose a difficulty.[n]Enemies have 10 times the HP and far more attack power.",
   "box": "game"
  },
  {
   "id": "game:035",
   "jp": "[v5][n]難易度：[v6][n]この設定でプレイしますか？",
-  "en": "",
+  "en": "[v5][n]Difficulty: [v6][n]Play with this setting?",
   "box": "game"
  },
  {
   "id": "game:036",
   "jp": "セーブ",
-  "en": "",
+  "en": "Save",
   "box": "game"
  },
  {
   "id": "game:037",
   "jp": "ロード",
-  "en": "",
+  "en": "Load",
   "box": "game"
  },
  {
   "id": "game:045",
   "jp": "データをセーブします。",
-  "en": "",
+  "en": "Save your progress.",
   "box": "game"
  },
  {
   "id": "game:046",
   "jp": "データをロードします。",
-  "en": "",
+  "en": "Load your progress.",
   "box": "game"
  },
  {
   "id": "game:054",
   "jp": "操作方法",
-  "en": "",
+  "en": "Controls",
   "box": "game"
  },
  {
   "id": "game:055",
   "jp": "ゲームの早さ",
-  "en": "",
+  "en": "Game Speed",
   "box": "game"
  },
  {
   "id": "game:056",
   "jp": "戦闘の早さ",
-  "en": "",
+  "en": "Battle Speed",
   "box": "game"
  },
  {
   "id": "game:057",
   "jp": "サウンド",
-  "en": "",
+  "en": "Sound",
   "box": "game"
  },
  {
   "id": "game:060",
   "jp": "操作方法の設定[n]現在は「マニュアル」です。[n]最初から行動を選択します。",
-  "en": "",
+  "en": "Controls: now set to \"Manual\".[n]You choose every action from the start.",
   "box": "game"
  },
  {
   "id": "game:061",
   "jp": "操作方法の設定[n]現在は「セミオート」です。[n]自動的に移動を選択した状態になります。",
-  "en": "",
+  "en": "Controls: now set to \"Semi-Auto\".[n]Move is selected for you automatically.",
   "box": "game"
  },
  {
   "id": "game:062",
   "jp": "ゲームの早さの設定[n]現在は「通常」です。[n]敵が通常の早さで行動します。",
-  "en": "",
+  "en": "Game speed: now set to \"Normal\".[n]Enemies act at normal speed.",
   "box": "game"
  },
  {
   "id": "game:063",
   "jp": "ゲームの早さの設定[n]現在は「高速」です。[n]敵が高速で行動します。",
-  "en": "",
+  "en": "Game speed: now set to \"Fast\".[n]Enemies act at high speed.",
   "box": "game"
  },
  {
   "id": "game:064",
   "jp": "戦闘の早さの設定[n]現在は「通常」です。[n]戦闘が普通の早さで進行します。",
-  "en": "",
+  "en": "Battle speed: now set to \"Normal\".[n]Battles play at normal speed.",
   "box": "game"
  },
  {
   "id": "game:065",
   "jp": "戦闘の早さの設定[n]現在は「高速」です。[n]戦闘が高速で進行します。",
-  "en": "",
+  "en": "Battle speed: now set to \"Fast\".[n]Battles play at high speed.",
   "box": "game"
  },
  {
   "id": "game:066",
   "jp": "サウンドの設定[n]現在は「ステレオ」です。",
-  "en": "",
+  "en": "Sound: now set to \"Stereo\".",
   "box": "game"
  },
  {
   "id": "game:067",
   "jp": "サウンドの設定[n]現在は「モノラル」です。",
-  "en": "",
+  "en": "Sound: now set to \"Mono\".",
   "box": "game"
  },
  {
   "id": "game:069",
   "jp": "[v1][n]友好度[x48][v2][n]達成度[x48][v3]",
-  "en": "",
+  "en": "[v1][n]Trust[x48][v2][n]Success[x48][v3]",
   "box": "game"
  },
  {
   "id": "game:070",
   "jp": "Ａボタンを押すか、[n]タッチスクリーンをタッチすると、[n]次の画面に移行します。",
-  "en": "",
+  "en": "Press A or touch the Touch Screen to go to the next screen.",
   "box": "game"
  },
  {
   "id": "game:071",
   "jp": "Ａボタンを押すか、[n]タッチスクリーンをタッチすると、[n]この画面を終了します。",
-  "en": "",
+  "en": "Press A or touch the Touch Screen to close this screen.",
   "box": "game"
  }
 ]

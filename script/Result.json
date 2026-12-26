@@ -2,19 +2,19 @@
  {
   "id": "Result:000",
   "jp": "[se1]今[se1]回[se1]の[se1]作[se1]戦[se1]の[se1]報[se1]酬[se1]･[se1]･[se1]･[se1]･[se1]･[se1]･[n][se1]＋︀[se1]H[se1]$[v9]",
-  "en": "",
+  "en": "[se1]M[se1]i[se1]s[se1]s[se1]i[se1]o[se1]n[se1] [se1]r[se1]e[se1]w[se1]a[se1]r[se1]d[se1].[se1].[se1].[n][se1]+[se1]H[se1]$[v9]",
   "box": "Result"
  },
  {
   "id": "Result:001",
   "jp": "[se1]敵[se1]撃[se1]破[se1]ボ[se1]ー[se1]ナ[se1]ス[se1]･[se1]･[se1]･[se1]･[se1]･[se1]･[se1]･[n][se1]＋︀[se1]H[se1]$[v9]",
-  "en": "",
+  "en": "[se1]K[se1]i[se1]l[se1]l[se1] [se1]b[se1]o[se1]n[se1]u[se1]s[se1].[se1].[se1].[se1].[se1].[se1].[n][se1]+[se1]H[se1]$[v9]",
   "box": "Result"
  },
  {
   "id": "Result:002",
   "jp": "[se1]修[se1]理[se1]費[se1]用[se1]･[se1]･[se1]･[se1]･[se1]･[se1]･[se1]･[se1]･[se1]･[se1]･[n][se1]ｰ[se1]H[se1]$[v9]",
-  "en": "",
+  "en": "[se1]R[se1]e[se1]p[se1]a[se1]i[se1]r[se1] [se1]c[se1]o[se1]s[se1]t[se1]s[se1].[se1].[se1].[se1].[se1].[se1].[n][se1]-[se1]H[se1]$[v9]",
   "box": "Result"
  }
 ]

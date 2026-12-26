@@ -2,359 +2,359 @@
  {
   "id": "hanger:000",
   "jp": "セットアップ",
-  "en": "",
+  "en": "Setup",
   "box": "hanger"
  },
  {
   "id": "hanger:001",
   "jp": "装備していないパーツの売却",
-  "en": "",
+  "en": "Sell Unequipped Parts",
   "box": "hanger"
  },
  {
   "id": "hanger:002",
   "jp": "パーツコレクション",
-  "en": "",
+  "en": "Parts Collection",
   "box": "hanger"
  },
  {
   "id": "hanger:003",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "hanger"
  },
  {
   "id": "hanger:004",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "hanger"
  },
  {
   "id": "hanger:005",
   "jp": "無属性",
-  "en": "",
+  "en": "None",
   "box": "hanger"
  },
  {
   "id": "hanger:006",
   "jp": "耐炎熱属性",
-  "en": "",
+  "en": "Fire-Resistant",
   "box": "hanger"
  },
  {
   "id": "hanger:007",
   "jp": "耐衝撃属性",
-  "en": "",
+  "en": "Impact-Resistant",
   "box": "hanger"
  },
  {
   "id": "hanger:008",
   "jp": "耐貫通属性",
-  "en": "",
+  "en": "Pierce-Resistant",
   "box": "hanger"
  },
  {
   "id": "hanger:009",
   "jp": "パーツを外す",
-  "en": "",
+  "en": "Remove Part",
   "box": "hanger"
  },
  {
   "id": "hanger:010",
   "jp": "アイテムを外す",
-  "en": "",
+  "en": "Remove Item",
   "box": "hanger"
  },
  {
   "id": "hanger:011",
   "jp": "空欄",
-  "en": "",
+  "en": "Empty",
   "box": "hanger"
  },
  {
   "id": "hanger:012",
   "jp": "アイテム非装備です。",
-  "en": "",
+  "en": "No item is equipped.",
   "box": "hanger"
  },
  {
   "id": "hanger:013",
   "jp": "何をしますか？[n]【セットアップ】を行う。",
-  "en": "",
+  "en": "What will you do?[n]\"Setup\": equip your wanzers.",
   "box": "hanger"
  },
  {
   "id": "hanger:014",
   "jp": "何をしますか？[n]【装備していないパーツの売却】を行う。",
-  "en": "",
+  "en": "What will you do?[n]\"Sell Unequipped Parts\".",
   "box": "hanger"
  },
  {
   "id": "hanger:015",
   "jp": "何をしますか？[n]【パーツコレクション】を見る。",
-  "en": "",
+  "en": "What will you do?[n]\"Parts Collection\": view your parts.",
   "box": "hanger"
  },
  {
   "id": "hanger:016",
   "jp": "セットアップするヴァンツァーを[n]選択してください。",
-  "en": "",
+  "en": "Choose a wanzer to set up.",
   "box": "hanger"
  },
  {
   "id": "hanger:017",
   "jp": "セットアップする部位を選択してください。",
-  "en": "",
+  "en": "Choose a slot to set up.",
   "box": "hanger"
  },
  {
   "id": "hanger:018",
   "jp": "ＳＨＯＰ：パーツの売買　︀[c7]ⓍⓎ[c9]：パイロット変更[n][c7]ⓁⓇ[c9]：部位変更　︀[c7][g984][dx-1][g1028][dx-1][g1029][c9]：ソート表示[n]",
-  "en": "",
+  "en": "SHOP: Trade parts  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Slot  [c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by sort order",
   "box": "hanger"
  },
  {
   "id": "hanger:019",
   "jp": "ＳＨＯＰ：パーツの売買　︀[c7]ⓍⓎ[c9]：パイロット変更[n][c7]ⓁⓇ[c9]：ソート変更　︀[c7][g984][dx-1][g1028][dx-1][g1029][c9]：部位表示[n]",
-  "en": "",
+  "en": "SHOP: Trade parts  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Sort  [c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by slot",
   "box": "hanger"
  },
  {
   "id": "hanger:020",
   "jp": "ＳＨＯＰ：アイテムの売買　︀[c7]ⓍⓎ[c9]：パイロット変更[n][c7]ⓁⓇ[c9]：部位変更",
-  "en": "",
+  "en": "SHOP: Trade items  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Slot",
   "box": "hanger"
  },
  {
   "id": "hanger:021",
   "jp": "ＳＴＯＣK：所持品　︀[c7]ⓍⓎ[c9]：パイロット変更[n][c7]ⓁⓇ[c9]：部位変更",
-  "en": "",
+  "en": "STOCK: Owned  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Slot",
   "box": "hanger"
  },
  {
   "id": "hanger:022",
   "jp": "ＳＴＯＣK：所持品　︀[c7]ⓍⓎ[c9]：パイロット変更[n][c7]ⓁⓇ[c9]：部位変更　︀[c7][g984][dx-1][g1028][dx-1][g1029][c9]：ソート表示",
-  "en": "",
+  "en": "STOCK: Owned  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Slot  [c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by sort order",
   "box": "hanger"
  },
  {
   "id": "hanger:023",
   "jp": "ＳＴＯＣK：所持品　︀[c7]ⓍⓎ[c9]：パイロット変更[n][c7]ⓁⓇ[c9]：ソート変更　︀[c7][g984][dx-1][g1028][dx-1][g1029][c9]：部位表示[n]",
-  "en": "",
+  "en": "STOCK: Owned  [c7]ⓍⓎ[c9]: Pilot[n][c7]ⓁⓇ[c9]: Sort  [c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by slot",
   "box": "hanger"
  },
  {
   "id": "hanger:024",
   "jp": "ＡボタンかBボタンを押すか[n]Backパネルをタッチすることで[n]格納庫から出ることができます。",
-  "en": "",
+  "en": "Press A or B, or touch the Back panel, to leave the Hangar.",
   "box": "hanger"
  },
  {
   "id": "hanger:025",
   "jp": "ＳＨＯＰ：パーツの売買　︀[c7]ⓁⓇ[c9]：部位変更[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]：ソート表示",
-  "en": "",
+  "en": "SHOP: Trade parts  [c7]ⓁⓇ[c9]: Slot[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by sort order",
   "box": "hanger"
  },
  {
   "id": "hanger:026",
   "jp": "ＳＨＯＰ：パーツの売買　︀[c7]ⓁⓇ[c9]：ソート変更[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]：部位表示",
-  "en": "",
+  "en": "SHOP: Trade parts  [c7]ⓁⓇ[c9]: Sort[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by slot",
   "box": "hanger"
  },
  {
   "id": "hanger:027",
   "jp": "ＳＨＯＰ：アイテムの売買　︀[c7]ⓁⓇ[c9]：部位変更",
-  "en": "",
+  "en": "SHOP: Trade items  [c7]ⓁⓇ[c9]: Slot",
   "box": "hanger"
  },
  {
   "id": "hanger:028",
   "jp": "ＳＴＯＣK：所持品　︀[c7]ⓁⓇ[c9]：部位変更",
-  "en": "",
+  "en": "STOCK: Owned  [c7]ⓁⓇ[c9]: Slot",
   "box": "hanger"
  },
  {
   "id": "hanger:029",
   "jp": "ＳＴＯＣK：所持品　︀[c7]ⓁⓇ[c9]：部位変更[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]：ソート表示",
-  "en": "",
+  "en": "STOCK: Owned  [c7]ⓁⓇ[c9]: Slot[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by sort order",
   "box": "hanger"
  },
  {
   "id": "hanger:030",
   "jp": "ＳＴＯＣK：所持品　︀[c7]ⓁⓇ[c9]：ソート変更[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]：部位表示[n]",
-  "en": "",
+  "en": "STOCK: Owned  [c7]ⓁⓇ[c9]: Sort[n][c7][g984][dx-1][g1028][dx-1][g1029][c9]: Show by slot",
   "box": "hanger"
  },
  {
   "id": "hanger:031",
   "jp": "[v6]を[n]購入します。[n]よろしいですか？",
-  "en": "",
+  "en": "Buy this part?[n][v6]",
   "box": "hanger"
  },
  {
   "id": "hanger:032",
   "jp": "[v6]を[n]いくつ購入しますか？",
-  "en": "",
+  "en": "How many will you buy?[n][v6]",
   "box": "hanger"
  },
  {
   "id": "hanger:033",
   "jp": "[v6]を[n][v7]個購入します。[n]よろしいですか？",
-  "en": "",
+  "en": "Buy [v7] of these?[n][v6]",
   "box": "hanger"
  },
  {
   "id": "hanger:034",
   "jp": "[v6]を[n]いくつ売却しますか？",
-  "en": "",
+  "en": "How many will you sell?[n][v6]",
   "box": "hanger"
  },
  {
   "id": "hanger:035",
   "jp": "[v6]を[n][v7]個売却します。[n]よろしいですか？",
-  "en": "",
+  "en": "Sell [v7] of these?[n][v6]",
   "box": "hanger"
  },
  {
   "id": "hanger:036",
   "jp": "売りたいパーツを選択してください。",
-  "en": "",
+  "en": "Choose a part to sell.",
   "box": "hanger"
  },
  {
   "id": "hanger:037",
   "jp": "[v6]を[n]いくつ売却しますか？[n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀所持数：[v4]個",
-  "en": "",
+  "en": "How many will you sell?[n][v6][n]Owned: [v4]",
   "box": "hanger"
  },
  {
   "id": "hanger:038",
   "jp": "装備中の属性：無属性[n]属性防御無しの標準的な装甲。",
-  "en": "",
+  "en": "Current resistance: None[n]Standard armor with no resistance.",
   "box": "hanger"
  },
  {
   "id": "hanger:039",
   "jp": "装備中の属性：耐炎熱属性[n]炎熱攻撃に有効な装甲。",
-  "en": "",
+  "en": "Current resistance: Fire[n]Armor effective against fire attacks.",
   "box": "hanger"
  },
  {
   "id": "hanger:040",
   "jp": "装備中の属性：耐衝撃属性[n]衝撃攻撃に有効な装甲。",
-  "en": "",
+  "en": "Current resistance: Impact[n]Armor effective against impact attacks.",
   "box": "hanger"
  },
  {
   "id": "hanger:041",
   "jp": "装備中の属性：耐貫通属性[n]貫通攻撃に有効な装甲。",
-  "en": "",
+  "en": "Current resistance: Piercing[n]Armor effective against piercing attacks.",
   "box": "hanger"
  },
  {
   "id": "hanger:042",
   "jp": "機体の属性を選択してください。",
-  "en": "",
+  "en": "Choose a resistance for this wanzer.",
   "box": "hanger"
  },
  {
   "id": "hanger:043",
   "jp": "無属性：[n]属性防御の施されていない[n]標準的な装甲です。",
-  "en": "",
+  "en": "None:[n]Standard armor with no special resistance.",
   "box": "hanger",
   "speaker": "無属性"
  },
  {
   "id": "hanger:044",
   "jp": "耐炎熱属性：[n]炎や爆風に対して[n]高い防御力を発揮する装甲です。",
-  "en": "",
+  "en": "Fire-Resistant:[n]Armor that stands up well to flames and blasts.",
   "box": "hanger",
   "speaker": "耐炎熱属性"
  },
  {
   "id": "hanger:045",
   "jp": "耐衝撃属性：[n]ショットガンや格闘武器に対して[n]高い防御力を発揮する装甲です。",
-  "en": "",
+  "en": "Impact-Resistant:[n]Armor that stands up well to shotguns and melee weapons.",
   "box": "hanger",
   "speaker": "耐衝撃属性"
  },
  {
   "id": "hanger:046",
   "jp": "耐貫通属性：[n]マシンガンやライフルに対して[n]高い防御力を発揮する装甲です。",
-  "en": "",
+  "en": "Pierce-Resistant:[n]Armor that stands up well to machine guns and rifles.",
   "box": "hanger",
   "speaker": "耐貫通属性"
  },
  {
   "id": "hanger:047",
   "jp": "現在の機体色は[n][v8]です。",
-  "en": "",
+  "en": "Current wanzer color: [v8]",
   "box": "hanger"
  },
  {
   "id": "hanger:048",
   "jp": "機体色を選択してください。",
-  "en": "",
+  "en": "Choose a color for this wanzer.",
   "box": "hanger"
  },
  {
   "id": "hanger:049",
   "jp": "[v5]を選択しています。",
-  "en": "",
+  "en": "Selected: [v5]",
   "box": "hanger"
  },
  {
   "id": "hanger:050",
   "jp": "アイテムを装備する場所を[n]選択してください。",
-  "en": "",
+  "en": "Choose where to equip the item.",
   "box": "hanger"
  },
  {
   "id": "hanger:051",
   "jp": "装備するアイテムを選択してください。",
-  "en": "",
+  "en": "Choose an item to equip.",
   "box": "hanger"
  },
  {
   "id": "hanger:052",
   "jp": "[v15][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀所持数：[v4]個",
-  "en": "",
+  "en": "[v15][n]Owned: [v4]",
   "box": "hanger"
  },
  {
   "id": "hanger:053",
   "jp": "トレードするアイテムを選択してください。",
-  "en": "",
+  "en": "Choose an item to trade.",
   "box": "hanger"
  },
  {
   "id": "hanger:054",
   "jp": "[v6]を[n]トレードします。[n]交換する相手を選択してください。",
-  "en": "",
+  "en": "Choose who to trade with.[n]Item: [v6]",
   "box": "hanger"
  },
  {
   "id": "hanger:055",
   "jp": "[v6]を[n]トレードします。[n]交換するアイテムを選択してください。",
-  "en": "",
+  "en": "Choose an item to trade for.[n]Item: [v6]",
   "box": "hanger"
  },
  {
   "id": "hanger:056",
   "jp": "[v6]と[n][v2]をトレードします。[n]よろしいですか？",
-  "en": "",
+  "en": "Trade these two items?[n][v6][n][v2]",
   "box": "hanger"
  },
  {
   "id": "hanger:057",
   "jp": "格納庫を出ますか？",
-  "en": "",
+  "en": "Leave the Hangar?",
   "box": "hanger"
  },
  {
   "id": "hanger:058",
   "jp": "―つ前の選択内容に戻ります。",
-  "en": "",
+  "en": "Go back to the previous choice.",
   "box": "hanger"
  },
  {
@@ -366,224 +366,224 @@
  {
   "id": "hanger:060",
   "jp": "これまでに取得したパーツの―覧です。",
-  "en": "",
+  "en": "These are all the parts you have obtained.",
   "box": "hanger"
  },
  {
   "id": "hanger:061",
   "jp": "パーツを外します。",
-  "en": "",
+  "en": "Remove the part.",
   "box": "hanger"
  },
  {
   "id": "hanger:062",
   "jp": "アイテムを外します。",
-  "en": "",
+  "en": "Remove the item.",
   "box": "hanger"
  },
  {
   "id": "hanger:063",
   "jp": "アイテムを装備していません。",
-  "en": "",
+  "en": "No item is equipped.",
   "box": "hanger"
  },
  {
   "id": "hanger:064",
   "jp": "装備できない部位です。",
-  "en": "",
+  "en": "Nothing can be equipped in this slot.",
   "box": "hanger"
  },
  {
   "id": "hanger:065",
   "jp": "重量オーバーになります。",
-  "en": "",
+  "en": "This would exceed the weight limit.",
   "box": "hanger"
  },
  {
   "id": "hanger:066",
   "jp": "装備できないパーツを外します。",
-  "en": "",
+  "en": "Parts that cannot be equipped will be removed.",
   "box": "hanger"
  },
  {
   "id": "hanger:067",
   "jp": "所持金が不足しています。[n]購入できません。",
-  "en": "",
+  "en": "You do not have enough money to buy this.",
   "box": "hanger"
  },
  {
   "id": "hanger:068",
   "jp": "このパーツをこれ以上、購入できません。",
-  "en": "",
+  "en": "You cannot buy any more of this part.",
   "box": "hanger"
  },
  {
   "id": "hanger:069",
   "jp": "購入可能なパーツがありません。",
-  "en": "",
+  "en": "There are no parts you can buy.",
   "box": "hanger"
  },
  {
   "id": "hanger:070",
   "jp": "バックパックのアイテム装備数が[n]変更されました。[n]装備できないアイテムを外します。",
-  "en": "",
+  "en": "The backpack's item capacity has changed. Items that cannot be equipped will be removed.",
   "box": "hanger"
  },
  {
   "id": "hanger:071",
   "jp": "売却可能なものがありません。",
-  "en": "",
+  "en": "You have nothing to sell.",
   "box": "hanger"
  },
  {
   "id": "hanger:072",
   "jp": "現在、出撃不可能なキャラクターがいます。",
-  "en": "",
+  "en": "One of your pilots is not able to sortie.",
   "box": "hanger"
  },
  {
   "id": "hanger:073",
   "jp": "外したパーツが所持数を[n]オーバーしてしまいます。[n]所持数を確認してください。",
-  "en": "",
+  "en": "You cannot hold any more of the parts you removed. Check how many you own.",
   "box": "hanger"
  },
  {
   "id": "hanger:074",
   "jp": "外したアイテムが所持数を[n]オーバーしてしまいます。[n]所持数を確認してください。",
-  "en": "",
+  "en": "You cannot hold any more of the items you removed. Check how many you own.",
   "box": "hanger"
  },
  {
   "id": "hanger:075",
   "jp": "所持品がありません。",
-  "en": "",
+  "en": "You do not own any.",
   "box": "hanger"
  },
  {
   "id": "hanger:076",
   "jp": "売却可能なものがありません。",
-  "en": "",
+  "en": "You have nothing to sell.",
   "box": "hanger",
   "dup": "hanger:071"
  },
  {
   "id": "hanger:077",
   "jp": "このアイテムをこれ以上、購入できません。",
-  "en": "",
+  "en": "You cannot buy any more of this item.",
   "box": "hanger"
  },
  {
   "id": "hanger:078",
   "jp": "パーツを所持していません。[n]ＳＨＯＰでパーツを購入してください。",
-  "en": "",
+  "en": "You do not own any parts for this slot.[n]Buy some in the SHOP.",
   "box": "hanger"
  },
  {
   "id": "hanger:079",
   "jp": "[v15]で表示しています。",
-  "en": "",
+  "en": "Sort order: [v15]",
   "box": "hanger"
  },
  {
   "id": "hanger:080",
   "jp": "ソート無し",
-  "en": "",
+  "en": "None",
   "box": "hanger"
  },
  {
   "id": "hanger:081",
   "jp": "名前順",
-  "en": "",
+  "en": "Name",
   "box": "hanger"
  },
  {
   "id": "hanger:082",
   "jp": "ＡＴ順",
-  "en": "",
+  "en": "Attack",
   "box": "hanger"
  },
  {
   "id": "hanger:083",
   "jp": "ＲＡＮＧＥ順",
-  "en": "",
+  "en": "Range",
   "box": "hanger"
  },
  {
   "id": "hanger:084",
   "jp": "ＨｌＴ順",
-  "en": "",
+  "en": "Hit",
   "box": "hanger"
  },
  {
   "id": "hanger:085",
   "jp": "重量順",
-  "en": "",
+  "en": "Weight",
   "box": "hanger"
  },
  {
   "id": "hanger:086",
   "jp": "DF順",
-  "en": "",
+  "en": "Defense",
   "box": "hanger"
  },
  {
   "id": "hanger:087",
   "jp": "出力順",
-  "en": "",
+  "en": "Power",
   "box": "hanger"
  },
  {
   "id": "hanger:088",
   "jp": "価格順",
-  "en": "",
+  "en": "Price",
   "box": "hanger"
  },
  {
   "id": "hanger:089",
   "jp": "ＭＯVＥ順",
-  "en": "",
+  "en": "Move",
   "box": "hanger"
  },
  {
   "id": "hanger:090",
   "jp": "アイテム射程順",
-  "en": "",
+  "en": "Item range",
   "box": "hanger"
  },
  {
   "id": "hanger:091",
   "jp": "Fight順",
-  "en": "",
+  "en": "Fight",
   "box": "hanger"
  },
  {
   "id": "hanger:092",
   "jp": "Ｓhort順",
-  "en": "",
+  "en": "Short",
   "box": "hanger"
  },
  {
   "id": "hanger:093",
   "jp": "Ｌong順",
-  "en": "",
+  "en": "Long",
   "box": "hanger"
  },
  {
   "id": "hanger:094",
   "jp": "Ａgiｌ︀ity順",
-  "en": "",
+  "en": "Agility",
   "box": "hanger"
  },
  {
   "id": "hanger:095",
   "jp": "ＨＰ順",
-  "en": "",
+  "en": "HP",
   "box": "hanger"
  },
  {
   "id": "hanger:096",
   "jp": "アイテム追加数順",
-  "en": "",
+  "en": "Item slots",
   "box": "hanger"
  }
 ]

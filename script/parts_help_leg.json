@@ -2,25 +2,25 @@
  {
   "id": "parts_help_leg:002",
   "jp": "ガルボ　︀レッグ：脚部[n]防　１５　　　ＨＰ　３２　　　移　１４　　　重　２２",
-  "en": "",
+  "en": "GALVO Legs[n]Defense 15  HP 32[n]Move 14  Weight 22",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:003",
   "jp": "ゼニス　︀レッグ：脚部[n]防　１３　　　ＨＰ　２６　　　移　１２　　　重　２０",
-  "en": "",
+  "en": "ZENITH Legs[n]Defense 13  HP 26[n]Move 12  Weight 20",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:004",
   "jp": "ガスト　︀レッグ：脚部[n]防　９　　　ＨＰ　１８　　　移　１６　　　重　１２",
-  "en": "",
+  "en": "GUST Legs[n]Defense 9  HP 18[n]Move 16  Weight 12",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:005",
   "jp": "カーム　︀レッグ：脚部[n]防　９　　　ＨＰ　２１　　　移　１２　　　重　１３",
-  "en": "",
+  "en": "CALM Legs[n]Defense 9  HP 21[n]Move 12  Weight 13",
   "box": "parts_help_leg"
  },
  {
@@ -32,7 +32,7 @@
  {
   "id": "parts_help_leg:006",
   "jp": "ゾラ3A　︀レッグ：脚部[n]防　１４　　　ＨＰ　２４　　　移　１４　　　重　１８",
-  "en": "",
+  "en": "ZOLA-3A Legs[n]Defense 14  HP 24[n]Move 14  Weight 18",
   "box": "parts_help_leg"
  },
  {
@@ -44,7 +44,7 @@
  {
   "id": "parts_help_leg:007",
   "jp": "ビザント　︀レッグ：脚部[n]防　３０　　　ＨＰ　５４　　　移　１６　　　重　３４",
-  "en": "",
+  "en": "BIZANT Legs[n]Defense 30  HP 54[n]Move 16  Weight 34",
   "box": "parts_help_leg"
  },
  {
@@ -56,7 +56,7 @@
  {
   "id": "parts_help_leg:008",
   "jp": "ギザ　︀レッグ：脚部[n]防　１４　　　ＨＰ　３４　　　移　１２　　　重　２４",
-  "en": "",
+  "en": "GIZEH Legs[n]Defense 14  HP 34[n]Move 12  Weight 24",
   "box": "parts_help_leg"
  },
  {
@@ -68,7 +68,7 @@
  {
   "id": "parts_help_leg:009",
   "jp": "サカタ90X︀式　︀レッグ：脚部[n]防　３３　　　ＨＰ　１００　　　移　１６　　　重　４０",
-  "en": "",
+  "en": "TYPE 90X Legs[n]Defense 33  HP 100[n]Move 16  Weight 40",
   "box": "parts_help_leg"
  },
  {
@@ -80,7 +80,7 @@
  {
   "id": "parts_help_leg:010",
   "jp": "ハスキーMk︀.︀Ⅲ　︀レッグ：脚部[n]防　１６　　　ＨＰ　３０　　　移　１４　　　重　２０",
-  "en": "",
+  "en": "HUSKY Mk.III Legs[n]Defense 16  HP 30[n]Move 14  Weight 20",
   "box": "parts_help_leg"
  },
  {
@@ -92,7 +92,7 @@
  {
   "id": "parts_help_leg:011",
   "jp": "モスV︀R.︀5　︀レッグ：脚部[n]防　３２　　　ＨＰ　６０　　　移　１６　　　重　４０",
-  "en": "",
+  "en": "MOTH VR.5 Legs[n]Defense 32  HP 60[n]Move 16  Weight 40",
   "box": "parts_help_leg"
  },
  {
@@ -104,7 +104,7 @@
  {
   "id": "parts_help_leg:012",
   "jp": "グロップ　︀レッグ：脚部[n]防　３２　　　ＨＰ　４２　　　移　１８　　　重　３４",
-  "en": "",
+  "en": "GROPPE Legs[n]Defense 32  HP 42[n]Move 18  Weight 34",
   "box": "parts_help_leg"
  },
  {
@@ -116,7 +116,7 @@
  {
   "id": "parts_help_leg:013",
   "jp": "パボット　︀レッグ：脚部[n]防　１２　　　ＨＰ　２７　　　移　１２　　　重　２２",
-  "en": "",
+  "en": "PABOTTE Legs[n]Defense 12  HP 27[n]Move 12  Weight 22",
   "box": "parts_help_leg"
  },
  {
@@ -128,7 +128,7 @@
  {
   "id": "parts_help_leg:014",
   "jp": "ガロール　︀レッグ：脚部[n]防　１８　　　ＨＰ　４２　　　移　１４　　　重　３０",
-  "en": "",
+  "en": "GAROLE Legs[n]Defense 18  HP 42[n]Move 14  Weight 30",
   "box": "parts_help_leg"
  },
  {
@@ -140,7 +140,7 @@
  {
   "id": "parts_help_leg:015",
   "jp": "クラブサン　︀レッグ：脚部[n]防　２８　　　ＨＰ　４８　　　移　１６　　　重　３８",
-  "en": "",
+  "en": "CRABESANT Legs[n]Defense 28  HP 48[n]Move 16  Weight 38",
   "box": "parts_help_leg"
  },
  {
@@ -152,7 +152,7 @@
  {
   "id": "parts_help_leg:016",
   "jp": "クラブサンⅡ　︀レッグ：脚部[n]防　２８　　　ＨＰ　６０　　　移　１４　　　重　３２",
-  "en": "",
+  "en": "CRABESANT II Legs[n]Defense 28  HP 60[n]Move 14  Weight 32",
   "box": "parts_help_leg"
  },
  {
@@ -164,7 +164,7 @@
  {
   "id": "parts_help_leg:017",
   "jp": "ゼアレイド　︀レッグ：脚部[n]防　４０　　　ＨＰ　６０　　　移　１８　　　重　３６",
-  "en": "",
+  "en": "ZEARAID Legs[n]Defense 40  HP 60[n]Move 18  Weight 36",
   "box": "parts_help_leg"
  },
  {
@@ -176,7 +176,7 @@
  {
   "id": "parts_help_leg:018",
   "jp": "プリソメア　︀レッグ：脚部[n]防　３８　　　ＨＰ　１０８　　　移　１８　　　重　４４",
-  "en": "",
+  "en": "PRISOMEA Legs[n]Defense 38  HP 108[n]Move 18  Weight 44",
   "box": "parts_help_leg"
  },
  {
@@ -188,7 +188,7 @@
  {
   "id": "parts_help_leg:019",
   "jp": "オルクス　︀レッグ：脚部[n]防　３４　　　ＨＰ　５４　　　移　１８　　　重　３８",
-  "en": "",
+  "en": "ORCUS Legs[n]Defense 34  HP 54[n]Move 18  Weight 38",
   "box": "parts_help_leg"
  },
  {
@@ -200,7 +200,7 @@
  {
   "id": "parts_help_leg:020",
   "jp": "テンダス　︀レッグ：脚部[n]防　１０　　　ＨＰ　２４　　　移　１２　　　重　１８",
-  "en": "",
+  "en": "TENDUS Legs[n]Defense 10  HP 24[n]Move 12  Weight 18",
   "box": "parts_help_leg"
  },
  {
@@ -212,7 +212,7 @@
  {
   "id": "parts_help_leg:021",
   "jp": "テラーン　︀レッグ：脚部[n]防　５０　　　ＨＰ　１８０　　　移　２０　　　重　９０",
-  "en": "",
+  "en": "ТИPAH Legs[n]Defense 50  HP 180[n]Move 20  Weight 90",
   "box": "parts_help_leg"
  },
  {
@@ -224,7 +224,7 @@
  {
   "id": "parts_help_leg:022",
   "jp": "ストーク　︀レッグ：脚部[n]防　３２　　　ＨＰ　６０　　　移　１６　　　重　３２",
-  "en": "",
+  "en": "STORK Legs[n]Defense 32  HP 60[n]Move 16  Weight 32",
   "box": "parts_help_leg"
  },
  {
@@ -236,7 +236,7 @@
  {
   "id": "parts_help_leg:023",
   "jp": "アルペジオ　︀レッグ：脚部[n]防　３８　　　ＨＰ　１２０　　　移　１８　　　重　７８",
-  "en": "",
+  "en": "ARPEGGIO Legs[n]Defense 38  HP 120[n]Move 18  Weight 78",
   "box": "parts_help_leg"
  },
  {
@@ -248,7 +248,7 @@
  {
   "id": "parts_help_leg:024",
   "jp": "ペガース　︀レッグ：脚部[n]防　４８　　　ＨＰ　２０４　　　移　１６　　　重　８６",
-  "en": "",
+  "en": "PEGASE Legs[n]Defense 48  HP 204[n]Move 16  Weight 86",
   "box": "parts_help_leg"
  },
  {
@@ -260,7 +260,7 @@
  {
   "id": "parts_help_leg:025",
   "jp": "アブニール　︀レッグ：脚部[n]防　３０　　　ＨＰ　６６　　　移　１４　　　重　４０",
-  "en": "",
+  "en": "AVENIR Legs[n]Defense 30  HP 66[n]Move 14  Weight 40",
   "box": "parts_help_leg"
  },
  {
@@ -272,7 +272,7 @@
  {
   "id": "parts_help_leg:026",
   "jp": "ジンク　︀レッグ：脚部[n]防　３８　　　ＨＰ　１４４　　　移　１４　　　重　５０",
-  "en": "",
+  "en": "ZINC Legs[n]Defense 38  HP 144[n]Move 14  Weight 50",
   "box": "parts_help_leg"
  },
  {
@@ -284,7 +284,7 @@
  {
   "id": "parts_help_leg:027",
   "jp": "バルス　︀レッグ：脚部[n]防　５０　　　ＨＰ　２２８　　　移　１６　　　重　９４",
-  "en": "",
+  "en": "VALS Legs[n]Defense 50  HP 228[n]Move 16  Weight 94",
   "box": "parts_help_leg"
  },
  {
@@ -296,7 +296,7 @@
  {
   "id": "parts_help_leg:028",
   "jp": "フロスト　︀レッグ：脚部[n]防　３６　　　ＨＰ　７２　　　移　１４　　　重　４５",
-  "en": "",
+  "en": "FROST Legs[n]Defense 36  HP 72[n]Move 14  Weight 45",
   "box": "parts_help_leg"
  },
  {
@@ -308,7 +308,7 @@
  {
   "id": "parts_help_leg:029",
   "jp": "サカタ103式　︀レッグ：脚部[n]防　５０　　　ＨＰ　１４４　　　移　１８　　　重　６４",
-  "en": "",
+  "en": "TYPE 103 Legs[n]Defense 50  HP 144[n]Move 18  Weight 64",
   "box": "parts_help_leg"
  },
  {
@@ -320,7 +320,7 @@
  {
   "id": "parts_help_leg:030",
   "jp": "サカタ65式　︀レッグ：脚部[n]防　３９　　　ＨＰ　１１４　　　移　１８　　　重　５４",
-  "en": "",
+  "en": "TYPE 65 Legs[n]Defense 39  HP 114[n]Move 18  Weight 54",
   "box": "parts_help_leg"
  },
  {
@@ -332,7 +332,7 @@
  {
   "id": "parts_help_leg:031",
   "jp": "サカタ150式　︀レッグ：脚部[n]防　５２　　　ＨＰ　１５６　　　移　１８　　　重　６２",
-  "en": "",
+  "en": "TYPE 150 Legs[n]Defense 52  HP 156[n]Move 18  Weight 62",
   "box": "parts_help_leg"
  },
  {
@@ -344,7 +344,7 @@
  {
   "id": "parts_help_leg:032",
   "jp": "ワイルドゴート　︀レッグ：脚部[n]防　３６　　　ＨＰ　１３８　　　移　１６　　　重　６４",
-  "en": "",
+  "en": "WILD GOAT Legs[n]Defense 36  HP 138[n]Move 16  Weight 64",
   "box": "parts_help_leg"
  },
  {
@@ -356,7 +356,7 @@
  {
   "id": "parts_help_leg:033",
   "jp": "ヴェイパー　︀レッグ：脚部[n]防　１８　　　ＨＰ　２８　　　移　１６　　　重　２０",
-  "en": "",
+  "en": "VAPOR Legs[n]Defense 18  HP 28[n]Move 16  Weight 20",
   "box": "parts_help_leg"
  },
  {
@@ -368,7 +368,7 @@
  {
   "id": "parts_help_leg:034",
   "jp": "テンペスト　︀レッグ：脚部[n]防　２０　　　ＨＰ　３６　　　移　１２　　　重　３０",
-  "en": "",
+  "en": "TEMPEST Legs[n]Defense 20  HP 36[n]Move 12  Weight 30",
   "box": "parts_help_leg"
  },
  {
@@ -380,7 +380,7 @@
  {
   "id": "parts_help_leg:035",
   "jp": "ジグル6B︀　︀レッグ：脚部[n]防　２２　　　ＨＰ　３０　　　移　１６　　　重　２４",
-  "en": "",
+  "en": "ZIGLE-6B Legs[n]Defense 22  HP 30[n]Move 16  Weight 24",
   "box": "parts_help_leg"
  },
  {
@@ -392,7 +392,7 @@
  {
   "id": "parts_help_leg:036",
   "jp": "ジグル11A　︀レッグ：脚部[n]防　２８　　　ＨＰ　３６　　　移　１６　　　重　３０",
-  "en": "",
+  "en": "ZIGLE-11A Legs[n]Defense 28  HP 36[n]Move 16  Weight 30",
   "box": "parts_help_leg"
  },
  {
@@ -404,7 +404,7 @@
  {
   "id": "parts_help_leg:037",
   "jp": "ゼリア　︀レッグ：脚部[n]防　５２　　　ＨＰ　１８０　　　移　１８　　　重　７０",
-  "en": "",
+  "en": "ZELIA Legs[n]Defense 52  HP 180[n]Move 18  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -416,7 +416,7 @@
  {
   "id": "parts_help_leg:038",
   "jp": "ゼニスV︀　︀レッグ：脚部[n]防　５６　　　ＨＰ　２２８　　　移　２０　　　重　７０",
-  "en": "",
+  "en": "ZENITH V Legs[n]Defense 56  HP 228[n]Move 20  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -428,7 +428,7 @@
  {
   "id": "parts_help_leg:039",
   "jp": "ガルボSV︀　︀レッグ：脚部[n]防　２０　　　ＨＰ　３６　　　移　１４　　　重　２６",
-  "en": "",
+  "en": "GALVO SV Legs[n]Defense 20  HP 36[n]Move 14  Weight 26",
   "box": "parts_help_leg"
  },
  {
@@ -440,7 +440,7 @@
  {
   "id": "parts_help_leg:040",
   "jp": "ガルボMRX︀　︀レッグ：脚部[n]防　２４　　　ＨＰ　４２　　　移　１６　　　重　３４",
-  "en": "",
+  "en": "GALVO MRX Legs[n]Defense 24  HP 42[n]Move 16  Weight 34",
   "box": "parts_help_leg"
  },
  {
@@ -452,7 +452,7 @@
  {
   "id": "parts_help_leg:041",
   "jp": "ハスキーMk︀.︀Ⅳ　︀レッグ：脚部[n]防　２０　　　ＨＰ　３９　　　移　１６　　　重　２６",
-  "en": "",
+  "en": "HUSKY Mk.IV Legs[n]Defense 20  HP 39[n]Move 16  Weight 26",
   "box": "parts_help_leg"
  },
  {
@@ -464,7 +464,7 @@
  {
   "id": "parts_help_leg:042",
   "jp": "ゲイン　︀レッグ：脚部[n]防　２０　　　ＨＰ　４８　　　移　１４　　　重　３８",
-  "en": "",
+  "en": "GEIN Legs[n]Defense 20  HP 48[n]Move 14  Weight 38",
   "box": "parts_help_leg"
  },
  {
@@ -476,7 +476,7 @@
  {
   "id": "parts_help_leg:043",
   "jp": "ゲネム　︀レッグ：脚部[n]防　２４　　　ＨＰ　５４　　　移　１６　　　重　４２",
-  "en": "",
+  "en": "GENEM Legs[n]Defense 24  HP 54[n]Move 16  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -488,7 +488,7 @@
  {
   "id": "parts_help_leg:044",
   "jp": "ペレグリン　︀レッグ：脚部[n]防　４０　　　ＨＰ　６０　　　移　１８　　　重　４０",
-  "en": "",
+  "en": "PEREGRINE Legs[n]Defense 40  HP 60[n]Move 18  Weight 40",
   "box": "parts_help_leg"
  },
  {
@@ -500,7 +500,7 @@
  {
   "id": "parts_help_leg:045",
   "jp": "グロップSPｰV︀　︀レッグ：脚部[n]防　３０　　　ＨＰ　１０２　　　移　１６　　　重　５０",
-  "en": "",
+  "en": "GROPPE SPV Legs[n]Defense 30  HP 102[n]Move 16  Weight 50",
   "box": "parts_help_leg"
  },
  {
@@ -512,7 +512,7 @@
  {
   "id": "parts_help_leg:046",
   "jp": "ツィカーデ　︀レッグ：脚部[n]防　４２　　　ＨＰ　６６　　　移　１８　　　重　４２",
-  "en": "",
+  "en": "ZIKADE Legs[n]Defense 42  HP 66[n]Move 18  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -524,7 +524,7 @@
  {
   "id": "parts_help_leg:047",
   "jp": "シケイダⅡ　︀レッグ：脚部[n]防　３４　　　ＨＰ　１１４　　　移　１６　　　重　６０",
-  "en": "",
+  "en": "CICADA II Legs[n]Defense 34  HP 114[n]Move 16  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -536,7 +536,7 @@
  {
   "id": "parts_help_leg:048",
   "jp": "クロフ　︀レッグ：脚部[n]防　３８　　　ＨＰ　７２　　　移　１６　　　重　４４",
-  "en": "",
+  "en": "CROF Legs[n]Defense 38  HP 72[n]Move 16  Weight 44",
   "box": "parts_help_leg"
  },
  {
@@ -548,7 +548,7 @@
  {
   "id": "parts_help_leg:049",
   "jp": "インドス　︀レッグ：脚部[n]防　３６　　　ＨＰ　１２０　　　移　１８　　　重　５０",
-  "en": "",
+  "en": "INDOS Legs[n]Defense 36  HP 120[n]Move 18  Weight 50",
   "box": "parts_help_leg"
  },
  {
@@ -560,7 +560,7 @@
  {
   "id": "parts_help_leg:050",
   "jp": "ボナート　︀レッグ：脚部[n]防　３８　　　ＨＰ　８４　　　移　１６　　　重　４６",
-  "en": "",
+  "en": "BONART Legs[n]Defense 38  HP 84[n]Move 16  Weight 46",
   "box": "parts_help_leg"
  },
  {
@@ -572,7 +572,7 @@
  {
   "id": "parts_help_leg:051",
   "jp": "ヴァーサ　︀レッグ：脚部[n]防　４０　　　ＨＰ　９６　　　移　１６　　　重　４８",
-  "en": "",
+  "en": "VASA Legs[n]Defense 40  HP 96[n]Move 16  Weight 48",
   "box": "parts_help_leg"
  },
  {
@@ -584,7 +584,7 @@
  {
   "id": "parts_help_leg:052",
   "jp": "ストークMk︀.︀Ⅳ　︀レッグ：脚部[n]防　３２　　　ＨＰ　９０　　　移　１６　　　重　４６",
-  "en": "",
+  "en": "STORK Mk.IV Legs[n]Defense 32  HP 90[n]Move 16  Weight 46",
   "box": "parts_help_leg"
  },
  {
@@ -596,7 +596,7 @@
  {
   "id": "parts_help_leg:053",
   "jp": "メアレイド　︀レッグ：脚部[n]防　３６　　　ＨＰ　９０　　　移　１８　　　重　４２",
-  "en": "",
+  "en": "MEARAID Legs[n]Defense 36  HP 90[n]Move 18  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -608,7 +608,7 @@
  {
   "id": "parts_help_leg:054",
   "jp": "ノヴァレイド　︀レッグ：脚部[n]防　３６　　　ＨＰ　９６　　　移　１８　　　重　４２",
-  "en": "",
+  "en": "NOVARAID Legs[n]Defense 36  HP 96[n]Move 18  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -620,7 +620,7 @@
  {
   "id": "parts_help_leg:055",
   "jp": "オルクスⅡ　︀レッグ：脚部[n]防　３４　　　ＨＰ　７８　　　移　１８　　　重　４４",
-  "en": "",
+  "en": "ORCUS II Legs[n]Defense 34  HP 78[n]Move 18  Weight 44",
   "box": "parts_help_leg"
  },
  {
@@ -632,7 +632,7 @@
  {
   "id": "parts_help_leg:056",
   "jp": "Sオルクス　︀レッグ：脚部[n]防　３６　　　ＨＰ　９６　　　移　１８　　　重　４６",
-  "en": "",
+  "en": "S-ORCUS Legs[n]Defense 36  HP 96[n]Move 18  Weight 46",
   "box": "parts_help_leg"
  },
  {
@@ -644,7 +644,7 @@
  {
   "id": "parts_help_leg:057",
   "jp": "ブリザイア　︀レッグ：脚部[n]防　４０　　　ＨＰ　１４４　　　移　１４　　　重　６０",
-  "en": "",
+  "en": "BLIZZAIA Legs[n]Defense 40  HP 144[n]Move 14  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -656,7 +656,7 @@
  {
   "id": "parts_help_leg:058",
   "jp": "ブリザイアⅡ　︀レッグ：脚部[n]防　４６　　　ＨＰ　１８０　　　移　１６　　　重　８０",
-  "en": "",
+  "en": "BLIZZAIA II Legs[n]Defense 46  HP 180[n]Move 16  Weight 80",
   "box": "parts_help_leg"
  },
  {
@@ -668,7 +668,7 @@
  {
   "id": "parts_help_leg:059",
   "jp": "プロジオン　︀レッグ：脚部[n]防　４４　　　ＨＰ　１１６　　　移　１８　　　重　５０",
-  "en": "",
+  "en": "PROZION Legs[n]Defense 44  HP 116[n]Move 18  Weight 50",
   "box": "parts_help_leg"
  },
  {
@@ -680,7 +680,7 @@
  {
   "id": "parts_help_leg:060",
   "jp": "ペルゼア　︀レッグ：脚部[n]防　４８　　　ＨＰ　１３２　　　移　１８　　　重　６０",
-  "en": "",
+  "en": "PERZEA Legs[n]Defense 48  HP 132[n]Move 18  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -692,7 +692,7 @@
  {
   "id": "parts_help_leg:061",
   "jp": "サカタ67式　︀レッグ：脚部[n]防　４４　　　ＨＰ　１１４　　　移　１６　　　重　５４",
-  "en": "",
+  "en": "TYPE 67 Legs[n]Defense 44  HP 114[n]Move 16  Weight 54",
   "box": "parts_help_leg"
  },
  {
@@ -704,7 +704,7 @@
  {
   "id": "parts_help_leg:062",
   "jp": "サカタ67式改　︀レッグ：脚部[n]防　４８　　　ＨＰ　１３２　　　移　１６　　　重　７０",
-  "en": "",
+  "en": "TYPE 67C Legs[n]Defense 48  HP 132[n]Move 16  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -716,7 +716,7 @@
  {
   "id": "parts_help_leg:063",
   "jp": "ラットマウント　︀レッグ：脚部[n]防　４０　　　ＨＰ　１５６　　　移　１２　　　重　７０",
-  "en": "",
+  "en": "RATMOUNT Legs[n]Defense 40  HP 156[n]Move 12  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -728,7 +728,7 @@
  {
   "id": "parts_help_leg:064",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg"
  },
  {
@@ -740,7 +740,7 @@
  {
   "id": "parts_help_leg:065",
   "jp": "フリューゲル　︀レッグ：脚部[n]防　４６　　　ＨＰ　１５６　　　移　１６　　　重　１００",
-  "en": "",
+  "en": "FLUGEL Legs[n]Defense 46  HP 156[n]Move 16  Weight 100",
   "box": "parts_help_leg"
  },
  {
@@ -752,7 +752,7 @@
  {
   "id": "parts_help_leg:066",
   "jp": "ゼロア　︀レッグ：脚部[n]防　４２　　　ＨＰ　１２０　　　移　１６　　　重　５８",
-  "en": "",
+  "en": "ZEROA Legs[n]Defense 42  HP 120[n]Move 16  Weight 58",
   "box": "parts_help_leg"
  },
  {
@@ -764,7 +764,7 @@
  {
   "id": "parts_help_leg:067",
   "jp": "サカタ90式　︀レッグ：脚部[n]防　３９　　　ＨＰ　１１４　　　移　１６　　　重　５８",
-  "en": "",
+  "en": "TYPE 90 Legs[n]Defense 39  HP 114[n]Move 16  Weight 58",
   "box": "parts_help_leg"
  },
  {
@@ -776,7 +776,7 @@
  {
   "id": "parts_help_leg:068",
   "jp": "サカタ105式　︀レッグ：脚部[n]防　５２　　　ＨＰ　１９２　　　移　１８　　　重　７０",
-  "en": "",
+  "en": "TYPE 105 Legs[n]Defense 52  HP 192[n]Move 18  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -788,7 +788,7 @@
  {
   "id": "parts_help_leg:069",
   "jp": "ヴァリアント　︀レッグ：脚部[n]防　５２　　　ＨＰ　２４０　　　移　１６　　　重　９６",
-  "en": "",
+  "en": "VALIANT Legs[n]Defense 52  HP 240[n]Move 16  Weight 96",
   "box": "parts_help_leg"
  },
  {
@@ -800,7 +800,7 @@
  {
   "id": "parts_help_leg:070",
   "jp": "エルドス　︀レッグ：脚部[n]防　５４　　　ＨＰ　２０４　　　移　１８　　　重　７２",
-  "en": "",
+  "en": "ELDOS Legs[n]Defense 54  HP 204[n]Move 18  Weight 72",
   "box": "parts_help_leg"
  },
  {
@@ -812,7 +812,7 @@
  {
   "id": "parts_help_leg:071",
   "jp": "カローク　︀レッグ：脚部[n]防　５２　　　ＨＰ　２１６　　　移　１６　　　重　９８",
-  "en": "",
+  "en": "KOPOЛД Legs[n]Defense 52  HP 216[n]Move 16  Weight 98",
   "box": "parts_help_leg"
  },
  {
@@ -824,7 +824,7 @@
  {
   "id": "parts_help_leg:072",
   "jp": "オルゲル　︀レッグ：脚部[n]防　４２　　　ＨＰ　１２０　　　移　１６　　　重　８０",
-  "en": "",
+  "en": "ORGEL Legs[n]Defense 42  HP 120[n]Move 16  Weight 80",
   "box": "parts_help_leg"
  },
  {
@@ -836,7 +836,7 @@
  {
   "id": "parts_help_leg:073",
   "jp": "レイヴン　︀レッグ：脚部[n]防　９９　　　ＨＰ　２５０　　　移　１４　　　重　６０",
-  "en": "",
+  "en": "RAVEN Legs[n]Defense 99  HP 250[n]Move 14  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -848,7 +848,7 @@
  {
   "id": "parts_help_leg:074",
   "jp": "グロスター　︀レッグ：脚部[n]防　４０　　　ＨＰ　１００　　　移　１０　　　重　７０",
-  "en": "",
+  "en": "GLOSTER Legs[n]Defense 40  HP 100[n]Move 10  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -860,7 +860,7 @@
  {
   "id": "parts_help_leg:075",
   "jp": "アルゲム　︀レッグ：脚部[n]防　１５　　　ＨＰ　３２　　　移　１６　　　重　２２",
-  "en": "",
+  "en": "ALGEM Legs[n]Defense 15  HP 32[n]Move 16  Weight 22",
   "box": "parts_help_leg"
  },
  {
@@ -872,7 +872,7 @@
  {
   "id": "parts_help_leg:076",
   "jp": "グローウィング　︀レッグ：脚部[n]防　９５　　　ＨＰ　２５０　　　移　１４　　　重　７０",
-  "en": "",
+  "en": "GROWNING Legs[n]Defense 95  HP 250[n]Move 14  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -884,7 +884,7 @@
  {
   "id": "parts_help_leg:077",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -897,7 +897,7 @@
  {
   "id": "parts_help_leg:078",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -910,7 +910,7 @@
  {
   "id": "parts_help_leg:079",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -923,7 +923,7 @@
  {
   "id": "parts_help_leg:080",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -936,7 +936,7 @@
  {
   "id": "parts_help_leg:081",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -949,7 +949,7 @@
  {
   "id": "parts_help_leg:082",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -962,7 +962,7 @@
  {
   "id": "parts_help_leg:083",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -975,7 +975,7 @@
  {
   "id": "parts_help_leg:084",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -988,7 +988,7 @@
  {
   "id": "parts_help_leg:085",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1001,7 +1001,7 @@
  {
   "id": "parts_help_leg:086",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1014,13 +1014,13 @@
  {
   "id": "parts_help_leg:087",
   "jp": "ガロールⅡ　︀レッグ：脚部[n]防　４４　　　ＨＰ　８０　　　移　１６　　　重　４５",
-  "en": "",
+  "en": "GAROLE II Legs[n]Defense 44  HP 80[n]Move 16  Weight 45",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:088",
   "jp": "プリソメアⅡ　︀レッグ：脚部[n]防　３５　　　ＨＰ　１５０　　　移　１２　　　重　６０",
-  "en": "",
+  "en": "PRISOMEA II Legs[n]Defense 35  HP 150[n]Move 12  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -1032,7 +1032,7 @@
  {
   "id": "parts_help_leg:089",
   "jp": "テラーンⅡ　︀レッグ：脚部[n]防　５８　　　ＨＰ　２００　　　移　１６　　　重　９０",
-  "en": "",
+  "en": "ТИPAHII Legs[n]Defense 58  HP 200[n]Move 16  Weight 90",
   "box": "parts_help_leg"
  },
  {
@@ -1044,7 +1044,7 @@
  {
   "id": "parts_help_leg:090",
   "jp": "ゾラ5A　︀レッグ：脚部[n]防　４４　　　ＨＰ　６０　　　移　１６　　　重　４５",
-  "en": "",
+  "en": "ZOLA-5A Legs[n]Defense 44  HP 60[n]Move 16  Weight 45",
   "box": "parts_help_leg"
  },
  {
@@ -1056,7 +1056,7 @@
  {
   "id": "parts_help_leg:091",
   "jp": "イーゲルアインＨ　︀レッグ：脚部[n]防　７５　　　ＨＰ　２００　　　移　１８　　　重　５７",
-  "en": "",
+  "en": "IGEL EINS H Legs[n]Defense 75  HP 200[n]Move 18  Weight 57",
   "box": "parts_help_leg"
  },
  {
@@ -1068,7 +1068,7 @@
  {
   "id": "parts_help_leg:092",
   "jp": "ヴァジェ　︀レッグ：脚部[n]防　１５　　　ＨＰ　３２　　　移　１６　　　重　２２",
-  "en": "",
+  "en": "VAJE Legs[n]Defense 15  HP 32[n]Move 16  Weight 22",
   "box": "parts_help_leg"
  },
  {
@@ -1080,7 +1080,7 @@
  {
   "id": "parts_help_leg:093",
   "jp": "ゼルト　︀レッグ：脚部[n]防　３２　　　ＨＰ　７２　　　移　１２　　　重　４２",
-  "en": "",
+  "en": "ZELT Legs[n]Defense 32  HP 72[n]Move 12  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -1092,7 +1092,7 @@
  {
   "id": "parts_help_leg:094",
   "jp": "ナムスカル　︀レッグ：脚部[n]防　７５　　　ＨＰ　１７６　　　移　１４　　　重　６４",
-  "en": "",
+  "en": "NUMSEKAR Legs[n]Defense 75  HP 176[n]Move 14  Weight 64",
   "box": "parts_help_leg"
  },
  {
@@ -1104,7 +1104,7 @@
  {
   "id": "parts_help_leg:095",
   "jp": "ストレーガ　︀レッグ：脚部[n]防　４８　　　ＨＰ　１２０　　　移　１２　　　重　５７",
-  "en": "",
+  "en": "STREGA Legs[n]Defense 48  HP 120[n]Move 12  Weight 57",
   "box": "parts_help_leg"
  },
  {
@@ -1116,7 +1116,7 @@
  {
   "id": "parts_help_leg:096",
   "jp": "パイウス　︀レッグ：脚部[n]防　５０　　　ＨＰ　９６　　　移　２０　　　重　４５",
-  "en": "",
+  "en": "PIOUS Legs[n]Defense 50  HP 96[n]Move 20  Weight 45",
   "box": "parts_help_leg"
  },
  {
@@ -1128,7 +1128,7 @@
  {
   "id": "parts_help_leg:097",
   "jp": "フロストＨW︀　︀レッグ：脚部[n]防　５３　　　ＨＰ　１０３　　　移　１４　　　重　６０",
-  "en": "",
+  "en": "FROST HW Legs[n]Defense 53  HP 103[n]Move 14  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -1140,7 +1140,7 @@
  {
   "id": "parts_help_leg:098",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1153,7 +1153,7 @@
  {
   "id": "parts_help_leg:099",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1166,7 +1166,7 @@
  {
   "id": "parts_help_leg:100",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1179,7 +1179,7 @@
  {
   "id": "parts_help_leg:101",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1192,7 +1192,7 @@
  {
   "id": "parts_help_leg:102",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1205,7 +1205,7 @@
  {
   "id": "parts_help_leg:103",
   "jp": "フェザント　︀レッグ：脚部[n]防　２２　　　ＨＰ　３８　　　移　１６　　　重　３３",
-  "en": "",
+  "en": "PHEASANT Legs[n]Defense 22  HP 38[n]Move 16  Weight 33",
   "box": "parts_help_leg"
  },
  {
@@ -1217,7 +1217,7 @@
  {
   "id": "parts_help_leg:104",
   "jp": "ファントム　︀レッグ：脚部[n]防　４８　　　ＨＰ　２００　　　移　１６　　　重　９０",
-  "en": "",
+  "en": "PHANTOM Legs[n]Defense 48  HP 200[n]Move 16  Weight 90",
   "box": "parts_help_leg"
  },
  {
@@ -1229,7 +1229,7 @@
  {
   "id": "parts_help_leg:105",
   "jp": "ウルス　︀レッグ：脚部[n]防　３５　　　ＨＰ　６２　　　移　１６　　　重　４２",
-  "en": "",
+  "en": "OURS Legs[n]Defense 35  HP 62[n]Move 16  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -1241,7 +1241,7 @@
  {
   "id": "parts_help_leg:106",
   "jp": "ゴッドウィット　︀レッグ：脚部[n]防　３８　　　ＨＰ　１１０　　　移　２０　　　重　８０",
-  "en": "",
+  "en": "GODWIT Legs[n]Defense 38  HP 110[n]Move 20  Weight 80",
   "box": "parts_help_leg"
  },
  {
@@ -1253,7 +1253,7 @@
  {
   "id": "parts_help_leg:107",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1266,7 +1266,7 @@
  {
   "id": "parts_help_leg:108",
   "jp": "コンラード　︀レッグ：脚部[n]防　３０　　　ＨＰ　１２０　　　移　１２　　　重　１００",
-  "en": "",
+  "en": "CONRADO Legs[n]Defense 30  HP 120[n]Move 12  Weight 100",
   "box": "parts_help_leg"
  },
  {
@@ -1278,7 +1278,7 @@
  {
   "id": "parts_help_leg:109",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1291,14 +1291,14 @@
  {
   "id": "parts_help_leg:110",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:111",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1311,14 +1311,14 @@
  {
   "id": "parts_help_leg:112",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:113",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1331,7 +1331,7 @@
  {
   "id": "parts_help_leg:114",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1344,7 +1344,7 @@
  {
   "id": "parts_help_leg:115",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1357,7 +1357,7 @@
  {
   "id": "parts_help_leg:116",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1370,14 +1370,14 @@
  {
   "id": "parts_help_leg:117",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:118",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1390,14 +1390,14 @@
  {
   "id": "parts_help_leg:119",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:120",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1410,7 +1410,7 @@
  {
   "id": "parts_help_leg:121",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -1423,64 +1423,64 @@
  {
   "id": "parts_help_leg:122",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:123",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:124",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:125",
   "jp": "ＴYＰＥ-X／Ｈ　︀レッグ：脚部[n]防　４０　　　ＨＰ　１１０　　　移　１６　　　重　６０",
-  "en": "",
+  "en": "TYPE-X H Legs[n]Defense 40  HP 110[n]Move 16  Weight 60",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:126",
   "jp": "ＴYＰＥ-X／Ａ　︀レッグ：脚部[n]防　４０　　　ＨＰ　１１０　　　移　１６　　　重　７０",
-  "en": "",
+  "en": "TYPE-X A Legs[n]Defense 40  HP 110[n]Move 16  Weight 70",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:127",
   "jp": "X-００　︀v.a.m.p　︀レッグ：脚部[n]防　５０　　　ＨＰ　２４０　　　移　２０　　　重　７０",
-  "en": "",
+  "en": "X-00 v.a.m.p Legs[n]Defense 50  HP 240[n]Move 20  Weight 70",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:128",
   "jp": "ガルボ　︀レッグ＋１：脚部[n]防　２０　　　ＨＰ　３２　　　移　１４　　　重　２２",
-  "en": "",
+  "en": "GALVO Legs +1[n]Defense 20  HP 32[n]Move 14  Weight 22",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:129",
   "jp": "ゼニス　︀レッグ＋１：脚部[n]防　１８　　　ＨＰ　２６　　　移　１２　　　重　２０",
-  "en": "",
+  "en": "ZENITH Legs +1[n]Defense 18  HP 26[n]Move 12  Weight 20",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:130",
   "jp": "ガスト　︀レッグ＋１：脚部[n]防　１４　　　ＨＰ　１８　　　移　１６　　　重　１２",
-  "en": "",
+  "en": "GUST Legs +1[n]Defense 14  HP 18[n]Move 16  Weight 12",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:131",
   "jp": "カーム　︀レッグ＋１：脚部[n]防　１４　　　ＨＰ　２１　　　移　１２　　　重　１３",
-  "en": "",
+  "en": "CALM Legs +1[n]Defense 14  HP 21[n]Move 12  Weight 13",
   "box": "parts_help_leg"
  },
  {
@@ -1493,7 +1493,7 @@
  {
   "id": "parts_help_leg:132",
   "jp": "ゾラ3A　︀レッグ＋１：脚部[n]防　１９　　　ＨＰ　２４　　　移　１４　　　重　１８",
-  "en": "",
+  "en": "ZOLA-3A Legs +1[n]Defense 19  HP 24[n]Move 14  Weight 18",
   "box": "parts_help_leg"
  },
  {
@@ -1506,7 +1506,7 @@
  {
   "id": "parts_help_leg:133",
   "jp": "ビザント　︀レッグ＋１：脚部[n]防　３５　　　ＨＰ　５４　　　移　１６　　　重　３４",
-  "en": "",
+  "en": "BIZANT Legs +1[n]Defense 35  HP 54[n]Move 16  Weight 34",
   "box": "parts_help_leg"
  },
  {
@@ -1519,7 +1519,7 @@
  {
   "id": "parts_help_leg:134",
   "jp": "ギザ　︀レッグ＋１：脚部[n]防　１９　　　ＨＰ　３４　　　移　１２　　　重　２４",
-  "en": "",
+  "en": "GIZEH Legs +1[n]Defense 19  HP 34[n]Move 12  Weight 24",
   "box": "parts_help_leg"
  },
  {
@@ -1532,7 +1532,7 @@
  {
   "id": "parts_help_leg:135",
   "jp": "サカタ90X︀式　︀レッグ＋１：脚部[n]防　３８　　　ＨＰ　１００　　　移　１６　　　重　４０",
-  "en": "",
+  "en": "TYPE 90X Legs +1[n]Defense 38  HP 100[n]Move 16  Weight 40",
   "box": "parts_help_leg"
  },
  {
@@ -1545,7 +1545,7 @@
  {
   "id": "parts_help_leg:136",
   "jp": "ハスキーMk︀.︀Ⅲ　︀レッグ＋１：脚部[n]防　２１　　　ＨＰ　３０　　　移　１４　　　重　２０",
-  "en": "",
+  "en": "HUSKY Mk.III Legs +1[n]Defense 21  HP 30[n]Move 14  Weight 20",
   "box": "parts_help_leg"
  },
  {
@@ -1558,7 +1558,7 @@
  {
   "id": "parts_help_leg:137",
   "jp": "モスV︀R.︀5　︀レッグ＋１：脚部[n]防　３７　　　ＨＰ　６０　　　移　１６　　　重　４０",
-  "en": "",
+  "en": "MOTH VR.5 Legs +1[n]Defense 37  HP 60[n]Move 16  Weight 40",
   "box": "parts_help_leg"
  },
  {
@@ -1571,7 +1571,7 @@
  {
   "id": "parts_help_leg:138",
   "jp": "グロップ　︀レッグ＋１：脚部[n]防　３７　　　ＨＰ　４２　　　移　１８　　　重　３４",
-  "en": "",
+  "en": "GROPPE Legs +1[n]Defense 37  HP 42[n]Move 18  Weight 34",
   "box": "parts_help_leg"
  },
  {
@@ -1584,7 +1584,7 @@
  {
   "id": "parts_help_leg:139",
   "jp": "パボット　︀レッグ＋１：脚部[n]防　１７　　　ＨＰ　２７　　　移　１２　　　重　２２",
-  "en": "",
+  "en": "PABOTTE Legs +1[n]Defense 17  HP 27[n]Move 12  Weight 22",
   "box": "parts_help_leg"
  },
  {
@@ -1597,7 +1597,7 @@
  {
   "id": "parts_help_leg:140",
   "jp": "ガロール　︀レッグ＋１：脚部[n]防　２３　　　ＨＰ　４２　　　移　１４　　　重　３０",
-  "en": "",
+  "en": "GAROLE Legs +1[n]Defense 23  HP 42[n]Move 14  Weight 30",
   "box": "parts_help_leg"
  },
  {
@@ -1610,7 +1610,7 @@
  {
   "id": "parts_help_leg:141",
   "jp": "クラブサン　︀レッグ＋１：脚部[n]防　３３　　　ＨＰ　４８　　　移　１６　　　重　３８",
-  "en": "",
+  "en": "CRABESANT Legs +1[n]Defense 33  HP 48[n]Move 16  Weight 38",
   "box": "parts_help_leg"
  },
  {
@@ -1623,7 +1623,7 @@
  {
   "id": "parts_help_leg:142",
   "jp": "クラブサンⅡ　︀レッグ＋１：脚部[n]防　３３　　　ＨＰ　６０　　　移　１４　　　重　３２",
-  "en": "",
+  "en": "CRABESANT II Legs +1[n]Defense 33  HP 60[n]Move 14  Weight 32",
   "box": "parts_help_leg"
  },
  {
@@ -1636,7 +1636,7 @@
  {
   "id": "parts_help_leg:143",
   "jp": "ゼアレイド　︀レッグ＋１：脚部[n]防　４５　　　ＨＰ　６０　　　移　１８　　　重　３６",
-  "en": "",
+  "en": "ZEARAID Legs +1[n]Defense 45  HP 60[n]Move 18  Weight 36",
   "box": "parts_help_leg"
  },
  {
@@ -1649,7 +1649,7 @@
  {
   "id": "parts_help_leg:144",
   "jp": "プリソメア　︀レッグ＋１：脚部[n]防　４３　　　ＨＰ　１０８　　　移　１８　　　重　４４",
-  "en": "",
+  "en": "PRISOMEA Legs +1[n]Defense 43  HP 108[n]Move 18  Weight 44",
   "box": "parts_help_leg"
  },
  {
@@ -1662,7 +1662,7 @@
  {
   "id": "parts_help_leg:145",
   "jp": "オルクス　︀レッグ＋１：脚部[n]防　３９　　　ＨＰ　５４　　　移　１８　　　重　３８",
-  "en": "",
+  "en": "ORCUS Legs +1[n]Defense 39  HP 54[n]Move 18  Weight 38",
   "box": "parts_help_leg"
  },
  {
@@ -1675,7 +1675,7 @@
  {
   "id": "parts_help_leg:146",
   "jp": "テンダス　︀レッグ＋１：脚部[n]防　１５　　　ＨＰ　２４　　　移　１２　　　重　１８",
-  "en": "",
+  "en": "TENDUS Legs +1[n]Defense 15  HP 24[n]Move 12  Weight 18",
   "box": "parts_help_leg"
  },
  {
@@ -1688,7 +1688,7 @@
  {
   "id": "parts_help_leg:147",
   "jp": "テラーン　︀レッグ＋１：脚部[n]防　５５　　　ＨＰ　１８０　　　移　２０　　　重　９０",
-  "en": "",
+  "en": "ТИPAH Legs +1[n]Defense 55  HP 180[n]Move 20  Weight 90",
   "box": "parts_help_leg"
  },
  {
@@ -1701,7 +1701,7 @@
  {
   "id": "parts_help_leg:148",
   "jp": "ストーク　︀レッグ＋１：脚部[n]防　３７　　　ＨＰ　６０　　　移　１６　　　重　３２",
-  "en": "",
+  "en": "STORK Legs +1[n]Defense 37  HP 60[n]Move 16  Weight 32",
   "box": "parts_help_leg"
  },
  {
@@ -1714,7 +1714,7 @@
  {
   "id": "parts_help_leg:149",
   "jp": "アルペジオ　︀レッグ＋１：脚部[n]防　４３　　　ＨＰ　１２０　　　移　１８　　　重　７８",
-  "en": "",
+  "en": "ARPEGGIO Legs +1[n]Defense 43  HP 120[n]Move 18  Weight 78",
   "box": "parts_help_leg"
  },
  {
@@ -1727,7 +1727,7 @@
  {
   "id": "parts_help_leg:150",
   "jp": "ペガース　︀レッグ＋１：脚部[n]防　５３　　　ＨＰ　２０４　　　移　１６　　　重　８６",
-  "en": "",
+  "en": "PEGASE Legs +1[n]Defense 53  HP 204[n]Move 16  Weight 86",
   "box": "parts_help_leg"
  },
  {
@@ -1740,7 +1740,7 @@
  {
   "id": "parts_help_leg:151",
   "jp": "アブニール　︀レッグ＋１：脚部[n]防　３５　　　ＨＰ　６６　　　移　１４　　　重　４０",
-  "en": "",
+  "en": "AVENIR Legs +1[n]Defense 35  HP 66[n]Move 14  Weight 40",
   "box": "parts_help_leg"
  },
  {
@@ -1753,7 +1753,7 @@
  {
   "id": "parts_help_leg:152",
   "jp": "ジンク　︀レッグ＋１：脚部[n]防　４３　　　ＨＰ　１４４　　　移　１４　　　重　５０",
-  "en": "",
+  "en": "ZINC Legs +1[n]Defense 43  HP 144[n]Move 14  Weight 50",
   "box": "parts_help_leg"
  },
  {
@@ -1766,7 +1766,7 @@
  {
   "id": "parts_help_leg:153",
   "jp": "バルス　︀レッグ＋１：脚部[n]防　５５　　　ＨＰ　２２８　　　移　１６　　　重　９４",
-  "en": "",
+  "en": "VALS Legs +1[n]Defense 55  HP 228[n]Move 16  Weight 94",
   "box": "parts_help_leg"
  },
  {
@@ -1779,7 +1779,7 @@
  {
   "id": "parts_help_leg:154",
   "jp": "フロスト　︀レッグ＋１：脚部[n]防　４１　　　ＨＰ　７２　　　移　１４　　　重　４５",
-  "en": "",
+  "en": "FROST Legs +1[n]Defense 41  HP 72[n]Move 14  Weight 45",
   "box": "parts_help_leg"
  },
  {
@@ -1792,7 +1792,7 @@
  {
   "id": "parts_help_leg:155",
   "jp": "サカタ103式　︀レッグ＋１：脚部[n]防　５５　　　ＨＰ　１４４　　　移　１８　　　重　６４",
-  "en": "",
+  "en": "TYPE 103 Legs +1[n]Defense 55  HP 144[n]Move 18  Weight 64",
   "box": "parts_help_leg"
  },
  {
@@ -1805,7 +1805,7 @@
  {
   "id": "parts_help_leg:156",
   "jp": "サカタ65式　︀レッグ＋１：脚部[n]防　４４　　　ＨＰ　１１４　　　移　１８　　　重　５４",
-  "en": "",
+  "en": "TYPE 65 Legs +1[n]Defense 44  HP 114[n]Move 18  Weight 54",
   "box": "parts_help_leg"
  },
  {
@@ -1818,7 +1818,7 @@
  {
   "id": "parts_help_leg:157",
   "jp": "サカタ150式　︀レッグ＋１：脚部[n]防　５７　　　ＨＰ　１５６　　　移　１８　　　重　６２",
-  "en": "",
+  "en": "TYPE 150 Legs +1[n]Defense 57  HP 156[n]Move 18  Weight 62",
   "box": "parts_help_leg"
  },
  {
@@ -1831,7 +1831,7 @@
  {
   "id": "parts_help_leg:158",
   "jp": "ワイルドゴート　︀レッグ＋１：脚部[n]防　４１　　　ＨＰ　１３８　　　移　１６　　　重　６４",
-  "en": "",
+  "en": "WILD GOAT Legs +1[n]Defense 41  HP 138[n]Move 16  Weight 64",
   "box": "parts_help_leg"
  },
  {
@@ -1844,7 +1844,7 @@
  {
   "id": "parts_help_leg:159",
   "jp": "ヴェイパー　︀レッグ＋１：脚部[n]防　２３　　　ＨＰ　２８　　　移　１６　　　重　２０",
-  "en": "",
+  "en": "VAPOR Legs +1[n]Defense 23  HP 28[n]Move 16  Weight 20",
   "box": "parts_help_leg"
  },
  {
@@ -1857,7 +1857,7 @@
  {
   "id": "parts_help_leg:160",
   "jp": "テンペスト　︀レッグ＋１：脚部[n]防　２５　　　ＨＰ　３６　　　移　１２　　　重　３０",
-  "en": "",
+  "en": "TEMPEST Legs +1[n]Defense 25  HP 36[n]Move 12  Weight 30",
   "box": "parts_help_leg"
  },
  {
@@ -1870,7 +1870,7 @@
  {
   "id": "parts_help_leg:161",
   "jp": "ジグル6B︀　︀レッグ＋１：脚部[n]防　２７　　　ＨＰ　３０　　　移　１６　　　重　２４",
-  "en": "",
+  "en": "ZIGLE-6B Legs +1[n]Defense 27  HP 30[n]Move 16  Weight 24",
   "box": "parts_help_leg"
  },
  {
@@ -1883,7 +1883,7 @@
  {
   "id": "parts_help_leg:162",
   "jp": "ジグル11A　︀レッグ＋１：脚部[n]防　３３　　　ＨＰ　３６　　　移　１６　　　重　３０",
-  "en": "",
+  "en": "ZIGLE-11A Legs +1[n]Defense 33  HP 36[n]Move 16  Weight 30",
   "box": "parts_help_leg"
  },
  {
@@ -1896,7 +1896,7 @@
  {
   "id": "parts_help_leg:163",
   "jp": "ゼリア　︀レッグ＋１：脚部[n]防　５７　　　ＨＰ　１８０　　　移　１８　　　重　７０",
-  "en": "",
+  "en": "ZELIA Legs +1[n]Defense 57  HP 180[n]Move 18  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -1909,7 +1909,7 @@
  {
   "id": "parts_help_leg:164",
   "jp": "ゼニスV︀　︀レッグ＋１：脚部[n]防　６１　　　ＨＰ　２２８　　　移　２０　　　重　７０",
-  "en": "",
+  "en": "ZENITH V Legs +1[n]Defense 61  HP 228[n]Move 20  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -1922,7 +1922,7 @@
  {
   "id": "parts_help_leg:165",
   "jp": "ガルボSV︀　︀レッグ＋１：脚部[n]防　２５　　　ＨＰ　３６　　　移　１４　　　重　２６",
-  "en": "",
+  "en": "GALVO SV Legs +1[n]Defense 25  HP 36[n]Move 14  Weight 26",
   "box": "parts_help_leg"
  },
  {
@@ -1935,7 +1935,7 @@
  {
   "id": "parts_help_leg:166",
   "jp": "ガルボMRX︀　︀レッグ＋１：脚部[n]防　２９　　　ＨＰ　４２　　　移　１６　　　重　３４",
-  "en": "",
+  "en": "GALVO MRX Legs +1[n]Defense 29  HP 42[n]Move 16  Weight 34",
   "box": "parts_help_leg"
  },
  {
@@ -1948,7 +1948,7 @@
  {
   "id": "parts_help_leg:167",
   "jp": "ハスキーMk︀.︀Ⅳ　︀レッグ＋１：脚部[n]防　２５　　　ＨＰ　３９　　　移　１６　　　重　２６",
-  "en": "",
+  "en": "HUSKY Mk.IV Legs +1[n]Defense 25  HP 39[n]Move 16  Weight 26",
   "box": "parts_help_leg"
  },
  {
@@ -1961,7 +1961,7 @@
  {
   "id": "parts_help_leg:168",
   "jp": "ゲイン　︀レッグ＋１：脚部[n]防　２５　　　ＨＰ　４８　　　移　１４　　　重　３８",
-  "en": "",
+  "en": "GEIN Legs +1[n]Defense 25  HP 48[n]Move 14  Weight 38",
   "box": "parts_help_leg"
  },
  {
@@ -1974,7 +1974,7 @@
  {
   "id": "parts_help_leg:169",
   "jp": "ゲネム　︀レッグ＋１：脚部[n]防　２９　　　ＨＰ　５４　　　移　１６　　　重　４２",
-  "en": "",
+  "en": "GENEM Legs +1[n]Defense 29  HP 54[n]Move 16  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -1987,7 +1987,7 @@
  {
   "id": "parts_help_leg:170",
   "jp": "ペレグリン　︀レッグ＋１：脚部[n]防　４５　　　ＨＰ　６０　　　移　１８　　　重　４０",
-  "en": "",
+  "en": "PEREGRINE Legs +1[n]Defense 45  HP 60[n]Move 18  Weight 40",
   "box": "parts_help_leg"
  },
  {
@@ -2000,7 +2000,7 @@
  {
   "id": "parts_help_leg:171",
   "jp": "グロップSPｰV︀　︀レッグ＋１：脚部[n]防　３５　　　ＨＰ　１０２　　　移　１６　　　重　５０",
-  "en": "",
+  "en": "GROPPE SPV Legs +1[n]Defense 35  HP 102[n]Move 16  Weight 50",
   "box": "parts_help_leg"
  },
  {
@@ -2013,7 +2013,7 @@
  {
   "id": "parts_help_leg:172",
   "jp": "ツィカーデ　︀レッグ＋１：脚部[n]防　４７　　　ＨＰ　６６　　　移　１８　　　重　４２",
-  "en": "",
+  "en": "ZIKADE Legs +1[n]Defense 47  HP 66[n]Move 18  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -2026,7 +2026,7 @@
  {
   "id": "parts_help_leg:173",
   "jp": "シケイダⅡ　︀レッグ＋１：脚部[n]防　３９　　　ＨＰ　１１４　　　移　１６　　　重　６０",
-  "en": "",
+  "en": "CICADA II Legs +1[n]Defense 39  HP 114[n]Move 16  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -2039,7 +2039,7 @@
  {
   "id": "parts_help_leg:174",
   "jp": "クロフ　︀レッグ＋１：脚部[n]防　４３　　　ＨＰ　７２　　　移　１６　　　重　４４",
-  "en": "",
+  "en": "CROF Legs +1[n]Defense 43  HP 72[n]Move 16  Weight 44",
   "box": "parts_help_leg"
  },
  {
@@ -2052,7 +2052,7 @@
  {
   "id": "parts_help_leg:175",
   "jp": "インドス　︀レッグ＋１：脚部[n]防　４１　　　ＨＰ　１２０　　　移　１８　　　重　５０",
-  "en": "",
+  "en": "INDOS Legs +1[n]Defense 41  HP 120[n]Move 18  Weight 50",
   "box": "parts_help_leg"
  },
  {
@@ -2065,7 +2065,7 @@
  {
   "id": "parts_help_leg:176",
   "jp": "ボナート　︀レッグ＋１：脚部[n]防　４３　　　ＨＰ　８４　　　移　１６　　　重　４６",
-  "en": "",
+  "en": "BONART Legs +1[n]Defense 43  HP 84[n]Move 16  Weight 46",
   "box": "parts_help_leg"
  },
  {
@@ -2078,7 +2078,7 @@
  {
   "id": "parts_help_leg:177",
   "jp": "ヴァーサ　︀レッグ＋１：脚部[n]防　４５　　　ＨＰ　９６　　　移　１６　　　重　４８",
-  "en": "",
+  "en": "VASA Legs +1[n]Defense 45  HP 96[n]Move 16  Weight 48",
   "box": "parts_help_leg"
  },
  {
@@ -2091,7 +2091,7 @@
  {
   "id": "parts_help_leg:178",
   "jp": "ストークMk︀.︀Ⅳ　︀レッグ＋１：脚部[n]防　３７　　　ＨＰ　９０　　　移　１６　　　重　４６",
-  "en": "",
+  "en": "STORK Mk.IV Legs +1[n]Defense 37  HP 90[n]Move 16  Weight 46",
   "box": "parts_help_leg"
  },
  {
@@ -2104,7 +2104,7 @@
  {
   "id": "parts_help_leg:179",
   "jp": "メアレイド　︀レッグ＋１：脚部[n]防　４１　　　ＨＰ　９０　　　移　１８　　　重　４２",
-  "en": "",
+  "en": "MEARAID Legs +1[n]Defense 41  HP 90[n]Move 18  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -2117,7 +2117,7 @@
  {
   "id": "parts_help_leg:180",
   "jp": "ノヴァレイド　︀レッグ＋１：脚部[n]防　４１　　　ＨＰ　９６　　　移　１８　　　重　４２",
-  "en": "",
+  "en": "NOVARAID Legs +1[n]Defense 41  HP 96[n]Move 18  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -2130,7 +2130,7 @@
  {
   "id": "parts_help_leg:181",
   "jp": "オルクスⅡ　︀レッグ＋１：脚部[n]防　３９　　　ＨＰ　７８　　　移　１８　　　重　４４",
-  "en": "",
+  "en": "ORCUS II Legs +1[n]Defense 39  HP 78[n]Move 18  Weight 44",
   "box": "parts_help_leg"
  },
  {
@@ -2143,7 +2143,7 @@
  {
   "id": "parts_help_leg:182",
   "jp": "Sオルクス　︀レッグ＋１：脚部[n]防　４１　　　ＨＰ　９６　　　移　１８　　　重　４６",
-  "en": "",
+  "en": "S-ORCUS Legs +1[n]Defense 41  HP 96[n]Move 18  Weight 46",
   "box": "parts_help_leg"
  },
  {
@@ -2156,7 +2156,7 @@
  {
   "id": "parts_help_leg:183",
   "jp": "ブリザイア　︀レッグ＋１：脚部[n]防　４５　　　ＨＰ　１４４　　　移　１４　　　重　６０",
-  "en": "",
+  "en": "BLIZZAIA Legs +1[n]Defense 45  HP 144[n]Move 14  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -2169,7 +2169,7 @@
  {
   "id": "parts_help_leg:184",
   "jp": "ブリザイアⅡ　︀レッグ＋１：脚部[n]防　５１　　　ＨＰ　１８０　　　移　１６　　　重　８０",
-  "en": "",
+  "en": "BLIZZAIA II Legs +1[n]Defense 51  HP 180[n]Move 16  Weight 80",
   "box": "parts_help_leg"
  },
  {
@@ -2182,7 +2182,7 @@
  {
   "id": "parts_help_leg:185",
   "jp": "プロジオン　︀レッグ＋１：脚部[n]防　４９　　　ＨＰ　１１６　　　移　１８　　　重　５０",
-  "en": "",
+  "en": "PROZION Legs +1[n]Defense 49  HP 116[n]Move 18  Weight 50",
   "box": "parts_help_leg"
  },
  {
@@ -2195,7 +2195,7 @@
  {
   "id": "parts_help_leg:186",
   "jp": "ペルゼア　︀レッグ＋１：脚部[n]防　５３　　　ＨＰ　１３２　　　移　１８　　　重　６０",
-  "en": "",
+  "en": "PERZEA Legs +1[n]Defense 53  HP 132[n]Move 18  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -2208,7 +2208,7 @@
  {
   "id": "parts_help_leg:187",
   "jp": "サカタ67式　︀レッグ＋１：脚部[n]防　４９　　　ＨＰ　１１４　　　移　１６　　　重　５４",
-  "en": "",
+  "en": "TYPE 67 Legs +1[n]Defense 49  HP 114[n]Move 16  Weight 54",
   "box": "parts_help_leg"
  },
  {
@@ -2221,7 +2221,7 @@
  {
   "id": "parts_help_leg:188",
   "jp": "サカタ67式改　︀レッグ＋１：脚部[n]防　５３　　　ＨＰ　１３２　　　移　１６　　　重　７０",
-  "en": "",
+  "en": "TYPE 67C Legs +1[n]Defense 53  HP 132[n]Move 16  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -2234,7 +2234,7 @@
  {
   "id": "parts_help_leg:189",
   "jp": "ラットマウント　︀レッグ＋１：脚部[n]防　４５　　　ＨＰ　１５６　　　移　１２　　　重　７０",
-  "en": "",
+  "en": "RATMOUNT Legs +1[n]Defense 45  HP 156[n]Move 12  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -2247,7 +2247,7 @@
  {
   "id": "parts_help_leg:190",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2261,7 +2261,7 @@
  {
   "id": "parts_help_leg:191",
   "jp": "フリューゲル　︀レッグ＋１：脚部[n]防　５１　　　ＨＰ　１５６　　　移　１６　　　重　１００",
-  "en": "",
+  "en": "FLUGEL Legs +1[n]Defense 51  HP 156[n]Move 16  Weight 100",
   "box": "parts_help_leg"
  },
  {
@@ -2274,7 +2274,7 @@
  {
   "id": "parts_help_leg:192",
   "jp": "ゼロア　︀レッグ＋１：脚部[n]防　４７　　　ＨＰ　１２０　　　移　１６　　　重　５８",
-  "en": "",
+  "en": "ZEROA Legs +1[n]Defense 47  HP 120[n]Move 16  Weight 58",
   "box": "parts_help_leg"
  },
  {
@@ -2287,7 +2287,7 @@
  {
   "id": "parts_help_leg:193",
   "jp": "サカタ90式　︀レッグ＋１：脚部[n]防　４４　　　ＨＰ　１１４　　　移　１６　　　重　５８",
-  "en": "",
+  "en": "TYPE 90 Legs +1[n]Defense 44  HP 114[n]Move 16  Weight 58",
   "box": "parts_help_leg"
  },
  {
@@ -2300,7 +2300,7 @@
  {
   "id": "parts_help_leg:194",
   "jp": "サカタ105式　︀レッグ＋１：脚部[n]防　５７　　　ＨＰ　１９２　　　移　１８　　　重　７０",
-  "en": "",
+  "en": "TYPE 105 Legs +1[n]Defense 57  HP 192[n]Move 18  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -2313,7 +2313,7 @@
  {
   "id": "parts_help_leg:195",
   "jp": "ヴァリアント　︀レッグ＋１：脚部[n]防　５７　　　ＨＰ　２４０　　　移　１６　　　重　９６",
-  "en": "",
+  "en": "VALIANT Legs +1[n]Defense 57  HP 240[n]Move 16  Weight 96",
   "box": "parts_help_leg"
  },
  {
@@ -2326,7 +2326,7 @@
  {
   "id": "parts_help_leg:196",
   "jp": "エルドス　︀レッグ＋１：脚部[n]防　５９　　　ＨＰ　２０４　　　移　１８　　　重　７２",
-  "en": "",
+  "en": "ELDOS Legs +1[n]Defense 59  HP 204[n]Move 18  Weight 72",
   "box": "parts_help_leg"
  },
  {
@@ -2339,7 +2339,7 @@
  {
   "id": "parts_help_leg:197",
   "jp": "カローク　︀レッグ＋１：脚部[n]防　５７　　　ＨＰ　２１６　　　移　１６　　　重　９８",
-  "en": "",
+  "en": "KOPOЛД Legs +1[n]Defense 57  HP 216[n]Move 16  Weight 98",
   "box": "parts_help_leg"
  },
  {
@@ -2352,7 +2352,7 @@
  {
   "id": "parts_help_leg:198",
   "jp": "オルゲル　︀レッグ＋１：脚部[n]防　４７　　　ＨＰ　１２０　　　移　１６　　　重　８０",
-  "en": "",
+  "en": "ORGEL Legs +1[n]Defense 47  HP 120[n]Move 16  Weight 80",
   "box": "parts_help_leg"
  },
  {
@@ -2365,7 +2365,7 @@
  {
   "id": "parts_help_leg:199",
   "jp": "レイヴン　︀レッグ＋１：脚部[n]防　１０４　　　ＨＰ　２５０　　　移　１４　　　重　６０",
-  "en": "",
+  "en": "RAVEN Legs +1[n]Defense 104  HP 250[n]Move 14  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -2378,7 +2378,7 @@
  {
   "id": "parts_help_leg:200",
   "jp": "グロスター　︀レッグ＋１：脚部[n]防　４５　　　ＨＰ　１００　　　移　１０　　　重　７０",
-  "en": "",
+  "en": "GLOSTER Legs +1[n]Defense 45  HP 100[n]Move 10  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -2391,7 +2391,7 @@
  {
   "id": "parts_help_leg:201",
   "jp": "アルゲム　︀レッグ＋１：脚部[n]防　２０　　　ＨＰ　３２　　　移　１６　　　重　２２",
-  "en": "",
+  "en": "ALGEM Legs +1[n]Defense 20  HP 32[n]Move 16  Weight 22",
   "box": "parts_help_leg"
  },
  {
@@ -2404,7 +2404,7 @@
  {
   "id": "parts_help_leg:202",
   "jp": "グローウィング　︀レッグ＋１：脚部[n]防　１００　　　ＨＰ　２５０　　　移　１４　　　重　７０",
-  "en": "",
+  "en": "GROWNING Legs +1[n]Defense 100  HP 250[n]Move 14  Weight 70",
   "box": "parts_help_leg"
  },
  {
@@ -2417,7 +2417,7 @@
  {
   "id": "parts_help_leg:203",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2431,7 +2431,7 @@
  {
   "id": "parts_help_leg:204",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2445,7 +2445,7 @@
  {
   "id": "parts_help_leg:205",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2459,7 +2459,7 @@
  {
   "id": "parts_help_leg:206",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2473,7 +2473,7 @@
  {
   "id": "parts_help_leg:207",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2487,7 +2487,7 @@
  {
   "id": "parts_help_leg:208",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2501,7 +2501,7 @@
  {
   "id": "parts_help_leg:209",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2515,7 +2515,7 @@
  {
   "id": "parts_help_leg:210",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2529,7 +2529,7 @@
  {
   "id": "parts_help_leg:211",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2543,7 +2543,7 @@
  {
   "id": "parts_help_leg:212",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2557,13 +2557,13 @@
  {
   "id": "parts_help_leg:213",
   "jp": "ガロールⅡ　︀レッグ＋１：脚部[n]防　４９　　　ＨＰ　８０　　　移　１６　　　重　４５",
-  "en": "",
+  "en": "GAROLE II Legs +1[n]Defense 49  HP 80[n]Move 16  Weight 45",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:214",
   "jp": "プリソメアⅡ　︀レッグ＋１：脚部[n]防　４０　　　ＨＰ　１５０　　　移　１２　　　重　６０",
-  "en": "",
+  "en": "PRISOMEA II Legs +1[n]Defense 40  HP 150[n]Move 12  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -2576,7 +2576,7 @@
  {
   "id": "parts_help_leg:215",
   "jp": "テラーンⅡ　︀レッグ＋１：脚部[n]防　６３　　　ＨＰ　２００　　　移　１６　　　重　９０",
-  "en": "",
+  "en": "ТИPAHII Legs +1[n]Defense 63  HP 200[n]Move 16  Weight 90",
   "box": "parts_help_leg"
  },
  {
@@ -2589,7 +2589,7 @@
  {
   "id": "parts_help_leg:216",
   "jp": "ゾラ5A　︀レッグ＋１：脚部[n]防　４９　　　ＨＰ　６０　　　移　１６　　　重　４５",
-  "en": "",
+  "en": "ZOLA-5A Legs +1[n]Defense 49  HP 60[n]Move 16  Weight 45",
   "box": "parts_help_leg"
  },
  {
@@ -2602,7 +2602,7 @@
  {
   "id": "parts_help_leg:217",
   "jp": "イーゲルアインＨ　︀レッグ＋１：脚部[n]防　８０　　　ＨＰ　２００　　　移　１８　　　重　５７",
-  "en": "",
+  "en": "IGEL EINS H Legs +1[n]Defense 80  HP 200[n]Move 18  Weight 57",
   "box": "parts_help_leg"
  },
  {
@@ -2615,7 +2615,7 @@
  {
   "id": "parts_help_leg:218",
   "jp": "ヴァジェ　︀レッグ＋１：脚部[n]防　２０　　　ＨＰ　３２　　　移　１６　　　重　２２",
-  "en": "",
+  "en": "VAJE Legs +1[n]Defense 20  HP 32[n]Move 16  Weight 22",
   "box": "parts_help_leg"
  },
  {
@@ -2628,7 +2628,7 @@
  {
   "id": "parts_help_leg:219",
   "jp": "ゼルト　︀レッグ＋１：脚部[n]防　３７　　　ＨＰ　７２　　　移　１２　　　重　４２",
-  "en": "",
+  "en": "ZELT Legs +1[n]Defense 37  HP 72[n]Move 12  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -2641,7 +2641,7 @@
  {
   "id": "parts_help_leg:220",
   "jp": "ナムスカル　︀レッグ＋１：脚部[n]防　８０　　　ＨＰ　１７６　　　移　１４　　　重　６４",
-  "en": "",
+  "en": "NUMSEKAR Legs +1[n]Defense 80  HP 176[n]Move 14  Weight 64",
   "box": "parts_help_leg"
  },
  {
@@ -2654,7 +2654,7 @@
  {
   "id": "parts_help_leg:221",
   "jp": "ストレーガ　︀レッグ＋１：脚部[n]防　５３　　　ＨＰ　１２０　　　移　１２　　　重　５７",
-  "en": "",
+  "en": "STREGA Legs +1[n]Defense 53  HP 120[n]Move 12  Weight 57",
   "box": "parts_help_leg"
  },
  {
@@ -2667,7 +2667,7 @@
  {
   "id": "parts_help_leg:222",
   "jp": "パイウス　︀レッグ＋１：脚部[n]防　５５　　　ＨＰ　９６　　　移　２０　　　重　４５",
-  "en": "",
+  "en": "PIOUS Legs +1[n]Defense 55  HP 96[n]Move 20  Weight 45",
   "box": "parts_help_leg"
  },
  {
@@ -2680,7 +2680,7 @@
  {
   "id": "parts_help_leg:223",
   "jp": "フロストＨW︀　︀レッグ＋１：脚部[n]防　５８　　　ＨＰ　１０３　　　移　１４　　　重　６０",
-  "en": "",
+  "en": "FROST HW Legs +1[n]Defense 58  HP 103[n]Move 14  Weight 60",
   "box": "parts_help_leg"
  },
  {
@@ -2693,7 +2693,7 @@
  {
   "id": "parts_help_leg:224",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2707,7 +2707,7 @@
  {
   "id": "parts_help_leg:225",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2721,7 +2721,7 @@
  {
   "id": "parts_help_leg:226",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2735,7 +2735,7 @@
  {
   "id": "parts_help_leg:227",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2749,7 +2749,7 @@
  {
   "id": "parts_help_leg:228",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2763,7 +2763,7 @@
  {
   "id": "parts_help_leg:229",
   "jp": "フェザント　︀レッグ＋１：脚部[n]防　２７　　　ＨＰ　３８　　　移　１６　　　重　３３",
-  "en": "",
+  "en": "PHEASANT Legs +1[n]Defense 27  HP 38[n]Move 16  Weight 33",
   "box": "parts_help_leg"
  },
  {
@@ -2776,7 +2776,7 @@
  {
   "id": "parts_help_leg:230",
   "jp": "ファントム　︀レッグ＋１：脚部[n]防　５３　　　ＨＰ　２００　　　移　１６　　　重　９０",
-  "en": "",
+  "en": "PHANTOM Legs +1[n]Defense 53  HP 200[n]Move 16  Weight 90",
   "box": "parts_help_leg"
  },
  {
@@ -2789,7 +2789,7 @@
  {
   "id": "parts_help_leg:231",
   "jp": "ウルス　︀レッグ＋１：脚部[n]防　４０　　　ＨＰ　６２　　　移　１６　　　重　４２",
-  "en": "",
+  "en": "OURS Legs +1[n]Defense 40  HP 62[n]Move 16  Weight 42",
   "box": "parts_help_leg"
  },
  {
@@ -2802,7 +2802,7 @@
  {
   "id": "parts_help_leg:232",
   "jp": "ゴッドウィット　︀レッグ＋１：脚部[n]防　４３　　　ＨＰ　１１０　　　移　２０　　　重　８０",
-  "en": "",
+  "en": "GODWIT Legs +1[n]Defense 43  HP 110[n]Move 20  Weight 80",
   "box": "parts_help_leg"
  },
  {
@@ -2815,7 +2815,7 @@
  {
   "id": "parts_help_leg:233",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2829,7 +2829,7 @@
  {
   "id": "parts_help_leg:234",
   "jp": "コンラード　︀レッグ＋１：脚部[n]防　３５　　　ＨＰ　１２０　　　移　１２　　　重　１００",
-  "en": "",
+  "en": "CONRADO Legs +1[n]Defense 35  HP 120[n]Move 12  Weight 100",
   "box": "parts_help_leg"
  },
  {
@@ -2842,7 +2842,7 @@
  {
   "id": "parts_help_leg:235",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2856,14 +2856,14 @@
  {
   "id": "parts_help_leg:236",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:237",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2877,14 +2877,14 @@
  {
   "id": "parts_help_leg:238",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:239",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2898,7 +2898,7 @@
  {
   "id": "parts_help_leg:240",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2912,7 +2912,7 @@
  {
   "id": "parts_help_leg:241",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2926,7 +2926,7 @@
  {
   "id": "parts_help_leg:242",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2940,14 +2940,14 @@
  {
   "id": "parts_help_leg:243",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:244",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2961,14 +2961,14 @@
  {
   "id": "parts_help_leg:245",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:246",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2982,7 +2982,7 @@
  {
   "id": "parts_help_leg:247",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
@@ -2996,40 +2996,40 @@
  {
   "id": "parts_help_leg:248",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:249",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:250",
   "jp": "ダミー",
-  "en": "",
+  "en": "Dummy",
   "box": "parts_help_leg",
   "dup": "parts_help_leg:064"
  },
  {
   "id": "parts_help_leg:251",
   "jp": "ＴYＰＥ-X／Ｈ　︀レッグ＋１：脚部[n]防　４５　　　ＨＰ　１１０　　　移　１６　　　重　６０",
-  "en": "",
+  "en": "TYPE-X H Legs +1[n]Defense 45  HP 110[n]Move 16  Weight 60",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:252",
   "jp": "ＴYＰＥ-X／Ａ　︀レッグ＋１：脚部[n]防　４５　　　ＨＰ　１１０　　　移　１６　　　重　７０",
-  "en": "",
+  "en": "TYPE-X A Legs +1[n]Defense 45  HP 110[n]Move 16  Weight 70",
   "box": "parts_help_leg"
  },
  {
   "id": "parts_help_leg:253",
   "jp": "X-００　︀v.a.m.p　︀レッグ＋１：脚部[n]防　５５　　　ＨＰ　２４０　　　移　２０　　　重　７０",
-  "en": "",
+  "en": "X-00 v.a.m.p Legs +1[n]Defense 55  HP 240[n]Move 20  Weight 70",
   "box": "parts_help_leg"
  }
 ]

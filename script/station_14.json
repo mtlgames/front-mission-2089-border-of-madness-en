@@ -2,21 +2,21 @@
  {
   "id": "station_14:000",
   "jp": "マシンガン派",
-  "en": "",
+  "en": "Machine guns",
   "box": "station",
   "dup": "station_12:000"
  },
  {
   "id": "station_14:001",
   "jp": "ショットガン派",
-  "en": "",
+  "en": "Shotguns",
   "box": "station",
   "dup": "station_12:001"
  },
  {
   "id": "station_14:002",
   "jp": "特に無い",
-  "en": "",
+  "en": "Neither",
   "box": "station",
   "dup": "station_12:002"
  },
@@ -610,54 +610,54 @@
  {
   "id": "station_14:077",
   "jp": "橋の防衛",
-  "en": "",
+  "en": "Defend bridge",
   "box": "station",
   "dup": "station_12:077"
  },
  {
   "id": "station_14:078",
   "jp": "戦車部隊の排除",
-  "en": "",
+  "en": "Destroy tanks",
   "box": "station",
   "dup": "station_12:078"
  },
  {
   "id": "station_14:079",
   "jp": "橋の防衛を請ける",
-  "en": "",
+  "en": "Defend bridge",
   "box": "station"
  },
  {
   "id": "station_14:080",
   "jp": "別の作戦を聞く",
-  "en": "",
+  "en": "Other mission",
   "box": "station",
   "dup": "station_04:049"
  },
  {
   "id": "station_14:081",
   "jp": "戦車部隊の排除を請ける",
-  "en": "",
+  "en": "Destroy tanks",
   "box": "station"
  },
  {
   "id": "station_14:082",
   "jp": "別の作戦を聞く",
-  "en": "",
+  "en": "Other mission",
   "box": "station",
   "dup": "station_04:049"
  },
  {
   "id": "station_14:083",
   "jp": "橋の防衛",
-  "en": "",
+  "en": "Defend bridge",
   "box": "station",
   "dup": "station_12:077"
  },
  {
   "id": "station_14:084",
   "jp": "戦車部隊の排除",
-  "en": "",
+  "en": "Destroy tanks",
   "box": "station",
   "dup": "station_12:078"
  },
