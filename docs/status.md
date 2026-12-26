@@ -2,7 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Last build: whole script and pictures in English, smoke ok.
+- **Phase:** 8. QA in the emulator: not started. Last build: whole script and pictures in English, smoke ok.
+- **Phase 7 done (2026-12-26):** check in `docs/status.json` (`tools/check.py` now runs `batches.py lint` and `unreviewed`;
+  `tests/test_build.py` proves the build writes only the allowed files and overlay ranges; `tests/test_gfx.py` bounds every
+  redraw). `docs/polish.md` all ticked (D25); the reworded lines' chapters re-reviewed, 61/61 ok.
 - **Phase 6 done (2026-12-26):** all 54 batches merged (every drawn string has English); Codex reviewed every batch and
   all 61 story chapters (`tools/review.py`), findings applied or turned down (D16-D18). Pictures: `tools/gfx.py`, every row
   of `docs/re/graphics.md`. Default name "Storm" works in the name entry and in new games.
@@ -30,10 +33,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 1 done:** `docs/re/text.md` (`.msg` format, glyph-index encoding, font with proportional Latin, ASCII table),
   `docs/re/graphics.md` (Japanese drawn as graphics), `tbl/jp.tbl`, `tools/msg.py`, `tools/gfxsweep.py`.
 - **Done:** Phase 0 setup: repo wired, DeSmuME QA fork qa-6 in `tools/desmume/`, selfcheck ok with `--mash-key t128,96`, guard blocks the canary in session, smoke route `tools/routes/boot.txt` reaches the title.
-- **Next (phase 7):** `romdiff.py` with the allowed ranges (`.msg`, `msgcmn.fnt`, the pictures of `tools/gfx.py`,
-  overlay 3 for the name and the pilot captions, overlay 14 for the name), tick `docs/polish.md`, then one check command
-  (with `batches.py unreviewed`). Text changes: `batches.py fix FILE.tsv`,
-  then `batches.py chapters`, `review.py story`, `qa_gate.py init`, `review.py verdicts` (an `issue` stays one: fix, repeat).
+- **Next (phase 8):** QA tour (include `hanger:054`, `055`, `079`, part descriptions, ending scroll), `qa_gate.py check
+  work/qa/manifest.tsv`. Text changes: `batches.py fix FILE.tsv`, then `batches.py chapters`, `review.py story`,
+  `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, `review.py verdicts`.
 - **For phase 8:** pictures not yet seen in game are named in `docs/re/graphics.md`; the battle command menu's weapon rows
   use the same new layout as the Colosseum's, which was checked.
 - **Open bugs:** none.

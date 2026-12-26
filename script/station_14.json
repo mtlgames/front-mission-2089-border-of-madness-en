@@ -624,7 +624,7 @@
  {
   "id": "station_14:079",
   "jp": "橋の防衛を請ける",
-  "en": "Defend bridge",
+  "en": "Accept mission",
   "box": "station"
  },
  {
@@ -637,7 +637,7 @@
  {
   "id": "station_14:081",
   "jp": "戦車部隊の排除を請ける",
-  "en": "Destroy tanks",
+  "en": "Accept mission",
   "box": "station"
  },
  {

@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CMDS = [["-m", "pytest", "-q", "tests"], ["tools/fit.py", "--lint"]]
 if (ROOT / "tools" / "batches.py").exists():
-    CMDS.append(["tools/batches.py", "check"])
+    CMDS += [["tools/batches.py", "lint"], ["tools/batches.py", "unreviewed"]]
 
 # every command runs even when an earlier one fails; any failure fails the check
 sys.exit(int(any([subprocess.run([sys.executable, "-X", "utf8", *c], cwd=ROOT).returncode for c in CMDS])))

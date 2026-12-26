@@ -41,6 +41,28 @@ def test_every_picture_fits_and_keeps_its_size():
             assert len(gfxsweep.unlz(bytes(a))) == len(gfxsweep.unlz(bytes(b))), name
 
 
+# (group, part of the picture's name): x0, x1, y0, y1 that a redraw may change; the first match counts
+ZONES = [("headers", "", 0, 168, 0, 16), ("missions", "", 74, 256, 104, 176), ("icons", "", 0, 64, 17, 32),
+         ("helps", "setup_bg", 8, 248, 16, 144), ("helps", "image0003", 8, 248, 0, 144), ("helps", "image0", 0, 248, 0, 144),
+         ("helps", "tutorial", 138, 232, 24, 88), ("narration", "AdDemo", 0, 256, 80, 114),
+         ("narration", "ed_text", 0, 256, 200, 424), ("title", "", 80, 240, 120, 132), ("result", "", 4, 252, 70, 122),
+         ("sprites", "noimage", 4, 148, 3, 19), ("sprites", "attack", 8, 152, 8, 56), ("sprites", "bustup", 23, 78, 30, 104),
+         ("sprites", "Logo", 0, 256, 40, 128), ("names", "EntryCheck", 0, 256, 0, 32), ("names", "NameEntry", 0, 64, 0, 16),
+         ("names", "GeInfo", 0, 96, 0, 48), ("web", "", 0, 256, 16, 192)]
+
+
+def test_every_redraw_stays_in_its_zone():
+    files = gfx.Files(fresh())
+    for group, draw in gfx.GROUPS.items():
+        done = len(files.pics)
+        draw(files)
+        for name, pic, _ in files.pics[done:]:
+            zone = next(z[2:] for z in ZONES if z[0] == group and z[1] in name)
+            ys, xs = np.nonzero(pic.changed())
+            if len(ys):
+                assert zone[0] <= xs.min() and xs.max() < zone[1] and zone[2] <= ys.min() and ys.max() < zone[3], name
+
+
 def test_wrap_balances_and_never_overruns():
     rows = layout.wrap("one two three four five six", 13, len)
     assert " ".join(rows) == "one two three four five six" and max(map(len, rows)) <= 13

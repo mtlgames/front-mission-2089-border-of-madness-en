@@ -356,7 +356,7 @@
  {
   "id": "tactics_38:050",
   "jp": "ダークナイト：[n]君の隊の元隊長はナンバーズとして[n]行動している。",
-  "en": "The former captain of your unit is now acting as one of the Numbers.",
+  "en": "The captain of your previous unit is now one of the Numbers.",
   "box": "tactics",
   "speaker": "ダークナイト"
  },

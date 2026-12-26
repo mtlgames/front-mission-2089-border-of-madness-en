@@ -1,5 +1,6 @@
 """English text goes into the .msg files and the font, and nowhere else; markers fill each line to its budget."""
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -9,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
 import fit  # noqa: E402
+import gfx  # noqa: E402
 import msg  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not build.ROM.exists(), reason="no dump in rom/")
@@ -68,6 +70,32 @@ def test_pilot_captions_match_the_names_above_them():
         if a != b:
             record = build.PILOTS <= i < build.PILOTS + build.PILOT_SIZE * build.PILOT_COUNT
             assert build.CAPTIONS[0] <= i < build.CAPTIONS[1] or record and (i - build.PILOTS) % build.PILOT_SIZE < 4
+
+
+def test_the_build_writes_only_where_allowed(tmp_path):
+    """romdiff for a repacked DS ROM (files move): compare part by part. Allowed: the .msg files, the English font, the
+    pictures tools/gfx.py opens, and the named ranges of overlays 3 (default name, pilot captions) and 14 (name)."""
+    out = tmp_path / "en.nds"
+    subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "build.py"), "--out", str(out)], check=True)
+    rom, orig = build.ndspy.rom.NintendoDSRom.fromFile(str(out)), fresh()
+    for part in ("arm9", "arm7", "arm9OverlayTable", "arm7OverlayTable", "iconBanner", "rsaSignature"):
+        assert getattr(rom, part) == getattr(orig, part), part
+    assert rom.filenames.filenameOf(0) == orig.filenames.filenameOf(0) and len(rom.files) == len(orig.files)
+    pictures = gfx.apply(fresh()).open
+    o3, o14 = (orig.loadArm9Overlays([n])[n].fileID for n in (3, 14))
+    records = range(build.PILOTS, build.PILOTS + build.PILOT_SIZE * build.PILOT_COUNT, build.PILOT_SIZE)
+    ranges = {o3: [(build.DEFAULT_NAME, build.DEFAULT_NAME + 22), build.CAPTIONS, *((r, r + 4) for r in records)],
+              o14: [(0x3898, 0x38A4)]}
+    for i, (a, b) in enumerate(zip(rom.files, orig.files)):
+        if a == b:
+            continue
+        name = orig.filenames.filenameOf(i) or ""
+        if i in ranges:
+            allowed = {k for start, end in ranges[i] for k in range(start, end)}
+            assert len(a) == len(b) and not {k for k in range(len(a)) if a[k] != b[k]} - allowed, i
+        else:
+            assert name == build.FONT or re.fullmatch(r"data/font/MsgLabels_\w+\.msg", name) \
+                or name.removeprefix("data/") in pictures, name or i
 
 
 def test_markers_fill_the_budget_without_passing_it():

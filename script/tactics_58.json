@@ -80,7 +80,7 @@
  {
   "id": "tactics_58:011",
   "jp": "勝利条件：全敵の撃墜。[n]敗北条件：[v0]機の撃墜か[n]アイシャ機の撃墜。",
-  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Aisha's vehicle is lost.",
+  "en": "Victory condition:[n]Shoot down all enemies.[n]Defeat condition:[n][v0] or Aisha is shot down.",
   "box": "tactics",
   "dup": "tactics_50:027"
  },

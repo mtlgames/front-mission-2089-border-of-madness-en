@@ -224,7 +224,7 @@ def main():
         ap.error("--text needs --out (or --marker): test text never goes into the release build")
     out.parent.mkdir(exist_ok=True)
     out.write_bytes(ndsrom.save(rom, orig))
-    print(out.relative_to(ROOT))
+    print(out.relative_to(ROOT) if out.is_relative_to(ROOT) else out)
 
 
 if __name__ == "__main__":

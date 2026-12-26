@@ -319,7 +319,7 @@
  {
   "id": "station_27:045",
   "jp": "ファルコン：[n]急を要するミッションが二つ入った。[n]―つはアリーナの爆破阻止。[n]もう―つはジャーナリストの救出だ。[n]漏れたミッションは別働隊に[n]行って貰う手はずになっている。[n]君は気にせずにミッションを選んで[n]くれて良い。",
-  "en": "Two urgent missions have come in. One is to stop the bombing of an Arena. The other is to rescue some journalists. Arrangements have been made for another team to take the mission you leave. You may choose freely, without worrying about the other.",
+  "en": "Two urgent missions have come in. One is to stop the bombing of an Arena. The other is to rescue some journalists. Another team will handle whichever mission you decline. You may choose freely, without worrying about the other.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -467,7 +467,7 @@
  {
   "id": "station_27:066",
   "jp": "ファルコン：[n]どちらも急を要するミッションだが、[n]漏れたミッションは別働隊に[n]行って貰う手はずになっている。[n]―つはアリーナの爆破阻止。[n]もう―つはジャーナリストの救出だ。[n]君は気にせずにミッションを選んでくれ。",
-  "en": "Both missions are urgent, but arrangements have been made for another team to take the one you leave. One is to stop the bombing of an Arena. The other is to rescue some journalists. You may choose freely, without worrying about the other.",
+  "en": "Both missions are urgent, but another team will handle whichever mission you decline. One is to stop the bombing of an Arena. The other is to rescue some journalists. You may choose freely, without worrying about the other.",
   "box": "station",
   "speaker": "ファルコン"
  },

@@ -330,13 +330,13 @@
  {
   "id": "hanger:054",
   "jp": "[v6]を[n]トレードします。[n]交換する相手を選択してください。",
-  "en": "Trade this item with whom?[n][v6]",
+  "en": "Who will you trade with?[n][v6]",
   "box": "hanger"
  },
  {
   "id": "hanger:055",
   "jp": "[v6]を[n]トレードします。[n]交換するアイテムを選択してください。",
-  "en": "Trade this item for which one?[n][v6]",
+  "en": "What will you take for this?[n][v6]",
   "box": "hanger"
  },
  {
