@@ -51,16 +51,39 @@ ZONES = [("headers", "", 0, 168, 0, 16), ("missions", "", 74, 256, 104, 176), ("
          ("names", "GeInfo", 0, 96, 0, 48), ("web", "", 0, 256, 16, 192)]
 
 
+# accepted: screens whose tile file has fewer tiles than the English needs, so look-alike untouched cells share one
+# (gfx.Screen.merge). Pixels recoloured outside the zone, exactly; no channel by more than 24. docs/re/graphics.md
+OUTSIDE = {"title/loadgame.msur.pk": 1, "Base/ArenaBG.msur.pk": 6, "Base/CommandPostLowerBG.msur.pk": 5,
+           "Base/CommandPostLowerBG": 8, "Base/GoOutBG.msur.pk": 9, "Base/MercenaryPostLowerBG.msur.pk": 19,
+           "Base/MercenaryPostLowerBG": 23, "setup/BackGround/stocksetup_bg": 5, "bg/mtittle_bg_06": 15,
+           "bg/image0015": 2}
+
+
 def test_every_redraw_stays_in_its_zone():
-    files = gfx.Files(fresh())
+    """Decodes the pictures of the finished ROM, after tiles and banks were written, against the original's."""
+    drawn, zones = gfx.Files(fresh()), []
     for group, draw in gfx.GROUPS.items():
-        done = len(files.pics)
-        draw(files)
-        for name, pic, _ in files.pics[done:]:
-            zone = next(z[2:] for z in ZONES if z[0] == group and z[1] in name)
-            ys, xs = np.nonzero(pic.changed())
-            if len(ys):
-                assert zone[0] <= xs.min() and xs.max() < zone[1] and zone[2] <= ys.min() and ys.max() < zone[3], name
+        done = len(drawn.pics)
+        draw(drawn)
+        zones += [next(z[2:] for z in ZONES if z[0] == group and z[1] in name) for name, _, _ in drawn.pics[done:]]
+    rom = fresh()
+    gfx.apply(rom)
+    old, new = gfx.Files(fresh()), gfx.Files(rom)
+    for loader, args in drawn.calls:
+        getattr(old, loader)(*args)
+        getattr(new, loader)(*args)
+    outside = {}
+    for zone, (name, a, _), (other, b, _) in zip(zones, old.pics, new.pics, strict=True):
+        assert name == other
+        x0, x1, y0, y1 = zone
+        (rgb_a, on_a), (rgb_b, on_b) = a.old, b.old
+        apart = np.abs(rgb_a - rgb_b) * on_b[:, :, None]
+        differs = (apart.sum(2) > 0) | (on_a != on_b)
+        differs[y0:y1, x0:x1] = False
+        if differs.any():
+            assert (on_a == on_b)[differs].all() and apart[differs].max() <= 24, name
+            outside[name] = outside.get(name, 0) + int(differs.sum())
+    assert outside == OUTSIDE
 
 
 def test_wrap_balances_and_never_overruns():

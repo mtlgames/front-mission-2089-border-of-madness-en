@@ -18,8 +18,10 @@
                                                           one story-pass file per chapter, in story order
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
                                                           --id: that entry's limit and every check, as check runs them
-    python -X utf8 tools/batches.py unreviewed            shipped English in no reviewed pairs file and no chapter
-                                                          (`review.py rest` has it reviewed); exit 1 if any
+    python -X utf8 tools/batches.py unreviewed            shipped English differing from docs/reviewed.tsv; exit 1 if any
+    python -X utf8 tools/batches.py approve               after a review: record in docs/reviewed.tsv the lines whose
+                                                          current text a reviewer read (work/); `review.py rest` reviews
+                                                          what is left
     python -X utf8 tools/batches.py terms                 names and term families in 2+ batches missing from glossary.md
 
 Copied from the skill's assets/batches.py. Fit the ADAPTER section to this game's text format; the rest is shared.
@@ -519,15 +521,44 @@ def reviewed(name):
     return f"work/review/{max(hits, key=len)}.txt" if hits else None
 
 
+def approved():
+    """docs/reviewed.tsv, committed: key -> digest of the English a reviewer read. Written only by approve()."""
+    path = ROOT / "docs/reviewed.tsv"
+    return dict(read_tsv(path)) if path.exists() else {}
+
+
 def unreviewed(entries):
-    """{key: entry} of shipped English no reviewer has read: in no pairs file with a report, in no story chapter, and not
-    a repeat ("dup") of a line that is, with the same English."""
-    seen = {r[0] for h in (ROOT / "work/review").glob("*.txt.hashes")
-            if (md := h.with_name(h.name[:-len(".txt.hashes")] + ".md")).exists() and md.stat().st_size for r in read_tsv(h)}
+    """{key: entry} of shipped English that is not the text docs/reviewed.tsv holds (a clone has no more evidence)."""
+    ok = approved()
+    return {k: e for k, e in entries.items() if e.get("en") and ok.get(k) != digest(e["en"])}
+
+
+def evidence(entries):
+    """Keys whose current English a reviewer read, per the local reports under work/: a pairs file with a report, a
+    chapter whose report was written about its present text, or a repeat ("dup") of such a line with the same English."""
+    read = set()
+    for h in (ROOT / "work/review").glob("*.txt.hashes"):
+        md = h.with_name(h.name[:-len(".txt.hashes")] + ".md")
+        if md.exists() and md.stat().st_size:
+            read |= {tuple(r[:2]) for r in read_tsv(h)}
     for p in (ROOT / "work/qa/story/chapters").glob("*.txt"):
-        seen |= set(re.findall(r"(?m)^>> (\S+) \|", p.read_text(encoding="utf-8")))
-    return {k: e for k, e in entries.items() if e.get("en") and k not in seen
-            and not (e.get("dup") in seen and entries[e["dup"]].get("en") == e["en"])}
+        sha = ROOT / "work/qa/story/reviews" / f"{p.stem}.sha1"
+        if sha.exists() and sha.read_text() == hashlib.sha1(p.read_bytes()).hexdigest():
+            read |= {(k, digest(en)) for k, en in re.findall(r"(?m)^>> (\S+) \|.*\n   (.*)", p.read_text(encoding="utf-8"))}
+    seen = {k for k, e in entries.items() if e.get("en") and (k, digest(e["en"])) in read}
+    return seen | {k for k, e in entries.items() if e.get("dup") in seen and entries[e["dup"]].get("en") == e.get("en")}
+
+
+def approve(entries):
+    """Records in docs/reviewed.tsv every line whose current English has evidence (or is already recorded)."""
+    ok, seen = approved(), evidence(entries)
+    rows = {k: digest(e["en"]) for k, e in entries.items()
+            if e.get("en") and (k in seen or ok.get(k) == digest(e["en"]))}
+    (ROOT / "docs/reviewed.tsv").write_text("".join(f"{k}\t{v}\n" for k, v in sorted(rows.items())),
+                                            encoding="utf-8", newline="\n")
+    left = list(unreviewed(entries))
+    print(f"{len(rows)} lines approved; {len(left)} unreviewed: {left[:20]}")
+    return 1 if left else 0
 
 
 def parts_pairs(entries, out):
@@ -694,6 +725,8 @@ def main(argv):
         left = list(unreviewed(index()))
         print(f"{len(left)} shipped lines no reviewer has read: {left[:20]}")
         return 1 if left else 0
+    if cmd == "approve":
+        return approve(index())
     if cmd == "fit":
         box, key = opt(args, "--box"), opt(args, "--id")
         return fit(" ".join(args), box, key)

@@ -19,6 +19,12 @@ def font():
     return msg.Font(msg.font_en(rom.getFileByName(build.FONT)))
 
 
+def test_the_name_variable_holds_the_widest_typed_name(font):
+    listed = [e for e in build.script() if build.group(e) == "font"]  # every glyph the name entry offers
+    widest = max(fit.line_width(e["jp"], msg.table(), font, e["id"]) for e in listed)
+    assert len(listed) == 219 and build.VARS[0] == 6 * widest + 5  # six characters, one px between them
+
+
 def test_line_width(font):
     glyphs = msg.table()
     w = lambda s: fit.line_width(s, glyphs, font)  # noqa: E731

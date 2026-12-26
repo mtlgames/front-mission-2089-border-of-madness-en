@@ -72,7 +72,7 @@
  {
   "id": "tactics_17:010",
   "jp": "勝利条件：アルケミスト機の撃墜。[n]敗北条件：[v0]機の撃墜か[n]アルケミストの逃亡。",
-  "en": "Victory condition:[n]Alchemist is shot down.[n]Defeat condition:[n][v0] is lost or Alchemist escapes.",
+  "en": "Victory condition:[n]Alchemist is shot down.[n]Defeat condition:[n][v0] falls or Alchemist flees.",
   "box": "tactics"
  },
  {

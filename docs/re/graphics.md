@@ -48,3 +48,8 @@ Already English: GAME OVER, MISSION COMPLETE, PLAYER/ENEMY PHASE, LINK, credits,
   `slg/unit/UNIT_{S,T}`, `name/NameEntryCellWord`.
 - `slg/global/StatusWindowFontO/T.ntft`, `StatusWindowLabel.ntft`: textures rendered at a wrong width.
 - `PartsForSetup`, `battle/parts`: only one sheet of each looked at (part sprites, no text).
+
+## Accepted: pixels changed outside a redraw
+
+10 screens have fewer tiles than the English needs, so look-alike untouched cells share one (`gfx.Screen.merge`).
+Colour only, no channel by more than 24; exact pixel count per screen in `OUTSIDE`, `tests/test_gfx.py` (D26).

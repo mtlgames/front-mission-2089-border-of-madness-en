@@ -6,6 +6,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 7 done (2026-12-26):** check in `docs/status.json` (`tools/check.py` now runs `batches.py lint` and `unreviewed`;
   `tests/test_build.py` proves the build writes only the allowed files and overlay ranges; `tests/test_gfx.py` bounds every
   redraw). `docs/polish.md` all ticked (D25); the reworded lines' chapters re-reviewed, 61/61 ok.
+- **Phase 7 review fixes (2026-12-26):** hero name counts as 71 px (three defeat lines reworded, chapters re-reviewed);
+  graphics test decodes the rebuilt ROM (93 px outside zones accepted, D26); `tests/test_build.py` checks every message
+  slot, picture and overlay write and rejects the Japanese dump; review coverage is `docs/reviewed.tsv` (after any text
+  change and its review: `batches.py approve`, commit the file).
 - **Phase 6 done (2026-12-26):** all 54 batches merged (every drawn string has English); Codex reviewed every batch and
   all 61 story chapters (`tools/review.py`), findings applied or turned down (D16-D18). Pictures: `tools/gfx.py`, every row
   of `docs/re/graphics.md`. Default name "Storm" works in the name entry and in new games.
@@ -35,7 +39,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Done:** Phase 0 setup: repo wired, DeSmuME QA fork qa-6 in `tools/desmume/`, selfcheck ok with `--mash-key t128,96`, guard blocks the canary in session, smoke route `tools/routes/boot.txt` reaches the title.
 - **Next (phase 8):** QA tour (include `hanger:054`, `055`, `079`, part descriptions, ending scroll), `qa_gate.py check
   work/qa/manifest.tsv`. Text changes: `batches.py fix FILE.tsv`, then `batches.py chapters`, `review.py story`,
-  `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, `review.py verdicts`.
+  `qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"`, `review.py verdicts`,
+  `batches.py approve` (`review.py rest` first for interface lines).
 - **For phase 8:** pictures not yet seen in game are named in `docs/re/graphics.md`; the battle command menu's weapon rows
   use the same new layout as the Colosseum's, which was checked.
 - **Open bugs:** none.

@@ -109,7 +109,12 @@ class Screen(Pic):
         known = {self.px[n * 64:n * 64 + 64].tobytes(): n for n in used}
         banks = sorted({e >> 12 for e in self.entries})
         for i, box in todo:
-            index, bank = min(((self.nearest(box, b), b) for b in banks), key=lambda r: (r[0][1], r[1]))
+            keep = self.old[1][box] & ~changed[box]  # pixels of the cell the redraw leaves alone
+
+            def cost(r):  # a bank that would recolour those costs 200 (squared error) a pixel
+                (index, error), bank = r
+                return error + 200 * ((self.pal[bank, index] != self.old[0][box]).any(2) & keep).sum(), bank
+            index, bank = min(((self.nearest(box, b), b) for b in banks), key=cost)
             tile = index[0].astype(np.uint8).tobytes()
             if tile not in known:
                 n = free.pop(0) if free else self.merge({t[0] for t in todo})
@@ -125,7 +130,7 @@ class Files:
 
     def __init__(self, rom):
         self.rom, self.ids = rom, {n[5:]: i for n, i in sweep.walk(rom.filenames) if n.startswith("data/")}
-        self.open, self.pics = {}, []
+        self.open, self.pics, self.calls = {}, [], []  # calls: (loader, args) per picture file, to decode another ROM alike
 
     def data(self, name):
         if name not in self.open:
@@ -158,6 +163,7 @@ class Files:
 
     def screen(self, stem):
         """`X_ncg.bin` + `_ncl` + `_nsc`, or an .msur.pk pack of the three."""
+        self.calls.append(("screen", (stem,)))
         ncg, ncl, nsc = (stem,) * 3 if stem.endswith(".pk") else (f"{stem}_{k}.bin" for k in ("ncg", "ncl", "nsc"))
         px, start = self.chars(ncg)
         d = self.data(nsc)
@@ -175,6 +181,7 @@ class Files:
 
     def sheet(self, chars, colours, wide, bank=0):
         """Tiles as they are stored, `wide` to a row (one with no map)."""
+        self.calls.append(("sheet", (chars, colours, wide, bank)))
         px, start = self.chars(chars)
         n = -(-len(px) // 64 // wide) * wide
         at = np.arange(n * 64).reshape(-1, wide, 8, 8).swapaxes(1, 2).reshape(-1, wide * 8)
@@ -184,6 +191,7 @@ class Files:
 
     def cells(self, chars, ncer, colours):
         """One Pic per NCER cell, all over the same pixels."""
+        self.calls.append(("cells", (chars, ncer, colours)))
         px, start = self.chars(chars)
         d = bytes(self.data(chars))
         _, _, linear, width = sweep.nitro_chars(d)

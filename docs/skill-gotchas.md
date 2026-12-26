@@ -19,3 +19,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/pipeline.md` §Checks: in some boxes a variable drawn off the row start vanishes (or eats the text after it), although the same code works in other boxes. Test one moved name per box, then lint: a name that starts a row in the Japanese starts one in the English.
 - `references/translation.md` §Review: lines written straight into the script (UI fix files, rule-made part descriptions) are in no batch, so a "reviewed every batch" claim misses them. Check coverage against the script, not the batch files.
 - `references/pipeline.md` §Recon: a name can live in a third list (ASCII captions in an overlay, ending in `@`); search every spelling of one name over all overlays before calling the lists paired.
+- assets/batches.py: an `unreviewed` check that reads ignored work/ fails a clean clone; commit digests of reviewed text instead.
+- references/graphics.md: test redraws by decoding the rebuilt files, not the pictures before save(): tile merging and bank choice recolour outside the redraw.

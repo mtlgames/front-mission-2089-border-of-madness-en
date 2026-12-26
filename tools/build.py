@@ -25,9 +25,10 @@ ROM = ROOT / "rom" / "Front Mission 2089 - Border of Madness.nds"
 OUT = ROOT / "build" / "fm2089bom_en.nds"
 MARKER_OUT = ROOT / "build" / "fm2089bom_marker.nds"
 FONT = "data/font/msgcmn.fnt"
-# widest value of each variable in px: 0 the hero's name (6 characters), 1 a name plate, 6 9 10 12 15 a part or weapon
+# widest value of each variable in px: 0 the hero's name (6 of the widest name-entry glyph, 11 px, and 5 gaps;
+# test_fit.py derives it), 1 a name plate, 6 9 10 12 15 a part or weapon
 # name (parts_menu_*), 14 a skill, 2 an item name or odds, 5 8 a paint or a name, the rest numbers
-VARS = {0: 60, 1: 92, 2: 88, 3: 50, 4: 30, 5: 60, 6: 149, 7: 20, 8: 60, 9: 149, 10: 149, 11: 20, 12: 149, 13: 20, 14: 91, 15: 149}
+VARS = {0: 71, 1: 92, 2: 88, 3: 50, 4: 30, 5: 60, 6: 149, 7: 20, 8: 60, 9: 149, 10: 149, 11: 20, 12: 149, 13: 20, 14: 91, 15: 149}
 # entries where a slot holds something shorter: ammo counts, odds, a sort order
 VARS_AT = {"tactics_command:015": {9: 20}, "tactics_command:018": {15: 20}, "city_common:048": {2: 30}, "hanger:079": {15: 100}}
 FIRST_LINE = {"GeInfo": 128}  # px of line 1 where it has a box of its own: the terrain panel's title
@@ -117,27 +118,37 @@ def apply(rom, texts):
 DEFAULT_NAME = 0x2D188  # overlay 3 (ram 020980E8): builds ストーム from four codes when no name is stored
 
 
-def default_name(rom, name="Storm"):
+def poke(data, at, new, by, log, fid, old=None):
+    """A fixed edit of an overlay. `old`: the bytes the original must hold there. `log` collects (file id, offset,
+    old, new, writer) for tools/romdiff.py."""
+    old = bytes(data[at:at + len(new)]) if old is None else old
+    assert len(old) == len(new) and data[at:at + len(old)] == old, f"{by}: unexpected bytes at {at:#x}"
+    data[at:at + len(new)] = new
+    if log is not None:
+        log.append((fid, at, old, new, by))
+
+
+def default_name(rom, name="Storm", log=None):
     """The hero's name before the player types one. A stored name is a list of codes, 386 + place in the name-entry
     list (`font` group); point the loop that reads it (020980D0, r8 = next, r7 = end) at a table put over the old code."""
     listed = [re.sub("[\ufe00-\ufe0f]", "", e["jp"]) for e in script() if group(e) == "font"]
     listed[198] = "l"  # drawn with a full-width look-alike
     codes = [386 + listed.index(c) for c in name]
-    old = bytes.fromhex("2c119fe574008de28e8700eb")
-    new = struct.pack("<3I", 0xE28F8004, 0xE2887000 | 2 * len(codes), 0xEAFFFFF6)  # add r8,pc,#4; add r7,r8,#n; b
+    old = bytes.fromhex("2c119fe574008de28e8700eb24119fe564008de28b87")
+    new =struct.pack("<3I", 0xE28F8004, 0xE2887000 | 2 * len(codes), 0xEAFFFFF6)  # add r8,pc,#4; add r7,r8,#n; b
     new += struct.pack(f"<{len(codes)}H", *codes)
     fid = rom.loadArm9Overlays([3])[3].fileID
     data = bytearray(rom.files[fid])
-    assert data[DEFAULT_NAME:DEFAULT_NAME + len(old)] == old
-    data[DEFAULT_NAME:DEFAULT_NAME + len(new)] = new
+    assert len(new) <= len(old)
+    poke(data, DEFAULT_NAME, new, "default name hook", log, fid, old[:len(new)])
     rom.files[fid] = bytes(data)
     # the name-entry screen opens with its own copy (ram 021FAD58): places in its code list (021FAE7A), end mark FFFF
     fid = rom.loadArm9Overlays([14])[14].fileID
     data = bytearray(rom.files[fid])
     order = struct.unpack_from("<219H", data, 0x39BA)
     new = struct.pack("<6H", *map(order.index, codes), 0xFFFF)  # shortcut: 5 letters at most, move the table for more
-    assert data[0x3898:0x38A4] == struct.pack("<6H", *map(order.index, (478, 485, 600, 498)), 0xFFFF, 0)
-    data[0x3898:0x38A4] = new
+    old = struct.pack("<6H", *map(order.index, (478, 485, 600, 498)), 0xFFFF, 0)
+    poke(data, 0x3898, new, "name entry default", log, fid, old)
     rom.files[fid] = bytes(data)
 
 
@@ -167,7 +178,7 @@ def captions(rom):
     return out
 
 
-def pilot_captions(rom):
+def pilot_captions(rom, log=None):
     """The tile-font caption under a portrait is a third copy of the names: where its letters differ from the name drawn
     above it, take that name (an all-capitals one in the captions' own mixed case)."""
     ov = rom.loadArm9Overlays([3])[3]
@@ -179,9 +190,9 @@ def pilot_captions(rom):
         if text not in places:
             places[text] = ov.ramAddress + CAPTIONS[0] + len(block)
             block += text.encode("ascii") + b"@\0"
-        struct.pack_into("<I", data, PILOTS + i * PILOT_SIZE, places[text])
+        poke(data, PILOTS + i * PILOT_SIZE, struct.pack("<I", places[text]), f"caption pointer {i}", log, ov.fileID)
     assert len(block) <= CAPTIONS[1] - CAPTIONS[0], "pilot captions outgrew their place"
-    data[CAPTIONS[0]:CAPTIONS[1]] = block.ljust(CAPTIONS[1] - CAPTIONS[0], b"\0")
+    poke(data, CAPTIONS[0], block.ljust(CAPTIONS[1] - CAPTIONS[0], b"\0"), "caption strings", log, ov.fileID)
     rom.files[ov.fileID] = bytes(data)
 
 

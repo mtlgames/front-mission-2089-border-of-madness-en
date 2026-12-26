@@ -1,4 +1,4 @@
-"""English text goes into the .msg files and the font, and nowhere else; markers fill each line to its budget."""
+"""The built ROM holds the English, the redraws and the fixed overlay edits, nothing else; markers fill their budget."""
 import re
 import subprocess
 import sys
@@ -8,10 +8,13 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
+import batches  # noqa: E402
 import build  # noqa: E402
 import fit  # noqa: E402
 import gfx  # noqa: E402
+import layout  # noqa: E402
 import msg  # noqa: E402
+import romdiff  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not build.ROM.exists(), reason="no dump in rom/")
 
@@ -72,30 +75,95 @@ def test_pilot_captions_match_the_names_above_them():
             assert build.CAPTIONS[0] <= i < build.CAPTIONS[1] or record and (i - build.PILOTS) % build.PILOT_SIZE < 4
 
 
-def test_the_build_writes_only_where_allowed(tmp_path):
-    """romdiff for a repacked DS ROM (files move): compare part by part. Allowed: the .msg files, the English font, the
-    pictures tools/gfx.py opens, and the named ranges of overlays 3 (default name, pilot captions) and 14 (name)."""
-    out = tmp_path / "en.nds"
+@pytest.fixture(scope="module")
+def built(tmp_path_factory):
+    out = tmp_path_factory.mktemp("build") / "en.nds"
     subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "tools" / "build.py"), "--out", str(out)], check=True)
-    rom, orig = build.ndspy.rom.NintendoDSRom.fromFile(str(out)), fresh()
+    return build.ndspy.rom.NintendoDSRom.fromFile(str(out))
+
+
+JAPANESE = re.compile(r"[ぁ-ヿ一-鿿々]")
+LOOKALIKE = str.maketrans("", "", "―〇ｰ・")  # drawn for English punctuation and letters (docs/re/text.md)
+
+
+def verify(rom, orig):
+    """A built ROM against the original: every file, message slot, picture and overlay byte."""
     for part in ("arm9", "arm7", "arm9OverlayTable", "arm7OverlayTable", "iconBanner", "rsaSignature"):
         assert getattr(rom, part) == getattr(orig, part), part
-    assert rom.filenames.filenameOf(0) == orig.filenames.filenameOf(0) and len(rom.files) == len(orig.files)
-    pictures = gfx.apply(fresh()).open
-    o3, o14 = (orig.loadArm9Overlays([n])[n].fileID for n in (3, 14))
-    records = range(build.PILOTS, build.PILOTS + build.PILOT_SIZE * build.PILOT_COUNT, build.PILOT_SIZE)
-    ranges = {o3: [(build.DEFAULT_NAME, build.DEFAULT_NAME + 22), build.CAPTIONS, *((r, r + 4) for r in records)],
-              o14: [(0x3898, 0x38A4)]}
-    for i, (a, b) in enumerate(zip(rom.files, orig.files)):
-        if a == b:
-            continue
-        name = orig.filenames.filenameOf(i) or ""
-        if i in ranges:
-            allowed = {k for start, end in ranges[i] for k in range(start, end)}
-            assert len(a) == len(b) and not {k for k in range(len(a)) if a[k] != b[k]} - allowed, i
-        else:
-            assert name == build.FONT or re.fullmatch(r"data/font/MsgLabels_\w+\.msg", name) \
-                or name.removeprefix("data/") in pictures, name or i
+    assert str(rom.filenames) == str(orig.filenames) and len(rom.files) == len(orig.files)
+    expected = set()  # file ids that are meant to differ
+
+    font_id = orig.filenames.idOf(build.FONT)
+    assert rom.files[font_id] == msg.font_en(orig.files[font_id]), "English font"
+    expected.add(font_id)
+
+    # message slots: the laid-out English, or the original where the script has none for a reason
+    glyphs, font = msg.table(), msg.Font(rom.files[font_id])
+    path = ROOT / "script" / "keep_jp.txt"  # `id reason` per line, optional (batches.py lint)
+    keep = {line.split()[0] for line in (path.read_text(encoding="utf-8").splitlines() if path.exists() else [])
+            if line.strip() and not line.startswith("#")}
+    banks = {}
+    for e in build.script():
+        name, i = e["id"].split(":")
+        banks.setdefault(name, []).append((int(i[:3]), i.endswith("b"), e))
+
+    def slot(messages, i, second):
+        return messages[i][-1] if second else "\0".join(messages[i][:-1])
+
+    for name, entries in banks.items():
+        fid = orig.filenames.idOf(f"data/font/MsgLabels_{name}.msg")
+        old, new = msg.parse(orig.files[fid]), msg.parse(rom.files[fid])
+        assert len(old) == len(new), name
+        written = set()
+        for i, second, e in entries:
+            text = slot(new, i, second)
+            if e["en"]:
+                assert text == msg.encode_en(layout.shown(e, glyphs, font), glyphs, font), e["id"]
+                written.add((i, second))
+                expected.add(fid)
+            else:
+                assert text == slot(old, i, second), e["id"]
+                assert not batches.needs_english(e) or e["id"] in keep, f"{e['id']}: Japanese left"
+            if build.group(e) in build.shown() and e["id"] not in keep:
+                drawn = msg.TOKEN.sub(lambda m: "" if m[0].startswith("[") else m[0], msg.decode(text, glyphs))
+                assert not JAPANESE.search(drawn.translate(LOOKALIKE)), f"{e['id']}: draws {drawn}"
+        for i in range(len(old)):  # no slot the script doesn't list changes
+            for second in (False, True):
+                assert (i, second) in written or slot(old, i, second) == slot(new, i, second), f"{name}:{i}"
+
+    # pictures: exactly what tools/gfx.py writes, and each one really redrawn
+    drawn_rom = fresh()
+    files = gfx.apply(drawn_rom)
+    for name in files.open:
+        fid = files.ids[name]
+        assert rom.files[fid] == drawn_rom.files[fid], name
+        if drawn_rom.files[fid] != orig.files[fid]:
+            expected.add(fid)
+    for loader, args in files.calls:  # a screen's ncg/nsc, or a cell picture's pixels
+        split = loader == "screen" and not args[0].endswith(".pk")
+        parts = [f"{args[0]}_{k}.bin" for k in ("ncg", "nsc")] if split else [args[0]]
+        assert any(rom.files[files.ids[p]] != orig.files[files.ids[p]] for p in parts), f"{args[0]}: not redrawn"
+
+    # fixed overlay edits: the build's write log, expected original bytes, no overlap, nothing else changed
+    log, again = [], fresh()
+    build.default_name(again, log=log)
+    build.pilot_captions(again, log=log)
+    for fid in sorted({w[0] for w in log}):
+        errors, _ = romdiff.check(orig.files[fid], rom.files[fid], [], [w[1:] for w in log if w[0] == fid])
+        assert not errors, errors[:5]
+        expected.add(fid)
+
+    changed = {i for i, (a, b) in enumerate(zip(rom.files, orig.files)) if a != b}
+    assert changed == expected, [rom.filenames.filenameOf(i) or i for i in changed ^ expected]
+
+
+def test_the_built_rom_holds_the_english_and_nothing_else(built):
+    verify(built, fresh())
+
+
+def test_the_check_rejects_an_untranslated_rom():
+    with pytest.raises(AssertionError):
+        verify(fresh(), fresh())
 
 
 def test_markers_fill_the_budget_without_passing_it():

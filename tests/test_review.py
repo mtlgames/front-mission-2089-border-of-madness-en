@@ -52,9 +52,13 @@ def test_unreviewed_lists_what_no_reviewer_read(tmp_path, monkeypatch):
     batches.parts_pairs({"a:1": row, "a:4": entries["a:4"]}, folder / "ui_01.txt")
     said = (folder / "ui_01.txt").read_text(encoding="utf-8")
     assert "x2 |" in said and ">> a:4 |" in said.split("## Numbers differ")[1]
-    assert list(batches.unreviewed(entries)) == ["a:1", "a:2", "a:3", "a:4"]  # a pairs file without a report counts for nothing
+    (tmp_path / "docs").mkdir()
+    assert batches.approve(entries) == 1 and not batches.approved()  # a pairs file without a report counts for nothing
     (folder / "ui_01.md").write_text("Approved", encoding="utf-8")
-    assert list(batches.unreviewed(entries)) == ["a:3"]
+    assert batches.approve(entries) == 1 and list(batches.unreviewed(entries)) == ["a:3"]
+    (folder / "ui_01.md").unlink()  # a clone: the committed digests are enough, and an edited line is not covered
+    entries["a:4"] = {**entries["a:4"], "en": "Changed"}
+    assert list(batches.unreviewed(entries)) == ["a:3", "a:4"]
 
 
 def test_paired_names_agree():
