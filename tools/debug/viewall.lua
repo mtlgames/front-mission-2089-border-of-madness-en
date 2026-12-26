@@ -10,6 +10,21 @@ local hex, want = job:read("*l"), {}
 for n in job:read("*l"):gmatch("%d+") do want[#want + 1] = tonumber(n) end
 local on, page, frame, last, glyphs, shoot_at = false, 1, 0, 0, {}, nil
 
+-- Faster typing, in RAM only: ov3 0207F7A4 calls a script task's state (blx r1, r6 = task) once a tick; send the two text
+-- states (02087568 next letter, 020880CC scroll) through a loop that runs them up to 8 times, as long as the state stays the
+-- same: a letter queued before a scroll must be drawn first, or it lands a row too low. (A patched instruction there has no effect: the JIT keeps its compiled copy.)
+local CAVE = 0x023BE000
+local CODE = {0xE92D4030, 0xE3A04008, 0xE5965000, 0xE1A00006, 0xE12FFF35, 0xE2544001, 0x08BD8030, 0xE1D602B4, 0xE3100902,
+  0x08BD8030, 0xE5961000, 0xE1510005, 0x0AFFFFF5, 0xE8BD8030}
+L.on_exec(0x0207F7A4, function()
+  local state = memory.getregister("arm9.r1")
+  if not on or state ~= 0x02087568 and state ~= 0x020880CC then return end
+  if memory.readdword(CAVE) ~= CODE[1] then
+    for i, w in ipairs(CODE) do memory.writedword(CAVE + 4 * i - 4, w) end
+  end
+  memory.setregister("arm9.r1", CAVE)
+end)
+
 L.on_exec(0x02046B8C, function()
   local r = memory.getregister
   if on or r("arm9.r5") ~= 0 or r("arm9.r6") ~= 37 then return end

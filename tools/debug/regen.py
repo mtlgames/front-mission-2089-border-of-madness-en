@@ -26,7 +26,7 @@ import sheet  # noqa: E402
 ROM = 'rom/Front Mission 2089 - Border of Madness.nds'
 BASE = ROOT / 'work' / 'saves' / 'base.dsv'
 OUT = ROOT / 'work' / 'states'
-LOG = []
+LOG, HERO = [], []
 MISSION_RAM = 0x02126812
 
 
@@ -107,7 +107,7 @@ def scene(rom, row):
     (run / 'route.txt').write_text(route.rstrip('\n') + '\n' + steps, encoding='utf-8', newline='\n')
     args = ['--route', str(run / 'route.txt'), '--state-out', str(run / f'{name}.ds0'), '--smoke']
     if mission is not None:
-        edited = save.patch(BASE.read_bytes(), {4: mission | (mission & 1) << 7, 5: mission >> 1, **edits})
+        edited = save.patch(save.patch(BASE.read_bytes(), save.hero(BASE.read_bytes(), HERO)) if HERO else BASE.read_bytes(), {4: mission | (mission & 1) << 7, 5: mission >> 1, **edits})
         (run / 'edit.dsv').write_bytes(edited)
         args += ['--sav', str(run / 'edit.dsv'), '--script', 'tools/debug/warp.lua',
                  '--var', f'SCENE_FLAG={MISSION_RAM:#x}', '--var', f'SCENE_VAL={mission}']
@@ -131,23 +131,29 @@ def scene(rom, row):
 
 
 def main():
-    global OUT, LOG, BASE
-    ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    global OUT, LOG, BASE, HERO
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('names', nargs='*')
     ap.add_argument('--rom', default=ROM)
     ap.add_argument('--jobs', type=int, default=8)
     ap.add_argument('--out', type=Path, default=OUT, help='states and shots of another ROM: never over work/states')
     ap.add_argument('--log', action='store_true', help='text logs for textmap.py in OUT/_run/<scene>/log.txt')
     ap.add_argument('--shot-every', type=int, metavar='N', help='also a shot every N frames in OUT/_run/<scene>/')
+    ap.add_argument('--resume', action='store_true', help='skip scenes whose shot in OUT is newer than the ROM')
+    ap.add_argument('--hero', default='', help='hero name, up to 6 capitals (stress save: WWWWWW, the widest)')
     a = ap.parse_args()
+    HERO = [386 + 161 + ord(c) - ord('A') for c in a.hero]  # font:161 = A
     assert a.rom == ROM or a.out.resolve() != OUT, 'a --rom other than the original needs its own --out'
     OUT, LOG = a.out.resolve(), ['--script', 'tools/debug/textlog.lua', '--script', 'tools/debug/drawlog.lua',
-                                       '--script', 'tools/debug/panic.lua'] * a.log
+                                       '--script', 'tools/debug/files.lua', '--script', 'tools/debug/panic.lua'] * a.log
     LOG += ['--shot-every', str(a.shot_every)] if a.shot_every else []
     rows = read_scenes((ROOT / 'tools' / 'debug' / 'scenes.tsv').read_text(encoding='utf-8'))
     if a.names:
         rows = [r for r in rows if any(fnmatch.fnmatch(r[0], p) for p in a.names)]
     assert rows, 'no scene matches'
+    if a.resume:
+        made = (ROOT / a.rom).stat().st_mtime
+        rows = [r for r in rows if not (p := OUT / f'{r[0]}.png').exists() or p.stat().st_mtime < made]
     OUT.mkdir(parents=True, exist_ok=True)
     if a.rom != ROM:  # a save keeps the hero's name of the ROM that made it
         BASE = BASE.with_name('base_en.dsv')

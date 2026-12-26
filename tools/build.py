@@ -223,7 +223,8 @@ def exports(rom, entries, out):
             files[name] = msg.parse(bytes(rom.getFileByName(f"data/font/MsgLabels_{name}.msg")))
         data = "\0".join(files[name][int(i)][:-1]).encode("utf-8") + b"\0"
         keys.append(f"{e['id']}\t{text_key(data):08X}")
-        texts.append(f"{e['id']}\t{group(e)}\t{e['jp']}\t{e['en']}")
+        # the key stands for the text as wrapped, so scope also sees a change of line breaks
+        texts.append(f"{e['id']}\t{group(e)}\t{e['jp']}\t{e['en']} #{text_key(data):08X}")
     (out / "strings.tsv").write_text("\n".join(keys) + "\n", encoding="utf-8", newline="\n")
     (out / "text.tsv").write_text("\n".join(texts) + "\n", encoding="utf-8", newline="\n")
 

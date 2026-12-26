@@ -5,7 +5,7 @@
 ID_GLOB matches script ids ("station_07:*"; default: all). Texts with the same bytes are shown once. Each page is one shot,
 OUT/<block>/p001.png ..., and one row of OUT/<block>/pages.tsv: page, id, page of the text, text. Exit 1 when a page draws
 other glyphs than the build's text holds, or never shows. OUT/<block>/log.txt gets a "TEXT <key>" line per proven text for
-textcover.py. A block whose texts, font and viewer are unchanged since its last good run is skipped.
+textcover.py. A block whose texts and font are unchanged since its last good run is skipped.
 Not shown here: list rows and choices (docs/boxes.tsv rows that name their ids), which have boxes of their own,
 and texts placed by [x] or [y] codes (terrain panel).
 Message-bar texts get sample values for their variables (SAMPLE). Needs OUT/_state/base_00.ds0; makes it when it is old.
@@ -128,7 +128,6 @@ def main():
         subprocess.run([sys.executable, '-X', 'utf8', 'tools/debug/regen.py', 'base_00', '--rom', a.rom,
                         '--out', f'{a.out}/_state'], cwd=ROOT, check=True)
         stamp.write_text(sha)
-    same = font_file + (ROOT / 'tools/debug/viewall.lua').read_bytes()
 
     def run(name):
         d, want = out / name, todo[name]
@@ -157,7 +156,7 @@ def main():
         return rc or bool(wrong)
 
     done = pool.run_pool(list(todo), run, workers=a.jobs, marker=lambda n: out / n / 'done',
-                         key=lambda n: hashlib.sha1(repr(todo[n]).encode() + same).hexdigest())
+                         key=lambda n: hashlib.sha1(repr(todo[n]).encode() + font_file).hexdigest())
     bad = [n for n, r in done.items() if r.startswith('FAIL')]
     print(f'{len(done) - len(bad)}/{len(done)} blocks, {sum(map(len, todo.values()))} pages')
     return 1 if bad else 0

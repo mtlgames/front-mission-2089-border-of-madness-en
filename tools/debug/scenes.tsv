@@ -206,6 +206,16 @@ arena_lose	0	6 a;900 -;6 a;120 -;6 t232,90;600 -;4*(6 a;600 -);6 up;120 -;6 a;15
 config	-	6 start;300 -;6 start;600 -;6 down;40 -;6 a;200 -
 merc_choice	14	6 t128,24;600 -;6 a;400 -;6 t26,112;100 -;6 a;200 -;6 a;150 -
 setup_color	0	6 a;900 -;6 a;600 -;6 a;600 -;6 t240,38;120 -;6 a;150 -	facility.lua ITEM=0x30
-battle_system	0	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;600 -;200*(6 a;60 -);6 x;90 -;6 start;120 -
-battle_command	0	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;600 -;200*(6 a;60 -);6 a;90 -;6 a;90 -
-battle_terrain	0	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;600 -;200*(6 a;60 -);6 up;30 -;6 up;30 -;6 up;60 -
+battle_system	0	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;600 -;200*(6 a;60 -);300 -;6 start;120 -
+battle_command	0	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;600 -;200*(6 a;60 -);300 -;6 a;120 -
+battle_terrain	0	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;600 -;200*(6 a;60 -);300 -;6 up;30 -;6 up;30 -;6 up;60 -
+# the attract film (its narration cards), the two attack banners in the place of PLAYER PHASE, two pictures no warped save shows
+attract	-	6500 -
+banner_1st	0	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;600 -;200*(6 a;60 -);130 -	files.lua FILE_SWAP='PHASE_PLAYER=1stattack'
+banner_2nd	0	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;600 -;200*(6 a;60 -);130 -	files.lua FILE_SWAP='PHASE_PLAYER=2ndattack'
+icon_hanger2	0		files.lua FILE_SWAP='office_icon=hanger2_icon'
+arena_noimage	0		files.lua FILE_SWAP='Entrance/office_icon=Arena/noimage'
+# ending scenes: another mission's story script in the place of the scene before the battle (story.lua)
+ending_text	45	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;1560 -	story.lua STORY=47 STORY_PART=0
+ending_3years	45	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;720 -	story.lua STORY=59 STORY_PART=3
+result	45?	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;1500 -;3*(6 a;300 -)	story.lua STORY=45 STORY_PART=3 STORY_KIND=8 STORY_CODE='32010001000000000000'
