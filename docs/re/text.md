@@ -45,6 +45,8 @@
 ## Containers and space
 
 - NitroFS, 6,369 files; rebuild with ndspy, so messages can grow (no pointer or free-space work).
+  A no-edit repack through `tools/ndsrom.py` is byte-identical to the dump - verified: `tests/test_identity.py`.
+  Save only through `ndsrom.save(rom, orig)`, never `rom.save()`.
 - LZ10 (`0x10` header) on `.pk`, `.NPK` and many Nitro files. `.pk`/`.NPK` hold several members back to back.
 
 ## Earlier work (web search, 2026-12-26; nothing downloaded or checked)

@@ -33,6 +33,7 @@ Needs Python 3.12+ and your own dump of the Japanese game.
 ```sh
 git clone https://github.com/mtlgames/front-mission-2089-border-of-madness-en
 cd front-mission-2089-border-of-madness-en
+pip install ndspy pillow pytest
 # copy your dump to: rom/Front Mission 2089 - Border of Madness.nds
 #   (67108864 bytes, SHA-1 2e89b8351f125025dcd148e2be4f6b2fc8a16f95; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/fm2089bom_en.nds
