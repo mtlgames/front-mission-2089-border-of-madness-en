@@ -26,3 +26,4 @@ One line each: the reference file it belongs in, then the fact.
 - references/graphics.md: test redraws by decoding the rebuilt files, not the pictures before save(): tile merging and bank choice recolour outside the redraw.
 - references/emulator-qa.md: a savestate from an older build shows the string viewer a black frame ("not shown") once text moves; regenerate the state first.
 - references/pipeline.md: a game can drop a single glyph after a variable code (NDS, "[v0]." lost its period); test variable-then-punctuation endings in the marker or QA pass.
+- `references/human-qa.md` §Reproduce: a picture already on screen at the rewind point (an NDS typed strip) replays unchanged on the fixed build, so `accepted.png` keeps the old picture and `regress` can't guard that fix; the proof is a cold-boot shot.

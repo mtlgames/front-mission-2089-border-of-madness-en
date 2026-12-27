@@ -3,8 +3,8 @@
 Unofficial English fan translation of **Front Mission 2089: Border of Madness** (Nintendo DS, Square Enix, 2008): the
 source text and tools that build the patch.
 
-**No patch has been released yet.** This repository holds no game data you can play; you need your own dump of the
-Japanese game.
+**Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
+no game data you can play; you need your own dump of the Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.

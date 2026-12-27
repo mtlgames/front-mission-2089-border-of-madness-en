@@ -30,7 +30,7 @@ pictures were checked as drawn (`work/gfx/en/`), not yet in game: phase 8 shoots
 | In-game web page | `bg/mtittle_bg_48_ncg.bin`, `_61_ncg.bin` | ハフマン島基礎知識, side menu, small body text |
 | Help screenshots | `bg/image0001-0015_ncg.bin` | Japanese setup/shop screens (redo from English screenshots) |
 | Tutorial pictures | `bg/tutorial_bg_04,06,07_ncg.bin` | 移動, 攻撃, リンク攻撃, アイテム, 終了 |
-| Name entry | `name/EntryCheck_ncg.bin`, `name/NameEntryEnv.NCGR` | 搭乗者名確認, コールサイン; 削除, 戻る, 決定, メンバー (the EntryCheck strip is typed in 16 px steps: px 0-95 before the name entry, px 64-95 alone after it) |
+| Name entry | `name/EntryCheck_ncg.bin`, `name/NameEntryEnv.NCGR` | 搭乗者名確認, コールサイン; 削除, 戻る, 決定, メンバー (the EntryCheck strip is typed in 16 px steps: px 0-95 before the name entry, px 64-95 alone after it. Cell lists, FF ends: overlay 14 021FAD38, 021FAD28, 021FAD7C (mission briefing); ours points the second at px 176-223, "Verified") |
 | Result | `result/ResultBG_ncg.bin` | 結果報告 |
 | Battle terrain | `slg/ge/GeInfoMsg.NCGR` | 地形効果, ノーマル, ホバー, タンク, タイヤ |
 | Attack banners | `slg/global/{1stattack,2ndattack}.NCBR` | ファーストアタック, セカンドアタック |

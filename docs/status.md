@@ -2,8 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done (2026-12-27). `release/FrontMission2089BoM_EN_v1.0.zip` built and verified from build
-  `3f471328`. Not published: publishing is the owner's call (`references/pipeline.md` §Publish).
+- **Phase:** 9. Release: v1.0 (2026-12-27, build `a539604f`), published on GitHub at the owner's request (D32).
+- **Human QA:** one short session by the owner (start of the game); report 001 (lone "check" after the name entry) fixed
+  and accepted (D31). Next session: `skillrun.py humanqa.py serve --orca --play-arg=--strings=build/strings.tsv
+  --play-arg=--hook=tools/debug/textlog.lua`. Keyboard and Page Down work in the DeSmuME window. Build fixes to another
+  file (`build.py --out`) while the owner plays.
 - **Agent playtest (phase 9):** missions 00-59 except 40 and 47, plus menus; reports in `docs/bugs.md`, all fixed or
   waived. Real bug found: the engine dropped a lone glyph after a variable ("Storm." lost its period); `layout.py` pads
   it. Most missions were read to the first turn or less; unit and system menus only on some.
@@ -25,5 +28,4 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Mission result, ending scroll and "3 years later" were reached through `tools/debug/story.lua`, not by playing.
   Not tested on real hardware.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocking. Publishing (release, repo visibility) when you want it. Not checked:
-  keyboard input in the DeSmuME window; check it before the first human playtest.
+- **Waiting on the user:** nothing.

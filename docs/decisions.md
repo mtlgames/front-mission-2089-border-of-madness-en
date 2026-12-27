@@ -16,7 +16,7 @@ D1-D9 come from the owner's standing answers, given to every harness run.
 | D6 | 2026-12-26 | Specs and plans | need approval, pre-approved | Pre-approved; go through every checkpoint without asking |
 | D7 | 2026-12-26 | Existing saves or savestates | - | None provided; build the debug tool |
 | D8 | 2026-12-26 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high` (harness setting; it wins over this file). Replaced by D11 |
-| D9 | 2026-12-26 | Publishing | - | Commit and push to main; never `gh release create`, never change the repo's visibility. The run ends at a built, verified release zip |
+| D9 | 2026-12-26 | Publishing | - | Commit and push to main; never `gh release create`, never change the repo's visibility. The run ends at a built, verified release zip. Replaced by D32 for v1.0 |
 | D10 | 2026-12-26 | Battles of missions 27, 34-37, 39, 41-44, 46 have no warp (departure aborts) | keep tracing the script roster; record as a gap | Recorded as a known gap (pre-approved by D6): the scenes are warped up to the sortie selection screen, their strings are viewable with `tools/debug/view.py`, and `go_26` covers the battle UI. Reopen if `textcover.py` or a player report needs one of these battles |
 | D11 | 2026-12-26 | Review agent | - | `codex` (harness setting; it wins over this file) |
 | D12 | 2026-12-26 | Font | the game's own font; a new font; VWF hack | The game's own: it is proportional already. Only a 3 px space is added (D6) |
@@ -38,3 +38,5 @@ D1-D9 come from the owner's standing answers, given to every harness run.
 | D28 | 2026-12-27 | Visual QA: a sentence ending in one word on its own row or page | leave; rewrite about 70 lines; wrap differently | The wrap moves a second word down with it, and keeps "Point B" and "Delta 1" on one row; no rewriting (D6) |
 | D29 | 2026-12-27 | "Bullet", "AT", "DF" and the captions under the set-up slots, English in the original | redraw to match the glossary; leave | Leave: the original developers' English, readable at game size (D6) |
 | D30 | 2026-12-27 | Slot 54 defeat condition (the machine that carries Aisha) | "the WAP carrying Aisha"; "Aisha's carrier"; "[v0] or Aisha is shot down." | The last: the box holds 4 rows and the exact wording needs 5 with a full-width hero name; same form as slots 50 and 58 (D6) |
+| D31 | 2026-12-27 | The line typed after the name entry (確認 alone; ours was a lone "check", human QA report 001) | "Verified"; "Confirmed" (55 px, room for 48) | "Verified", from its own cells of the strip. Accepted by the owner in the QA tab |
+| D32 | 2026-12-27 | Publishing | - | The owner asked to publish v1.0 after the human QA session: repo public, GitHub release v1.0, then clean up. Replaces D9 for v1.0 only; a later release needs the owner's word again |

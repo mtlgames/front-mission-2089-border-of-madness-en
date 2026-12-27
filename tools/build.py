@@ -149,6 +149,8 @@ def default_name(rom, name="Storm", log=None):
     new = struct.pack("<6H", *map(order.index, codes), 0xFFFF)  # shortcut: 5 letters at most, move the table for more
     old = struct.pack("<6H", *map(order.index, (478, 485, 600, 498)), 0xFFFF, 0)
     poke(data, 0x3898, new, "name entry default", log, fid, old)
+    # after the name entry: the 16 px cells of name/EntryCheck typed for "確認" (4, 5), end mark FF -> "Verified" (gfx.names)
+    poke(data, 0x3868, bytes((0x0B, 0x0C, 0x0D, 0xFF)), "name verified", log, fid, bytes((4, 5, 0xFF, 0)))
     rom.files[fid] = bytes(data)
 
 

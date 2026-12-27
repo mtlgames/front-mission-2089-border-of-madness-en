@@ -13,7 +13,8 @@ L.on_exec(0x02046AD8, function()
 end)
 L.on_exec(0x02046B8C, function() -- r10 = string start, r4 = end, r5 = part
   local from, to, key = memory.getregister("arm9.r10"), memory.getregister("arm9.r4"), 0
-  if memory.getregister("arm9.r5") ~= 0 or seen[from] == to or to - from > 4096 then return end
+  -- L.text exists only under humanqa.py, which needs every fetch to know which string was read last
+  if memory.getregister("arm9.r5") ~= 0 or (seen[from] == to and not L.text) or to - from > 4096 then return end
   seen[from] = to
   for i = from, to - 1 do key = (key * 31 + memory.readbyte(i)) % 4294967296 end
   L.log(string.format("TEXT %08X", key))

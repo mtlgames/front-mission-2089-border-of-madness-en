@@ -65,7 +65,7 @@ Standing non-bugs, `ok`:
 - the slot 54 defeat condition "[name] or Aisha is shot down.": the box has no room to name her carrier;
 - a part description without "Hand/" or "Shoulder/": left out where the row is too narrow or the original leaves it out;
 - a quotation that opens on one page and closes on the next;
-- `pilot_check`: "Pilot name check", then "check" alone after the name is entered (the original does the same);
+- `pilot_check`: "Pilot name check", then "Verified" alone after the name is entered (the original shows 確認 alone);
 - "Def" and "Atk" in part descriptions; "Rivers Gate Bridge"; "Block B" (not Building B) in slot 21;
 - a scream or stammer alone on a row; station_48's "placeholder message", which the original also has;
 - small colour differences of a few pixels around redrawn picture text;
