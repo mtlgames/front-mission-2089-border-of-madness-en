@@ -196,6 +196,18 @@ def pilot_captions(rom, log=None):
     rom.files[ov.fileID] = bytes(data)
 
 
+TITLE = "Front Mission 2089\nBorder of Madness\nSQUARE ENIX"
+
+
+def banner_title(rom):
+    """The console menu's title, all six languages; the banner's CRC-16 (version 1) covers 0x20-0x83F."""
+    banner = bytearray(rom.iconBanner)
+    assert struct.unpack_from("<H", banner, 0)[0] == 1 and len(banner) >= 0x840
+    banner[0x240:0x840] = TITLE.encode("utf-16-le").ljust(0x100, b"\0") * 6
+    struct.pack_into("<H", banner, 2, ndspy._common.crc16(banner[0x20:0x840]))
+    rom.iconBanner = bytes(banner)
+
+
 def markers(rom, entries):
     font, glyphs, limits = msg.Font(msg.font_en(rom.getFileByName(FONT))), msg.table(), boxes()
     advance = {c: font.text_width(msg.encode_en(c, glyphs, font)) + 1 for c in set(FILLER + "#0123456789")}
@@ -255,7 +267,8 @@ def main():
         gfx.apply(rom)
         default_name(rom)
         pilot_captions(rom)
-    out = (a.out or (MARKER_OUT if a.marker else OUT)).resolve()
+        banner_title(rom)
+    out =(a.out or (MARKER_OUT if a.marker else OUT)).resolve()
     if a.text and out == OUT:
         ap.error("--text needs --out (or --marker): test text never goes into the release build")
     out.parent.mkdir(exist_ok=True)

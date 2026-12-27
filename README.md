@@ -3,15 +3,26 @@
 Unofficial English fan translation of **Front Mission 2089: Border of Madness** (Nintendo DS, Square Enix, 2008): the
 source text and tools that build the patch.
 
-**Work in progress: no patch has been released yet.** This repository holds no game data you can play; you need your
-own dump of the Japanese game.
+**No patch has been released yet.** This repository holds no game data you can play; you need your own dump of the
+Japanese game.
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
 
 ## Translation status
 
-Not started: see [docs/status.md](docs/status.md) for the current phase.
+| Part | State |
+|---|---|
+| Dialogue, story, mission briefings | English |
+| Menus, setup screens, system messages | English |
+| Parts, weapons, skills: names and descriptions | English |
+| Name entry | English |
+| Text drawn as pictures (headers, buttons, mission cards, banners) | English; the small Japanese subtitle under the English logo is removed |
+
+Tested in the DeSmuME emulator, not on real hardware. Progress: [docs/status.md](docs/status.md).
+
+Base ROM: `Front Mission 2089 - Border of Madness.nds`, game code YFLJ, 67,108,864 bytes, CRC32 `03BAFA3D`,
+MD5 `e965ed696171d327656dac3adf6c6221`, SHA-1 `2e89b8351f125025dcd148e2be4f6b2fc8a16f95`.
 
 ## What's here
 

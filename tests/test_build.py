@@ -1,5 +1,6 @@
 """The built ROM holds the English, the redraws and the fixed overlay edits, nothing else; markers fill their budget."""
 import re
+import struct
 import subprocess
 import sys
 from pathlib import Path
@@ -88,8 +89,13 @@ LOOKALIKE = str.maketrans("", "", "―〇ｰ・")  # drawn for English punctuati
 
 def verify(rom, orig):
     """A built ROM against the original: every file, message slot, picture and overlay byte."""
-    for part in ("arm9", "arm7", "arm9OverlayTable", "arm7OverlayTable", "iconBanner", "rsaSignature"):
+    for part in ("arm9", "arm7", "arm9OverlayTable", "arm7OverlayTable", "rsaSignature"):
         assert getattr(rom, part) == getattr(orig, part), part
+    banner, old = rom.iconBanner, orig.iconBanner  # only the menu title and its CRC change
+    assert len(banner) == len(old) and banner[:2] == old[:2] and banner[4:0x240] == old[4:0x240]
+    assert banner[0x840:] == old[0x840:]
+    assert banner[0x340:0x440].decode("utf-16-le").rstrip("\0") == build.TITLE
+    assert struct.unpack_from("<H", banner, 2)[0] == build.ndspy._common.crc16(banner[0x20:0x840])
     assert str(rom.filenames) == str(orig.filenames) and len(rom.files) == len(orig.files)
     expected = set()  # file ids that are meant to differ
 
