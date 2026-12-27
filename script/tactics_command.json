@@ -86,13 +86,13 @@
  {
   "id": "tactics_command:014",
   "jp": "[v4][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v5]　︀",
-  "en": "[v4]  Left: [v5]",
+  "en": "[v4][n]Ammo left: [v5]",
   "box": "tactics_command"
  },
  {
   "id": "tactics_command:015",
   "jp": "[v8][n]　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀　︀残弾数　[v9]",
-  "en": "[v8]  Left: [v9]",
+  "en": "[v8][n]Ammo left: [v9]",
   "box": "tactics_command"
  },
  {

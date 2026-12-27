@@ -185,7 +185,7 @@ leave_confirm	0	6 t215,118;200 -;6 a;300 -
 battle_menu	0	6 t215,118;200 -;6 a;200 -;6 up;60 -;6 a;600 -;200*(6 a;60 -)
 title	-	300 -
 start_menu	-	6 start;300 -;6 start;600 -
-new_game	-	6 start;300 -;6 start;600 -;6 a;900 -
+new_game	-	6 start;300 -;6 start;600 -;6 a;1000 -
 name_entry	-	6 start;300 -;6 start;600 -;6 a;300 -;6 a;300 -;6 a;300 -;6 a;600 -
 prologue	-	6 start;300 -;6 start;600 -;6 a;300 -;6 a;300 -;6 a;300 -;6 a;600 -;600 -;6 start;120 -;6 t224,168;120 -;6 a;300 -;6 t224,168;120 -;6 a;300 -;6 a;300 -;6 a;600 -
 hangar	0	6 a;900 -	facility.lua ITEM=0x30

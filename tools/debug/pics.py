@@ -32,7 +32,7 @@ SETS = {
     'setup': ('hangar', '4 -', '6 a;500 -', 'BackGround/setup_select', SETUP),
     'title': ('title', '4 -', '6 start;300 -;6 start;600 -;6 down;40 -;6 a;200 -', 'title/config',
               ['title/newgame', 'title/nextnewgame', 'title/loadgame', 'Ending/ed_text']),
-    'icons': ('save_menu', '4 -', '6 b;500 -', 'Entrance/office_icon',
+    'icons': ('save_menu', '4 -', '6 b;60 -;6 b;120 -;6 up;60 -;6 a;600 -', 'Entrance/office_icon',  # Back, leave, yes
               [f'Entrance/{n}_icon' for n in ('arena', 'exit', 'hanger', 'hanger2', 'office', 'save-load', 'station')]
               + ['Arena/noimage']),
 }

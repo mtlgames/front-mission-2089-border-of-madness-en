@@ -90,3 +90,5 @@ def test_wrap_balances_and_never_overruns():
     rows = layout.wrap("one two three four five six", 13, len)
     assert " ".join(rows) == "one two three four five six" and max(map(len, rows)) <= 13
     assert layout.wrap("aaaa bbbb cccc d", 14, len) == ["aaaa bbbb", "cccc d"]  # no short word alone at the end
+    assert layout.wrap("aaa bbb cc dddddd", 11, len) == ["aaa bbb", "cc dddddd"]  # nor a long one
+    assert layout.wrap("we hold Point B now", 14, len) == ["we hold", "Point B now"]

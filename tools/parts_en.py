@@ -26,7 +26,7 @@ KINDS = {**FRAMES, "MG": "Machine Gun", "SG": "Shotgun", "FT": "Flamethrower", "
 TYPES = {"腕": "Arm", "胴体": "Body", "脚部": "Legs", "背部": "Backpack", "手武器": "Hand", "肩武器": "Shoulder",
          "COM": "Computer", "アイテム": "Item", "格": "Fight", "近": "Short", "遠": "Long", "盾": "Shield",
          "リペア機能": "Repair function"}
-STATS = {"防": "Defense", "HP": "HP", "的": "Hit", "重": "Weight", "出": "Power", "移": "Move", "攻": "Attack",
+STATS = {"防": "Def", "HP": "HP", "的": "Hit", "重": "Weight", "出": "Power", "移": "Move", "攻": "Atk",
          "射程": "Range", "弾": "Ammo", "アイテム": "Items", "格闘": "Fight", "近": "Short", "遠": "Long", "回避": "Agility"}
 FILES = "arm body bp cp grip ig ip item leg shoulder".split()
 # where the vote is a tie, or no parts_menu_* entry belongs to the name
@@ -118,10 +118,14 @@ def english(jp):
     stats = [f"{STATS[s]} {v.replace('×', 'x')}" for s, v in pairs]
     if kinds[0] == FRAMES.get(kind):  # "ZENITH Body: Body"
         kinds = kinds[1:]
-    rows_ = [": ".join(filter(None, (title, "/".join(kinds)))), *("  ".join(stats[i:i + 2]) for i in range(0, len(stats), 2))]
-    if layout.line_width(rows_[0], msg.table(), font()) > build.boxes()["parts_help_arm"][0]:  # the message bar
-        rows_[:2] = title, f"{'/'.join(kinds)}  {rows_[1]}"
-    return "[n]".join(rows_)
+    # two rows, like the original: the hangar's panel holds no more, and the battle adds a third for the ammo left
+    fits = lambda row: layout.line_width(row, msg.table(), font()) <= build.boxes()["parts_help_arm"][0]
+    mount = kinds[0] if kinds and kinds[0] in ("Hand", "Shoulder") else None
+    short = " ".join(filter(None, (label, fitted and "Arm", KINDS.get(kind), bonus)))  # built into the arm, so "Arm Cannon"
+    titles = [": ".join(filter(None, (t, "/".join(k)))) for t in (title, short) for k in (kinds, kinds[1:] if mount else kinds)]
+    first = next(filter(fits, titles), None)
+    second = next(filter(fits, (gap.join(stats) for gap in ("  ", " "))), None)
+    return f"{first}[n]{second}" if first and second else None
 
 
 def main():

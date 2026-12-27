@@ -54,19 +54,20 @@ def line_width(line, glyphs, font, id_=None):
 
 
 def wrap(line, limit, width):
-    """`line` as rows of at most `limit` px (a longer word keeps its own row); no short word alone on the last row."""
+    """`line` as rows of at most `limit` px (a longer word keeps its own row); no word alone on the last row, if it can be."""
     def greedy(limit):
         rows = []
-        for word in line.split(" "):
+        for word in re.split(r" (?![A-HJ-Z0-9](?!\w|[.'-]\w))", line):  # "Delta 1", "Point B" stay on one row
             if rows and width(f"{rows[-1]} {word}") <= limit:
                 rows[-1] += " " + word
             else:
                 rows.append(word)
         return rows
     rows = greedy(limit)
-    if len(rows) > 1 and width(rows[-1]) < limit // 4:  # balance: the narrowest box with as many rows
-        for px in range(limit // 2, limit, 4):
-            if len(tighter := greedy(px)) == len(rows) and max(map(width, tighter)) <= limit:
+    if len(rows) > 1 and (" " not in rows[-1] or width(rows[-1]) < limit // 4):
+        for px in range(limit // 2, limit, 4):  # balance: the narrowest box with as many rows
+            tighter = greedy(px)
+            if len(tighter) == len(rows) and " " in tighter[-1] and max(map(width, tighter)) <= limit:
                 return tighter
     return rows
 

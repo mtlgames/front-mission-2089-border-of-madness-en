@@ -126,7 +126,7 @@
  {
   "id": "tactics_01:018",
   "jp": "レイン：[n]攻撃を選択すると、[n]攻撃範囲が赤く表示されます。[n]攻撃可能な敵を選択して……",
-  "en": "When you select Attack, your attack range is shown in red. Select an enemy you can attack, and then......",
+  "en": "When you select Attack, your attack range is shown in red. Select an enemy you can attack, and then...",
   "box": "tactics",
   "speaker": "レイン"
  },

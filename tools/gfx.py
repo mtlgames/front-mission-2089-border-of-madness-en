@@ -575,8 +575,10 @@ def names(files):
     pic = files.sheet("name/EntryCheck_ncg.bin", "name/EntryCheck_ncl.bin", 32)
     ink = pic.rgb[pic.on].max(0)
     blank(pic, 0, 0, 256, 32)
-    write(pic, "Pilot name confirmed: Callsign", 2, 13, ink)
-    write(pic, "Mission briefing file: Open", 2, 29, ink)
+    # typed in 16 px steps and in parts: "搭乗者名確認" is px 0-95 before the name entry, "確認" px 64-95 alone after it
+    for x, y, room, text in ((2, 13, 61, "Pilot name"), (65, 13, 30, "check"), (98, 13, 126, '"Callsign"'),
+                             (2, 29, 126, "Mission briefing file"), (146, 29, 62, "Open")):
+        write(pic, text, x, y, ink, room=room)
     pic = files.cells("slg/ge/GeInfoMsg.NCGR", "slg/ge/GeInfoMsg.NCER", "slg/ge/GeInfoMsg.NCLR")[0]
     ink = pic.rgb[pic.on].min(0)
     blank(pic, 0, 0, 80, 16)

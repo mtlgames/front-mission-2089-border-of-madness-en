@@ -2,373 +2,373 @@
  {
   "id": "parts_help_ip:000",
   "jp": "ドラゴンハンド内蔵打撃機構：格[n]攻　１×９９　　　的　９８　　　射程　１　　　弾　∞",
-  "en": "DRAGON HANDS Arm Punch: Fight[n]Attack 1x99  Hit 98[n]Range 1  Ammo ∞",
+  "en": "DRAGON HANDS Arm Punch: Fight[n]Atk 1x99  Hit 98  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:001",
   "jp": "フェザント内蔵打撃機構：格[n]攻　１×８　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "PHEASANT Arm Punch: Fight[n]Attack 1x8  Hit 82[n]Range 1  Ammo ∞",
+  "en": "PHEASANT Arm Punch: Fight[n]Atk 1x8  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:002",
   "jp": "ファントム内蔵打撃機構：格[n]攻　１×３６　　　的　８８　　　射程　１　　　弾　∞",
-  "en": "PHANTOM Arm Punch: Fight[n]Attack 1x36  Hit 88[n]Range 1  Ammo ∞",
+  "en": "PHANTOM Arm Punch: Fight[n]Atk 1x36  Hit 88  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:003",
   "jp": "イーゲルアインH内蔵打撃機構：格[n]攻　１×４０　　　的　９０　　　射程　１　　　弾　∞",
-  "en": "IGEL EINS H Arm Punch: Fight[n]Attack 1x40  Hit 90[n]Range 1  Ammo ∞",
+  "en": "IGEL EINS H Arm Punch: Fight[n]Atk 1x40  Hit 90  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:004",
   "jp": "ヴァジェ内蔵打撃機構：格[n]攻　１×５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "VAJE Arm Punch: Fight[n]Attack 1x5  Hit 80[n]Range 1  Ammo ∞",
+  "en": "VAJE Arm Punch: Fight[n]Atk 1x5  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:005",
   "jp": "ゼルト内蔵打撃機構：格[n]攻　１×１０　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZELT Arm Punch: Fight[n]Attack 1x10  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZELT Arm Punch: Fight[n]Atk 1x10  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:006",
   "jp": "ナムスカル内蔵打撃機構：格[n]攻　１×４５　　　的　９０　　　射程　１　　　弾　∞",
-  "en": "NUMSEKAR Arm Punch: Fight[n]Attack 1x45  Hit 90[n]Range 1  Ammo ∞",
+  "en": "NUMSEKAR Arm Punch: Fight[n]Atk 1x45  Hit 90  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:007",
   "jp": "ストレーガ内蔵打撃機構：格[n]攻　１×２０　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "STREGA Arm Punch: Fight[n]Attack 1x20  Hit 80[n]Range 1  Ammo ∞",
+  "en": "STREGA Arm Punch: Fight[n]Atk 1x20  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:008",
   "jp": "パイウス内蔵打撃機構：格[n]攻　１×２５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "PIOUS Arm Punch: Fight[n]Attack 1x25  Hit 80[n]Range 1  Ammo ∞",
+  "en": "PIOUS Arm Punch: Fight[n]Atk 1x25  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:009",
   "jp": "フロストHW内蔵打撃機構：格[n]攻　１×１５　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "FROST HW Arm Punch: Fight[n]Attack 1x15  Hit 84[n]Range 1  Ammo ∞",
+  "en": "FROST HW Arm Punch: Fight[n]Atk 1x15  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:010",
   "jp": "ガルボ内蔵打撃機構：格[n]攻　１×５　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GALVO Arm Punch: Fight[n]Attack 1x5  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GALVO Arm Punch: Fight[n]Atk 1x5  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:011",
   "jp": "ゼニス内蔵打撃機構：格[n]攻　１×５　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ZENITH Arm Punch: Fight[n]Attack 1x5  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ZENITH Arm Punch: Fight[n]Atk 1x5  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:012",
   "jp": "カーム内蔵打撃機構：格[n]攻　１×７　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "CALM Arm Punch: Fight[n]Attack 1x7  Hit 80[n]Range 1  Ammo ∞",
+  "en": "CALM Arm Punch: Fight[n]Atk 1x7  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:013",
   "jp": "ゾラ内蔵打撃機構：格[n]攻　１×４　　　的　８３　　　射程　１　　　弾　∞",
-  "en": "ZOLA Arm Punch: Fight[n]Attack 1x4  Hit 83[n]Range 1  Ammo ∞",
+  "en": "ZOLA Arm Punch: Fight[n]Atk 1x4  Hit 83  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:014",
   "jp": "ギザ内蔵打撃機構：格[n]攻　１×６　　　的　８１　　　射程　１　　　弾　∞",
-  "en": "GIZEH Arm Punch: Fight[n]Attack 1x6  Hit 81[n]Range 1  Ammo ∞",
+  "en": "GIZEH Arm Punch: Fight[n]Atk 1x6  Hit 81  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:015",
   "jp": "90X︀式内蔵打撃機構：格[n]攻　１×２０　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "TYPE 90X Arm Punch: Fight[n]Attack 1x20  Hit 80[n]Range 1  Ammo ∞",
+  "en": "TYPE 90X Arm Punch: Fight[n]Atk 1x20  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:016",
   "jp": "ハスキーⅢ内蔵打撃機構：格[n]攻　１×５　　　的　８３　　　射程　１　　　弾　∞",
-  "en": "HUSKY Mk.III Arm Punch: Fight[n]Attack 1x5  Hit 83[n]Range 1  Ammo ∞",
+  "en": "HUSKY Mk.III Arm Punch: Fight[n]Atk 1x5  Hit 83  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:017",
   "jp": "モス内蔵打撃機構：格[n]攻　１×１１　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "MOTH Arm Punch: Fight[n]Attack 1x11  Hit 82[n]Range 1  Ammo ∞",
+  "en": "MOTH Arm Punch: Fight[n]Atk 1x11  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:018",
   "jp": "グロップ内蔵打撃機構：格[n]攻　１×９　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GROPPE Arm Punch: Fight[n]Attack 1x9  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GROPPE Arm Punch: Fight[n]Atk 1x9  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:019",
   "jp": "パボット内蔵打撃機構：格[n]攻　１×５　　　的　８１　　　射程　１　　　弾　∞",
-  "en": "PABOTTE Arm Punch: Fight[n]Attack 1x5  Hit 81[n]Range 1  Ammo ∞",
+  "en": "PABOTTE Arm Punch: Fight[n]Atk 1x5  Hit 81  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:020",
   "jp": "パボットⅡ内蔵打撃機構：格[n]攻　１×７　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "PABOTTE II Arm Punch: Fight[n]Attack 1x7  Hit 80[n]Range 1  Ammo ∞",
+  "en": "PABOTTE II Arm Punch: Fight[n]Atk 1x7  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:021",
   "jp": "クラブサン内蔵打撃機構：格[n]攻　１×９　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "CRABESANT Arm Punch: Fight[n]Attack 1x9  Hit 82[n]Range 1  Ammo ∞",
+  "en": "CRABESANT Arm Punch: Fight[n]Atk 1x9  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:022",
   "jp": "クラブサンⅡ内蔵打撃機構：格[n]攻　１×１２　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "CRABESANT II Arm Punch: Fight[n]Attack 1x12  Hit 80[n]Range 1  Ammo ∞",
+  "en": "CRABESANT II Arm Punch: Fight[n]Atk 1x12  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:023",
   "jp": "ゼアレイド内蔵打撃機構：格[n]攻　１×１３　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZEARAID Arm Punch: Fight[n]Attack 1x13  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZEARAID Arm Punch: Fight[n]Atk 1x13  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:024",
   "jp": "プリソメア内蔵打撃機構：格[n]攻　１×２２　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "PRISOMEA Arm Punch: Fight[n]Attack 1x22  Hit 82[n]Range 1  Ammo ∞",
+  "en": "PRISOMEA Arm Punch: Fight[n]Atk 1x22  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:025",
   "jp": "オルクス内蔵打撃機構：格[n]攻　１×１２　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ORCUS Arm Punch: Fight[n]Attack 1x12  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ORCUS Arm Punch: Fight[n]Atk 1x12  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:026",
   "jp": "テンダス内蔵打撃機構：格[n]攻　１×４　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "TENDUS Arm Punch: Fight[n]Attack 1x4  Hit 80[n]Range 1  Ammo ∞",
+  "en": "TENDUS Arm Punch: Fight[n]Atk 1x4  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:027",
   "jp": "ストーク内蔵打撃機構：格[n]攻　１×１３　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "STORK Arm Punch: Fight[n]Attack 1x13  Hit 82[n]Range 1  Ammo ∞",
+  "en": "STORK Arm Punch: Fight[n]Atk 1x13  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:028",
   "jp": "アルペジオ内蔵打撃機構：格[n]攻　１×２５　　　的　８６　　　射程　１　　　弾　∞",
-  "en": "ARPEGGIO Arm Punch: Fight[n]Attack 1x25  Hit 86[n]Range 1  Ammo ∞",
+  "en": "ARPEGGIO Arm Punch: Fight[n]Atk 1x25  Hit 86  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:029",
   "jp": "ペガース内蔵打撃機構：格[n]攻　１×４０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "PEGASE Arm Punch: Fight[n]Attack 1x40  Hit 82[n]Range 1  Ammo ∞",
+  "en": "PEGASE Arm Punch: Fight[n]Atk 1x40  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:030",
   "jp": "アブニール内蔵打撃機構：格[n]攻　１×１４　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "AVENIR Arm Punch: Fight[n]Attack 1x14  Hit 80[n]Range 1  Ammo ∞",
+  "en": "AVENIR Arm Punch: Fight[n]Atk 1x14  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:031",
   "jp": "ジンク内蔵打撃機構：格[n]攻　１×２５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZINC Arm Punch: Fight[n]Attack 1x25  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZINC Arm Punch: Fight[n]Atk 1x25  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:032",
   "jp": "バルス内蔵打撃機構：格[n]攻　１×４０　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "VALS Arm Punch: Fight[n]Attack 1x40  Hit 84[n]Range 1  Ammo ∞",
+  "en": "VALS Arm Punch: Fight[n]Atk 1x40  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:033",
   "jp": "フロスト内蔵打撃機構：格[n]攻　１×１５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "FROST Arm Punch: Fight[n]Attack 1x15  Hit 80[n]Range 1  Ammo ∞",
+  "en": "FROST Arm Punch: Fight[n]Atk 1x15  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:034",
   "jp": "103式内蔵打撃機構：格[n]攻　１×３０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "TYPE 103 Arm Punch: Fight[n]Attack 1x30  Hit 82[n]Range 1  Ammo ∞",
+  "en": "TYPE 103 Arm Punch: Fight[n]Atk 1x30  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:035",
   "jp": "150式内蔵打撃機構：格[n]攻　１×３０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "TYPE 150 Arm Punch: Fight[n]Attack 1x30  Hit 82[n]Range 1  Ammo ∞",
+  "en": "TYPE 150 Arm Punch: Fight[n]Atk 1x30  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:036",
   "jp": "ダスラーアイアンクロウ：格[n]攻　１×９６　　　的　９２　　　射程　１　　　弾　∞",
-  "en": "DASLER Iron Claw: Fight[n]Attack 1x96  Hit 92[n]Range 1  Ammo ∞",
+  "en": "DASLER Iron Claw: Fight[n]Atk 1x96  Hit 92  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:037",
   "jp": "テンペスト内蔵打撃機構：格[n]攻　１×６　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "TEMPEST Arm Punch: Fight[n]Attack 1x6  Hit 84[n]Range 1  Ammo ∞",
+  "en": "TEMPEST Arm Punch: Fight[n]Atk 1x6  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:038",
   "jp": "ジグル6B︀内蔵打撃機構：格[n]攻　１×６　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "ZIGLE-6B Arm Punch: Fight[n]Attack 1x6  Hit 84[n]Range 1  Ammo ∞",
+  "en": "ZIGLE-6B Arm Punch: Fight[n]Atk 1x6  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:039",
   "jp": "ジグル11A内蔵打撃機構：格[n]攻　１×７　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZIGLE-11A Arm Punch: Fight[n]Attack 1x7  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZIGLE-11A Arm Punch: Fight[n]Atk 1x7  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:040",
   "jp": "ゼリア内蔵打撃機構：格[n]攻　１×３５　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ZELIA Arm Punch: Fight[n]Attack 1x35  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ZELIA Arm Punch: Fight[n]Atk 1x35  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:041",
   "jp": "ゼニスV︁内蔵打撃機構：格[n]攻　１×４４　　　的　８６　　　射程　１　　　弾　∞",
-  "en": "ZENITH V Arm Punch: Fight[n]Attack 1x44  Hit 86[n]Range 1  Ammo ∞",
+  "en": "ZENITH V Arm Punch: Fight[n]Atk 1x44  Hit 86  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:042",
   "jp": "ガルボSV︀内蔵打撃機構：格[n]攻　１×７　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GALVO SV Arm Punch: Fight[n]Attack 1x7  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GALVO SV Arm Punch: Fight[n]Atk 1x7  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:043",
   "jp": "ガルボMRX︀内蔵打撃機構：格[n]攻　１×８　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GALVO MRX Arm Punch: Fight[n]Attack 1x8  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GALVO MRX Arm Punch: Fight[n]Atk 1x8  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:044",
   "jp": "ハスキーⅣ内蔵打撃機構：格[n]攻　１×７　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "HUSKY Mk.IV Arm Punch: Fight[n]Attack 1x7  Hit 82[n]Range 1  Ammo ∞",
+  "en": "HUSKY Mk.IV Arm Punch: Fight[n]Atk 1x7  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:045",
   "jp": "ゲイン内蔵打撃機構：格[n]攻　１×１０　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "GEIN Arm Punch: Fight[n]Attack 1x10  Hit 80[n]Range 1  Ammo ∞",
+  "en": "GEIN Arm Punch: Fight[n]Atk 1x10  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:046",
   "jp": "ゲネム内蔵打撃機構：格[n]攻　１×１０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GENEM Arm Punch: Fight[n]Attack 1x10  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GENEM Arm Punch: Fight[n]Atk 1x10  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:047",
   "jp": "ペレグリン内蔵打撃機構：格[n]攻　１×１５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "PEREGRINE Arm Punch: Fight[n]Attack 1x15  Hit 80[n]Range 1  Ammo ∞",
+  "en": "PEREGRINE Arm Punch: Fight[n]Atk 1x15  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:048",
   "jp": "グロップSPV︀内蔵打撃機構：格[n]攻　１×２０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GROPPE SPV Arm Punch: Fight[n]Attack 1x20  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GROPPE SPV Arm Punch: Fight[n]Atk 1x20  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:049",
   "jp": "ツィカーデ内蔵打撃機構：格[n]攻　１×１５　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ZIKADE Arm Punch: Fight[n]Attack 1x15  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ZIKADE Arm Punch: Fight[n]Atk 1x15  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:050",
   "jp": "シケイダⅡ内蔵打撃機構：格[n]攻　１×２０　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "CICADA II Arm Punch: Fight[n]Attack 1x20  Hit 84[n]Range 1  Ammo ∞",
+  "en": "CICADA II Arm Punch: Fight[n]Atk 1x20  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:051",
   "jp": "ボナート内蔵打撃機構：格[n]攻　１×１６　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "BONART Arm Punch: Fight[n]Attack 1x16  Hit 82[n]Range 1  Ammo ∞",
+  "en": "BONART Arm Punch: Fight[n]Atk 1x16  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:052",
   "jp": "ヴァーサ内蔵打撃機構：格[n]攻　１×１５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "VASA Arm Punch: Fight[n]Attack 1x15  Hit 80[n]Range 1  Ammo ∞",
+  "en": "VASA Arm Punch: Fight[n]Atk 1x15  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:053",
   "jp": "ストークⅣ内蔵打撃機構：格[n]攻　１×１８　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "STORK Mk.IV Arm Punch: Fight[n]Attack 1x18  Hit 82[n]Range 1  Ammo ∞",
+  "en": "STORK Mk.IV Arm Punch: Fight[n]Atk 1x18  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:054",
   "jp": "メアレイド内蔵打撃機構：格[n]攻　１×１９　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "MEARAID Arm Punch: Fight[n]Attack 1x19  Hit 82[n]Range 1  Ammo ∞",
+  "en": "MEARAID Arm Punch: Fight[n]Atk 1x19  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:055",
   "jp": "ノヴァレイド内蔵打撃機構：格[n]攻　１×２０　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "NOVARAID Arm Punch: Fight[n]Attack 1x20  Hit 80[n]Range 1  Ammo ∞",
+  "en": "NOVARAID Arm Punch: Fight[n]Atk 1x20  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:056",
   "jp": "オルクスⅡ内蔵打撃機構：格[n]攻　１×１８　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ORCUS II Arm Punch: Fight[n]Attack 1x18  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ORCUS II Arm Punch: Fight[n]Atk 1x18  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:057",
   "jp": "Sオルクス内蔵打撃機構：格[n]攻　１×２０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "S-ORCUS Arm Punch: Fight[n]Attack 1x20  Hit 82[n]Range 1  Ammo ∞",
+  "en": "S-ORCUS Arm Punch: Fight[n]Atk 1x20  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:058",
   "jp": "ブリザイア内蔵打撃機構：格[n]攻　１×３５　　　的　７６　　　射程　１　　　弾　∞",
-  "en": "BLIZZAIA Arm Punch: Fight[n]Attack 1x35  Hit 76[n]Range 1  Ammo ∞",
+  "en": "BLIZZAIA Arm Punch: Fight[n]Atk 1x35  Hit 76  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:059",
   "jp": "ブリザイアⅡ内蔵打撃機構：格[n]攻　１×３５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "BLIZZAIA II Arm Punch: Fight[n]Attack 1x35  Hit 80[n]Range 1  Ammo ∞",
+  "en": "BLIZZAIA II Arm Punch: Fight[n]Atk 1x35  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:060",
   "jp": "プロジオン内蔵打撃機構：格[n]攻　１×２０　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "PROZION Arm Punch: Fight[n]Attack 1x20  Hit 84[n]Range 1  Ammo ∞",
+  "en": "PROZION Arm Punch: Fight[n]Atk 1x20  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:061",
   "jp": "ペルゼア内蔵打撃機構：格[n]攻　１×２５　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "PERZEA Arm Punch: Fight[n]Attack 1x25  Hit 82[n]Range 1  Ammo ∞",
+  "en": "PERZEA Arm Punch: Fight[n]Atk 1x25  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
@@ -380,43 +380,43 @@
  {
   "id": "parts_help_ip:063",
   "jp": "フリューゲル内蔵打撃機構：格[n]攻　１×３５　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "FLUGEL Arm Punch: Fight[n]Attack 1x35  Hit 82[n]Range 1  Ammo ∞",
+  "en": "FLUGEL Arm Punch: Fight[n]Atk 1x35  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:064",
   "jp": "ゼロア内蔵打撃機構：格[n]攻　１×３０　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZEROA Arm Punch: Fight[n]Attack 1x30  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZEROA Arm Punch: Fight[n]Atk 1x30  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:065",
   "jp": "90式内蔵打撃機構：格[n]攻　１×３５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "TYPE 90 Arm Punch: Fight[n]Attack 1x35  Hit 80[n]Range 1  Ammo ∞",
+  "en": "TYPE 90 Arm Punch: Fight[n]Atk 1x35  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:066",
   "jp": "105式内蔵打撃機構：格[n]攻　１×４０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "TYPE 105 Arm Punch: Fight[n]Attack 1x40  Hit 82[n]Range 1  Ammo ∞",
+  "en": "TYPE 105 Arm Punch: Fight[n]Atk 1x40  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:067",
   "jp": "ヴァリアント内蔵打撃機構：格[n]攻　１×４５　　　的　８８　　　射程　１　　　弾　∞",
-  "en": "VALIANT Arm Punch: Fight[n]Attack 1x45  Hit 88[n]Range 1  Ammo ∞",
+  "en": "VALIANT Arm Punch: Fight[n]Atk 1x45  Hit 88  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:068",
   "jp": "エルドス内蔵打撃機構：格[n]攻　１×４０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ELDOS Arm Punch: Fight[n]Attack 1x40  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ELDOS Arm Punch: Fight[n]Atk 1x40  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:069",
   "jp": "オルゲル内蔵打撃機構：格[n]攻　１×３５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ORGEL Arm Punch: Fight[n]Attack 1x35  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ORGEL Arm Punch: Fight[n]Atk 1x35  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
@@ -443,415 +443,415 @@
  {
   "id": "parts_help_ip:073",
   "jp": "ダスラークローⅡ：格[n]攻　１×８２　　　的　８５　　　射程　１　　　弾　∞",
-  "en": "DASLER II Claw: Fight[n]Attack 1x82  Hit 85[n]Range 1  Ammo ∞",
+  "en": "DASLER II Claw: Fight[n]Atk 1x82  Hit 85  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:074",
   "jp": "ダスラークローⅢ：格[n]攻　１×４２　　　的　９８　　　射程　１　　　弾　∞",
-  "en": "DASLER III Claw: Fight[n]Attack 1x42  Hit 98[n]Range 1  Ammo ∞",
+  "en": "DASLER III Claw: Fight[n]Atk 1x42  Hit 98  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:075",
   "jp": "バルスⅡ内蔵打撃機構：格[n]攻　１×２５　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "VALS II Arm Punch: Fight[n]Attack 1x25  Hit 82[n]Range 1  Ammo ∞",
+  "en": "VALS II Arm Punch: Fight[n]Atk 1x25  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:076",
   "jp": "ゼニスV︁SP内蔵打撃機構：格[n]攻　１×４５　　　的　９９　　　射程　１　　　弾　∞",
-  "en": "ZENITH V-SP Arm Punch: Fight[n]Attack 1x45  Hit 99[n]Range 1  Ammo ∞",
+  "en": "ZENITH V-SP Arm Punch: Fight[n]Atk 1x45  Hit 99  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:077",
   "jp": "105式改内蔵打撃機構：格[n]攻　１×４５　　　的　７５　　　射程　１　　　弾　∞",
-  "en": "TYPE 105C Arm Punch: Fight[n]Attack 1x45  Hit 75[n]Range 1  Ammo ∞",
+  "en": "TYPE 105C Arm Punch: Fight[n]Atk 1x45  Hit 75  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:078",
   "jp": "ＴYＰＥ-X内蔵打撃機構：格[n]攻　１×２５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "TYPE-X Arm Punch: Fight[n]Attack 1x25  Hit 80[n]Range 1  Ammo ∞",
+  "en": "TYPE-X Arm Punch: Fight[n]Atk 1x25  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:079",
   "jp": "X-００v.a.m.p内蔵打撃機構：格[n]攻　１×９９　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "X-00 v.a.m.p Arm Punch: Fight[n]Attack 1x99  Hit 80[n]Range 1  Ammo ∞",
+  "en": "X-00 v.a.m.p Arm Punch: Fight[n]Atk 1x99  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:080",
   "jp": "ドラゴンハンド内蔵打撃機構＋１：格[n]攻　１×１００　　　的　９８　　　射程　１　　　弾　∞",
-  "en": "DRAGON HANDS Arm Punch +1: Fight[n]Attack 1x100  Hit 98[n]Range 1  Ammo ∞",
+  "en": "DRAGON HANDS Arm Punch +1: Fight[n]Atk 1x100  Hit 98  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:081",
   "jp": "フェザント内蔵打撃機構＋１：格[n]攻　１×９　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "PHEASANT Arm Punch +1: Fight[n]Attack 1x9  Hit 82[n]Range 1  Ammo ∞",
+  "en": "PHEASANT Arm Punch +1: Fight[n]Atk 1x9  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:082",
   "jp": "ファントム内蔵打撃機構＋１：格[n]攻　１×３７　　　的　８８　　　射程　１　　　弾　∞",
-  "en": "PHANTOM Arm Punch +1: Fight[n]Attack 1x37  Hit 88[n]Range 1  Ammo ∞",
+  "en": "PHANTOM Arm Punch +1: Fight[n]Atk 1x37  Hit 88  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:083",
   "jp": "イーゲルアインH内蔵打撃機構＋１：格[n]攻　１×４１　　　的　９０　　　射程　１　　　弾　∞",
-  "en": "IGEL EINS H Arm Punch +1: Fight[n]Attack 1x41  Hit 90[n]Range 1  Ammo ∞",
+  "en": "IGEL EINS H Arm Punch +1: Fight[n]Atk 1x41  Hit 90  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:084",
   "jp": "ヴァジェ内蔵打撃機構＋１：格[n]攻　１×６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "VAJE Arm Punch +1: Fight[n]Attack 1x6  Hit 80[n]Range 1  Ammo ∞",
+  "en": "VAJE Arm Punch +1: Fight[n]Atk 1x6  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:085",
   "jp": "ゼルト内蔵打撃機構＋１：格[n]攻　１×１１　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZELT Arm Punch +1: Fight[n]Attack 1x11  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZELT Arm Punch +1: Fight[n]Atk 1x11  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:086",
   "jp": "ナムスカル内蔵打撃機構＋１：格[n]攻　１×４６　　　的　９０　　　射程　１　　　弾　∞",
-  "en": "NUMSEKAR Arm Punch +1: Fight[n]Attack 1x46  Hit 90[n]Range 1  Ammo ∞",
+  "en": "NUMSEKAR Arm Punch +1: Fight[n]Atk 1x46  Hit 90  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:087",
   "jp": "ストレーガ内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "STREGA Arm Punch +1: Fight[n]Attack 1x21  Hit 80[n]Range 1  Ammo ∞",
+  "en": "STREGA Arm Punch +1: Fight[n]Atk 1x21  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:088",
   "jp": "パイウス内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "PIOUS Arm Punch +1: Fight[n]Attack 1x26  Hit 80[n]Range 1  Ammo ∞",
+  "en": "PIOUS Arm Punch +1: Fight[n]Atk 1x26  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:089",
   "jp": "フロストHW内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "FROST HW Arm Punch +1: Fight[n]Attack 1x16  Hit 84[n]Range 1  Ammo ∞",
+  "en": "FROST HW Arm Punch +1: Fight[n]Atk 1x16  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:090",
   "jp": "ガルボ内蔵打撃機構＋１：格[n]攻　１×６　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GALVO Arm Punch +1: Fight[n]Attack 1x6  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GALVO Arm Punch +1: Fight[n]Atk 1x6  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:091",
   "jp": "ゼニス内蔵打撃機構＋１：格[n]攻　１×６　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ZENITH Arm Punch +1: Fight[n]Attack 1x6  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ZENITH Arm Punch +1: Fight[n]Atk 1x6  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:092",
   "jp": "カーム内蔵打撃機構＋１：格[n]攻　１×８　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "CALM Arm Punch +1: Fight[n]Attack 1x8  Hit 80[n]Range 1  Ammo ∞",
+  "en": "CALM Arm Punch +1: Fight[n]Atk 1x8  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:093",
   "jp": "ゾラ内蔵打撃機構＋１：格[n]攻　１×５　　　的　８３　　　射程　１　　　弾　∞",
-  "en": "ZOLA Arm Punch +1: Fight[n]Attack 1x5  Hit 83[n]Range 1  Ammo ∞",
+  "en": "ZOLA Arm Punch +1: Fight[n]Atk 1x5  Hit 83  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:094",
   "jp": "ギザ内蔵打撃機構＋１：格[n]攻　１×７　　　的　８１　　　射程　１　　　弾　∞",
-  "en": "GIZEH Arm Punch +1: Fight[n]Attack 1x7  Hit 81[n]Range 1  Ammo ∞",
+  "en": "GIZEH Arm Punch +1: Fight[n]Atk 1x7  Hit 81  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:095",
   "jp": "90X︀式内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "TYPE 90X Arm Punch +1: Fight[n]Attack 1x21  Hit 80[n]Range 1  Ammo ∞",
+  "en": "TYPE 90X Arm Punch +1: Fight[n]Atk 1x21  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:096",
   "jp": "ハスキーⅢ内蔵打撃機構＋１：格[n]攻　１×６　　　的　８３　　　射程　１　　　弾　∞",
-  "en": "HUSKY Mk.III Arm Punch +1: Fight[n]Attack 1x6  Hit 83[n]Range 1  Ammo ∞",
+  "en": "HUSKY Mk.III Arm Punch +1: Fight[n]Atk 1x6  Hit 83  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:097",
   "jp": "モス内蔵打撃機構＋１：格[n]攻　１×１２　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "MOTH Arm Punch +1: Fight[n]Attack 1x12  Hit 82[n]Range 1  Ammo ∞",
+  "en": "MOTH Arm Punch +1: Fight[n]Atk 1x12  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:098",
   "jp": "グロップ内蔵打撃機構＋１：格[n]攻　１×１０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GROPPE Arm Punch +1: Fight[n]Attack 1x10  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GROPPE Arm Punch +1: Fight[n]Atk 1x10  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:099",
   "jp": "パボット内蔵打撃機構＋１：格[n]攻　１×６　　　的　８１　　　射程　１　　　弾　∞",
-  "en": "PABOTTE Arm Punch +1: Fight[n]Attack 1x6  Hit 81[n]Range 1  Ammo ∞",
+  "en": "PABOTTE Arm Punch +1: Fight[n]Atk 1x6  Hit 81  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:100",
   "jp": "パボットⅡ内蔵打撃機構＋１：格[n]攻　１×８　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "PABOTTE II Arm Punch +1: Fight[n]Attack 1x8  Hit 80[n]Range 1  Ammo ∞",
+  "en": "PABOTTE II Arm Punch +1: Fight[n]Atk 1x8  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:101",
   "jp": "クラブサン内蔵打撃機構＋１：格[n]攻　１×１０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "CRABESANT Arm Punch +1: Fight[n]Attack 1x10  Hit 82[n]Range 1  Ammo ∞",
+  "en": "CRABESANT Arm Punch +1: Fight[n]Atk 1x10  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:102",
   "jp": "クラブサンⅡ内蔵打撃機構＋１：格[n]攻　１×１３　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "CRABESANT II Arm Punch +1: Fight[n]Attack 1x13  Hit 80[n]Range 1  Ammo ∞",
+  "en": "CRABESANT II Arm Punch +1: Fight[n]Atk 1x13  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:103",
   "jp": "ゼアレイド内蔵打撃機構＋１：格[n]攻　１×１４　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZEARAID Arm Punch +1: Fight[n]Attack 1x14  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZEARAID Arm Punch +1: Fight[n]Atk 1x14  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:104",
   "jp": "プリソメア内蔵打撃機構＋１：格[n]攻　１×２３　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "PRISOMEA Arm Punch +1: Fight[n]Attack 1x23  Hit 82[n]Range 1  Ammo ∞",
+  "en": "PRISOMEA Arm Punch +1: Fight[n]Atk 1x23  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:105",
   "jp": "オルクス内蔵打撃機構＋１：格[n]攻　１×１３　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ORCUS Arm Punch +1: Fight[n]Attack 1x13  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ORCUS Arm Punch +1: Fight[n]Atk 1x13  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:106",
   "jp": "テンダス内蔵打撃機構＋１：格[n]攻　１×５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "TENDUS Arm Punch +1: Fight[n]Attack 1x5  Hit 80[n]Range 1  Ammo ∞",
+  "en": "TENDUS Arm Punch +1: Fight[n]Atk 1x5  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:107",
   "jp": "ストーク内蔵打撃機構＋１：格[n]攻　１×１４　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "STORK Arm Punch +1: Fight[n]Attack 1x14  Hit 82[n]Range 1  Ammo ∞",
+  "en": "STORK Arm Punch +1: Fight[n]Atk 1x14  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:108",
   "jp": "アルペジオ内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８６　　　射程　１　　　弾　∞",
-  "en": "ARPEGGIO Arm Punch +1: Fight[n]Attack 1x26  Hit 86[n]Range 1  Ammo ∞",
+  "en": "ARPEGGIO Arm Punch +1: Fight[n]Atk 1x26  Hit 86  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:109",
   "jp": "ペガース内蔵打撃機構＋１：格[n]攻　１×４１　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "PEGASE Arm Punch +1: Fight[n]Attack 1x41  Hit 82[n]Range 1  Ammo ∞",
+  "en": "PEGASE Arm Punch +1: Fight[n]Atk 1x41  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:110",
   "jp": "アブニール内蔵打撃機構＋１：格[n]攻　１×１５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "AVENIR Arm Punch +1: Fight[n]Attack 1x15  Hit 80[n]Range 1  Ammo ∞",
+  "en": "AVENIR Arm Punch +1: Fight[n]Atk 1x15  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:111",
   "jp": "ジンク内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZINC Arm Punch +1: Fight[n]Attack 1x26  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZINC Arm Punch +1: Fight[n]Atk 1x26  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:112",
   "jp": "バルス内蔵打撃機構＋１：格[n]攻　１×４１　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "VALS Arm Punch +1: Fight[n]Attack 1x41  Hit 84[n]Range 1  Ammo ∞",
+  "en": "VALS Arm Punch +1: Fight[n]Atk 1x41  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:113",
   "jp": "フロスト内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "FROST Arm Punch +1: Fight[n]Attack 1x16  Hit 80[n]Range 1  Ammo ∞",
+  "en": "FROST Arm Punch +1: Fight[n]Atk 1x16  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:114",
   "jp": "103式内蔵打撃機構＋１：格[n]攻　１×３１　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "TYPE 103 Arm Punch +1: Fight[n]Attack 1x31  Hit 82[n]Range 1  Ammo ∞",
+  "en": "TYPE 103 Arm Punch +1: Fight[n]Atk 1x31  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:115",
   "jp": "150式内蔵打撃機構＋１：格[n]攻　１×３１　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "TYPE 150 Arm Punch +1: Fight[n]Attack 1x31  Hit 82[n]Range 1  Ammo ∞",
+  "en": "TYPE 150 Arm Punch +1: Fight[n]Atk 1x31  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:116",
   "jp": "ダスラーアイアンクロウ＋１：格[n]攻　１×９７　　　的　９２　　　射程　１　　　弾　∞",
-  "en": "DASLER Iron Claw +1: Fight[n]Attack 1x97  Hit 92[n]Range 1  Ammo ∞",
+  "en": "DASLER Iron Claw +1: Fight[n]Atk 1x97  Hit 92  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:117",
   "jp": "テンペスト内蔵打撃機構＋１：格[n]攻　１×７　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "TEMPEST Arm Punch +1: Fight[n]Attack 1x7  Hit 84[n]Range 1  Ammo ∞",
+  "en": "TEMPEST Arm Punch +1: Fight[n]Atk 1x7  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:118",
   "jp": "ジグル6B︀内蔵打撃機構＋１：格[n]攻　１×７　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "ZIGLE-6B Arm Punch +1: Fight[n]Attack 1x7  Hit 84[n]Range 1  Ammo ∞",
+  "en": "ZIGLE-6B Arm Punch +1: Fight[n]Atk 1x7  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:119",
   "jp": "ジグル11A内蔵打撃機構＋１：格[n]攻　１×８　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZIGLE-11A Arm Punch +1: Fight[n]Attack 1x8  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZIGLE-11A Arm Punch +1: Fight[n]Atk 1x8  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:120",
   "jp": "ゼリア内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ZELIA Arm Punch +1: Fight[n]Attack 1x36  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ZELIA Arm Punch +1: Fight[n]Atk 1x36  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:121",
   "jp": "ゼニスV︁内蔵打撃機構＋１：格[n]攻　１×４５　　　的　８６　　　射程　１　　　弾　∞",
-  "en": "ZENITH V Arm Punch +1: Fight[n]Attack 1x45  Hit 86[n]Range 1  Ammo ∞",
+  "en": "ZENITH V Arm Punch +1: Fight[n]Atk 1x45  Hit 86  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:122",
   "jp": "ガルボSV︀内蔵打撃機構＋１：格[n]攻　１×８　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GALVO SV Arm Punch +1: Fight[n]Attack 1x8  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GALVO SV Arm Punch +1: Fight[n]Atk 1x8  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:123",
   "jp": "ガルボMRX︀内蔵打撃機構＋１：格[n]攻　１×９　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GALVO MRX Arm Punch +1: Fight[n]Attack 1x9  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GALVO MRX Arm Punch +1: Fight[n]Atk 1x9  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:124",
   "jp": "ハスキーⅣ内蔵打撃機構＋１：格[n]攻　１×８　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "HUSKY Mk.IV Arm Punch +1: Fight[n]Attack 1x8  Hit 82[n]Range 1  Ammo ∞",
+  "en": "HUSKY Mk.IV Arm Punch +1: Fight[n]Atk 1x8  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:125",
   "jp": "ゲイン内蔵打撃機構＋１：格[n]攻　１×１１　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "GEIN Arm Punch +1: Fight[n]Attack 1x11  Hit 80[n]Range 1  Ammo ∞",
+  "en": "GEIN Arm Punch +1: Fight[n]Atk 1x11  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:126",
   "jp": "ゲネム内蔵打撃機構＋１：格[n]攻　１×１１　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GENEM Arm Punch +1: Fight[n]Attack 1x11  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GENEM Arm Punch +1: Fight[n]Atk 1x11  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:127",
   "jp": "ペレグリン内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "PEREGRINE Arm Punch +1: Fight[n]Attack 1x16  Hit 80[n]Range 1  Ammo ∞",
+  "en": "PEREGRINE Arm Punch +1: Fight[n]Atk 1x16  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:128",
   "jp": "グロップSPV︀内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "GROPPE SPV Arm Punch +1: Fight[n]Attack 1x21  Hit 82[n]Range 1  Ammo ∞",
+  "en": "GROPPE SPV Arm Punch +1: Fight[n]Atk 1x21  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:129",
   "jp": "ツィカーデ内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ZIKADE Arm Punch +1: Fight[n]Attack 1x16  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ZIKADE Arm Punch +1: Fight[n]Atk 1x16  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:130",
   "jp": "シケイダⅡ内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "CICADA II Arm Punch +1: Fight[n]Attack 1x21  Hit 84[n]Range 1  Ammo ∞",
+  "en": "CICADA II Arm Punch +1: Fight[n]Atk 1x21  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:131",
   "jp": "ボナート内蔵打撃機構＋１：格[n]攻　１×１７　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "BONART Arm Punch +1: Fight[n]Attack 1x17  Hit 82[n]Range 1  Ammo ∞",
+  "en": "BONART Arm Punch +1: Fight[n]Atk 1x17  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:132",
   "jp": "ヴァーサ内蔵打撃機構＋１：格[n]攻　１×１６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "VASA Arm Punch +1: Fight[n]Attack 1x16  Hit 80[n]Range 1  Ammo ∞",
+  "en": "VASA Arm Punch +1: Fight[n]Atk 1x16  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:133",
   "jp": "ストークⅣ内蔵打撃機構＋１：格[n]攻　１×１９　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "STORK Mk.IV Arm Punch +1: Fight[n]Attack 1x19  Hit 82[n]Range 1  Ammo ∞",
+  "en": "STORK Mk.IV Arm Punch +1: Fight[n]Atk 1x19  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:134",
   "jp": "メアレイド内蔵打撃機構＋１：格[n]攻　１×２０　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "MEARAID Arm Punch +1: Fight[n]Attack 1x20  Hit 82[n]Range 1  Ammo ∞",
+  "en": "MEARAID Arm Punch +1: Fight[n]Atk 1x20  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:135",
   "jp": "ノヴァレイド内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "NOVARAID Arm Punch +1: Fight[n]Attack 1x21  Hit 80[n]Range 1  Ammo ∞",
+  "en": "NOVARAID Arm Punch +1: Fight[n]Atk 1x21  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:136",
   "jp": "オルクスⅡ内蔵打撃機構＋１：格[n]攻　１×１９　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ORCUS II Arm Punch +1: Fight[n]Attack 1x19  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ORCUS II Arm Punch +1: Fight[n]Atk 1x19  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:137",
   "jp": "Sオルクス内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "S-ORCUS Arm Punch +1: Fight[n]Attack 1x21  Hit 82[n]Range 1  Ammo ∞",
+  "en": "S-ORCUS Arm Punch +1: Fight[n]Atk 1x21  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:138",
   "jp": "ブリザイア内蔵打撃機構＋１：格[n]攻　１×３６　　　的　７６　　　射程　１　　　弾　∞",
-  "en": "BLIZZAIA Arm Punch +1: Fight[n]Attack 1x36  Hit 76[n]Range 1  Ammo ∞",
+  "en": "BLIZZAIA Arm Punch +1: Fight[n]Atk 1x36  Hit 76  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:139",
   "jp": "ブリザイアⅡ内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "BLIZZAIA II Arm Punch +1: Fight[n]Attack 1x36  Hit 80[n]Range 1  Ammo ∞",
+  "en": "BLIZZAIA II Arm Punch +1: Fight[n]Atk 1x36  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:140",
   "jp": "プロジオン内蔵打撃機構＋１：格[n]攻　１×２１　　　的　８４　　　射程　１　　　弾　∞",
-  "en": "PROZION Arm Punch +1: Fight[n]Attack 1x21  Hit 84[n]Range 1  Ammo ∞",
+  "en": "PROZION Arm Punch +1: Fight[n]Atk 1x21  Hit 84  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:141",
   "jp": "ペルゼア内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "PERZEA Arm Punch +1: Fight[n]Attack 1x26  Hit 82[n]Range 1  Ammo ∞",
+  "en": "PERZEA Arm Punch +1: Fight[n]Atk 1x26  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
@@ -864,43 +864,43 @@
  {
   "id": "parts_help_ip:143",
   "jp": "フリューゲル内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "FLUGEL Arm Punch +1: Fight[n]Attack 1x36  Hit 82[n]Range 1  Ammo ∞",
+  "en": "FLUGEL Arm Punch +1: Fight[n]Atk 1x36  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:144",
   "jp": "ゼロア内蔵打撃機構＋１：格[n]攻　１×３１　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ZEROA Arm Punch +1: Fight[n]Attack 1x31  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ZEROA Arm Punch +1: Fight[n]Atk 1x31  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:145",
   "jp": "90式内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "TYPE 90 Arm Punch +1: Fight[n]Attack 1x36  Hit 80[n]Range 1  Ammo ∞",
+  "en": "TYPE 90 Arm Punch +1: Fight[n]Atk 1x36  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:146",
   "jp": "105式内蔵打撃機構＋１：格[n]攻　１×４１　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "TYPE 105 Arm Punch +1: Fight[n]Attack 1x41  Hit 82[n]Range 1  Ammo ∞",
+  "en": "TYPE 105 Arm Punch +1: Fight[n]Atk 1x41  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:147",
   "jp": "ヴァリアント内蔵打撃機構＋１：格[n]攻　１×４６　　　的　８８　　　射程　１　　　弾　∞",
-  "en": "VALIANT Arm Punch +1: Fight[n]Attack 1x46  Hit 88[n]Range 1  Ammo ∞",
+  "en": "VALIANT Arm Punch +1: Fight[n]Atk 1x46  Hit 88  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:148",
   "jp": "エルドス内蔵打撃機構＋１：格[n]攻　１×４１　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "ELDOS Arm Punch +1: Fight[n]Attack 1x41  Hit 82[n]Range 1  Ammo ∞",
+  "en": "ELDOS Arm Punch +1: Fight[n]Atk 1x41  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:149",
   "jp": "オルゲル内蔵打撃機構＋１：格[n]攻　１×３６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ORGEL Arm Punch +1: Fight[n]Attack 1x36  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ORGEL Arm Punch +1: Fight[n]Atk 1x36  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
@@ -927,43 +927,43 @@
  {
   "id": "parts_help_ip:153",
   "jp": "ダスラークローⅡ＋１：格[n]攻　１×８３　　　的　８５　　　射程　１　　　弾　∞",
-  "en": "DASLER II Claw +1: Fight[n]Attack 1x83  Hit 85[n]Range 1  Ammo ∞",
+  "en": "DASLER II Claw +1: Fight[n]Atk 1x83  Hit 85  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:154",
   "jp": "ダスラークローⅢ＋１：格[n]攻　１×４３　　　的　９８　　　射程　１　　　弾　∞",
-  "en": "DASLER III Claw +1: Fight[n]Attack 1x43  Hit 98[n]Range 1  Ammo ∞",
+  "en": "DASLER III Claw +1: Fight[n]Atk 1x43  Hit 98  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:155",
   "jp": "バルスⅡ内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "VALS II Arm Punch +1: Fight[n]Attack 1x26  Hit 82[n]Range 1  Ammo ∞",
+  "en": "VALS II Arm Punch +1: Fight[n]Atk 1x26  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:156",
   "jp": "ゼニスV︁SP内蔵打撃機構＋１：格[n]攻　１×４６　　　的　９９　　　射程　１　　　弾　∞",
-  "en": "ZENITH V-SP Arm Punch +1: Fight[n]Attack 1x46  Hit 99[n]Range 1  Ammo ∞",
+  "en": "ZENITH V-SP Arm Punch +1: Fight[n]Atk 1x46  Hit 99  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:157",
   "jp": "105式改内蔵打撃機構＋１：格[n]攻　１×４６　　　的　７５　　　射程　１　　　弾　∞",
-  "en": "TYPE 105C Arm Punch +1: Fight[n]Attack 1x46  Hit 75[n]Range 1  Ammo ∞",
+  "en": "TYPE 105C Arm Punch +1: Fight[n]Atk 1x46  Hit 75  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:158",
   "jp": "ＴYＰＥ-X内蔵打撃機構＋１：格[n]攻　１×２６　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "TYPE-X Arm Punch +1: Fight[n]Attack 1x26  Hit 80[n]Range 1  Ammo ∞",
+  "en": "TYPE-X Arm Punch +1: Fight[n]Atk 1x26  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  },
  {
   "id": "parts_help_ip:159",
   "jp": "X-００v.a.m.p内蔵打撃機構＋１：格[n]攻　１×１００　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "X-00 v.a.m.p Arm Punch +1: Fight[n]Attack 1x100  Hit 80[n]Range 1  Ammo ∞",
+  "en": "X-00 v.a.m.p Arm Punch +1: Fight[n]Atk 1x100  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ip"
  }
 ]

@@ -2,127 +2,127 @@
  {
   "id": "parts_help_ig:000",
   "jp": "グロスター内蔵MG：近[n]攻　４×４５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "GLOSTER Built-in Machine Gun: Short[n]Attack 4x45  Hit 80[n]Range 1  Ammo ∞",
+  "en": "GLOSTER Built-in Machine Gun: Short[n]Atk 4x45  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:001",
   "jp": "グロスター内蔵CN：近[n]攻　１×６５　　　的　８５　　　射程　１　　　弾　∞",
-  "en": "GLOSTER Built-in Cannon: Short[n]Attack 1x65  Hit 85[n]Range 1  Ammo ∞",
+  "en": "GLOSTER Built-in Cannon: Short[n]Atk 1x65  Hit 85  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:002",
   "jp": "ホーネット内蔵バズーカ：近／遠[n]攻　１×２５　　　的　７０　　　射程　１-５　　　弾　∞",
-  "en": "HORNET Built-in Bazooka: Short/Long[n]Attack 1x25  Hit 70[n]Range 1-5  Ammo ∞",
+  "en": "HORNET Built-in Bazooka: Short/Long[n]Atk 1x25  Hit 70  Range 1-5  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:003",
   "jp": "スフィンクス内蔵バズーカ：近／遠[n]攻　１×５８　　　的　７０　　　射程　１-５　　　弾　∞",
-  "en": "SPHINX Built-in Bazooka: Short/Long[n]Attack 1x58  Hit 70[n]Range 1-5  Ammo ∞",
+  "en": "SPHINX Built-in Bazooka: Short/Long[n]Atk 1x58  Hit 70  Range 1-5  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:004",
   "jp": "ヴァンパイア内蔵MG：近[n]攻　５×１４　　　的　７８　　　射程　１　　　弾　∞",
-  "en": "VAMPIRE Built-in Machine Gun: Short[n]Attack 5x14  Hit 78[n]Range 1  Ammo ∞",
+  "en": "VAMPIRE Built-in Machine Gun: Short[n]Atk 5x14  Hit 78  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:005",
   "jp": "スプリガン内蔵SG：近[n]攻　６×４　　　的　８５　　　射程　１　　　弾　∞",
-  "en": "SPRIGGAN Built-in Shotgun: Short[n]Attack 6x4  Hit 85[n]Range 1  Ammo ∞",
+  "en": "SPRIGGAN Built-in Shotgun: Short[n]Atk 6x4  Hit 85  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:006",
   "jp": "ボガート内蔵F︀T：近[n]攻　１×８０　　　的　９０　　　射程　１　　　弾　∞",
-  "en": "BOGGART Built-in Flamethrower: Short[n]Attack 1x80  Hit 90[n]Range 1  Ammo ∞",
+  "en": "BOGGART Built-in Flamethrower: Short[n]Atk 1x80  Hit 90  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:007",
   "jp": "アルゲム内蔵MG：近[n]攻　４×４５　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ALGEM Built-in Machine Gun: Short[n]Attack 4x45  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ALGEM Built-in Machine Gun: Short[n]Atk 4x45  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:008",
   "jp": "アルゲム内蔵CN：近[n]攻　１×６５　　　的　８５　　　射程　１　　　弾　∞",
-  "en": "ALGEM Built-in Cannon: Short[n]Attack 1x65  Hit 85[n]Range 1  Ammo ∞",
+  "en": "ALGEM Built-in Cannon: Short[n]Atk 1x65  Hit 85  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:009",
   "jp": "ガスト内蔵MG：近[n]攻　３×４　　　的　７０　　　射程　１　　　弾　∞",
-  "en": "GUST Built-in Machine Gun: Short[n]Attack 3x4  Hit 70[n]Range 1  Ammo ∞",
+  "en": "GUST Built-in Machine Gun: Short[n]Atk 3x4  Hit 70  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:010",
   "jp": "ビザント内蔵キャノン：近[n]攻　４×７　　　的　７４　　　射程　１　　　弾　∞",
-  "en": "BIZANT Built-in Cannon: Short[n]Attack 4x7  Hit 74[n]Range 1  Ammo ∞",
+  "en": "BIZANT Built-in Cannon: Short[n]Atk 4x7  Hit 74  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:011",
   "jp": "ガロール内蔵MG：近[n]攻　１×３０　　　的　５０　　　射程　１　　　弾　∞",
-  "en": "GAROLE Built-in Machine Gun: Short[n]Attack 1x30  Hit 50[n]Range 1  Ammo ∞",
+  "en": "GAROLE Built-in Machine Gun: Short[n]Atk 1x30  Hit 50  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:012",
   "jp": "テラーン内蔵MG：近[n]攻　４×２５　　　的　９９　　　射程　１　　　弾　∞",
-  "en": "ТИPAH Built-in Machine Gun: Short[n]Attack 4x25  Hit 99[n]Range 1  Ammo ∞",
+  "en": "ТИPAH Built-in Machine Gun: Short[n]Atk 4x25  Hit 99  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:013",
   "jp": "65式内蔵キャノン：近[n]攻　３×２０　　　的　７４　　　射程　１　　　弾　∞",
-  "en": "TYPE 65 Built-in Cannon: Short[n]Attack 3x20  Hit 74[n]Range 1  Ammo ∞",
+  "en": "TYPE 65 Built-in Cannon: Short[n]Atk 3x20  Hit 74  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:014",
   "jp": "ワイルドゴート内蔵MG：近[n]攻　３×２０　　　的　７２　　　射程　１　　　弾　∞",
-  "en": "WILD GOAT Built-in Machine Gun: Short[n]Attack 3x20  Hit 72[n]Range 1  Ammo ∞",
+  "en": "WILD GOAT Built-in Machine Gun: Short[n]Atk 3x20  Hit 72  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:015",
   "jp": "ヴェイパー内蔵MG：近[n]攻　４×３　　　的　７２　　　射程　１　　　弾　∞",
-  "en": "VAPOR Built-in Machine Gun: Short[n]Attack 4x3  Hit 72[n]Range 1  Ammo ∞",
+  "en": "VAPOR Built-in Machine Gun: Short[n]Atk 4x3  Hit 72  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:016",
   "jp": "クロフ内蔵キャノン：近[n]攻　５×７　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "CROF Built-in Cannon: Short[n]Attack 5x7  Hit 80[n]Range 1  Ammo ∞",
+  "en": "CROF Built-in Cannon: Short[n]Atk 5x7  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:017",
   "jp": "インドス内蔵MG：近[n]攻　４×１０　　　的　９０　　　射程　１　　　弾　∞",
-  "en": "INDOS Built-in Machine Gun: Short[n]Attack 4x10  Hit 90[n]Range 1  Ammo ∞",
+  "en": "INDOS Built-in Machine Gun: Short[n]Atk 4x10  Hit 90  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:018",
   "jp": "67式内蔵キャノン：近[n]攻　２×３４　　　的　７４　　　射程　１　　　弾　∞",
-  "en": "TYPE 67 Built-in Cannon: Short[n]Attack 2x34  Hit 74[n]Range 1  Ammo ∞",
+  "en": "TYPE 67 Built-in Cannon: Short[n]Atk 2x34  Hit 74  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:019",
   "jp": "67式改内蔵MG：近[n]攻　２×３７　　　的　７４　　　射程　１　　　弾　∞",
-  "en": "TYPE 67C Built-in Machine Gun: Short[n]Attack 2x37  Hit 74[n]Range 1  Ammo ∞",
+  "en": "TYPE 67C Built-in Machine Gun: Short[n]Atk 2x37  Hit 74  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:020",
   "jp": "ラットマウント内蔵MG：近[n]攻　４×１７　　　的　７４　　　射程　１　　　弾　∞",
-  "en": "RATMOUNT Built-in Machine Gun: Short[n]Attack 4x17  Hit 74[n]Range 1  Ammo ∞",
+  "en": "RATMOUNT Built-in Machine Gun: Short[n]Atk 4x17  Hit 74  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
@@ -134,7 +134,7 @@
  {
   "id": "parts_help_ig:022",
   "jp": "カローク内蔵MG：近[n]攻　４×２３　　　的　８２　　　射程　１　　　弾　∞",
-  "en": "KOPOЛД Built-in Machine Gun: Short[n]Attack 4x23  Hit 82[n]Range 1  Ammo ∞",
+  "en": "KOPOЛД Built-in Machine Gun: Short[n]Atk 4x23  Hit 82  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
@@ -161,85 +161,85 @@
  {
   "id": "parts_help_ig:026",
   "jp": "ワイルドゴートⅡMG：近[n]攻　６×２０　　　的　８６　　　射程　１　　　弾　∞",
-  "en": "WILD GOAT II Machine Gun: Short[n]Attack 6x20  Hit 86[n]Range 1  Ammo ∞",
+  "en": "WILD GOAT II Machine Gun: Short[n]Atk 6x20  Hit 86  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:027",
   "jp": "カロークⅡMG：近[n]攻　８×１０　　　的　７５　　　射程　１　　　弾　∞",
-  "en": "KOPOЛДII Machine Gun: Short[n]Attack 8x10  Hit 75[n]Range 1  Ammo ∞",
+  "en": "KOPOЛДII Machine Gun: Short[n]Atk 8x10  Hit 75  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:028",
   "jp": "ビザントⅡMG：近[n]攻　８×６　　　的　６５　　　射程　１　　　弾　∞",
-  "en": "BIZANT II Machine Gun: Short[n]Attack 8x6  Hit 65[n]Range 1  Ammo ∞",
+  "en": "BIZANT II Machine Gun: Short[n]Atk 8x6  Hit 65  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:029",
   "jp": "３０１ＴYＰＥ-XＭ　内蔵キャノン：近[n]攻　１×２０　　　的　６５　　　射程　１　　　弾　∞",
-  "en": "TYPE301XM Built-in Cannon: Short[n]Attack 1x20  Hit 65[n]Range 1  Ammo ∞",
+  "en": "TYPE301XM Built-in Cannon: Short[n]Atk 1x20  Hit 65  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:030",
   "jp": "３０１ＴYＰＥ-XＭ　内蔵ショットガン：近[n]攻　１×１５　　　的　８５　　　射程　１　　　弾　∞",
-  "en": "TYPE301XM Built-in Shotgun: Short[n]Attack 1x15  Hit 85[n]Range 1  Ammo ∞",
+  "en": "TYPE301XM Built-in Shotgun: Short[n]Atk 1x15  Hit 85  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:031",
   "jp": "３０１ＴYＰＥ-XＮ内蔵MS：遠[n]攻　２×２０　　　的　８５　　　射程　３-５　　　弾　５",
-  "en": "TYPE301XN Built-in Missile: Long[n]Attack 2x20  Hit 85[n]Range 3-5  Ammo 5",
+  "en": "TYPE301XN Built-in Missile: Long[n]Atk 2x20  Hit 85  Range 3-5  Ammo 5",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:032",
   "jp": "３０２ＴYＰＥ-XＮ内蔵キャノン：近[n]攻　１×３０　　　的　７０　　　射程　１　　　弾　∞",
-  "en": "TYPE302XN Built-in Cannon: Short[n]Attack 1x30  Hit 70[n]Range 1  Ammo ∞",
+  "en": "TYPE302XN Built-in Cannon: Short[n]Atk 1x30  Hit 70  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:033",
   "jp": "３０１ＴYＰＥ-ＲＳ内蔵ＭＧ：近[n]攻　５×８　　　的　７５　　　射程　１　　　弾　∞",
-  "en": "TYPE301RS Built-in Machine Gun: Short[n]Attack 5x8  Hit 75[n]Range 1  Ammo ∞",
+  "en": "TYPE301RS Built-in Machine Gun: Short[n]Atk 5x8  Hit 75  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:034",
   "jp": "グロスター内蔵MG＋１：近[n]攻　４×５０　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "GLOSTER Built-in Machine Gun +1: Short[n]Attack 4x50  Hit 80[n]Range 1  Ammo ∞",
+  "en": "GLOSTER Built-in Machine Gun +1: Short[n]Atk 4x50  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:035",
   "jp": "グロスター内蔵CN＋１：近[n]攻　１×７０　　　的　８５　　　射程　１　　　弾　∞",
-  "en": "GLOSTER Built-in Cannon +1: Short[n]Attack 1x70  Hit 85[n]Range 1  Ammo ∞",
+  "en": "GLOSTER Built-in Cannon +1: Short[n]Atk 1x70  Hit 85  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:036",
   "jp": "アルゲム内蔵MG＋１：近[n]攻　４×５０　　　的　８０　　　射程　１　　　弾　∞",
-  "en": "ALGEM Built-in Machine Gun +1: Short[n]Attack 4x50  Hit 80[n]Range 1  Ammo ∞",
+  "en": "ALGEM Built-in Machine Gun +1: Short[n]Atk 4x50  Hit 80  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:037",
   "jp": "アルゲム内蔵CN＋１：近[n]攻　１×７０　　　的　８５　　　射程　１　　　弾　∞",
-  "en": "ALGEM Built-in Cannon +1: Short[n]Attack 1x70  Hit 85[n]Range 1  Ammo ∞",
+  "en": "ALGEM Built-in Cannon +1: Short[n]Atk 1x70  Hit 85  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:038",
   "jp": "ガスト内蔵MG＋１：近[n]攻　３×９　　　的　７０　　　射程　１　　　弾　∞",
-  "en": "GUST Built-in Machine Gun +1: Short[n]Attack 3x9  Hit 70[n]Range 1  Ammo ∞",
+  "en": "GUST Built-in Machine Gun +1: Short[n]Atk 3x9  Hit 70  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:039",
   "jp": "ガロール内蔵MG＋１：近[n]攻　１×３５　　　的　５０　　　射程　１　　　弾　∞",
-  "en": "GAROLE Built-in Machine Gun +1: Short[n]Attack 1x35  Hit 50[n]Range 1  Ammo ∞",
+  "en": "GAROLE Built-in Machine Gun +1: Short[n]Atk 1x35  Hit 50  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
@@ -252,31 +252,31 @@
  {
   "id": "parts_help_ig:041",
   "jp": "３０１ＴYＰＥ-XＭ　内蔵キャノン＋１：近[n]攻　１×２５　　　的　６５　　　射程　１　　　弾　∞",
-  "en": "TYPE301XM Built-in Cannon +1: Short[n]Attack 1x25  Hit 65[n]Range 1  Ammo ∞",
+  "en": "TYPE301XM Built-in Cannon +1: Short[n]Atk 1x25  Hit 65  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:042",
   "jp": "３０１ＴYＰＥ-XＭ　内蔵ショットガン＋１：近[n]攻　６×４　　　的　８５　　　射程　１　　　弾　∞",
-  "en": "TYPE301XM Built-in Shotgun +1: Short[n]Attack 6x4  Hit 85[n]Range 1  Ammo ∞",
+  "en": "TYPE301XM Built-in Shotgun +1: Short[n]Atk 6x4  Hit 85  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:043",
   "jp": "３０１ＴYＰＥ-XＮ内蔵MS＋１：遠[n]攻　２×２５　　　的　８５　　　射程　３-５　　　弾　５",
-  "en": "TYPE301XN Built-in Missile +1: Long[n]Attack 2x25  Hit 85[n]Range 3-5  Ammo 5",
+  "en": "TYPE301XN Built-in Missile +1: Long[n]Atk 2x25  Hit 85  Range 3-5  Ammo 5",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:044",
   "jp": "３１２ＴYＰＥ-XＮ内蔵キャノン＋１：近[n]攻　２×３５　　　的　７０　　　射程　１　　　弾　∞",
-  "en": "TYPE312XN Built-in Cannon +1: Short[n]Attack 2x35  Hit 70[n]Range 1  Ammo ∞",
+  "en": "TYPE312XN Built-in Cannon +1: Short[n]Atk 2x35  Hit 70  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  },
  {
   "id": "parts_help_ig:045",
   "jp": "３０１ＴYＰＥ-ＲＳ内蔵ＭＧ＋１：近[n]攻　５×１３　　　的　７５　　　射程　１　　　弾　∞",
-  "en": "TYPE301RS Built-in Machine Gun +1[n]Short  Attack 5x13  Hit 75[n]Range 1  Ammo ∞",
+  "en": "TYPE301RS Arm Machine Gun +1: Short[n]Atk 5x13  Hit 75  Range 1  Ammo ∞",
   "box": "parts_help_ig"
  }
 ]

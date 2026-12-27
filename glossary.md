@@ -174,7 +174,9 @@ EN forms (separated by `/`), any case. Speaker labels are separate: `tbl/speaker
 
 ## Interface terms (fixed wording, not enforced)
 - Colour attributes: 無属性 None, 耐炎熱属性 Fire-Resistant, 耐衝撃属性 Impact-Resistant, 耐貫通属性 Pierce-Resistant.
-- Stats: Defense, HP, Hit, Weight, Power, Move, Attack, Range, Ammo; skills by distance: Fight, Short, Long; Agility.
+- Stats: Defense, HP, Hit, Weight, Power, Move, Attack, Range, Ammo; skills by distance: Fight, Short, Long; Agility. Part descriptions (two rows) write Def and Atk.
+- The game's own small-font English stays as it is (AT, DF, Bullet, W/P, the captions under the set-up slots).
+- リバーズゲートブリッジ = Rivers Gate Bridge (the full name of the Gate Bridge).
 - 格闘 in talk = melee / hand-to-hand; 近距離 = close range; 遠距離 = long range.
 
 ## Decisions from earlier batches (use these wordings; not enforced)
