@@ -84,4 +84,6 @@ def shown(e, glyphs, font):
         out += [line] if fits else wrap(line, limit, lambda s: line_width(s, glyphs, font, e["id"]))
     if speaker(e):
         out.insert(0, speaker(e) + ":")
-    return "[n]".join(out)
+    text = "[n]".join(out)
+    # the engine drops a lone glyph after the last variable ("Storm." lost its period); a second one saves it
+    return text + " " if re.search(r"\[v\d+\][^\[\]]\Z", text) else text

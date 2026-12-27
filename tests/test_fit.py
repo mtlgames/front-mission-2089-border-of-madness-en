@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
 import fit  # noqa: E402
+import layout  # noqa: E402
 import msg  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not build.ROM.exists(), reason="no dump in rom/")
@@ -43,6 +44,12 @@ def test_problems(font):
     assert bad("HHi") == ["game:099: 18 px > 15: HHi"]
     assert "3 lines" in bad("H[n]H[n]H")[0]
     assert not bad("H[n]H[n]H", jp="a[n]b[n]c")
+
+
+def test_a_lone_glyph_after_a_variable_is_padded(font):
+    """The engine drops a single glyph after the last variable: "covering you, [v0]." lost its period."""
+    e = {x["id"]: x for x in build.script()}["tactics_01:000"]
+    assert layout.shown(e, msg.table(), font).endswith("[v0]. ")
 
 
 def test_every_entry_has_a_box():

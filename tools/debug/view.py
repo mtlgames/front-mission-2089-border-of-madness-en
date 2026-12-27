@@ -34,6 +34,7 @@ def main():
     ap.add_argument('ids', nargs='+')
     ap.add_argument('--rom', default=ROM)
     ap.add_argument('--out', default='work/qa/view')
+    ap.add_argument('--state', default='work/states/base_00.ds0', help='one made on --rom: an older build shows black')
     a = ap.parse_args()
     rom = ndspy.rom.NintendoDSRom.fromFile(str(ROOT / a.rom))
     out = ROOT / a.out
@@ -43,7 +44,7 @@ def main():
         run = out / '_run' / spec.replace(':', '_')
         rc = subprocess.run(
             [sys.executable, '-X', 'utf8', f'{SKILL}/scripts/emu.py', a.rom, '--out', str(run),
-             '--state-in', 'work/states/base_00.ds0', '--route-str', '6 a;600 -',
+             '--state-in', a.state,'--route-str', '6 a;600 -',
              '--script', 'tools/debug/view.lua', '--var', f"VIEW_HEX='{payload(rom, spec).hex()}'"],
             cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace').returncode
         log = run / 'log.txt'

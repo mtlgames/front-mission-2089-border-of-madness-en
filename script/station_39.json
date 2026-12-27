@@ -434,7 +434,7 @@
  {
   "id": "station_39:061",
   "jp": "ファルコン：[n]試作兵器の試用は稼動時間に[n]限りがあるとの事だ。[n]短時間で結果を出して欲しいそうだ。",
-  "en": "The prototype weapons can only be operated for a limited time in the trial. He would like you to produce results quickly.",
+  "en": "The prototype weapons can only be operated for a limited time in the trial. I am told they want results quickly.",
   "box": "station",
   "speaker": "ファルコン"
  },
@@ -449,7 +449,7 @@
  {
   "id": "station_39:063",
   "jp": "ファルコン：[n]試作兵器の試用は稼動時間に[n]限りがあるとの事だ。[n]短時間で結果を出して欲しいそうだ。",
-  "en": "The prototype weapons can only be operated for a limited time in the trial. He would like you to produce results quickly.",
+  "en": "The prototype weapons can only be operated for a limited time in the trial. I am told they want results quickly.",
   "box": "station",
   "speaker": "ファルコン",
   "dup": "station_39:061"
