@@ -24,3 +24,5 @@ One line each: the reference file it belongs in, then the fact.
 - `references/pipeline.md` §Width gate: test a row of exactly the budget with another row after it; the wrap test can count the gap after the last glyph, so the true limit is 1 px less.
 - `references/platform-nds.md`: exec hooks on a typed-text drawer that log glyph and x are enough to prove a whole script page by page; holding B may type several times faster.
 - references/graphics.md: test redraws by decoding the rebuilt files, not the pictures before save(): tile merging and bank choice recolour outside the redraw.
+- references/emulator-qa.md: a savestate from an older build shows the string viewer a black frame ("not shown") once text moves; regenerate the state first.
+- references/pipeline.md: a game can drop a single glyph after a variable code (NDS, "[v0]." lost its period); test variable-then-punctuation endings in the marker or QA pass.

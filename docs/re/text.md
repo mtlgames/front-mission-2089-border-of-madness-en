@@ -34,6 +34,9 @@
 | E807 n | `[dxN]` | move x by signed n |
 | E8F5-E8F9 | `[c5]`-`[c9]` | text colour: black, red, yellow, blue, white (default) |
 
+A lone glyph after the last variable is not drawn ("you, [v0]." loses its period; two or more glyphs draw) - verified
+with test builds in the command-post box; `tools/layout.py` adds a space.
+
 A name variable that starts a row in the Japanese must start one in the English, outside typed dialogue - verified in
 game with test builds: in `city_common:048` (Colosseum) `[v1]` draws nothing anywhere but at the start of a row, any row;
 in `city_common:024` (Quarters) a mid-row `[v1]` drew, but the full stop after it didn't. Not every screen does it

@@ -30,7 +30,7 @@ LOG, HERO = [], []
 MISSION_RAM = 0x02126812
 
 
-def read_scenes(text):
+def read_scenes(text, english=False):
     """name<TAB>mission index or "-" (blank save)<TAB>extra route steps, ";"-separated, "NxSTEP;STEP" repeats
     [<TAB>cheat: "script.lua [VAR=VAL ...]" from tools/debug/[<TAB>slot edits "OFF=VAL ..." in hex]]."""
     rows = []
@@ -41,12 +41,18 @@ def read_scenes(text):
         # "47?" = load mission 47 but skip the RAM proof (a scene that rewrites the index)
         proof = not mission.endswith('?')
         # "@file.txt" as a step = the steps in tools/routes/file.txt (recorded battle inputs)
-        steps = ';'.join((ROOT / 'tools' / 'routes' / s[1:]).read_text(encoding='utf-8').strip()
-                         if s.startswith('@') else s for s in steps.split(';'))
+        # an English build takes file_en.txt where there is one: longer text shifts a battle's timing
+        steps = ';'.join(route(s[1:], english) if s.startswith('@') else s for s in steps.split(';'))
         rows.append((name, None if mission == '-' else int(mission.rstrip('?')), expand(steps), proof, cheat.split(),
                      {int(k, 16): int(v, 16) for k, v in (e.split('=') for e in edits.split())}))
     assert len({r[0] for r in rows}) == len(rows), 'duplicate scene name'
     return rows
+
+
+def route(name, english):
+    path = ROOT / 'tools' / 'routes' / name
+    en = path.with_name(f'{path.stem}_en{path.suffix}')
+    return (en if english and en.exists() else path).read_text(encoding='utf-8').strip()
 
 
 def expand(steps):
@@ -147,7 +153,7 @@ def main():
     OUT, LOG = a.out.resolve(), ['--script', 'tools/debug/textlog.lua', '--script', 'tools/debug/drawlog.lua',
                                        '--script', 'tools/debug/files.lua', '--script', 'tools/debug/panic.lua'] * a.log
     LOG += ['--shot-every', str(a.shot_every)] if a.shot_every else []
-    rows = read_scenes((ROOT / 'tools' / 'debug' / 'scenes.tsv').read_text(encoding='utf-8'))
+    rows = read_scenes((ROOT / 'tools' / 'debug' / 'scenes.tsv').read_text(encoding='utf-8'), a.rom != ROM)
     if a.names:
         rows = [r for r in rows if any(fnmatch.fnmatch(r[0], p) for p in a.names)]
     assert rows, 'no scene matches'
